@@ -1,0 +1,161 @@
+{
+  "rounds": [
+    {
+      "at": "2026-11-28T23:23:26+05:30",
+      "check": {
+        "duration": 28.93,
+        "words": 91,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.4,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong mental image and clear text overlay.",
+        "clarity": "Narrative flows logically from launch to return.",
+        "payoff": "Ending feels like a summary rather than a twist.",
+        "visuals": "Mission shots are relevant but some frames lack detail.",
+        "loop": "Last line connects perfectly back to the start."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "blurry close-up does not show the waste or trash described"
+        },
+        {
+          "beat": 8,
+          "problem": "shows exterior of the capsule instead of the crews looking through glass"
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: Change to 'The mission's secret goal was the first space rendezvous.'",
+        "Beat 9: Change to 'They endured fourteen days to prove humans could survive a trip to the moon.'"
+      ],
+      "better_than_last": "The relatable car seat comparison provides a more immediate sense of scale than the Sahara or ISS topics.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-11-28T23:27:24+05:30",
+      "check": {
+        "duration": 28.76,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.3,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Relatable car seat comparison.",
+        "clarity": "Logical mission fact progression.",
+        "payoff": "Rendezvous reveal lacks thematic punch.",
+        "visuals": "Clear, relevant historical imagery.",
+        "loop": "Smooth linguistic transition."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Visual shows flight suits while text says shirtsleeves."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 6: 'The secret reason for the stay appeared suddenly.'"
+      ],
+      "better_than_last": "",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-11-28T23:32:52+05:30",
+      "check": {
+        "duration": 27.43,
+        "words": 89,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The car seat metaphor is highly relatable.",
+        "clarity": "The narrative follows a clear chronological path.",
+        "payoff": "The rendezvous reveal is interesting but needs more impact.",
+        "visuals": "Archival imagery is clear and relevant throughout.",
+        "loop": "Repetition of the central metaphor creates a smooth loop."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [
+        "Beat 6: The long stay had a secret purpose.",
+        "Beat 7: Another ship arrived just one foot away."
+      ],
+      "better_than_last": "The car seat metaphor provides a more visceral sense of confinement than previous technical hooks.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: payoff",
+  "rejected_at": "2026-11-28T23:32:52+05:30"
+}

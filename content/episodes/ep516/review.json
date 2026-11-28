@@ -1,0 +1,100 @@
+{
+  "rounds": [
+    {
+      "at": "2026-11-28T23:23:50+05:30",
+      "check": {
+        "duration": 28.87,
+        "words": 87,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.2,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 2,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The beach ball metaphor creates a strong, relatable mental image that grabs attention.",
+        "clarity": "The narrative flows perfectly from the physics of the landing to the story of the rover's name.",
+        "payoff": "The connection between the bouncing landing and the historical namesake provides a solid conclusion.",
+        "visuals": "The visuals show the rover already deployed on the surface while the script is still describing the airbag landing.",
+        "loop": "The final summary leads naturally back into the opening hook for a seamless replay."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "The image shows a stationary rover on the surface, which does not match the description of a spacecraft bouncing like a beach ball."
+        },
+        {
+          "beat": 2,
+          "problem": "The frame shows the rover already deployed on the ground, but the text specifically mentions it being wrapped in giant airbags."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "The use of specific title cards for numerical data in beats 4 and 5 makes the physical scale of the event easier to grasp than the technical-only descriptions in episode 515.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-11-28T23:25:19+05:30",
+      "check": {
+        "duration": 30.2,
+        "words": 87,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "designed card",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The beach ball analogy provides a strong, immediate mental image.",
+        "clarity": "Logical progression from the landing mechanics to the rover's name.",
+        "payoff": "Specific bounce statistics provide a satisfying sense of scale.",
+        "visuals": "Effective use of clean title cards and mission-accurate archival shots.",
+        "loop": "The concluding summary bridges seamlessly back to the opening hook."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "The inclusion of historical naming context adds more human depth than the technical focus of episode 515.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
+    }
+  ],
+  "best_round": 2
+}

@@ -1,152 +1,180 @@
 {
-  "updated_at": "2026-11-28T23:16:28+05:30",
-  "day": 58,
+  "updated_at": "2026-11-29T05:06:57+05:30",
+  "day": 59,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M8HKK66WVRQ7G2ANC2B4PHAR",
+    "id": "ta-01M8J867SG8PY35JKF6PQSHPKR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-11-28T23:05:16+05:30",
-    "started_at_utc": "2026-11-28T17:35:16+00:00",
-    "seconds": 672
+    "started_at": "2026-11-29T05:05:12+05:30",
+    "started_at_utc": "2026-11-28T23:35:12+00:00",
+    "seconds": 105
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.2
+      "seconds": 1.3
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "skipped: Buffer's API limit is used up until Nov 28 18:52 UTC",
-      "seconds": 0.2
+      "detail": "127 posts",
+      "seconds": 11.2
     },
     {
       "name": "direct uploads",
       "ok": true,
-      "detail": "ep513 sent",
-      "seconds": 0.7
+      "detail": "none due yet",
+      "seconds": 0.4
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep513 to 'Space Got Weird'",
-      "seconds": 4.0
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep379 to 'Space Got Weird'; added ep381 to 'Space Myths, Busted'; added ep386 to 'Scale Breaker'; added ep390 to 'The Universe Is Terrifying'; added ep391 to 'Space Got Weird'; added ep395 to 'Space Got Weird'; added ep396 to 'Space Got Weird'; ",
+      "seconds": 8.0
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.5
+      "detail": "ep379 language en/None -> en; ep381 language en/None -> en; ep386 language en/None -> en; ep390 language en/None -> en; ep391 language en/None -> en; ep395 language en/None -> en; ep396 language en/None -> en; ep397 language en/None -> en; ep405 language en/None -> en; ep406 language en/None -> en",
+      "seconds": 5.0
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep494 at 72 h: behind the channel's earlier Shorts at this age: 284 views against a median of 1019 (0.3x); learnings: Updated learning log with reviews for 10 Shorts, confirming the conflict between high-retention loop structures and low-engagement neutral endings.",
-      "seconds": 626.5
+      "detail": "ep513 at 6 h: behind the channel's earlier Shorts at this age: 467 views against a median of 662 (0.7x)",
+      "seconds": 3.1
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep514 unfinished (RuntimeError: ep514: every take said things that aren't in the script); ep515 ready",
-      "seconds": 9.9
+      "detail": "ep514 unfinished (RuntimeError: ep514: every take said things that aren't in the script); ep516 ready; ep517 rejected (low scores: payoff)",
+      "seconds": 12.6
+    },
+    {
+      "name": "buffer channel",
+      "ok": true,
+      "detail": "connected",
+      "seconds": 0.1
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 10.9
+    },
+    {
+      "name": "schedule ep495",
+      "ok": true,
+      "detail": "2026-11-30T19:00:00-05:00",
+      "seconds": 0.6
+    },
+    {
+      "name": "schedule ep510",
+      "ok": true,
+      "detail": "2026-12-02T19:00:00-05:00",
+      "seconds": 0.5
+    },
+    {
+      "name": "schedule ep515",
+      "ok": true,
+      "detail": "2026-12-03T19:00:00-05:00",
+      "seconds": 0.4
+    },
+    {
+      "name": "schedule ep516",
+      "ok": true,
+      "detail": "2026-12-04T19:00:00-05:00",
+      "seconds": 0.4
+    },
+    {
+      "name": "schedule ep450",
+      "ok": true,
+      "detail": "2026-11-29T19:00:00-05:00",
+      "seconds": 0.4
+    },
+    {
+      "name": "schedule ep451",
+      "ok": true,
+      "detail": "2026-11-29T21:30:00-05:00",
+      "seconds": 0.5
+    },
+    {
+      "name": "schedule ep457",
+      "ok": true,
+      "detail": "2026-11-30T21:30:00-05:00",
+      "seconds": 0.6
+    },
+    {
+      "name": "schedule ep466",
+      "ok": true,
+      "detail": "2026-12-01T19:00:00-05:00",
+      "seconds": 0.5
+    },
+    {
+      "name": "schedule ep468",
+      "ok": true,
+      "detail": "2026-12-01T21:30:00-05:00",
+      "seconds": 0.5
+    },
+    {
+      "name": "schedule ep475",
+      "ok": true,
+      "detail": "2026-12-02T21:30:00-05:00",
+      "seconds": 0.6
     },
     {
       "name": "start ep514",
       "ok": true,
       "detail": "Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep516",
-      "ok": true,
-      "detail": "Mars Pathfinder (1996): on this day, NASA launched a mission that used giant airbags to bounce across the Martian surface like a ball",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep517",
-      "ok": true,
-      "detail": "Gemini 7 (1965): on Dec 4, NASA launched two astronauts on a harrowing 14-day endurance mission trapped inside a cockpit the size of a driver's seat",
       "seconds": 0.7
+    },
+    {
+      "name": "start ep518",
+      "ok": true,
+      "detail": "Vanguard TV-3 (1957): on Dec 6, America's televised answer to Sputnik rose just four feet off the ground before bursting into a catastrophic launchpad fireball",
+      "seconds": 0.6
+    },
+    {
+      "name": "start ep519",
+      "ok": true,
+      "detail": "Hayabusa2 (2020): on this day, the spacecraft successfully returned pristine capsule samples from asteroid Ryugu back to Earth",
+      "seconds": 0.6
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 2.7
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "Buffer's API limit is used up until Nov 29 00:22 IST, so this run left Buffer alone; the Shorts it already has still go out, and a later run schedules the waiting ones"
+    "Buffer is full (12 queued); 31 waiting"
   ],
   "inventory": {
-    "total": 52,
+    "total": 43,
     "in_buffer": 12,
-    "waiting": 40,
+    "waiting": 31,
     "target": 14,
     "making": [],
     "remote": [
       "ep514",
-      "ep516",
-      "ep517"
+      "ep518",
+      "ep519"
     ]
   },
   "queue": [
-    {
-      "id": "ep405",
-      "title": "The Spacecraft One Light-Day Away From Earth",
-      "due_at": "2026-11-13T16:30:00-05:00"
-    },
-    {
-      "id": "ep386",
-      "title": "The Space Station Is Wider Than a Football Field",
-      "due_at": "2026-11-13T19:00:00-05:00"
-    },
-    {
-      "id": "ep381",
-      "title": "The Hand-Woven Computer That Saved Apollo 11",
-      "due_at": "2026-11-13T21:30:00-05:00"
-    },
-    {
-      "id": "ep379",
-      "title": "The Coldest Planet Isn't the Farthest Away",
-      "due_at": "2026-11-14T19:00:00-05:00"
-    },
-    {
-      "id": "ep397",
-      "title": "Why the Universe’s Most Common Stars are Invisible",
-      "due_at": "2026-11-14T21:30:00-05:00"
-    },
-    {
-      "id": "ep406",
-      "title": "Jupiter Will Outlive the Death of Our Sun",
-      "due_at": "2026-11-15T19:00:00-05:00"
-    },
-    {
-      "id": "ep390",
-      "title": "The Invisible Star Devouring Cassiopeia's Giant",
-      "due_at": "2026-11-15T21:30:00-05:00"
-    },
-    {
-      "id": "ep391",
-      "title": "The Interstellar Message Aimed at Nothing",
-      "due_at": "2026-11-16T19:00:00-05:00"
-    },
-    {
-      "id": "ep395",
-      "title": "The Moon's First Rover That Never Gave Up",
-      "due_at": "2026-11-17T19:00:00-05:00"
-    },
-    {
-      "id": "ep396",
-      "title": "The Meteor Storm That Created Space Science",
-      "due_at": "2026-11-17T21:30:00-05:00"
-    },
     {
       "id": "ep472",
       "title": "How Art Pastels Revealed the True Face of Mars",
@@ -158,6 +186,56 @@
       "title": "How a Space Ban Created a New Station",
       "due_at": "2026-11-28T21:30:00-05:00",
       "direct": true
+    },
+    {
+      "id": "ep450",
+      "title": "How Scientists Photographed a Monster Black Hole",
+      "due_at": "2026-11-29T19:00:00-05:00"
+    },
+    {
+      "id": "ep451",
+      "title": "Why Orion's Brightest Star Suddenly Dimmed",
+      "due_at": "2026-11-29T21:30:00-05:00"
+    },
+    {
+      "id": "ep495",
+      "title": "The Space Rock That Struck a Woman and Sparked a Lawsuit",
+      "due_at": "2026-11-30T19:00:00-05:00"
+    },
+    {
+      "id": "ep457",
+      "title": "The Truth Behind Apollo 14's Famous Moon Golf Shot",
+      "due_at": "2026-11-30T21:30:00-05:00"
+    },
+    {
+      "id": "ep466",
+      "title": "The Eerie Hum Voyager 1 Found in Interstellar Space",
+      "due_at": "2026-12-01T19:00:00-05:00"
+    },
+    {
+      "id": "ep468",
+      "title": "The Triple Secret of the North Star",
+      "due_at": "2026-12-01T21:30:00-05:00"
+    },
+    {
+      "id": "ep510",
+      "title": "The Astronaut Who Threw a Solar Panel into Space",
+      "due_at": "2026-12-02T19:00:00-05:00"
+    },
+    {
+      "id": "ep475",
+      "title": "Waking Voyager 1 Engines After 37 Years",
+      "due_at": "2026-12-02T21:30:00-05:00"
+    },
+    {
+      "id": "ep515",
+      "title": "The NASA Lander That Cut Its Own Engines",
+      "due_at": "2026-12-03T19:00:00-05:00"
+    },
+    {
+      "id": "ep516",
+      "title": "The Spacecraft That Bounced Across Mars",
+      "due_at": "2026-12-04T19:00:00-05:00"
     }
   ],
   "waiting": [
@@ -258,18 +336,6 @@
       "score": 20
     },
     {
-      "id": "ep450",
-      "title": "How Scientists Photographed a Monster Black Hole",
-      "series": "Scale Breaker",
-      "score": 25
-    },
-    {
-      "id": "ep451",
-      "title": "Why Orion's Brightest Star Suddenly Dimmed",
-      "series": "The Universe Is Terrifying",
-      "score": 25
-    },
-    {
       "id": "ep452",
       "title": "When Uranus Was Almost Named King George",
       "series": "Space Got Weird",
@@ -280,12 +346,6 @@
       "title": "Saturn's Rings Are Younger Than Dinosaurs",
       "series": "Space Myths, Busted",
       "score": 20
-    },
-    {
-      "id": "ep457",
-      "title": "The Truth Behind Apollo 14's Famous Moon Golf Shot",
-      "series": "Space Got Weird",
-      "score": 25
     },
     {
       "id": "ep459",
@@ -300,34 +360,16 @@
       "score": 24
     },
     {
-      "id": "ep466",
-      "title": "The Eerie Hum Voyager 1 Found in Interstellar Space",
-      "series": "The Universe Is Terrifying",
-      "score": 25
-    },
-    {
       "id": "ep467",
       "title": "The Hidden Two-Mile Mountains inside Saturn's Rings",
       "series": "Scale Breaker",
       "score": 24
     },
     {
-      "id": "ep468",
-      "title": "The Triple Secret of the North Star",
-      "series": "Space Myths, Busted",
-      "score": 25
-    },
-    {
       "id": "ep471",
       "title": "The Giant Asteroid That Sneaked Past Earth",
       "series": "Near Misses",
       "score": 20
-    },
-    {
-      "id": "ep475",
-      "title": "Waking Voyager 1 Engines After 37 Years",
-      "series": "Mission Files",
-      "score": 25
     },
     {
       "id": "ep480",
@@ -360,12 +402,6 @@
       "score": 25
     },
     {
-      "id": "ep495",
-      "title": "The Space Rock That Struck a Woman and Sparked a Lawsuit",
-      "series": "Space Got Weird",
-      "score": 20
-    },
-    {
       "id": "ep499",
       "title": "The quasar wall that breaks the rules",
       "series": "Scale Breaker",
@@ -388,18 +424,6 @@
       "title": "Vampire Stars Reverse Aging in This Collapsed Cluster",
       "series": "Space Got Weird",
       "score": 22
-    },
-    {
-      "id": "ep510",
-      "title": "The Astronaut Who Threw a Solar Panel into Space",
-      "series": "Mission Files",
-      "score": 23
-    },
-    {
-      "id": "ep515",
-      "title": "The NASA Lander That Cut Its Own Engines",
-      "series": "Mission Files",
-      "score": 24
     }
   ],
   "made": [
@@ -412,90 +436,145 @@
       "overloaded": false
     },
     {
-      "id": "ep515",
+      "id": "ep516",
       "outcome": "ready",
-      "topic": "Mars Polar Lander (1999): NASA lost contact with the probe during descent after a sensor mistakenly triggered engine shutdown early",
-      "title": "The NASA Lander That Cut Its Own Engines",
+      "topic": "Mars Pathfinder (1996): on this day, NASA launched a mission that used giant airbags to bounce across the Martian surface like a ball",
+      "title": "The Spacecraft That Bounced Across Mars",
       "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 5,
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
         "visuals": 4,
-        "loop": 5
+        "loop": 4
       },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1795868212/universereceipts/ep515-317f9f16.mp4"
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1795888519/universereceipts/ep516-e33b5542.mp4"
+    },
+    {
+      "id": "ep517",
+      "outcome": "rejected",
+      "topic": "Gemini 7 (1965): on Dec 4, NASA launched two astronauts on a harrowing 14-day endurance mission trapped inside a cockpit the size of a driver's seat",
+      "reason": "low scores: payoff"
     }
   ],
   "spawned": [
     {
       "id": "ep514",
       "topic": "Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot",
-      "call_id": "fc-01M8HM7SM9MHHPRXZWHSNN10RN"
+      "call_id": "fc-01M8J89FERHTSW044C3DEKMS1B"
     },
     {
-      "id": "ep516",
-      "topic": "Mars Pathfinder (1996): on this day, NASA launched a mission that used giant airbags to bounce across the Martian surface like a ball",
-      "call_id": "fc-01M8HM7TCM0XCR5113RC39KBCH"
+      "id": "ep518",
+      "topic": "Vanguard TV-3 (1957): on Dec 6, America's televised answer to Sputnik rose just four feet off the ground before bursting into a catastrophic launchpad fireball",
+      "call_id": "fc-01M8J89G1QX9YQ7XDHVGNTYASM"
     },
     {
-      "id": "ep517",
-      "topic": "Gemini 7 (1965): on Dec 4, NASA launched two astronauts on a harrowing 14-day endurance mission trapped inside a cockpit the size of a driver's seat",
-      "call_id": "fc-01M8HM7V44XXVRN4XYD1ND68AH"
+      "id": "ep519",
+      "topic": "Hayabusa2 (2020): on this day, the spacecraft successfully returned pristine capsule samples from asteroid Ryugu back to Earth",
+      "call_id": "fc-01M8J89GMJ16XA7GP8AM15F8VQ"
     }
   ],
   "in_cloud": [
     {
       "id": "ep514",
       "topic": "Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot",
-      "spawned_at": "2026-11-28T23:16:22+05:30"
+      "spawned_at": "2026-11-29T05:06:48+05:30"
+    },
+    {
+      "id": "ep518",
+      "topic": "Vanguard TV-3 (1957): on Dec 6, America's televised answer to Sputnik rose just four feet off the ground before bursting into a catastrophic launchpad fireball",
+      "spawned_at": "2026-11-29T05:06:49+05:30"
+    },
+    {
+      "id": "ep519",
+      "topic": "Hayabusa2 (2020): on this day, the spacecraft successfully returned pristine capsule samples from asteroid Ryugu back to Earth",
+      "spawned_at": "2026-11-29T05:06:50+05:30"
+    }
+  ],
+  "published": [
+    {
+      "id": "ep495",
+      "title": "The Space Rock That Struck a Woman and Sparked a Lawsuit",
+      "due_at": "2026-11-30T19:00:00-05:00"
+    },
+    {
+      "id": "ep510",
+      "title": "The Astronaut Who Threw a Solar Panel into Space",
+      "due_at": "2026-12-02T19:00:00-05:00"
+    },
+    {
+      "id": "ep515",
+      "title": "The NASA Lander That Cut Its Own Engines",
+      "due_at": "2026-12-03T19:00:00-05:00"
     },
     {
       "id": "ep516",
-      "topic": "Mars Pathfinder (1996): on this day, NASA launched a mission that used giant airbags to bounce across the Martian surface like a ball",
-      "spawned_at": "2026-11-28T23:16:23+05:30"
+      "title": "The Spacecraft That Bounced Across Mars",
+      "due_at": "2026-12-04T19:00:00-05:00"
     },
     {
-      "id": "ep517",
-      "topic": "Gemini 7 (1965): on Dec 4, NASA launched two astronauts on a harrowing 14-day endurance mission trapped inside a cockpit the size of a driver's seat",
-      "spawned_at": "2026-11-28T23:16:23+05:30"
+      "id": "ep450",
+      "title": "How Scientists Photographed a Monster Black Hole",
+      "due_at": "2026-11-29T19:00:00-05:00"
+    },
+    {
+      "id": "ep451",
+      "title": "Why Orion's Brightest Star Suddenly Dimmed",
+      "due_at": "2026-11-29T21:30:00-05:00"
+    },
+    {
+      "id": "ep457",
+      "title": "The Truth Behind Apollo 14's Famous Moon Golf Shot",
+      "due_at": "2026-11-30T21:30:00-05:00"
+    },
+    {
+      "id": "ep466",
+      "title": "The Eerie Hum Voyager 1 Found in Interstellar Space",
+      "due_at": "2026-12-01T19:00:00-05:00"
+    },
+    {
+      "id": "ep468",
+      "title": "The Triple Secret of the North Star",
+      "due_at": "2026-12-01T21:30:00-05:00"
+    },
+    {
+      "id": "ep475",
+      "title": "Waking Voyager 1 Engines After 37 Years",
+      "due_at": "2026-12-02T21:30:00-05:00"
     }
   ],
-  "published": [],
-  "live": 115,
+  "live": 125,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 12,
+    "calls": 19,
     "by_model": {
-      "gemini-3.5-flash": 1,
-      "gemini-3-flash-preview": 1,
-      "gemini-3.6-flash": 8,
-      "gemini-3.5-flash-lite": 2
+      "gemini-3.7-flash": 1,
+      "gemini-3-flash-preview": 13,
+      "gemini-3.5-flash-lite": 4,
+      "gemini-3.8-flash": 1
     },
-    "out_of_quota": [
-      "gemini-3.7-flash"
-    ]
+    "out_of_quota": []
   },
   "renders": {
-    "modal": 2,
+    "modal": 5,
     "runner": 0
   },
   "daily_done": "2026-11-28",
   "minutes_this_month": 9.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 17.48,
+    "metered": 17.65,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 87,
+    "cloud": 86,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 10.52
+    "modal_credit_left": 10.35
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 43,
-  "parked_topics": 46
+  "open_topics": 41,
+  "parked_topics": 47
 }
