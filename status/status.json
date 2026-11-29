@@ -1,40 +1,34 @@
 {
-  "updated_at": "2026-11-29T11:13:24+05:30",
+  "updated_at": "2026-11-29T17:10:26+05:30",
   "day": 59,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M8JWSDCRR7KYKE3M2MQW8SKR",
+    "id": "ta-01M8KHCJHBQ5ZVHDQ842Z7GJYR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-11-29T11:05:13+05:30",
-    "started_at_utc": "2026-11-29T05:35:13+00:00",
-    "seconds": 491
+    "started_at": "2026-11-29T17:05:16+05:30",
+    "started_at_utc": "2026-11-29T11:35:16+00:00",
+    "seconds": 310
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.2
+      "seconds": 1.9
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "137 posts",
-      "seconds": 1.4
-    },
-    {
-      "name": "direct uploads",
-      "ok": true,
-      "detail": "ep472 sent; ep512 sent",
-      "seconds": 0.7
+      "seconds": 1.8
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep472 to 'Mission Files'; added ep512 to 'Mission Files'",
-      "seconds": 4.1
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 4.9
     },
     {
       "name": "languages",
@@ -51,14 +45,62 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep409 at 72 h: behind the channel's earlier Shorts at this age: 184 views against a median of 1018 (0.2x); ep414 at 72 h: behind the channel's earlier Shorts at this age: 222 views against a median of 1016 (0.2x); ep442 at 24 h: level with the channel's earlier Shorts at this age: 870 views against a median of 847 (1.0x); ep460 at 24 h: behind the channel's earlier Shorts at this age: 90 views against a median of 856 (0.1x); learnings: Promoted human-centric social proof to a rule and introduced hypotheses for 'ticking clock' structures and immediate curiosity rewards.",
-      "seconds": 419.5
+      "detail": "ep472 at 6 h: behind the channel's earlier Shorts at this age: 70 views against a median of 659 (0.1x); ep512 at 6 h: behind the channel's earlier Shorts at this age: 50 views against a median of 658 (0.1x)",
+      "seconds": 4.1
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep514 unfinished (RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10); ep518 rejected (research: only 0 claims have two different sites); ep519 ready",
-      "seconds": 11.3
+      "detail": "ep520 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep521 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep522 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
+      "seconds": 14.0
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "139 subscribers",
+      "seconds": 8.3
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Evaluated 10 recent Shorts reviews, confirming high-reach distribution driven by active crisis and institutional hooks while mid-script jargon and post-climax summaries penalized retention and likes.",
+      "seconds": 96.9
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 2.9
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "1 added",
+      "seconds": 23.5
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "1 added",
+      "seconds": 41.8
+    },
+    {
+      "name": "weekly review",
+      "ok": true,
+      "detail": "week-09.md",
+      "seconds": 40.0
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-059.md",
+      "seconds": 3.7
     },
     {
       "name": "buffer channel",
@@ -69,49 +111,70 @@
     {
       "name": "preflight ep450",
       "ok": true,
-      "detail": "video downloads whole (11 MB in 0 s)",
+      "detail": "video still hosted",
       "seconds": 0.5
     },
     {
       "name": "preflight ep451",
       "ok": true,
-      "detail": "video downloads whole (8 MB in 0 s)",
-      "seconds": 0.3
+      "detail": "video still hosted",
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 2.6
+      "seconds": 3.1
     },
     {
       "name": "start ep520",
       "ok": true,
       "detail": "Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools",
-      "seconds": 0.7
+      "seconds": 1.7
     },
     {
       "name": "start ep521",
       "ok": true,
       "detail": "Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun",
-      "seconds": 0.6
+      "seconds": 1.2
     },
     {
       "name": "start ep522",
       "ok": true,
       "detail": "Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull",
-      "seconds": 0.6
+      "seconds": 0.9
+    },
+    {
+      "name": "start ep523",
+      "ok": true,
+      "detail": "Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds",
+      "seconds": 1.3
+    },
+    {
+      "name": "start ep524",
+      "ok": true,
+      "detail": "Space Shuttle (1981): space shuttles did not land using engine power, but dropped out of orbit as unpowered 80-ton gliders",
+      "seconds": 1.5
+    },
+    {
+      "name": "start ep525",
+      "ok": true,
+      "detail": "Solar System: if the Sun were the size of a white blood cell, the Milky Way galaxy would be roughly the size of the continental United States",
+      "seconds": 1.5
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 2.5
+      "seconds": 2.9
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
+    "ep520 stopped on Gemini's free quota; it resumes in a later run",
+    "ep521 stopped on Gemini's free quota; it resumes in a later run",
+    "ep522 stopped on Gemini's free quota; it resumes in a later run",
     "Buffer is full (10 queued); 32 waiting",
     "Buffer is full (10 queued); 32 waiting"
   ],
@@ -124,7 +187,10 @@
     "remote": [
       "ep520",
       "ep521",
-      "ep522"
+      "ep522",
+      "ep523",
+      "ep524",
+      "ep525"
     ]
   },
   "queue": [
@@ -375,66 +441,92 @@
   ],
   "made": [
     {
-      "id": "ep514",
+      "id": "ep520",
       "outcome": "unfinished",
-      "topic": "Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot",
-      "reason": "RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10",
-      "quota": false,
+      "topic": "Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
       "overloaded": false
     },
     {
-      "id": "ep518",
-      "outcome": "rejected",
-      "topic": "Vanguard TV-3 (1957): on Dec 6, America's televised answer to Sputnik rose just four feet off the ground before bursting into a catastrophic launchpad fireball",
-      "reason": "research: only 0 claims have two different sites"
+      "id": "ep521",
+      "outcome": "unfinished",
+      "topic": "Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
     },
     {
-      "id": "ep519",
-      "outcome": "ready",
-      "topic": "Hayabusa2 (2020): on this day, the spacecraft successfully returned pristine capsule samples from asteroid Ryugu back to Earth",
-      "title": "The Spacecraft That Bombed an Asteroid",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1795909833/universereceipts/ep519-6df2bdc4.mp4"
+      "id": "ep522",
+      "outcome": "unfinished",
+      "topic": "Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
     }
   ],
   "spawned": [
     {
       "id": "ep520",
       "topic": "Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools",
-      "call_id": "fc-01M8JX8F82FSM2WG7E1DBQYBP7"
+      "call_id": "fc-01M8KHP0546KSMH9HS91EW6G7X"
     },
     {
       "id": "ep521",
       "topic": "Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun",
-      "call_id": "fc-01M8JX8FTM7B6GW9M2RGB2MVDC"
+      "call_id": "fc-01M8KHP1AM36CR6EZ92PC4VD68"
     },
     {
       "id": "ep522",
       "topic": "Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull",
-      "call_id": "fc-01M8JX8GCE8G2E3DMYBYQSQMZ6"
+      "call_id": "fc-01M8KHP27AA3KT4J9HX3CQVAB5"
+    },
+    {
+      "id": "ep523",
+      "topic": "Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds",
+      "call_id": "fc-01M8KHP3GEPZBCSD1FWRTXTNZD"
+    },
+    {
+      "id": "ep524",
+      "topic": "Space Shuttle (1981): space shuttles did not land using engine power, but dropped out of orbit as unpowered 80-ton gliders",
+      "call_id": "fc-01M8KHP4XYJCGWT1774ZE5EHRH"
+    },
+    {
+      "id": "ep525",
+      "topic": "Solar System: if the Sun were the size of a white blood cell, the Milky Way galaxy would be roughly the size of the continental United States",
+      "call_id": "fc-01M8KHP6DNJE9R2N78SGKREK4M"
     }
   ],
   "in_cloud": [
     {
       "id": "ep520",
       "topic": "Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools",
-      "spawned_at": "2026-11-29T11:13:16+05:30"
+      "spawned_at": "2026-11-29T17:10:10+05:30"
     },
     {
       "id": "ep521",
       "topic": "Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun",
-      "spawned_at": "2026-11-29T11:13:16+05:30"
+      "spawned_at": "2026-11-29T17:10:12+05:30"
     },
     {
       "id": "ep522",
       "topic": "Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull",
-      "spawned_at": "2026-11-29T11:13:17+05:30"
+      "spawned_at": "2026-11-29T17:10:12+05:30"
+    },
+    {
+      "id": "ep523",
+      "topic": "Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds",
+      "spawned_at": "2026-11-29T17:10:14+05:30"
+    },
+    {
+      "id": "ep524",
+      "topic": "Space Shuttle (1981): space shuttles did not land using engine power, but dropped out of orbit as unpowered 80-ton gliders",
+      "spawned_at": "2026-11-29T17:10:15+05:30"
+    },
+    {
+      "id": "ep525",
+      "topic": "Solar System: if the Sun were the size of a white blood cell, the Milky Way galaxy would be roughly the size of the continental United States",
+      "spawned_at": "2026-11-29T17:10:17+05:30"
     }
   ],
   "published": [],
@@ -442,40 +534,34 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 14,
+    "calls": 19,
     "by_model": {
-      "gemini-3.6-flash": 6,
-      "gemini-3-flash-preview": 4,
-      "gemini-3.5-flash-lite": 2,
-      "gemini-3.7-flash": 2
+      "gemini-3.6-flash": 8,
+      "gemini-3.5-flash-lite": 6,
+      "gemini-3-flash-preview": 5
     },
-    "out_of_quota": [
-      "gemini-3.5-flash",
-      "gemini-3.6-flash",
-      "gemini-3.7-flash",
-      "gemini-3.8-flash"
-    ]
+    "out_of_quota": []
   },
   "renders": {
-    "modal": 2,
+    "modal": 3,
     "runner": 0
   },
-  "daily_done": "2026-11-28",
+  "daily_done": "2026-11-29",
   "minutes_this_month": 9.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 17.72,
+    "metered": 17.87,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 85,
+    "cloud": 84,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 10.28
+    "modal_credit_left": 10.13
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 38,
-  "parked_topics": 48
+  "open_topics": 39,
+  "parked_topics": 46
 }

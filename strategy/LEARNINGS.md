@@ -37,7 +37,6 @@ each promoted on two Shorts; their evidence is kept below.)
 
 At most 8. Each is tested against the current rules on comparable Shorts before it becomes a rule.
 
-- Pair circular rewatch loops with an unresolved friction question in the final beat to convert passive replays into likes (ep380, ep387, ep488, ep429).
 - Replace technical mid-beat detours with direct visual contrasts showing time or scale changes to maintain engaged share (ep494, ep414).
 - Cut agency naming or mission branding in beat 2 and jump straight to sensory physical stakes to maintain hook momentum (ep409, ep414).
 - Open hooks with an urgent visual challenge ('What if...') to the viewer to reduce initial swipe-away rates (ep412).
@@ -45,6 +44,7 @@ At most 8. Each is tested against the current rules on comparable Shorts before 
 - Immediately reward the curiosity raised by the hook in beat 2 to prevent viewers from losing interest (ep460).
 - Start hooks with human conflict or mistakes rather than passive scientific premises to stop the scroll (ep365, ep387, ep412, ep413).
 - In hazard stories, keep the safety resolution for the final beat to maintain narrative tension (ep130, ep429).
+- Cut anti-climactic post-climax summary beats to end immediately on the climax triumph, enabling seamless looping (ep487).
 
 ## Scoreboard
 
@@ -90,16 +90,16 @@ contradiction.
 | ep391 | Space Got Weird | statement, mystery | – | 49% | 114.9% | 164% | 2 | – |
 | ep395 | Space Got Weird | statement, record | – | 43% | 120.9% | 163% | 0 | – |
 | ep396 | Space Got Weird | statement, story | – | 54% | 65.0% | 115% | 0 | – |
-| ep487 | Mission Files | statement, myth_vs_fact | 161 | 43% | 87.7% | 136% | 0 | hook used authority rule but script failed to loop or provide human stakes, resulting in low reach |
-| ep412 | Space Got Weird | statement, mystery | 292 | 49% | 77.3% | 126% | 0 | passive hook statement failed to stop the scroll, leading to steep early swipe-away and low distribution |
-| ep413 | Mission Files | statement, mystery | 144 | 49% | 81.2% | 129% | 0 | strong hook retention stalled because the final beat lacked a syntactic fragment to drive rewatches |
-| ep494 | Mission Files | statement, record | 239 | 42% | 64.5% | 114% | 0 | middle-beat technical jargon (quantum math) killed retention compared to simpler, scale-based comparisons |
-| ep414 | Mission Files | statement, record | 160 | 41% | 97.0% | 149% | 0 | dry orbital stats and an unemotional ending resulted in low sentiment and failed rewatch behavior |
-| ep409 | Scale Breaker | statement, scale_ladder | 135 | 47% | 54.9% | 113% | 0 | naming a mission agency in beat 2 caused a sharp retention drop before reaching the scale visual |
-| ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 93.3% | 143% | 4 | crisis hook successfully drove high reach, but the dry textbook conclusion limited audience likes |
-| ep429 | Mission Files | statement, mystery | 995 | 49% | 75.7% | 125% | 0 | high-reach hazard hook worked, but a lack of conversational friction in the ending left likes at baseline |
-| ep460 | Mission Files | statement, story | 90 | – | – | – | – | delayed the hook's reward by repeating the ski premise, causing the channel's lowest recorded distribution |
-| ep442 | Scale Breaker | statement, story | 870 | – | – | – | – | front-loading the human explorers immediately after the hook recovered reach compared to technical-first starts |
+| ep487 | Mission Files | statement, myth_vs_fact | 161 | 43% | 87.7% | 136% | 0 | Strong hook and narrative flow achieved 87.7% AVP, but an anti-climactic post-climax beat suppressed likes (0.8/100) and loop completion, stalling early reach at 161 views (24.1h). |
+| ep412 | Space Got Weird | statement, mystery | 292 | 49% | 77.3% | 126% | 0 | Delivered good viewer satisfaction (2.7 likes/100), but a passive text hook caused early swipe-aways (watching_at_5 1.103) and weak ending retention, limiting early reach to 292 views (29.6h). |
+| ep413 | Mission Files | statement, mystery | 144 | 49% | 81.2% | 129% | 0 | Solid mid-video engagement (53.4% engaged share) from mystery topic, but lack of a circular audio loop left watching_at_end at 0.419 and capped early reach at 144 views (27.1h). |
+| ep494 | Mission Files | statement, record | 239 | 42% | 64.5% | 114% | 0 | Bold scale hook stopped early swipes (watching_at_5 1.25), but abstract math detours in middle beats degraded retention (64.5% AVP), limiting early reach to 239 views (24.1h). |
+| ep414 | Mission Files | statement, record | 160 | 41% | 97.0% | 149% | 0 | High feed distribution (95.9% feed share), but dry orbital statistics caused a steep 50% drop and passive ending yielded low likes (0.5/100), bottlenecking early reach at 160 views (29.6h). |
+| ep409 | Scale Breaker | statement, scale_ladder | 135 | 47% | 54.9% | 113% | 0 | Outperformed on engaged share (56.6%), but early agency branding in beat 2 killed momentum, dropping mid retention to 40% and restricting early reach to 135 views (27.1h). |
+| ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 93.3% | 143% | 4 | Catastrophic event hook drove high early reach (1009 views at 24.1h), but a dry textbook ending gave zero comments and modest likes (1.6/100). |
+| ep429 | Mission Files | statement, mystery | 995 | 49% | 75.7% | 125% | 0 | Urgent hazard topic achieved high early reach (995 views at 29.6h), but an informative non-friction resolution limited viewer interaction to 1.6 likes/100. |
+| ep460 | Mission Files | statement, story | 90 | – | – | – | – | Intriguing hook premise stopped scroll, but failure to address hook mystery in beat 2 coupled with redundant ending crushed retention, causing lowest early reach at 90 views (29.6h). |
+| ep442 | Scale Breaker | statement, story | 870 | – | – | – | – | Strong story hook maintained reach (870 views at 27.1h), but delaying human social proof to beat 7 weakened emotional payoff, keeping likes at 1.5/100. |
 
 ## Log
 
@@ -279,3 +279,4 @@ contradiction.
 - 2026-11-28: Analyzed reviews for ep380 through ep429; confirmed strong early reach for crisis hooks and reinforced rules against middle stat detours and passive recaps.
 - 2026-11-28: Updated learning log with reviews for 10 Shorts, confirming the conflict between high-retention loop structures and low-engagement neutral endings.
 - 2026-11-29: Promoted human-centric social proof to a rule and introduced hypotheses for 'ticking clock' structures and immediate curiosity rewards.
+- 2026-11-29: Evaluated 10 recent Shorts reviews, confirming high-reach distribution driven by active crisis and institutional hooks while mid-script jargon and post-climax summaries penalized retention and likes.
