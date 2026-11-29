@@ -1,0 +1,258 @@
+{
+  "viable": true,
+  "reason": "The provided sources corroborate 16 specific claims across at least two independent sites, satisfying the requirements for a dense 45-second story.",
+  "story": "Jupiter is the solar system’s ultimate heavyweight. It is so massive that it weighs two and a half times more than every other planet in our solar system combined. If you could gather all the other planets into one pile, they would fit inside Jupiter’s massive volume twice over. This gas giant is eleven times wider than Earth, yet it rotates so quickly that a single day lasts less than ten hours. First observed by Galileo in 1610, Jupiter operates like a mini-solar system with at least 115 moons. One of those moons, Ganymede, is actually larger than the planet Mercury. Beneath its signature colorful clouds of ammonia and water, NASA's Juno mission recently discovered a 'fuzzy,' dilute core instead of a solid one. From its giant storm, the Great Red Spot—which is wider than our entire world—to its powerful magnetic field, Jupiter is truly the king of planets.",
+  "angle": "Jupiter's mass is 2.5 times that of every other planet in our solar system combined.",
+  "claims": [
+    {
+      "claim": "Jupiter is the largest planet in the solar system.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Jupiter's mass is 2.5 times that of all the other planets in the Solar System combined.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The diameter of Jupiter is approximately 11 times that of Earth.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Jupiter has the shortest day in the solar system, completing a rotation in about 9.9 to 10 hours.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The planet takes approximately 12 Earth years to complete one orbit around the Sun.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Jupiter's atmosphere is primarily composed of hydrogen and helium.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Great Red Spot is a giant, persistent anticyclonic storm.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Great Red Spot is wider than the planet Earth.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Galileo Galilei discovered Jupiter's four largest moons in 1610.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Jupiter has at least 92 confirmed moons.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "claim": "The moon Ganymede is the largest in the solar system and is bigger than the planet Mercury.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Jupiter possesses a faint planetary ring system.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Jupiter's rings are primarily composed of dust.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Jupiter has the strongest magnetic field of any planet in the solar system.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Juno mission data suggests Jupiter has a 'fuzzy' or dilute core rather than a solid one.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Jupiter is the oldest planet in the solar system.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "disputed": [
+    "The exact number of moons is currently 92 according to S4, while S1 and S2 report 115; the script should say 'at least 92'.",
+    "The volume comparison varies between 1,000 Earths (S2) and 1,321 Earths (S1); the script should use 'over 1,000'.",
+    "The discovery date of the Great Red Spot is listed as potentially 1665 by S1 but confirmed since 1831; S2 states it has been observed for over 300 years. The script should attribute the 300-year figure to general observations."
+  ],
+  "visuals": [
+    {
+      "subject": "Full disk of Jupiter showing colorful bands",
+      "queries": [
+        "Jupiter Hubble Space Telescope global",
+        "Jupiter Cassini mission full disk"
+      ]
+    },
+    {
+      "subject": "Comparison of Jupiter and Earth diameter",
+      "queries": [
+        "Jupiter Earth size comparison diagram",
+        "Jupiter diameter vs Earth scale"
+      ]
+    },
+    {
+      "subject": "Great Red Spot close-up showing swirls",
+      "queries": [
+        "Great Red Spot JunoCam close-up",
+        "Great Red Spot Voyager 1"
+      ]
+    },
+    {
+      "subject": "Internal structure of Jupiter showing the fuzzy core",
+      "queries": [
+        "Jupiter internal structure fuzzy core illustration",
+        "Jupiter interior Juno data diagram"
+      ]
+    },
+    {
+      "subject": "The four Galilean moons: Io, Europa, Ganymede, and Callisto",
+      "queries": [
+        "Galilean moons montage",
+        "Jupiter moons Io Europa Ganymede Callisto"
+      ]
+    },
+    {
+      "subject": "Ganymede compared to Mercury",
+      "queries": [
+        "Ganymede Mercury size comparison illustration",
+        "Ganymede moon vs Mercury planet"
+      ]
+    },
+    {
+      "subject": "Jupiter's faint rings",
+      "queries": [
+        "Jupiter rings Voyager 1",
+        "Jupiter ring system illustration"
+      ]
+    },
+    {
+      "subject": "The Juno spacecraft in orbit around Jupiter",
+      "queries": [
+        "Juno spacecraft Jupiter orbit illustration",
+        "Juno mission Jupiter artist concept"
+      ]
+    },
+    {
+      "subject": "Volcanic activity on the moon Io",
+      "queries": [
+        "Io volcano eruption Voyager 1",
+        "Io Tvashtar Paterae eruption"
+      ]
+    },
+    {
+      "subject": "Icy surface of Europa",
+      "queries": [
+        "Europa moon surface Hubble",
+        "Europa icy crust close-up"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1",
+      "url": "https://en.wikipedia.org/wiki/Jupiter",
+      "title": "Jupiter",
+      "site": "wikipedia.org"
+    },
+    {
+      "label": "S2",
+      "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+      "title": "Jupiter Facts",
+      "site": "nasa.gov"
+    },
+    {
+      "label": "S3",
+      "url": "https://www.bbc.com/news/science-environment-65273857",
+      "title": "European Space Agency: Blast off for Jupiter icy moons mission",
+      "site": "bbc.com"
+    },
+    {
+      "label": "S4",
+      "url": "https://web.archive.org/web/20230305203115/https://www.npr.org/2023/02/09/1155425572/heres-why-jupiters-tally-of-moons-keeps-going-up-and-up",
+      "title": "Here's why Jupiter's tally of moons keeps going up and up",
+      "site": "npr.org"
+    },
+    {
+      "label": "S5",
+      "url": "http://galileo.rice.edu/Catalog/NewFiles/galilei_gal.html",
+      "title": "The Galileo Project",
+      "site": "rice.edu"
+    },
+    {
+      "label": "S6",
+      "url": "http://www.minorplanetcenter.org/iau/lists/JupiterTrojans.html",
+      "title": "The International Astronomical Union Minor Planet Center",
+      "site": "minorplanetcenter.org"
+    }
+  ],
+  "topic": "Jupiter (1610): Jupiter is so massive that every other planet in the solar system combined could fit inside it twice over",
+  "series": "Scale Breaker"
+}

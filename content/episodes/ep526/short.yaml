@@ -1,0 +1,211 @@
+id: ep526
+title: The Surprising Scent of Outer Space
+series: Space Myths, Busted
+format: v3
+description: Space is not just an empty void; it is filled with unique chemistry that astronauts can actually smell.
+sources:
+- https://en.wikipedia.org/wiki/Outer_space
+- https://www.nasa.gov/space-science-and-astrobiology-at-ames/interesting-fact-of-the-month-current/interesting-fact-of-the-month-2021/
+- https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7809060
+hashtags:
+- '#space'
+- '#astronaut'
+- '#nasa'
+tags:
+- space smell
+- vacuum
+- astronomy
+- science
+- space myths
+- astronauts
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Astronauts say outer space smells like a seared steak.
+  emphasis:
+  - seared steak
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/a/ae/STS-103_Reflection_on_astronaut%27s_visor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: STS-103 Reflection on astronaut's visor.jpg
+      credit: NASA or National Aeronautics and Space Administration
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:STS-103_Reflection_on_astronaut%27s_visor.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The scent clings to their gear after every spacewalk.
+  emphasis:
+  - clings
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Astronaut-EVA_edit.jpg/1920px-Astronaut-EVA_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Astronaut-EVA edit.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Astronaut-EVA_edit.jpg
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.5
+- text: We picture space as a freezing, empty void.
+  emphasis:
+  - empty void
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Layers_of_the_Atmosphere_%2829796720046%29.jpg/1920px-Layers_of_the_Atmosphere_%2829796720046%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Layers of the Atmosphere (29796720046).jpg
+      credit: NOAASatellites
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Layers_of_the_Atmosphere_(29796720046).jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The baseline background temperature is actually 2.7 Kelvin.
+  emphasis:
+  - 2.7 Kelvin
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/WMAP_2012.png/3840px-WMAP_2012.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: WMAP 2012.png
+      credit: NASA / WMAP Science Team
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:WMAP_2012.png
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 2.7 Kelvin
+      small: Background temperature
+- text: But a vacuum technically has no temperature at all.
+  emphasis:
+  - no temperature
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/f/f5/Temperature_Scales.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Temperature Scales.png
+      credit: Emeka Udenze
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Temperature_Scales.png
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: In this low pressure, your own saliva would boil.
+  emphasis:
+  - saliva would boil
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://live.staticflickr.com/7358/9735835643_4dc1e800ae_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: Observing
+      credit: Ruth and Dave
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/95142644@N00/9735835643
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Molecules from the galaxy hitch a ride on the equipment.
+  emphasis:
+  - hitch a ride
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg/3840px-Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Orion Nebula - Hubble 2006 mosaic 18000.jpg
+      credit: NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury
+        Project Team
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: They smell like arc welding fumes and burnt metal.
+  emphasis:
+  - burnt metal
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/GMAW.welding.af.ncs.jpg/1920px-GMAW.welding.af.ncs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: GMAW.welding.af.ncs.jpg
+      credit: William M. Plate Jr.
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:GMAW.welding.af.ncs.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Deep space is actually full of complex organic chemistry.
+  emphasis:
+  - organic chemistry
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Penguinone-3D-spacefill.png/1920px-Penguinone-3D-spacefill.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Penguinone-3D-spacefill.png
+      credit: Jynto (talk)
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Penguinone-3D-spacefill.png
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: That is why explorers swear space smells like steak.
+  emphasis:
+  - smells like steak
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: THE SCENT OF THE VOID

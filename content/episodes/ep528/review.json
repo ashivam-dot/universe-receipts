@@ -1,0 +1,80 @@
+{
+  "rounds": [
+    {
+      "at": "2026-11-29T23:16:11+05:30",
+      "check": {
+        "duration": 28.97,
+        "words": 89,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.2,
+        "warnings": [],
+        "speech_differences": [
+          "'s' heard as 'is' after 'the dark it'",
+          "'s' heard as 'is' after 'temporary alignment that'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strongly subverts a common astronomical assumption.",
+        "clarity": "Logical explanation of internal versus external star motion.",
+        "payoff": "The conclusion lacks a significant mind-bending punch.",
+        "visuals": "Several frames include irrelevant data or incorrect subjects.",
+        "loop": "Perfectly mirrors the opening for a smooth repeat."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Irrelevant landscape background."
+        },
+        {
+          "beat": 5,
+          "problem": "Cluttered with unrelated labels."
+        },
+        {
+          "beat": 6,
+          "problem": "Shows satellite streak instead of stars."
+        },
+        {
+          "beat": 7,
+          "problem": "Nebulae irrelevant to specific distance."
+        },
+        {
+          "beat": 8,
+          "problem": "Duplicate diagram from beat 3."
+        },
+        {
+          "beat": 9,
+          "problem": "Generic field lacks context."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 9: Eventually, the handle bends so far the spoon dissolves into the dark.",
+        "Beat 10: It's a fleeting cosmic moment currently breaking apart."
+      ],
+      "better_than_last": "Uses a more globally recognizable subject than recent mission-specific videos.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1
+}
