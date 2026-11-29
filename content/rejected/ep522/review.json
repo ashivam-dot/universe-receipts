@@ -1,0 +1,168 @@
+{
+  "rounds": [
+    {
+      "at": "2026-11-29T17:18:46+05:30",
+      "check": {
+        "duration": 28.2,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.2,
+        "warnings": [],
+        "speech_differences": [
+          "'s' heard as 'is' after 'does today earth'",
+          "'bethell' heard as 'bethel' after 'scientist ian garrick'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong initial claim about the moon's shape captures attention quickly.",
+        "clarity": "Narrative flows logically from early formation to gravitational stretching.",
+        "payoff": "Revealing how impact craters hid the citrus shape offers a good resolution.",
+        "visuals": "Multiple beats rely on dense, non-English technical diagrams unreadable on phones.",
+        "loop": "Closing remark about the imperfect shape connects smoothly into the opening beat."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Diagram contains small, hard-to-read text in Spanish."
+        },
+        {
+          "beat": 6,
+          "problem": "Diagram relies on dense, illegible text in German."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "It delivers a clearer scientific explanation of planetary forces than the asteroid bombardment episode.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-11-29T17:20:29+05:30",
+      "check": {
+        "duration": 31.06,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'s' heard as 'is' after 'does today earth'",
+          "'bethell' heard as 'bethel' after 'scientist ian garrick'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Grabs attention immediately with an intriguing comparison.",
+        "clarity": "Logical step-by-step scientific explanation.",
+        "payoff": "Satisfying explanation of how ancient tidal forces set the shape.",
+        "visuals": "Beat 6 includes a diagram with foreign language text.",
+        "loop": "Smooth transition back to the starting sentence."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Diagram contains text in German."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Provides a more intuitive everyday shape metaphor to explain complex orbital mechanics.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-11-29T17:22:27+05:30",
+      "check": {
+        "duration": 28.47,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'s' heard as 'is' after 'does today earth'",
+          "'bethell' heard as 'bethel' after 'scientist ian garrick'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Comparing the Moon to a lopsided lemon is an intriguing opener.",
+        "clarity": "The timeline from early collision to tidal stretching and cooling is easy to follow.",
+        "payoff": "Explains clearly how ancient frozen tidal bulges were masked by later impact craters.",
+        "visuals": "Beat 6 uses a technical vector physics diagram with small unreadable text and non-English labels.",
+        "loop": "The closing statement about the moon not being a perfect ball leads smoothly back into beat 1."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Shows a complex vector diagram with small unreadable symbols and foreign text labels."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "It establishes an engaging conceptual metaphor right away compared to recent hardware-focused episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "verdict": "rejected",
+  "reason": "low scores: visuals",
+  "rejected_at": "2026-11-29T17:22:27+05:30"
+}

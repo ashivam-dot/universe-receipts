@@ -1,0 +1,166 @@
+{
+  "rounds": [
+    {
+      "at": "2026-11-29T17:22:00+05:30",
+      "check": {
+        "duration": 29.69,
+        "words": 84,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.2,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 3,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Clear opening contrast between cold planet and warm pole.",
+        "clarity": "Simple explanation of planetary tilt and seasonal duration.",
+        "payoff": "Explains how long-term solar heating releases atmospheric methane.",
+        "visuals": "Clear Neptune images, though beat 6 shows Earth telescopes.",
+        "loop": "Connects end phrase decently into the opening statement."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Shows ground-based observatories on Earth rather than Neptune or solar radiation."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: 'This forty-year summer explains why...'"
+      ],
+      "better_than_last": "Presents atmospheric dynamics more concisely than the previous rover episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-11-29T17:25:35+05:30",
+      "check": {
+        "duration": 29.16,
+        "words": 82,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong contrast creates immediate curiosity.",
+        "clarity": "Simple atmospheric concepts follow a clear sequence.",
+        "payoff": "Logical explanation, though missing a major surprise.",
+        "visuals": "Earth telescope array disrupts the planetary topic.",
+        "loop": "Incomplete closing phrase connects directly to beat one."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Depicts an Earth-based observatory complex rather than Neptune."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 7: That extra heat acts like a thermal chimney, forcing methane to escape high into the atmosphere."
+      ],
+      "better_than_last": "Explains planetary atmospheric dynamics with clearer step-by-step logic than ep519.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-11-29T17:34:02+05:30",
+      "check": {
+        "duration": 33.99,
+        "words": 90,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.7,
+        "warnings": [],
+        "speech_differences": [
+          "'plunge' heard as 'plunged' after 'this ice giant'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong contrast between heat and frozen environments immediately catches interest.",
+        "clarity": "The progression from general cold to seasonal solar focus is easy to follow.",
+        "payoff": "The conclusion explains the mystery but lacks a surprising emotional punch.",
+        "visuals": "Several frames use technical diagrams or off-topic imagery that distracts.",
+        "loop": "The final phrase connects seamlessly to the opening statement."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Subject is an overexposed white sphere that does not resemble blue Neptune."
+        },
+        {
+          "beat": 4,
+          "problem": "Contains excessive small text and multiple sub-panels unreadable on mobile."
+        },
+        {
+          "beat": 7,
+          "problem": "Off-topic image showing a comet or tail that does not represent a planetary chimney."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 7: That extra heat creates a thermal chimney, making Neptune leak methane gas.",
+        "Beat 8: A forty-year summer turned this ice giant into a leaking pressure cooker."
+      ],
+      "better_than_last": "This short provides a more logical explanation of complex weather than the recent asteroid and Mars landing clips.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "verdict": "rejected",
+  "reason": "low scores: payoff, visuals; 3 frame problems",
+  "rejected_at": "2026-11-29T17:34:02+05:30"
+}

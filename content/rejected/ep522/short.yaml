@@ -1,0 +1,203 @@
+id: ep522
+title: Why the Moon Is Shaped Like a Lemon
+series: Space Myths, Busted
+format: v3
+description: Scientists have discovered that the Moon isn't a perfect sphere, but a lopsided shape sculpted by Earth's gravity
+  billions of years ago.
+sources:
+- https://www.space.com/26684-moon-lemon-shape-tidal-forces.html
+- https://www.bbc.com/news/science-environment-28565730
+- https://www.npr.org/sections/thetwo-way/2014/07/31/336836465/scientists-say-the-moon-is-hiding-a-lumpy-middle
+- https://en.wikipedia.org/wiki/Geology_of_the_Moon
+- https://curator.jsc.nasa.gov/lunar/
+- https://web.archive.org/web/20190407203626/http://www.psrd.hawaii.edu/Nov05/MoonComposition.html
+- https://web.archive.org/web/20150906084214/http://news.ucsc.edu/2011/11/lunar-dynamo.html
+hashtags:
+- '#space'
+- '#moon'
+- '#astronomy'
+tags:
+- Moon
+- Theia
+- Gravity
+- Ian Garrick-Bethell
+- Lunar Magma Ocean
+- NASA
+- Space Myths
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Earth's Moon is actually shaped like a lopsided lemon.
+  emphasis:
+  - lopsided lemon
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/d/df/Full_moon_partially_obscured_by_atmosphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Full moon partially obscured by atmosphere.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Full_moon_partially_obscured_by_atmosphere.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.53
+    box:
+    - 0.43
+    - 0.45
+    - 0.58
+    - 0.62
+- text: We usually picture it as a perfect, silver sphere.
+  emphasis:
+  - perfect, silver sphere
+  visual:
+    source: url
+    url: https://live.staticflickr.com/4415/36348141115_f168fd527e_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: Lunar mosaic 25.11.2012
+      credit: petrospis
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/153329952@N02/36348141115
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It formed when a planet named Theia smashed into Earth.
+  emphasis:
+  - Theia
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Giant_impact.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Giant impact.jpg
+      credit: H.Seldon
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Giant_impact.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: At that time, the newborn Moon was liquid rock.
+  emphasis:
+  - liquid rock
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 4.5 billion
+      small: years ago
+    motion: zoom_in
+- text: It orbited much closer to Earth than it does today.
+  emphasis:
+  - closer to Earth
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Once_in_a_Super_Blue_Moon_%28LROC1309%29.jpg/960px-Once_in_a_Super_Blue_Moon_%28LROC1309%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Once in a Super Blue Moon (LROC1309).jpg
+      credit: NASA/GSFC/Arizona State University
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Once_in_a_Super_Blue_Moon_(LROC1309).jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Earth’s gravity pulled on that molten rock like taffy.
+  emphasis:
+  - molten rock
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Simple_explanation_of_tide.png/1280px-Simple_explanation_of_tide.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Simple explanation of tide.png
+      credit: Matpie
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Simple_explanation_of_tide.png
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Scientist Ian Garrick-Bethell found the bulges were frozen in.
+  emphasis:
+  - frozen in
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: Ian Garrick-Bethell
+      small: Lead Researcher
+    motion: zoom_in
+- text: Tidal forces thinned the poles and stretched its middle.
+  emphasis:
+  - thinned the poles
+  sfx: riser
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/7/71/Tidal_bulge.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Tidal bulge.png
+      credit: Orion 8
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Tidal_bulge.png
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Giant impact craters hid this citrus shape for eons.
+  emphasis:
+  - citrus shape
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NASA%27s_LRO_Camera_Team_Releases_High_Resolution_Global_Topographic_Map_of_Moon_%28annotated%29_%286353364913%29.jpg/960px-NASA%27s_LRO_Camera_Team_Releases_High_Resolution_Global_Topographic_Map_of_Moon_%28annotated%29_%286353364913%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: NASA's LRO Camera Team Releases High Resolution Global Topographic Map of Moon (annotated) (6353364913).jpg
+      credit: NASA Goddard Space Flight Center from Greenbelt, MD, USA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:NASA%27s_LRO_Camera_Team_Releases_High_Resolution_Global_Topographic_Map_of_Moon_(annotated)_(6353364913).jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Our nearest neighbor is anything but a perfect ball.
+  emphasis:
+  - perfect ball
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.53
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: A HIDDEN BULGE

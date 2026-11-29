@@ -10,9 +10,9 @@ Recompute daily and after each Short's 24- and 72-hour reviews, over Shorts with
 
 | Measure | Where it comes from | Channel median | Target |
 |---|---|---|---|
-| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 48% | 70%+; under 60% rarely takes off |
-| Average percentage viewed | `analytics.averageViewPercentage` | 79.3% | 80%+ (loops can push it past 100%) |
-| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 128% | rising week over week |
+| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 49% | 70%+; under 60% rarely takes off |
+| Average percentage viewed | `analytics.averageViewPercentage` | 77.3% | 80%+ (loops can push it past 100%) |
+| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 126% | rising week over week |
 | Subscribers per 1,000 views | `subscribersGained` / `views` | 0.0 | 2+ |
 | Likes per 100 views | `likes` / `views` | 1.6 | 4+ |
 
@@ -37,14 +37,14 @@ each promoted on two Shorts; their evidence is kept below.)
 
 At most 8. Each is tested against the current rules on comparable Shorts before it becomes a rule.
 
-- Replace technical mid-beat detours with direct visual contrasts showing time or scale changes to maintain engaged share (ep494, ep414).
-- Cut agency naming or mission branding in beat 2 and jump straight to sensory physical stakes to maintain hook momentum (ep409, ep414).
+- Replace technical mid-beat detours with direct visual contrasts showing time or scale changes to maintain engaged share (ep494, 414, 409).
+- Cut agency naming or mission branding in beat 2 and jump straight to sensory physical stakes to maintain hook momentum (ep409, 414).
 - Open hooks with an urgent visual challenge ('What if...') to the viewer to reduce initial swipe-away rates (ep412).
 - Use a ticking clock narrative (e.g., 'sentenced to death') in hazard stories to improve mid-video retention (ep414).
 - Immediately reward the curiosity raised by the hook in beat 2 to prevent viewers from losing interest (ep460).
-- Start hooks with human conflict or mistakes rather than passive scientific premises to stop the scroll (ep365, ep387, ep412, ep413).
-- In hazard stories, keep the safety resolution for the final beat to maintain narrative tension (ep130, ep429).
-- Cut anti-climactic post-climax summary beats to end immediately on the climax triumph, enabling seamless looping (ep487).
+- Start hooks with human conflict or mistakes rather than passive scientific premises to stop the scroll (ep365, 387, 412, 413).
+- In mystery stories, delay the scientific debunking until the final seconds to sustain narrative tension (ep513).
+- End the final beat with a provocative personal question or debate prompt to stimulate comments and likes (ep429, 513).
 
 ## Scoreboard
 
@@ -90,16 +90,17 @@ contradiction.
 | ep391 | Space Got Weird | statement, mystery | – | 49% | 114.9% | 164% | 2 | – |
 | ep395 | Space Got Weird | statement, record | – | 43% | 120.9% | 163% | 0 | – |
 | ep396 | Space Got Weird | statement, story | – | 54% | 65.0% | 115% | 0 | – |
-| ep487 | Mission Files | statement, myth_vs_fact | 161 | 43% | 87.7% | 136% | 0 | Strong hook and narrative flow achieved 87.7% AVP, but an anti-climactic post-climax beat suppressed likes (0.8/100) and loop completion, stalling early reach at 161 views (24.1h). |
-| ep412 | Space Got Weird | statement, mystery | 292 | 49% | 77.3% | 126% | 0 | Delivered good viewer satisfaction (2.7 likes/100), but a passive text hook caused early swipe-aways (watching_at_5 1.103) and weak ending retention, limiting early reach to 292 views (29.6h). |
-| ep413 | Mission Files | statement, mystery | 144 | 49% | 81.2% | 129% | 0 | Solid mid-video engagement (53.4% engaged share) from mystery topic, but lack of a circular audio loop left watching_at_end at 0.419 and capped early reach at 144 views (27.1h). |
-| ep494 | Mission Files | statement, record | 239 | 42% | 64.5% | 114% | 0 | Bold scale hook stopped early swipes (watching_at_5 1.25), but abstract math detours in middle beats degraded retention (64.5% AVP), limiting early reach to 239 views (24.1h). |
-| ep414 | Mission Files | statement, record | 160 | 41% | 97.0% | 149% | 0 | High feed distribution (95.9% feed share), but dry orbital statistics caused a steep 50% drop and passive ending yielded low likes (0.5/100), bottlenecking early reach at 160 views (29.6h). |
-| ep409 | Scale Breaker | statement, scale_ladder | 135 | 47% | 54.9% | 113% | 0 | Outperformed on engaged share (56.6%), but early agency branding in beat 2 killed momentum, dropping mid retention to 40% and restricting early reach to 135 views (27.1h). |
-| ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 93.3% | 143% | 4 | Catastrophic event hook drove high early reach (1009 views at 24.1h), but a dry textbook ending gave zero comments and modest likes (1.6/100). |
-| ep429 | Mission Files | statement, mystery | 995 | 49% | 75.7% | 125% | 0 | Urgent hazard topic achieved high early reach (995 views at 29.6h), but an informative non-friction resolution limited viewer interaction to 1.6 likes/100. |
-| ep460 | Mission Files | statement, story | 90 | – | – | – | – | Intriguing hook premise stopped scroll, but failure to address hook mystery in beat 2 coupled with redundant ending crushed retention, causing lowest early reach at 90 views (29.6h). |
-| ep442 | Scale Breaker | statement, story | 870 | – | – | – | – | Strong story hook maintained reach (870 views at 27.1h), but delaying human social proof to beat 7 weakened emotional payoff, keeping likes at 1.5/100. |
+| ep487 | Mission Files | statement, myth_vs_fact | 161 | 43% | 87.7% | 136% | 0 | – |
+| ep412 | Space Got Weird | statement, mystery | 292 | 49% | 77.3% | 126% | 0 | Hook failed to convert (292 early views vs 1020 median) despite strong likes, as passive statement visuals triggered high swipe-away rates compared to channel medians. |
+| ep413 | Mission Files | statement, mystery | 144 | 49% | 81.2% | 129% | 0 | Topic appeal was insufficient (144 early views) and lack of loop mechanism capped rewatches, though mid-script pacing held engaged share at 0.534. |
+| ep494 | Mission Files | statement, record | 239 | 42% | 64.5% | 114% | 0 | Topic had high initial stop-rate (125% at 5s) but pacing crashed (0.417 engaged share) when script detoured into abstract quantum jargon. |
+| ep414 | Mission Files | statement, record | 160 | 41% | 97.0% | 149% | 0 | Reach stalled (160 early views) due to dry statistics and a non-emotional pacing that yielded the channel's lowest audience sentiment (0.5 likes/100). |
+| ep409 | Scale Breaker | statement, scale_ladder | 135 | 47% | 54.9% | 113% | 0 | High engaged share (0.566) suggests strong topic interest, but pacing failed (0.4 AVP at 50%) due to a branding detour in beat 2. |
+| ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 93.3% | 143% | 4 | Reach hit channel median (1009 early views) with a high feed share, but pacing and a weak summary ending provided zero loop value (0.693 at end). |
+| ep429 | Mission Files | statement, mystery | 995 | 49% | 75.7% | 125% | 0 | Hook drove high velocity (33.6 VPH), but neutral resolution pacing left likes at median (1.6) and comments at zero. |
+| ep460 | Mission Files | statement, story | 90 | – | – | – | – | Severe reach penalty (90 early views) associated with failing to reward the hook's curiosity and using a redundant, non-looping final beat. |
+| ep442 | Scale Breaker | statement, story | 870 | – | – | – | – | Reach met median (870 early views), but sentiment was low (1.5 likes/100) as pacing delayed human social proof in favor of scientific explanation. |
+| ep513 | Space Got Weird | statement, mystery | 860 | – | – | – | – | Topic reach was strong (860 early views in 24h), but pacing killed sentiment (0.3 likes/100) by debunking the mystery too early in the script. |
 
 ## Log
 
@@ -280,3 +281,4 @@ contradiction.
 - 2026-11-28: Updated learning log with reviews for 10 Shorts, confirming the conflict between high-retention loop structures and low-engagement neutral endings.
 - 2026-11-29: Promoted human-centric social proof to a rule and introduced hypotheses for 'ticking clock' structures and immediate curiosity rewards.
 - 2026-11-29: Evaluated 10 recent Shorts reviews, confirming high-reach distribution driven by active crisis and institutional hooks while mid-script jargon and post-climax summaries penalized retention and likes.
+- 2026-11-29: Reviewed 10 recent Shorts; technical detours and early mystery resolutions confirmed as primary drivers of reach and sentiment loss.

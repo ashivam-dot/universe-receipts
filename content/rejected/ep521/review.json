@@ -1,0 +1,169 @@
+{
+  "rounds": [
+    {
+      "at": "2026-11-29T17:30:30+05:30",
+      "check": {
+        "duration": 32.53,
+        "words": 85,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.2,
+        "warnings": [],
+        "speech_differences": [
+          "'comet tail' heard as 'cometail' after 'into a giant'",
+          "'outlasts' heard as 'outlast' after 'slowly one day'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong initial premise that captures interest immediately.",
+        "clarity": "Logical sequence of planetary and atmospheric facts.",
+        "payoff": "Ends on a summary note rather than an unexpected twist.",
+        "visuals": "Several diagrams contain text too small for mobile screens.",
+        "loop": "Transitions cleanly back into the opening line."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Map labels are small and difficult to read on a mobile display."
+        },
+        {
+          "beat": 7,
+          "problem": "Atmospheric chart text is illegible at phone size."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 7: Instruments tracked sudden drops in atmospheric sulfur dioxide, hinting at active eruptions.",
+        "Beat 8: Revealing a dynamic world hiding behind a incredibly slow spin."
+      ],
+      "better_than_last": "It connects atmospheric behavior directly to planetary motion more smoothly than previous entries.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-11-29T17:46:03+05:30",
+      "check": {
+        "duration": 31.13,
+        "words": 85,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Engaging rotation fact stops scrolling fast.",
+        "clarity": "Simple explanation of atmospheric and magnetic features.",
+        "payoff": "Concludes nicely on how dynamic the planet is.",
+        "visuals": "Several frames include cluttered text and diagram labels.",
+        "loop": "Ends on slow spin which feeds directly into beat one."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Contains small embedded text labels on graphic."
+        },
+        {
+          "beat": 6,
+          "problem": "Contains diagram text labels on map image."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Covers broad planetary mechanics rather than focusing on a single spacecraft event.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-11-29T17:47:52+05:30",
+      "check": {
+        "duration": 32.05,
+        "words": 85,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong classic fact effectively stops the scroll.",
+        "clarity": "Facts are distinct and easy to process.",
+        "payoff": "Volcanism provides a satisfying concluding twist.",
+        "visuals": "Images are repetitive and lack specific detail.",
+        "loop": "Smooth transition back to the opening line."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "duplicate of beat 3; doesn't show nightside or ballooning effect"
+        },
+        {
+          "beat": 6,
+          "problem": "image is blurry and lacks detail for the specific mission"
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: This reveals active volcanoes hiding behind that slow spin."
+      ],
+      "better_than_last": "It provides a more cohesive narrative than the asteroid bombing episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "verdict": "rejected",
+  "reason": "low scores: payoff, visuals; 2 frame problems",
+  "rejected_at": "2026-11-29T17:47:52+05:30"
+}

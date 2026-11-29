@@ -1,0 +1,166 @@
+{
+  "rounds": [
+    {
+      "at": "2026-11-29T17:23:00+05:30",
+      "check": {
+        "duration": 29.82,
+        "words": 89,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong opening statement on unpowered landing.",
+        "clarity": "Narrative flow is easy to follow.",
+        "payoff": "Body flap damage adds tension, but resolution is abrupt.",
+        "visuals": "Beat 3 shows an incorrect crew photo.",
+        "loop": "Seamless loop back to the opening statement."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "Shows a six-person crew instead of the two STS-1 astronauts."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 5: Commander John Young later said they would have ejected during liftoff if they knew."
+      ],
+      "better_than_last": "Offers stronger historical narrative tension than recent episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-11-29T17:28:48+05:30",
+      "check": {
+        "duration": 29.4,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'boosters' heard as 'booster has' after 'wave from the'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Framing standard landing procedures as a surprise is potentially underwhelming.",
+        "clarity": "The narrative follows a logical sequence from launch to landing.",
+        "payoff": "The resolution lacks a major twist beyond the initial premise.",
+        "visuals": "High-quality archival photos effectively support the historical context.",
+        "loop": "The final sentence bridges effectively back to the opening statement."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Diagram contains too much small text for mobile viewers."
+        },
+        {
+          "beat": 6,
+          "problem": "Payload bay shot is unrelated to the topic of gliding."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 4,
+          "word": "boosters",
+          "respelling": "boost erz"
+        }
+      ],
+      "rewrite": [
+        "Beat 1: NASA's 80-ton Space Shuttle launched with a secret, life-threatening defect.",
+        "Beat 8: This 80-ton glider is the only reason the crew survived."
+      ],
+      "better_than_last": "Includes a compelling astronaut quote which adds more personality than the recent technical asteroid mission.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-11-29T17:32:38+05:30",
+      "check": {
+        "duration": 29.82,
+        "words": 89,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Secret defect hook is effective.",
+        "clarity": "Chronology of the flap damage is clear.",
+        "payoff": "Pilot quote provides strong closure.",
+        "visuals": "Historical photos work well except diagram.",
+        "loop": "Weight reference bridges the loop effectively."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "Diagram is too small and text-heavy for mobile screens."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Adds more suspense via the unknown damage compared to ep519.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: visuals",
+  "rejected_at": "2026-11-29T17:32:38+05:30"
+}

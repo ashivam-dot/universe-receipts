@@ -1,0 +1,190 @@
+id: ep523
+title: Why Neptune Has a Hot South Pole
+series: Space Got Weird
+format: v3
+description: Neptune endures minus 200 degree cold, yet its south pole runs ten degrees warmer than the rest of the planet.
+  Decades of continuous sunlight create a thermal chimney that leaks gas.
+sources:
+- https://en.wikipedia.org/wiki/Neptune
+- http://www.eso.org/public/news/eso0741/
+- https://sos.noaa.gov/catalog/datasets/triton-neptunes-moon/
+- https://science.nasa.gov/asset/hubble/neptunes-dynamic-atmosphere/
+- https://www.noirlab.edu/public/news/noirlab2211/
+hashtags:
+- '#space'
+- '#neptune'
+- '#astronomy'
+tags:
+- Neptune
+- south pole
+- atmosphere
+- methane
+- Voyager 2
+- space facts
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Neptune's south pole is ten degrees warmer than the planet.
+  emphasis:
+  - ten degrees warmer
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/9/9f/Neptunepolar_jwst.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Neptunepolar jwst.png
+      credit: Jamescarolinewiki
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Neptunepolar_jwst.png
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 10°C WARMER
+      small: Neptune's South Pole
+- text: Average temperatures on this ice giant plunge to minus 200 degrees.
+  emphasis:
+  - minus 200 degrees
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Neptune_Voyager2_color_calibrated.png/960px-Neptune_Voyager2_color_calibrated.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Neptune Voyager2 color calibrated.png
+      credit: NASA / Voyager 2 / PDS / OPUS / Ardenau4
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: -200°C
+      small: Average Temperature
+- text: Voyager 2 recorded winds screaming over 2,000 kilometers per hour in 1989.
+  emphasis:
+  - 2,000 kilometers per hour
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a4/Voyager_2_Neptune.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Voyager 2 Neptune.png
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Voyager_2_Neptune.png
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.4
+    focus_y: 0.35
+    box:
+    - 0.22
+    - 0.12
+    - 0.56
+    - 0.55
+    card:
+      kind: fact
+      big: 2,000 KM/H
+      small: Wind Speeds
+- text: Atmospheric methane absorbs red sunlight and reflects a striking blue color.
+  emphasis:
+  - striking blue
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/c/c8/Hubble_Makes_Movie_of_Neptune%27s_Dynamic_Atmosphere_%28opo0522a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Hubble Makes Movie of Neptune's Dynamic Atmosphere (opo0522a).jpg
+      credit: NASA, ESA, E. Karkoschka (University of Arizona), and H.B. Hammel (Space Science Institute, Boulder, Colorado)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Hubble_Makes_Movie_of_Neptune%27s_Dynamic_Atmosphere_(opo0522a).jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Because of its axial tilt, single seasons last for 40 Earth years.
+  emphasis:
+  - 40 Earth years
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 40 YEARS
+      small: Single Season Length
+    motion: zoom_in
+- text: Decades of continuous sunlight are focused on one polar region.
+  emphasis:
+  - one polar region
+  sfx: riser
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/8/8c/Neptune_storms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Neptune storms.jpg
+      credit: NASA/Voyager 2 Team
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Neptune_storms.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.35
+    focus_y: 0.45
+    box:
+    - 0.15
+    - 0.3
+    - 0.55
+    - 0.65
+- text: That extra heat acts like a thermal chimney, forcing methane into the atmosphere.
+  emphasis:
+  - thermal chimney
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://live.staticflickr.com/65535/48530685746_6f9daf162d_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: Exoplanet Bleeding Atmosphere (Illustration)
+      credit: NASA Hubble
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/144614754@N02/48530685746
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.6
+    focus_y: 0.55
+- text: A forty-year summer created the warmest spot on this frozen world.
+  emphasis:
+  - warmest spot
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: A HOT POLE ON FROZEN NEPTUNE
