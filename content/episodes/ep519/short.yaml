@@ -1,0 +1,167 @@
+id: ep519
+title: The Spacecraft That Bombed an Asteroid
+series: Mission Files
+format: v3
+description: Japan's Hayabusa2 spacecraft blasted asteroid Ryugu with an explosive copper projectile to retrieve humanity's
+  first subsurface asteroid samples.
+sources:
+- https://en.wikipedia.org/wiki/Hayabusa2
+- https://web.archive.org/web/20230208052350/https://www.science.org/content/article/japan-s-hayabusa2-capsule-lands-carbon-rich-asteroid-samples
+- https://web.archive.org/web/20200619005409/https://phys.org/news/2019-07-japan-hayabusa2-probe-touchdown-asteroid.html
+- https://www.universetoday.com/147977/hayabusa2s-mission-isnt-over-it-has-a-new-asteroid-target-to-visit-1998-ky26/
+- https://www.space.com/hayabusa2-spacecraft-leaves-asteroid-ryugu.html
+- https://www.scientificamerican.com/article/earth-life-found-inside-ryugu-asteroid-samples/
+- https://www.planetary.org/articles/why-sample-return
+hashtags:
+- '#space'
+- '#hayabusa2'
+- '#asteroid'
+tags:
+- hayabusa2
+- ryugu
+- jaxa
+- asteroid
+- sample return
+- space exploration
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: A spacecraft shot an asteroid with a copper cannonball.
+  emphasis:
+  - copper cannonball
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/2/28/Hayabusa2_approaching_asteroid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Hayabusa2 approaching asteroid.jpg
+      credit: DLR German Aerospace Center
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:Hayabusa2_approaching_asteroid.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.52
+    focus_y: 0.44
+- text: Hayabusa2 needed rocks from beneath asteroid Ryugu's surface.
+  emphasis:
+  - Hayabusa2
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/c/c7/Images_of_asteroid_Ryugu_from_the_wide_angle_Optical_Navigation_Cameras_%28ONC-W1_and_ONC-W2%29_via_Hayabusa2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Images of asteroid Ryugu from the wide angle Optical Navigation Cameras (ONC-W1 and ONC-W2) via Hayabusa2.jpg
+      credit: JAXA, Chiba Institute of Technology, University of Tokyo, Kochi University, Rikkyo University, Nagoya University,
+        Meiji University, University of Aizu, AIST
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Images_of_asteroid_Ryugu_from_the_wide_angle_Optical_Navigation_Cameras_(ONC-W1_and_ONC-W2)_via_Hayabusa2.jpg
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.5
+- text: So it dropped an explosive charge with 2.5 kilograms of copper.
+  emphasis:
+  - 2.5 kilograms
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 2.5 kg
+      small: copper projectile
+    motion: zoom_in
+- text: The blast blew an artificial crater into the asteroid.
+  emphasis:
+  - artificial crater
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/0/03/Ryugu_-_nIR%2BFar_Red_-_July_12_2018_%2849106644088%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Ryugu - nIR+Far Red - July 12 2018 (49106644088).png
+      credit: Kevin Gill from Los Angeles, CA, United States
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:Ryugu_-_nIR%2BFar_Red_-_July_12_2018_(49106644088).png
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Hayabusa2 hid behind the space rock to escape flying debris.
+  emphasis:
+  - hid behind
+  sfx: whoosh
+  visual:
+    reuse: 4
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Then the probe dived down to snatch the excavated rocks.
+  emphasis:
+  - snatch
+  visual:
+    reuse: 2
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Its sample capsule parachuted into the Australian desert in 2020.
+  emphasis:
+  - Australian desert
+  sfx: riser
+  visual:
+    source: card
+    card:
+      kind: dateline
+      big: '2020'
+      small: Woomera, Australia
+    motion: zoom_in
+- text: It delivered the first pristine subsurface asteroid samples in history.
+  emphasis:
+  - first pristine
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://live.staticflickr.com/65535/51867349969_b74d406e4d_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: Asteroid Ryugu Samples Contain Neuron Remains.
+      credit: Wretch Fossil
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/12527956@N07/51867349969
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: PRISTINE
+      small: subsurface asteroid rocks
+- text: No space mission had ever struck its target quite like this.
+  emphasis:
+  - quite like this
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.52
+    focus_y: 0.44
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: ASTEROID BOMBING RUN

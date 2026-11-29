@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-11-29T05:06:57+05:30",
+  "updated_at": "2026-11-29T11:13:24+05:30",
   "day": 59,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M8J867SG8PY35JKF6PQSHPKR",
+    "id": "ta-01M8JWSDCRR7KYKE3M2MQW8SKR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-11-29T05:05:12+05:30",
-    "started_at_utc": "2026-11-28T23:35:12+00:00",
-    "seconds": 105
+    "started_at": "2026-11-29T11:05:13+05:30",
+    "started_at_utc": "2026-11-29T05:35:13+00:00",
+    "seconds": 491
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.3
+      "seconds": 1.2
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "127 posts",
-      "seconds": 11.2
+      "detail": "137 posts",
+      "seconds": 1.4
     },
     {
       "name": "direct uploads",
       "ok": true,
-      "detail": "none due yet",
-      "seconds": 0.4
+      "detail": "ep472 sent; ep512 sent",
+      "seconds": 0.7
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep379 to 'Space Got Weird'; added ep381 to 'Space Myths, Busted'; added ep386 to 'Scale Breaker'; added ep390 to 'The Universe Is Terrifying'; added ep391 to 'Space Got Weird'; added ep395 to 'Space Got Weird'; added ep396 to 'Space Got Weird'; ",
-      "seconds": 8.0
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep472 to 'Mission Files'; added ep512 to 'Mission Files'",
+      "seconds": 4.1
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep379 language en/None -> en; ep381 language en/None -> en; ep386 language en/None -> en; ep390 language en/None -> en; ep391 language en/None -> en; ep395 language en/None -> en; ep396 language en/None -> en; ep397 language en/None -> en; ep405 language en/None -> en; ep406 language en/None -> en",
-      "seconds": 5.0
+      "detail": "every live Short is in English",
+      "seconds": 0.5
     },
     {
       "name": "on youtube",
@@ -51,142 +51,83 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep513 at 6 h: behind the channel's earlier Shorts at this age: 467 views against a median of 662 (0.7x)",
-      "seconds": 3.1
+      "detail": "ep409 at 72 h: behind the channel's earlier Shorts at this age: 184 views against a median of 1018 (0.2x); ep414 at 72 h: behind the channel's earlier Shorts at this age: 222 views against a median of 1016 (0.2x); ep442 at 24 h: level with the channel's earlier Shorts at this age: 870 views against a median of 847 (1.0x); ep460 at 24 h: behind the channel's earlier Shorts at this age: 90 views against a median of 856 (0.1x); learnings: Promoted human-centric social proof to a rule and introduced hypotheses for 'ticking clock' structures and immediate curiosity rewards.",
+      "seconds": 419.5
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep514 unfinished (RuntimeError: ep514: every take said things that aren't in the script); ep516 ready; ep517 rejected (low scores: payoff)",
-      "seconds": 12.6
+      "detail": "ep514 unfinished (RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10); ep518 rejected (research: only 0 claims have two different sites); ep519 ready",
+      "seconds": 11.3
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.1
+      "seconds": 0.2
+    },
+    {
+      "name": "preflight ep450",
+      "ok": true,
+      "detail": "video downloads whole (11 MB in 0 s)",
+      "seconds": 0.5
+    },
+    {
+      "name": "preflight ep451",
+      "ok": true,
+      "detail": "video downloads whole (8 MB in 0 s)",
+      "seconds": 0.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 10.9
+      "seconds": 2.6
     },
     {
-      "name": "schedule ep495",
+      "name": "start ep520",
       "ok": true,
-      "detail": "2026-11-30T19:00:00-05:00",
-      "seconds": 0.6
-    },
-    {
-      "name": "schedule ep510",
-      "ok": true,
-      "detail": "2026-12-02T19:00:00-05:00",
-      "seconds": 0.5
-    },
-    {
-      "name": "schedule ep515",
-      "ok": true,
-      "detail": "2026-12-03T19:00:00-05:00",
-      "seconds": 0.4
-    },
-    {
-      "name": "schedule ep516",
-      "ok": true,
-      "detail": "2026-12-04T19:00:00-05:00",
-      "seconds": 0.4
-    },
-    {
-      "name": "schedule ep450",
-      "ok": true,
-      "detail": "2026-11-29T19:00:00-05:00",
-      "seconds": 0.4
-    },
-    {
-      "name": "schedule ep451",
-      "ok": true,
-      "detail": "2026-11-29T21:30:00-05:00",
-      "seconds": 0.5
-    },
-    {
-      "name": "schedule ep457",
-      "ok": true,
-      "detail": "2026-11-30T21:30:00-05:00",
-      "seconds": 0.6
-    },
-    {
-      "name": "schedule ep466",
-      "ok": true,
-      "detail": "2026-12-01T19:00:00-05:00",
-      "seconds": 0.5
-    },
-    {
-      "name": "schedule ep468",
-      "ok": true,
-      "detail": "2026-12-01T21:30:00-05:00",
-      "seconds": 0.5
-    },
-    {
-      "name": "schedule ep475",
-      "ok": true,
-      "detail": "2026-12-02T21:30:00-05:00",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep514",
-      "ok": true,
-      "detail": "Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot",
+      "detail": "Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools",
       "seconds": 0.7
     },
     {
-      "name": "start ep518",
+      "name": "start ep521",
       "ok": true,
-      "detail": "Vanguard TV-3 (1957): on Dec 6, America's televised answer to Sputnik rose just four feet off the ground before bursting into a catastrophic launchpad fireball",
+      "detail": "Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun",
       "seconds": 0.6
     },
     {
-      "name": "start ep519",
+      "name": "start ep522",
       "ok": true,
-      "detail": "Hayabusa2 (2020): on this day, the spacecraft successfully returned pristine capsule samples from asteroid Ryugu back to Earth",
+      "detail": "Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull",
       "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 2.7
+      "seconds": 2.5
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "Buffer is full (12 queued); 31 waiting"
+    "Buffer is full (10 queued); 32 waiting",
+    "Buffer is full (10 queued); 32 waiting"
   ],
   "inventory": {
-    "total": 43,
-    "in_buffer": 12,
-    "waiting": 31,
+    "total": 42,
+    "in_buffer": 10,
+    "waiting": 32,
     "target": 14,
     "making": [],
     "remote": [
-      "ep514",
-      "ep518",
-      "ep519"
+      "ep520",
+      "ep521",
+      "ep522"
     ]
   },
   "queue": [
-    {
-      "id": "ep472",
-      "title": "How Art Pastels Revealed the True Face of Mars",
-      "due_at": "2026-11-28T19:00:00-05:00",
-      "direct": true
-    },
-    {
-      "id": "ep512",
-      "title": "How a Space Ban Created a New Station",
-      "due_at": "2026-11-28T21:30:00-05:00",
-      "direct": true
-    },
     {
       "id": "ep450",
       "title": "How Scientists Photographed a Monster Black Hole",
@@ -424,6 +365,12 @@
       "title": "Vampire Stars Reverse Aging in This Collapsed Cluster",
       "series": "Space Got Weird",
       "score": 22
+    },
+    {
+      "id": "ep519",
+      "title": "The Spacecraft That Bombed an Asteroid",
+      "series": "Mission Files",
+      "score": 20
     }
   ],
   "made": [
@@ -431,15 +378,21 @@
       "id": "ep514",
       "outcome": "unfinished",
       "topic": "Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot",
-      "reason": "RuntimeError: ep514: every take said things that aren't in the script",
+      "reason": "RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10",
       "quota": false,
       "overloaded": false
     },
     {
-      "id": "ep516",
+      "id": "ep518",
+      "outcome": "rejected",
+      "topic": "Vanguard TV-3 (1957): on Dec 6, America's televised answer to Sputnik rose just four feet off the ground before bursting into a catastrophic launchpad fireball",
+      "reason": "research: only 0 claims have two different sites"
+    },
+    {
+      "id": "ep519",
       "outcome": "ready",
-      "topic": "Mars Pathfinder (1996): on this day, NASA launched a mission that used giant airbags to bounce across the Martian surface like a ball",
-      "title": "The Spacecraft That Bounced Across Mars",
+      "topic": "Hayabusa2 (2020): on this day, the spacecraft successfully returned pristine capsule samples from asteroid Ryugu back to Earth",
+      "title": "The Spacecraft That Bombed an Asteroid",
       "scores": {
         "hook": 4,
         "clarity": 4,
@@ -447,134 +400,82 @@
         "visuals": 4,
         "loop": 4
       },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1795888519/universereceipts/ep516-e33b5542.mp4"
-    },
-    {
-      "id": "ep517",
-      "outcome": "rejected",
-      "topic": "Gemini 7 (1965): on Dec 4, NASA launched two astronauts on a harrowing 14-day endurance mission trapped inside a cockpit the size of a driver's seat",
-      "reason": "low scores: payoff"
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1795909833/universereceipts/ep519-6df2bdc4.mp4"
     }
   ],
   "spawned": [
     {
-      "id": "ep514",
-      "topic": "Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot",
-      "call_id": "fc-01M8J89FERHTSW044C3DEKMS1B"
+      "id": "ep520",
+      "topic": "Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools",
+      "call_id": "fc-01M8JX8F82FSM2WG7E1DBQYBP7"
     },
     {
-      "id": "ep518",
-      "topic": "Vanguard TV-3 (1957): on Dec 6, America's televised answer to Sputnik rose just four feet off the ground before bursting into a catastrophic launchpad fireball",
-      "call_id": "fc-01M8J89G1QX9YQ7XDHVGNTYASM"
+      "id": "ep521",
+      "topic": "Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun",
+      "call_id": "fc-01M8JX8FTM7B6GW9M2RGB2MVDC"
     },
     {
-      "id": "ep519",
-      "topic": "Hayabusa2 (2020): on this day, the spacecraft successfully returned pristine capsule samples from asteroid Ryugu back to Earth",
-      "call_id": "fc-01M8J89GMJ16XA7GP8AM15F8VQ"
+      "id": "ep522",
+      "topic": "Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull",
+      "call_id": "fc-01M8JX8GCE8G2E3DMYBYQSQMZ6"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep514",
-      "topic": "Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot",
-      "spawned_at": "2026-11-29T05:06:48+05:30"
+      "id": "ep520",
+      "topic": "Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools",
+      "spawned_at": "2026-11-29T11:13:16+05:30"
     },
     {
-      "id": "ep518",
-      "topic": "Vanguard TV-3 (1957): on Dec 6, America's televised answer to Sputnik rose just four feet off the ground before bursting into a catastrophic launchpad fireball",
-      "spawned_at": "2026-11-29T05:06:49+05:30"
+      "id": "ep521",
+      "topic": "Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun",
+      "spawned_at": "2026-11-29T11:13:16+05:30"
     },
     {
-      "id": "ep519",
-      "topic": "Hayabusa2 (2020): on this day, the spacecraft successfully returned pristine capsule samples from asteroid Ryugu back to Earth",
-      "spawned_at": "2026-11-29T05:06:50+05:30"
+      "id": "ep522",
+      "topic": "Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull",
+      "spawned_at": "2026-11-29T11:13:17+05:30"
     }
   ],
-  "published": [
-    {
-      "id": "ep495",
-      "title": "The Space Rock That Struck a Woman and Sparked a Lawsuit",
-      "due_at": "2026-11-30T19:00:00-05:00"
-    },
-    {
-      "id": "ep510",
-      "title": "The Astronaut Who Threw a Solar Panel into Space",
-      "due_at": "2026-12-02T19:00:00-05:00"
-    },
-    {
-      "id": "ep515",
-      "title": "The NASA Lander That Cut Its Own Engines",
-      "due_at": "2026-12-03T19:00:00-05:00"
-    },
-    {
-      "id": "ep516",
-      "title": "The Spacecraft That Bounced Across Mars",
-      "due_at": "2026-12-04T19:00:00-05:00"
-    },
-    {
-      "id": "ep450",
-      "title": "How Scientists Photographed a Monster Black Hole",
-      "due_at": "2026-11-29T19:00:00-05:00"
-    },
-    {
-      "id": "ep451",
-      "title": "Why Orion's Brightest Star Suddenly Dimmed",
-      "due_at": "2026-11-29T21:30:00-05:00"
-    },
-    {
-      "id": "ep457",
-      "title": "The Truth Behind Apollo 14's Famous Moon Golf Shot",
-      "due_at": "2026-11-30T21:30:00-05:00"
-    },
-    {
-      "id": "ep466",
-      "title": "The Eerie Hum Voyager 1 Found in Interstellar Space",
-      "due_at": "2026-12-01T19:00:00-05:00"
-    },
-    {
-      "id": "ep468",
-      "title": "The Triple Secret of the North Star",
-      "due_at": "2026-12-01T21:30:00-05:00"
-    },
-    {
-      "id": "ep475",
-      "title": "Waking Voyager 1 Engines After 37 Years",
-      "due_at": "2026-12-02T21:30:00-05:00"
-    }
-  ],
-  "live": 125,
+  "published": [],
+  "live": 127,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 19,
+    "calls": 14,
     "by_model": {
-      "gemini-3.7-flash": 1,
-      "gemini-3-flash-preview": 13,
-      "gemini-3.5-flash-lite": 4,
-      "gemini-3.8-flash": 1
+      "gemini-3.6-flash": 6,
+      "gemini-3-flash-preview": 4,
+      "gemini-3.5-flash-lite": 2,
+      "gemini-3.7-flash": 2
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3.5-flash",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash"
+    ]
   },
   "renders": {
-    "modal": 5,
+    "modal": 2,
     "runner": 0
   },
   "daily_done": "2026-11-28",
   "minutes_this_month": 9.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 17.65,
+    "metered": 17.72,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 86,
+    "cloud": 85,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 10.35
+    "modal_credit_left": 10.28
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 41,
-  "parked_topics": 47
+  "open_topics": 38,
+  "parked_topics": 48
 }

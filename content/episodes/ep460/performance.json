@@ -19,5 +19,35 @@
       "sources": {}
     },
     "verdict": "behind the channel's earlier Shorts at this age: 55 views against a median of 664 (0.1x)"
+  },
+  "24": {
+    "taken_at": "2026-11-29T11:05:28+05:30",
+    "numbers": {
+      "hours": 29.6,
+      "views": 90,
+      "likes": 1,
+      "comments": 0,
+      "views_per_hour": 3.0,
+      "likes_per_100": 1.1,
+      "avg_viewed": null,
+      "engaged_share": null,
+      "subs": null,
+      "shares": null,
+      "watching_at_5": null,
+      "watching_at_50": null,
+      "watching_at_end": null,
+      "feed_share": null,
+      "sources": {}
+    },
+    "verdict": "behind the channel's earlier Shorts at this age: 90 views against a median of 856 (0.1x)",
+    "diagnosis": {
+      "worked": [
+        "The statement-style hook 'The first human craft on Mars carried skis' successfully engaged the core audience, keeping likes_per_100 (1.1) higher than the channel's floor of 0.6."
+      ],
+      "hurt": [
+        "Views (90) and views_per_hour (3.0) are the lowest in the provided history, likely because the script never returns to the 'skis' mentioned in the hook, and the final beat is a redundant repetition of the previous one, which discourages the rewatches needed for watching_at_end to reach high levels."
+      ],
+      "change_next": "Delete the final redundant beat and instead use the second beat to explain why the craft had skis (scientists feared Mars was covered in deep, soft dust), ensuring the script immediately rewards the curiosity raised by the hook's first words."
+    }
   }
 }
