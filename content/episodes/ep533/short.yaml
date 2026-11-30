@@ -1,0 +1,193 @@
+id: ep533
+title: Why NASA Permanently Blinded Voyager 1
+series: Mission Files
+format: v3
+description: After taking the famous Pale Blue Dot photograph in 1990, NASA permanently turned off Voyager 1's camera system.
+sources:
+- https://en.wikipedia.org/wiki/Pale_Blue_Dot
+- https://web.archive.org/web/20110721052910/http://starbrite.jpl.nasa.gov/pds/viewMissionProfile.jsp?MISSION_NAME=VOYAGER
+- http://www.space.com/1280-earthly-view-mars.html
+- https://www.scientificamerican.com/blog/observations/how-the-celebrated-pale-blue-dot-image-came-to-be/
+- http://www.planetary.org/explore/space-topics/earth/pale-blue-dot.html
+- https://en.wikipedia.org/wiki/Voyager_1
+hashtags:
+- '#space'
+- '#voyager1'
+- '#nasa'
+tags:
+- voyager 1
+- pale blue dot
+- carl sagan
+- nasa
+- interstellar
+- spacecraft
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: NASA permanently turned off Voyager 1's cameras in space.
+  emphasis:
+  - permanently turned off
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voyager_spacecraft_%28cropped2%29.jpg/1920px-Voyager_spacecraft_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Voyager spacecraft (cropped2).jpg
+      credit: NASA/JPL
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_(cropped2).jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: VOYAGER 1
+      small: Cameras turned off
+- text: The spacecraft was healthy, sailing nearly four billion miles away.
+  emphasis:
+  - four billion miles
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 4 BILLION MILES
+      small: From Earth
+    motion: zoom_in
+- text: Astronomer Carl Sagan had just persuaded NASA to turn the probe around.
+  emphasis:
+  - Carl Sagan
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Planetary_society.jpg/1280px-Planetary_society.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Planetary society.jpg
+      credit: credit NASA JPL
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Planetary_society.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.42
+    focus_y: 0.48
+    box:
+    - 0.3
+    - 0.36
+    - 0.52
+    - 0.63
+    card:
+      kind: fact
+      big: CARL SAGAN
+      small: Requested final photo
+- text: Voyager snapped Earth as a single speck of light.
+  emphasis:
+  - single speck
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pale_Blue_Dot_from_Voyager_1_-_PIA23645.png/3840px-Pale_Blue_Dot_from_Voyager_1_-_PIA23645.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Pale Blue Dot from Voyager 1 - PIA23645.png
+      credit: NASA/JPL-Caltech
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot_from_Voyager_1_-_PIA23645.png
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: February 1990
+      small: Pale Blue Dot photo
+- text: That photograph became the iconic Pale Blue Dot picture.
+  emphasis:
+  - Pale Blue Dot
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/2/28/Voyager_Portrait_Family_diagram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Voyager Portrait Family diagram.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Voyager_Portrait_Family_diagram.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: But right after taking it, flight controllers issued a final shutdown.
+  emphasis:
+  - final shutdown
+  sfx: riser
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a7/Around_Marshall_%289124861%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Around Marshall (9124861).jpg
+      credit: NASA Marshall Space Flight Center
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Around_Marshall_(9124861).jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: They turned off the cameras to save power for interstellar instruments.
+  emphasis:
+  - interstellar instruments
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/d/d8/Voyager_spacecraft_structure.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Voyager spacecraft structure.png
+      credit: 'Voyager_spacecraft_structure.jpg: NASA
+
+        derivative work: Mirecki (talk)'
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_structure.png
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: POWER DOWN
+      small: Saving battery
+- text: That's why humanity's most distant spacecraft travels in total darkness.
+  emphasis:
+  - total darkness
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: BLINDED IN DEEP SPACE

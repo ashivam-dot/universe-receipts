@@ -1,0 +1,162 @@
+id: ep534
+title: The Invisible 95% of Space
+series: Scale Breaker
+format: v3
+description: Intergalactic space appears empty, but it hides a massive cosmic secret.
+sources:
+- https://en.wikipedia.org/wiki/Outer_space
+- https://science.nasa.gov/astrophysics/focus-areas/what-is-dark-energy/
+hashtags:
+- '#space'
+- '#cosmos'
+- '#darkmatter'
+tags:
+- dark matter
+- dark energy
+- intergalactic space
+- universe
+- astronomy
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Everything visible makes up only 5% of the universe.
+  emphasis:
+  - only 5%
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Hubble_ultra_deep_field_high_rez_edit1.jpg/3840px-Hubble_ultra_deep_field_high_rez_edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Hubble ultra deep field high rez edit1.jpg
+      credit: NASA and the European Space Agency. Edited by Noodle snacks
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field_high_rez_edit1.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 5%
+      small: ordinary matter
+- text: The rest is an invisible ocean of dark matter and energy.
+  emphasis:
+  - dark matter
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Large_scale_structure_of_dark_matter.tif/lossy-page1-500px-Large_scale_structure_of_dark_matter.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Large scale structure of dark matter.tif
+      credit: NASA, ESA, and R. Massey (California Institute of Technology)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Large_scale_structure_of_dark_matter.tif
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 95%
+      small: invisible universe
+- text: Intergalactic voids between galaxies are near-perfect vacuums.
+  emphasis:
+  - near-perfect vacuums
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/9/9d/Structure_of_the_Universe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Structure of the Universe.jpg
+      credit: NASA, ESA, and E. Hallman (University of Colorado, Boulder)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Structure_of_the_Universe.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Dark matter acts as a giant gravitational glue.
+  emphasis:
+  - gravitational glue
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a8/1e0657_scale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: 1e0657 scale.jpg
+      credit: NASA/CXC/M. Weiss
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:1e0657_scale.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Dark energy pushes the universe to expand faster every day.
+  emphasis:
+  - expand faster
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/CMB_universe_expansion.png/1920px-CMB_universe_expansion.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: CMB universe expansion.png
+      credit: NASA/WMAP Science Team/ Art by Dana Berry
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:CMB_universe_expansion.png
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Every visible star is just a speck in the unknown.
+  emphasis:
+  - just a speck
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Andromeda_galaxy.jpg/3840px-Andromeda_galaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Andromeda galaxy.jpg
+      credit: NASA/JPL/California Institute of Technology
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Andromeda_galaxy.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: That is why everything visible makes up only 5% of the universe.
+  emphasis:
+  - only 5%
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: ONLY 5 PERCENT IS VISIBLE

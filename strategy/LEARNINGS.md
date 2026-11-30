@@ -43,6 +43,7 @@ At most 8. Each is tested against the current rules on comparable Shorts before 
 - Open hooks with active human conflict or high-stakes action instead of static administrative premises.
 - End the final beat with a cliffhanger loop bridging back into the hook rather than a redundant summary.
 - Start hooks with a provocative personal question or direct conflict to increase early-second retention.
+- Front-load human experience immediately after the hook to provide social proof before technical explanations.
 
 ## Scoreboard
 
@@ -89,16 +90,16 @@ contradiction.
 | ep487 | Mission Files | statement, myth_vs_fact | 161 | 44% | 87.4% | 136% | 0 | – |
 | ep412 | Space Got Weird | statement, mystery | 292 | 49% | 77.3% | 126% | 0 | – |
 | ep413 | Mission Files | statement, mystery | 144 | 49% | 81.2% | 126% | 0 | – |
-| ep494 | Mission Files | statement, record | 239 | 44% | 63.4% | 113% | 0 | Abstract quantum math hurt mid-script retention. |
-| ep414 | Mission Files | statement, record | 160 | 44% | 87.1% | 140% | 0 | Dry dimensions and passive delivery caused low sentiment and zero rewatches. |
-| ep409 | Scale Breaker | statement, scale_ladder | 135 | 49% | 57.2% | 112% | 0 | Strong engaged share, but mid-script drop led to low end-retention. |
-| ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 92.7% | 142% | 4 | High hook reach and feed share, but lacked rewatch loops. |
-| ep429 | Mission Files | statement, mystery | 995 | 49% | 75.2% | 124% | 0 | Decent mid-retention, but weak opening hook and low feed distribution. |
-| ep460 | Mission Files | statement, story | 90 | 24% | 69.2% | 123% | 0 | Low views because the script forgot the hook's skis and repeated beats. |
-| ep442 | Scale Breaker | statement, story | 870 | 47% | 70.7% | 128% | 1 | Good hourly views and story reach, but weak climax and no comments. |
-| ep513 | Space Got Weird | statement, mystery | 860 | – | – | – | – | High views, but early debunking killed likes and comments. |
-| ep472 | Mission Files | statement, myth_vs_fact | 108 | – | – | – | – | Good likes, but dry hook killed early views and algorithm reach. |
-| ep512 | Mission Files | statement, mystery | 110 | – | – | – | – | Low initial engagement and weak views per hour. |
+| ep494 | Mission Files | statement, record | 239 | 44% | 63.4% | 113% | 0 | Strong high-number hook and likes, but technical quantum math in middle beats tanked engaged share to 41.7% and views to 284. |
+| ep414 | Mission Files | statement, record | 160 | 44% | 87.1% | 140% | 0 | High feed share but passive orbit stats pacing dropped mid-retention; weak summary loop yielded low 0.5 likes/100 and 223 views. |
+| ep409 | Scale Breaker | statement, scale_ladder | 135 | 49% | 57.2% | 112% | 0 | Strong scale hook held at 5%, but delayed explanation in beat 2 caused mid-retention crash to 40% and low 184 views. |
+| ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 92.7% | 142% | 4 | High early reach and strong 5% retention, but summary ending lacked rewatch loop momentum, leaving views at level median. |
+| ep429 | Mission Files | statement, mystery | 995 | 49% | 75.2% | 124% | 0 | Solid middle retention, but static statement hook produced slow 5-second start and low feed distribution, landing at median views. |
+| ep460 | Mission Files | statement, story | 90 | 24% | 69.2% | 123% | 0 | Intriguing ski hook, but script failed to explain the skis in beat 2 and ended on redundant summary, crashing reach to 90 views. |
+| ep442 | Scale Breaker | statement, story | 870 | 47% | 70.7% | 128% | 1 | Good early reach VPH, but weak payoff subversion and delayed human social proof limited likes/100 to 1.5 with zero comments. |
+| ep513 | Space Got Weird | statement, mystery | 860 | – | – | – | – | High-reach Sahara mystery topic drove 35.7 VPH, but early geological debunking destroyed curiosity payoff, resulting in 0.3 likes/100. |
+| ep472 | Mission Files | statement, myth_vs_fact | 108 | – | – | – | – | Great art pastels concept and 2.8 likes/100, but dry non-conflict opening hook caused immediate swiping and low 108 views. |
+| ep512 | Mission Files | statement, mystery | 110 | – | – | – | – | Dry administrative opening hook failed to generate early second-second retention, capping performance at baseline 110 views. |
 
 ## Log
 
@@ -281,3 +282,4 @@ contradiction.
 - 2026-11-29: Evaluated 10 recent Shorts reviews, confirming high-reach distribution driven by active crisis and institutional hooks while mid-script jargon and post-climax summaries penalized retention and likes.
 - 2026-11-29: Reviewed 10 recent Shorts; technical detours and early mystery resolutions confirmed as primary drivers of reach and sentiment loss.
 - 2026-11-30: Reviewed today's Shorts performance, noting that abstract middle beats and early dry delivery drag down retention while strong hooks drive reach.
+- 2026-11-30: Reviewed 10 recent Shorts (ep494 to ep512) to assess hook conflict, mid-video retention drops, and loop payoffs against channel medians.
