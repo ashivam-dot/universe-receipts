@@ -1,0 +1,213 @@
+id: ep531
+title: NASA Vaporized a Spacecraft to Save Aliens
+series: Mission Files
+format: v3
+description: To protect potential life on the moon Europa, NASA sent the Galileo spacecraft on a final, high-speed plunge
+  into Jupiter's atmosphere.
+sources:
+- https://en.wikipedia.org/wiki/Galileo_(spacecraft)
+- https://web.archive.org/web/20230930032039/https://www2.jpl.nasa.gov/galileo/news/thiswk/today030921.html
+- https://web.archive.org/web/20130531095250/https://www.universetoday.com/8884/galileo-plunges-into-jupiter/
+- http://news.bbc.co.uk/2/hi/science/nature/3122432.stm
+- https://www.newyorker.com/magazine/2003/09/08/what-galileo-saw
+- https://web.archive.org/web/20210126152333/http://www.dartmouth.edu/~chance/course/Syllabi/97Dartmouth/day-6/sagan.html
+hashtags:
+- '#space'
+- '#nasa'
+- '#jupiter'
+tags:
+- galileo spacecraft
+- jupiter
+- europa
+- alien life
+- nasa mission
+- space exploration
+- planetary protection
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: NASA sacrificed a spacecraft to protect a potential alien ocean.
+  emphasis:
+  - sacrificed
+  - alien ocean
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/9/9c/Artwork_Galileo-Io-Jupiter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Artwork Galileo-Io-Jupiter.JPG
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Artwork_Galileo-Io-Jupiter.JPG
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The ship might've carried Earth bacteria to the moon Europa.
+  emphasis:
+  - Earth bacteria
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/5/54/Europa-moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Europa-moon.jpg
+      credit: NASA/JPL/DLR
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Europa-moon.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Galileo spent eight years exploring Jupiter and its strange moons.
+  emphasis:
+  - eight years
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Jupiter_and_the_Galilean_Satellites.jpg/960px-Jupiter_and_the_Galilean_Satellites.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Jupiter and the Galilean Satellites.jpg
+      credit: NASA/JPL/DLR
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Jupiter_and_the_Galilean_Satellites.jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It found active volcanoes and a sea under Europa's ice.
+  emphasis:
+  - active volcanoes
+  - sea
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/PIA01081-Color_Mosaic_and_Active_Volcanic_Plumes_on_Io.jpg/1280px-PIA01081-Color_Mosaic_and_Active_Volcanic_Plumes_on_Io.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: PIA01081-Color Mosaic and Active Volcanic Plumes on Io.jpg
+      credit: NASA's Galileo spacecraft
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:PIA01081-Color_Mosaic_and_Active_Volcanic_Plumes_on_Io.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: Salty Ocean
+      small: found on Europa
+- text: Operating in September 2003, the craft ran low on fuel and radiation.
+  emphasis:
+  - September 2003
+  - low on fuel
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/JPL%27s_Space_Flight_Operations_Facility_-_GPN-2003-00064.jpg/1280px-JPL%27s_Space_Flight_Operations_Facility_-_GPN-2003-00064.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: JPL's Space Flight Operations Facility - GPN-2003-00064.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:JPL%27s_Space_Flight_Operations_Facility_-_GPN-2003-00064.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: September 2003
+      small: Galileo Mission End
+- text: NASA steered the ship into a final, high-speed suicide dive.
+  emphasis:
+  - suicide dive
+  sfx: riser
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/f/f3/Galileo_Descent_Module_enters_Jupiter%27s_atmosphere%2C_artwork_%28AC89-0146-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Galileo Descent Module enters Jupiter's atmosphere, artwork (AC89-0146-1).jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Galileo_Descent_Module_enters_Jupiter%27s_atmosphere,_artwork_(AC89-0146-1).jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It slammed into Jupiter's atmosphere at 108,000 miles per hour.
+  emphasis:
+  - 108,000 miles
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jupiter_from_Voyager_1.jpg/3840px-Jupiter_from_Voyager_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Jupiter from Voyager 1.jpg
+      credit: NASA, Caltech/JPL
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Jupiter_from_Voyager_1.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 108,000 MPH
+      small: Impact Speed
+- text: Extreme friction instantly vaporized the entire spacecraft.
+  emphasis:
+  - instantly vaporized
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/ISS-36_HTV-4_reentry.jpg/3840px-ISS-36_HTV-4_reentry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: ISS-36 HTV-4 reentry.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:ISS-36_HTV-4_reentry.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It was the ultimate price to pay for that alien ocean.
+  emphasis:
+  - ultimate price
+  - alien ocean
+  sfx: whoosh
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: SUICIDE DIVE FOR ALIEN LIFE
