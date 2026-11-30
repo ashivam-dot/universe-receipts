@@ -2,7 +2,8 @@ id: ep533
 title: Why NASA Permanently Blinded Voyager 1
 series: Mission Files
 format: v3
-description: After taking the famous Pale Blue Dot photograph in 1990, NASA permanently turned off Voyager 1's camera system.
+description: After taking the famous Pale Blue Dot photograph in 1990, NASA permanently turned off Voyager 1's camera system
+  to save power.
 sources:
 - https://en.wikipedia.org/wiki/Pale_Blue_Dot
 - https://web.archive.org/web/20110721052910/http://starbrite.jpl.nasa.gov/pds/viewMissionProfile.jsp?MISSION_NAME=VOYAGER
@@ -149,35 +150,39 @@ beats:
     motion: pan_left
     focus_x: 0.5
     focus_y: 0.5
-- text: They turned off the cameras to save power for interstellar instruments.
+- text: To save power for instruments sensing deep space, NASA cut camera heaters forever.
   emphasis:
-  - interstellar instruments
+  - sensing deep space
   sfx: pop
   pause_after: 0.4
   visual:
     source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/d/d8/Voyager_spacecraft_structure.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    url: https://upload.wikimedia.org/wikipedia/commons/0/04/Voyager_Instruments.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Voyager spacecraft structure.png
-      credit: 'Voyager_spacecraft_structure.jpg: NASA
-
-        derivative work: Mirecki (talk)'
+      title: Voyager Instruments.jpg
+      credit: NASA/JPL
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_structure.png
+      url: https://commons.wikimedia.org/wiki/File:Voyager_Instruments.jpg
     fallbacks:
     - card
     - color
-    motion: zoom_out
-    focus_x: 0.5
-    focus_y: 0.5
+    motion: pan_right
+    focus_x: 0.75
+    focus_y: 0.25
+    box:
+    - 0.55
+    - 0.02
+    - 0.98
+    - 0.48
     card:
       kind: fact
       big: POWER DOWN
       small: Saving battery
-- text: That's why humanity's most distant spacecraft travels in total darkness.
+- text: This is why, since that final photo, our explorer travels in darkness.
   emphasis:
-  - total darkness
+  - travels in darkness
+  sfx: whoosh
   visual:
     reuse: 1
     motion: zoom_out

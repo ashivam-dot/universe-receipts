@@ -1,20 +1,20 @@
 id: ep529
-title: The Scientist NASA Put on the Moon
+title: The Only Scientist on the Moon
 series: Mission Files
 format: v3
-description: How scientific pressure led NASA to swap out a pilot on Apollo 17 for the only professional geologist to ever
-  walk on the Moon.
+description: How scientific pressure led NASA to swap out a veteran pilot on Apollo 17 for the only professional geologist
+  to ever walk on the Moon.
 sources:
 - https://en.wikipedia.org/wiki/Apollo_17
 - https://en.wikipedia.org/wiki/Harrison_Schmitt
 - https://web.archive.org/web/20120320233958/http://next.nasa.gov/alsj/a17/a17.prepdi.html
 - https://www.space.com/16698-apollo-spacecraft.html
 - https://web.archive.org/web/20220208032714/https://airandspace.si.edu/explore-and-learn/topics/apollo/apollo-program/spacecraft/lrv.cfm
-- https://astronomy.com/news/2019/06/what-did-the-apollo-astronauts-leave-behind
 - https://www.caltech.edu/about/news/the-lunar-alarm-clock-new-study-characterizes-regular-moonquakes
+- https://astronomy.com/news/2019/06/what-did-the-apollo-astronauts-leave-behind
 hashtags:
 - '#space'
-- '#apollo'
+- '#apollo17'
 - '#nasa'
 tags:
 - apollo 17
@@ -22,7 +22,8 @@ tags:
 - moon landing
 - gene cernan
 - lunar rover
-- nasa history
+- joe engle
+- geology
 voice:
   engine: gemini
   voice: Zubenelgenubi
@@ -32,9 +33,9 @@ voice:
   direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
     and playful, natural rises and falls, never an announcer or documentary voice
 beats:
-- text: NASA bumped a trained pilot from humanity's final Moon mission.
+- text: NASA kicked a pilot off the final Moon mission.
   emphasis:
-  - bumped a trained pilot
+  - kicked a pilot
   sfx: whoosh
   visual:
     source: url
@@ -49,42 +50,49 @@ beats:
     - color
     motion: pan_right
     focus_x: 0.5
-    focus_y: 0.5
-- text: Furious scientists demanded a real geologist explore the lunar surface.
+    focus_y: 0.45
+    box:
+    - 0.47
+    - 0.1
+    - 0.53
+    - 0.7
+- text: Science groups demanded a professional geologist walk on the lunar surface.
   emphasis:
-  - Furious scientists
-  - real geologist
+  - demanded
+  - geologist
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/AS17-163-24143HR.jpg/1920px-AS17-163-24143HR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Alternate_portrait_of_Apollo_17_crew_at_pad_39A.jpg/1920px-Alternate_portrait_of_Apollo_17_crew_at_pad_39A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: AS17-163-24143HR.jpg
+      title: Alternate portrait of Apollo 17 crew at pad 39A.jpg
       credit: NASA
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:AS17-163-24143HR.jpg
+      url: https://commons.wikimedia.org/wiki/File:Alternate_portrait_of_Apollo_17_crew_at_pad_39A.jpg
     fallbacks:
     - color
-    motion: pan_left
+    motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
-- text: So Harrison Schmitt replaced pilot Joe Engle on Apollo 17.
+- text: So Harrison Schmitt replaced original pilot Joe Engle on Apollo 17.
   emphasis:
   - Harrison Schmitt
   - Joe Engle
+  sfx: pop
+  pause_after: 0.4
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Joe_Engle_%28cropped%29.jpg/960px-Joe_Engle_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Harrison_Schmitt_%284x5_cropped%29.jpg/1920px-Harrison_Schmitt_%284x5_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Joe Engle (cropped).jpg
+      title: Harrison Schmitt (4x5 cropped).jpg
       credit: NASA
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Joe_Engle_(cropped).jpg
+      url: https://commons.wikimedia.org/wiki/File:Harrison_Schmitt_(4x5_cropped).jpg
     fallbacks:
     - card
     - color
-    motion: pan_down
+    motion: zoom_out
     focus_x: 0.5
     focus_y: 0.4
     box:
@@ -94,12 +102,12 @@ beats:
     - 0.9
     card:
       kind: fact
-      big: Joe Engle
-      small: replaced on Apollo 17 crew
-- text: Commander Gene Cernan touched down their lander in Taurus-Littrow valley.
+      big: Harrison Schmitt
+      small: Replaced Joe Engle
+- text: Commander Gene Cernan landed their craft in the Taurus-Littrow valley.
   emphasis:
   - Gene Cernan
-  - Taurus-Littrow valley
+  - Taurus-Littrow
   sfx: whoosh
   visual:
     source: url
@@ -113,46 +121,39 @@ beats:
     fallbacks:
     - color
     motion: zoom_in
-    focus_x: 0.6
-    focus_y: 0.5
-- text: The crew unfolded a rover packed inside the lunar module.
+    focus_x: 0.55
+    focus_y: 0.55
+    box:
+    - 0.4
+    - 0.35
+    - 0.75
+    - 0.75
+- text: The astronauts drove a folding car across the gray lunar dirt.
   emphasis:
-  - unfolded a rover
+  - folding car
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/AS17-134-20476_%2821059008673%29.jpg/3840px-AS17-134-20476_%2821059008673%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/AS17-147-22526_%2821055961324%29.jpg/3840px-AS17-147-22526_%2821055961324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: AS17-134-20476 (21059008673).jpg
+      title: AS17-147-22526 (21055961324).jpg
       credit: Project Apollo Archive
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:AS17-134-20476_(21059008673).jpg
+      url: https://commons.wikimedia.org/wiki/File:AS17-147-22526_(21055961324).jpg
     fallbacks:
     - color
     motion: zoom_out
-    focus_x: 0.5
-    focus_y: 0.5
-- text: For three days, they hunted lunar rocks and deployed seismic sensors.
+    focus_x: 0.35
+    focus_y: 0.4
+    box:
+    - 0.15
+    - 0.2
+    - 0.55
+    - 0.6
+- text: They spent three days collecting rocks and recording active moonquakes.
   emphasis:
   - three days
-  - seismic sensors
-  visual:
-    source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/AS17-145-22157.png/3840px-AS17-145-22157.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit:
-      source: Wikimedia Commons
-      title: AS17-145-22157.png
-      credit: NASA/Eugene A. Cernan
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:AS17-145-22157.png
-    fallbacks:
-    - color
-    motion: zoom_in
-    focus_x: 0.4
-    focus_y: 0.4
-- text: Those instruments even picked up regular moonquakes from deep underground.
-  emphasis:
-  - regular moonquakes
+  - moonquakes
   sfx: riser
   visual:
     source: url
@@ -165,42 +166,46 @@ beats:
       url: https://commons.wikimedia.org/wiki/File:ALSEP_AS17-134-20501.jpg
     fallbacks:
     - color
-    motion: zoom_out
-    focus_x: 0.6
-    focus_y: 0.7
+    motion: zoom_in
+    focus_x: 0.55
+    focus_y: 0.65
     box:
+    - 0.45
     - 0.4
-    - 0.4
-    - 0.8
-    - 0.9
-- text: Schmitt became the first and only professional geologist on the Moon.
+    - 0.65
+    - 0.85
+- text: Schmitt remains the only professional geologist to walk on another world.
   emphasis:
-  - first and only
-  - professional geologist
+  - only professional geologist
   sfx: pop
   pause_after: 0.4
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Harrison_Schmitt_%284x5_cropped%29.jpg/1920px-Harrison_Schmitt_%284x5_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/AS17-145-22157.png/3840px-AS17-145-22157.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Harrison Schmitt (4x5 cropped).jpg
-      credit: NASA
+      title: AS17-145-22157.png
+      credit: NASA/Eugene A. Cernan
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Harrison_Schmitt_(4x5_cropped).jpg
+      url: https://commons.wikimedia.org/wiki/File:AS17-145-22157.png
     fallbacks:
     - color
-    motion: zoom_in
-    focus_x: 0.5
-    focus_y: 0.4
-- text: No other field scientist has ever explored another world.
+    motion: zoom_out
+    focus_x: 0.32
+    focus_y: 0.28
+    box:
+    - 0.2
+    - 0.05
+    - 0.45
+    - 0.5
+- text: That is why NASA kicked a pilot off the final Moon mission.
   emphasis:
-  - explored another world
+  - kicked a pilot
   visual:
     reuse: 1
     motion: zoom_out
     focus_x: 0.5
-    focus_y: 0.5
+    focus_y: 0.45
 look: bold
 music:
   path: bed:chase
@@ -208,4 +213,4 @@ music:
   fade_out: 1.0
 captions:
   hook_size: 150
-hook_text: A SCIENTIST ON THE MOON
+hook_text: BUMPING A PILOT

@@ -15,7 +15,7 @@
   ],
   "hook_style": "statement",
   "structure": "myth_vs_fact",
-  "title": "Jupiter: The Solar System's Ultimate Heavyweight",
+  "title": "The Planet That Swallows Every Other World",
   "description": "Jupiter is so massive that it weighs two and a half times more than every other planet in our solar system combined.",
   "hashtags": [
     "#space",
@@ -25,10 +25,10 @@
   "tags": [
     "Jupiter",
     "Solar System",
-    "NASA Juno",
+    "Juno mission",
     "Ganymede",
     "Great Red Spot",
-    "Planetary Science"
+    "Planetary mass"
   ],
   "beats": [
     {
@@ -57,13 +57,14 @@
       }
     },
     {
-      "text": "Jupiter is the oldest planet in the solar system.",
+      "text": "Jupiter is the oldest and heaviest planet in our system.",
       "emphasis": [
-        "oldest planet"
+        "heaviest planet"
       ],
       "sfx": "none",
       "pause_after": 0.12,
       "claims": [
+        2,
         16
       ],
       "visual": "Artist concept of the early solar system with a young Jupiter, 2017",
@@ -83,18 +84,17 @@
       }
     },
     {
-      "text": "We assume such a giant has a solid heart.",
+      "text": "We usually picture this giant as having a solid heart.",
       "emphasis": [
         "solid heart"
       ],
-      "sfx": "whoosh",
+      "sfx": "none",
       "pause_after": 0.12,
       "claims": [
         15
       ],
       "visual": "Illustration of a rocky planetary core inside a gas giant, 2020",
       "subjects": [
-        "Planetary core",
         "Jupiter"
       ],
       "year": 0,
@@ -109,7 +109,7 @@
       }
     },
     {
-      "text": "Its moon Ganymede is bigger than the planet Mercury.",
+      "text": "Its moon Ganymede is even bigger than the planet Mercury.",
       "emphasis": [
         "planet Mercury"
       ],
@@ -156,12 +156,12 @@
       ],
       "card": {
         "kind": "fact",
-        "big": "GIANT STORM",
+        "big": "RED SPOT",
         "small": "Wider than Earth"
       }
     },
     {
-      "text": "This giant spins so fast a day lasts ten hours.",
+      "text": "This planet rotates so fast that days last ten hours.",
       "emphasis": [
         "ten hours"
       ],
@@ -182,13 +182,13 @@
       "card": {
         "kind": "fact",
         "big": "10 HOURS",
-        "small": "One full rotation"
+        "small": "One rotation"
       }
     },
     {
-      "text": "Juno data shows its core is not even solid.",
+      "text": "NASA sent the Juno probe to peer beneath the clouds.",
       "emphasis": [
-        "not even solid"
+        "Juno probe"
       ],
       "sfx": "riser",
       "pause_after": 0.12,
@@ -211,9 +211,9 @@
       }
     },
     {
-      "text": "The planet has a fuzzy center instead of rock.",
+      "text": "Juno discovered the core is actually a diluted, fuzzy soup.",
       "emphasis": [
-        "fuzzy center"
+        "fuzzy soup"
       ],
       "sfx": "pop",
       "pause_after": 0.4,
@@ -230,44 +230,18 @@
         "Jupiter interior Juno"
       ],
       "card": {
-        "kind": "none",
-        "big": "",
-        "small": ""
+        "kind": "fact",
+        "big": "FUZZY SOUP",
+        "small": "Diluted core"
       }
     },
     {
-      "text": "Jupiter is two and a half times heavier than all others.",
+      "text": "Jupiter's volume is simply too massive to imagine.",
       "emphasis": [
-        "heavier"
+        "too massive"
       ],
       "sfx": "pop",
       "pause_after": 0.4,
-      "claims": [
-        2
-      ],
-      "visual": "Diagram comparing Jupiter's mass to all other solar system planets combined, 2023",
-      "subjects": [
-        "Solar System",
-        "Jupiter"
-      ],
-      "year": 0,
-      "queries": [
-        "Jupiter mass comparison planets",
-        "solar system mass distribution"
-      ],
-      "card": {
-        "kind": "fact",
-        "big": "2.5X MASS",
-        "small": "Heavier than all others"
-      }
-    },
-    {
-      "text": "That is why every other planet combined fits inside.",
-      "emphasis": [
-        "fits inside"
-      ],
-      "sfx": "none",
-      "pause_after": 0.12,
       "claims": [
         1
       ],
@@ -275,7 +249,7 @@
       "subjects": [
         "Jupiter"
       ],
-      "year": 2000,
+      "year": 0,
       "queries": [
         "Jupiter Cassini mission",
         "Jupiter high resolution"
@@ -287,7 +261,7 @@
       }
     }
   ],
-  "hook_text": "SYSTEM'S HEAVYWEIGHT",
+  "hook_text": "TWICE THE VOLUME",
   "loop": true,
-  "better_than_last": "Fixed the emphasis constraint in beat 7 to ensure all highlighted words are exact substring matches from the text."
+  "better_than_last": "Fixed the emphasis constraint in beat 7 and incorporated the fuzzy soup description in beat 8 as requested."
 }

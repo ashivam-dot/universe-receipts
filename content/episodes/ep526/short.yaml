@@ -2,7 +2,7 @@ id: ep526
 title: The Surprising Scent of Outer Space
 series: Space Myths, Busted
 format: v3
-description: Space is not just an empty void; it is filled with unique chemistry that astronauts can actually smell.
+description: Space isn't just a freezing void; it is a chemical environment that smells like seared steak and hot metal.
 sources:
 - https://en.wikipedia.org/wiki/Outer_space
 - https://www.nasa.gov/space-science-and-astrobiology-at-ames/interesting-fact-of-the-month-current/interesting-fact-of-the-month-2021/
@@ -18,6 +18,7 @@ tags:
 - science
 - space myths
 - astronauts
+- chemistry
 voice:
   engine: gemini
   voice: Zubenelgenubi
@@ -45,103 +46,27 @@ beats:
     motion: pan_right
     focus_x: 0.5
     focus_y: 0.5
-- text: The scent clings to their gear after every spacewalk.
+- text: This metallic scent clings to their gear after every mission.
   emphasis:
-  - clings
+  - metallic scent
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Astronaut-EVA_edit.jpg/1920px-Astronaut-EVA_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Emu_spacesuit_control_module.jpg/1280px-Emu_spacesuit_control_module.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Astronaut-EVA edit.jpg
+      title: Emu spacesuit control module.jpg
       credit: NASA
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Astronaut-EVA_edit.jpg
+      url: https://commons.wikimedia.org/wiki/File:Emu_spacesuit_control_module.jpg
     fallbacks:
     - color
-    motion: pan_up
+    motion: pan_left
     focus_x: 0.5
     focus_y: 0.5
-- text: We picture space as a freezing, empty void.
+- text: Floating space dust and particles replace the vacuum we imagine.
   emphasis:
-  - empty void
+  - space dust
   sfx: whoosh
-  visual:
-    source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Layers_of_the_Atmosphere_%2829796720046%29.jpg/1920px-Layers_of_the_Atmosphere_%2829796720046%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit:
-      source: Wikimedia Commons
-      title: Layers of the Atmosphere (29796720046).jpg
-      credit: NOAASatellites
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Layers_of_the_Atmosphere_(29796720046).jpg
-    fallbacks:
-    - color
-    motion: pan_down
-    focus_x: 0.5
-    focus_y: 0.5
-- text: The baseline background temperature is actually 2.7 Kelvin.
-  emphasis:
-  - 2.7 Kelvin
-  visual:
-    source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/WMAP_2012.png/3840px-WMAP_2012.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit:
-      source: Wikimedia Commons
-      title: WMAP 2012.png
-      credit: NASA / WMAP Science Team
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:WMAP_2012.png
-    fallbacks:
-    - card
-    - color
-    motion: pan_left
-    focus_x: 0.5
-    focus_y: 0.5
-    card:
-      kind: fact
-      big: 2.7 Kelvin
-      small: Background temperature
-- text: But a vacuum technically has no temperature at all.
-  emphasis:
-  - no temperature
-  visual:
-    source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/f/f5/Temperature_Scales.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit:
-      source: Wikimedia Commons
-      title: Temperature Scales.png
-      credit: Emeka Udenze
-      license: CC0
-      url: https://commons.wikimedia.org/wiki/File:Temperature_Scales.png
-    fallbacks:
-    - color
-    motion: pan_right
-    focus_x: 0.5
-    focus_y: 0.5
-- text: In this low pressure, your own saliva would boil.
-  emphasis:
-  - saliva would boil
-  sfx: pop
-  pause_after: 0.4
-  visual:
-    source: url
-    url: https://live.staticflickr.com/7358/9735835643_4dc1e800ae_b.jpg
-    credit:
-      source: Flickr via Openverse
-      title: Observing
-      credit: Ruth and Dave
-      license: CC BY 2.0
-      url: https://www.flickr.com/photos/95142644@N00/9735835643
-    fallbacks:
-    - color
-    motion: pan_left
-    focus_x: 0.5
-    focus_y: 0.5
-- text: Molecules from the galaxy hitch a ride on the equipment.
-  emphasis:
-  - hitch a ride
-  sfx: riser
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg/3840px-Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -157,10 +82,49 @@ beats:
     motion: zoom_out
     focus_x: 0.5
     focus_y: 0.5
-- text: They smell like arc welding fumes and burnt metal.
+- text: These high-energy stellar particles react directly with the astronaut's gear.
   emphasis:
-  - burnt metal
-  sfx: pop
+  - react directly
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Bruce McCandless II during EVA in 1984.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.35
+    box:
+    - 0.3
+    - 0.1
+    - 0.7
+    - 0.6
+- text: Inside the airlock, these molecules trigger a sudden chemical reaction.
+  emphasis:
+  - chemical reaction
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Michael_Hopkins_works_on_US_spacesuit_maintenance_inside_the_Quest_airlock_01.jpg/3840px-Michael_Hopkins_works_on_US_spacesuit_maintenance_inside_the_Quest_airlock_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Michael Hopkins works on US spacesuit maintenance inside the Quest airlock 01.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Michael_Hopkins_works_on_US_spacesuit_maintenance_inside_the_Quest_airlock_01.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Re-pressurizing the cabin creates a unique, scorched metallic aroma.
+  emphasis:
+  - scorched metallic
+  sfx: riser
   pause_after: 0.4
   visual:
     source: url
@@ -176,23 +140,40 @@ beats:
     motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
-- text: Deep space is actually full of complex organic chemistry.
+- text: While the background is technically 2.7 Kelvin, space has no temperature.
   emphasis:
-  - organic chemistry
+  - no temperature
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Penguinone-3D-spacefill.png/1920px-Penguinone-3D-spacefill.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Oldest_Light_in_the_Universe_%28SVS30133%29.jpg/3840px-Oldest_Light_in_the_Universe_%28SVS30133%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Penguinone-3D-spacefill.png
-      credit: Jynto (talk)
-      license: CC0
-      url: https://commons.wikimedia.org/wiki/File:Penguinone-3D-spacefill.png
+      title: Oldest Light in the Universe (SVS30133).jpg
+      credit: NASA's Scientific Visualization Studio - Marit Jentoft-Nilsen, Global Science and Technology, Inc./Mark Malanoski
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Oldest_Light_in_the_Universe_(SVS30133).jpg
     fallbacks:
+    - card
     - color
-    motion: zoom_out
+    motion: pan_right
     focus_x: 0.5
     focus_y: 0.5
+    card:
+      kind: fact
+      big: 2.7 Kelvin
+      small: Background temperature
+- text: In a vacuum, there are no particles to hold any heat.
+  emphasis:
+  - no particles
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: No Heat
+      small: Vacuum properties
+    motion: zoom_in
 - text: That is why explorers swear space smells like steak.
   emphasis:
   - smells like steak

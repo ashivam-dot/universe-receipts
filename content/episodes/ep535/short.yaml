@@ -1,0 +1,222 @@
+id: ep535
+title: The Spacecraft Brain Transplant
+series: Mission Files
+format: v3
+description: When the Galileo probe's main antenna jammed, NASA engineers saved the mission by rewriting its software from
+  400 million miles away.
+sources:
+- https://en.wikipedia.org/wiki/Galileo_(spacecraft)
+- https://www.newyorker.com/magazine/2003/09/08/what-galileo-saw
+- https://web.archive.org/web/20230930032039/https://www2.jpl.nasa.gov/galileo/news/thiswk/today030921.html
+- https://web.archive.org/web/20130531095250/https://www.universetoday.com/8884/galileo-plunges-into-jupiter/
+- http://news.bbc.co.uk/2/hi/science/nature/3122432.stm
+hashtags:
+- '#space'
+- '#nasa'
+- '#galileo'
+tags:
+- Galileo
+- Jupiter
+- NASA
+- Space Exploration
+- Engineering
+- Software
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: NASA performed a brain transplant on a distant spacecraft.
+  emphasis:
+  - brain transplant
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/9/9c/Artwork_Galileo-Io-Jupiter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Artwork Galileo-Io-Jupiter.JPG
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Artwork_Galileo-Io-Jupiter.JPG
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.45
+    focus_y: 0.45
+    box:
+    - 0.15
+    - 0.25
+    - 0.75
+    - 0.75
+- text: Fixing your home Wi-Fi is frustrating enough.
+  emphasis:
+  - Wi-Fi
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Huawei-E5576-320-4G-Reise-Hotspot-LTE-Router.2.jpg/3840px-Huawei-E5576-320-4G-Reise-Hotspot-LTE-Router.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Huawei-E5576-320-4G-Reise-Hotspot-LTE-Router.2.jpg
+      credit: www.digitalpush.net
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Huawei-E5576-320-4G-Reise-Hotspot-LTE-Router.2.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Now imagine trying it from 400 million miles away.
+  emphasis:
+  - 400 million miles
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/4/44/Earth_-_India_and_Australia_%28PIA00122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Earth - India and Australia (PIA00122).jpg
+      credit: Johns Hopkins
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Earth_-_India_and_Australia_(PIA00122).jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 400 Million Miles
+      small: Distance from Earth
+- text: The Galileo probe's main antenna jammed shut in 1991.
+  emphasis:
+  - jammed shut
+  sfx: whoosh
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Galileo_Diagram.jpg/960px-Galileo_Diagram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Galileo Diagram.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Galileo_Diagram.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.35
+    focus_y: 0.3
+    box:
+    - 0.18
+    - 0.2
+    - 0.48
+    - 0.42
+    card:
+      kind: dateline
+      big: '1991'
+      small: Deep Space
+- text: The mission's data flow slowed to a crawl.
+  emphasis:
+  - slowed to a crawl
+  sfx: pop
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/d/d2/Sonar_tracking_of_tungsten_ball_underneath_research_vessel_for_calibration_%2816824332958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Sonar tracking of tungsten ball underneath research vessel for calibration (16824332958).jpg
+      credit: NOAA's National Ocean Service
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Sonar_tracking_of_tungsten_ball_underneath_research_vessel_for_calibration_(16824332958).jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Engineers beamed up brand-new software from Earth.
+  emphasis:
+  - brand-new software
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Goldstone_DSN_antenna.jpg/1280px-Goldstone_DSN_antenna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Goldstone DSN antenna.jpg
+      credit: Unknown author
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Goldstone_DSN_antenna.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.45
+- text: They completely rewrote how the computer handled data.
+  emphasis:
+  - completely rewrote
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: RCA 1802
+      small: Spacecraft Processor
+    motion: zoom_in
+- text: This remote surgery saved the first mission to orbit Jupiter.
+  emphasis:
+  - remote surgery
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Galileo_orbiter_arrival_at_Jupiter.jpg/1280px-Galileo_orbiter_arrival_at_Jupiter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Galileo orbiter arrival at Jupiter.jpg
+      credit: NASA / JPL
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Galileo_orbiter_arrival_at_Jupiter.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It revealed hidden oceans and hundreds of volcanoes on Jupiter's moons.
+  emphasis:
+  - hidden oceans
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/4/4f/PIA00275_Europa_In_Color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: PIA00275 Europa In Color.jpg
+      credit: NASA/JPL/University of Arizona
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:PIA00275_Europa_In_Color.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: NASA effectively performed a total brain transplant in deep space.
+  emphasis:
+  - brain transplant
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.45
+    focus_y: 0.45
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: 400 MILLION MILE REPAIR

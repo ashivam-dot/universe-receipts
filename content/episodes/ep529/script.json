@@ -2,24 +2,24 @@
   "hooks": [
     {
       "style": "statement",
-      "text": "NASA bumped a trained pilot from humanity's final Moon mission."
+      "text": "NASA kicked a pilot off the final Moon mission."
     },
     {
       "style": "question",
-      "text": "Why did NASA bump a pilot from Apollo 17?"
+      "text": "Why did NASA kick a pilot off Apollo 17?"
     },
     {
       "style": "contradiction",
-      "text": "NASA's final Moon mission chose a rock scientist over a pilot."
+      "text": "NASA's final Moon mission swapped a pilot for a scientist."
     }
   ],
   "hook_style": "statement",
   "structure": "story",
-  "title": "The Scientist NASA Put on the Moon",
-  "description": "How scientific pressure led NASA to swap out a pilot on Apollo 17 for the only professional geologist to ever walk on the Moon.",
+  "title": "The Only Scientist on the Moon",
+  "description": "How scientific pressure led NASA to swap out a veteran pilot on Apollo 17 for the only professional geologist to ever walk on the Moon.",
   "hashtags": [
     "#space",
-    "#apollo",
+    "#apollo17",
     "#nasa"
   ],
   "tags": [
@@ -28,13 +28,14 @@
     "moon landing",
     "gene cernan",
     "lunar rover",
-    "nasa history"
+    "joe engle",
+    "geology"
   ],
   "beats": [
     {
-      "text": "NASA bumped a trained pilot from humanity's final Moon mission.",
+      "text": "NASA kicked a pilot off the final Moon mission.",
       "emphasis": [
-        "bumped a trained pilot"
+        "kicked a pilot"
       ],
       "sfx": "whoosh",
       "pause_after": 0.12,
@@ -60,15 +61,14 @@
       }
     },
     {
-      "text": "Furious scientists demanded a real geologist explore the lunar surface.",
+      "text": "Science groups demanded a professional geologist walk on the lunar surface.",
       "emphasis": [
-        "Furious scientists",
-        "real geologist"
+        "demanded",
+        "geologist"
       ],
       "sfx": "none",
       "pause_after": 0.12,
       "claims": [
-        1,
         3
       ],
       "visual": "Apollo 17 crew portrait showing Cernan, Evans, and Schmitt, 1972",
@@ -88,21 +88,21 @@
       }
     },
     {
-      "text": "So Harrison Schmitt replaced pilot Joe Engle on Apollo 17.",
+      "text": "So Harrison Schmitt replaced original pilot Joe Engle on Apollo 17.",
       "emphasis": [
         "Harrison Schmitt",
         "Joe Engle"
       ],
-      "sfx": "none",
-      "pause_after": 0.12,
+      "sfx": "pop",
+      "pause_after": 0.4,
       "claims": [
-        4
+        4,
+        1
       ],
       "visual": "official portrait of astronaut Harrison Schmitt in Apollo spacesuit, 1972",
       "subjects": [
         "Harrison Schmitt",
-        "Joe Engle",
-        "Apollo 17"
+        "Joe Engle"
       ],
       "year": 1972,
       "queries": [
@@ -111,15 +111,15 @@
       ],
       "card": {
         "kind": "fact",
-        "big": "Joe Engle",
-        "small": "replaced on Apollo 17 crew"
+        "big": "Harrison Schmitt",
+        "small": "Replaced Joe Engle"
       }
     },
     {
-      "text": "Commander Gene Cernan touched down their lander in Taurus-Littrow valley.",
+      "text": "Commander Gene Cernan landed their craft in the Taurus-Littrow valley.",
       "emphasis": [
         "Gene Cernan",
-        "Taurus-Littrow valley"
+        "Taurus-Littrow"
       ],
       "sfx": "whoosh",
       "pause_after": 0.12,
@@ -145,9 +145,9 @@
       }
     },
     {
-      "text": "The crew unfolded a rover packed inside the lunar module.",
+      "text": "The astronauts drove a folding car across the gray lunar dirt.",
       "emphasis": [
-        "unfolded a rover"
+        "folding car"
       ],
       "sfx": "none",
       "pause_after": 0.12,
@@ -155,7 +155,7 @@
         11,
         12
       ],
-      "visual": "Harrison Schmitt stands near the folded Lunar Roving Vehicle deployment, 1972",
+      "visual": "photograph of the Lunar Roving Vehicle on the Moon, Apollo 17, 1972",
       "subjects": [
         "Lunar Roving Vehicle",
         "Apollo 17"
@@ -172,44 +172,15 @@
       }
     },
     {
-      "text": "For three days, they hunted lunar rocks and deployed seismic sensors.",
+      "text": "They spent three days collecting rocks and recording active moonquakes.",
       "emphasis": [
         "three days",
-        "seismic sensors"
-      ],
-      "sfx": "none",
-      "pause_after": 0.12,
-      "claims": [
-        6,
-        10,
-        13,
-        14
-      ],
-      "visual": "Harrison Schmitt collecting rock samples with a lunar rake, 1972",
-      "subjects": [
-        "Harrison Schmitt",
-        "Apollo 17"
-      ],
-      "year": 1972,
-      "queries": [
-        "Harrison Schmitt Moon geologist",
-        "Harrison Schmitt lunar surface geology"
-      ],
-      "card": {
-        "kind": "none",
-        "big": "",
-        "small": ""
-      }
-    },
-    {
-      "text": "Those instruments even picked up regular moonquakes from deep underground.",
-      "emphasis": [
-        "regular moonquakes"
+        "moonquakes"
       ],
       "sfx": "riser",
       "pause_after": 0.12,
       "claims": [
-        13,
+        10,
         14
       ],
       "visual": "Apollo 17 ALSEP deployment showing seismometer equipment on lunar surface, 1972",
@@ -229,10 +200,9 @@
       }
     },
     {
-      "text": "Schmitt became the first and only professional geologist on the Moon.",
+      "text": "Schmitt remains the only professional geologist to walk on another world.",
       "emphasis": [
-        "first and only",
-        "professional geologist"
+        "only professional geologist"
       ],
       "sfx": "pop",
       "pause_after": 0.4,
@@ -240,15 +210,15 @@
         3,
         6
       ],
-      "visual": "Gene Cernan and Harrison Schmitt working on lunar surface, 1972",
+      "visual": "Harrison Schmitt collecting rock samples with a lunar rake, 1972",
       "subjects": [
         "Harrison Schmitt",
         "Apollo 17"
       ],
       "year": 1972,
       "queries": [
-        "Harrison Schmitt lunar surface geology",
-        "Gene Cernan Apollo 17 surface"
+        "Harrison Schmitt Moon geologist",
+        "Harrison Schmitt lunar surface geology"
       ],
       "card": {
         "kind": "none",
@@ -257,16 +227,16 @@
       }
     },
     {
-      "text": "No other field scientist has ever explored another world.",
+      "text": "That is why NASA kicked a pilot off the final Moon mission.",
       "emphasis": [
-        "explored another world"
+        "kicked a pilot"
       ],
       "sfx": "none",
       "pause_after": 0.12,
       "claims": [
         1,
         3,
-        6
+        4
       ],
       "visual": "iconic photograph of Earth taken from Apollo 17, The Blue Marble, 1972",
       "subjects": [
@@ -285,7 +255,7 @@
       }
     }
   ],
-  "hook_text": "A SCIENTIST ON THE MOON",
+  "hook_text": "BUMPING A PILOT",
   "loop": true,
-  "better_than_last": "Anchors the opening hook with an authority institution (NASA) and active human conflict while eliminating technical jargon to improve early viewer retention."
+  "better_than_last": "Refined the opening hook to prioritize the active human conflict and authority mention requested by the reviewer while strictly adhering to the 10-word hook limit."
 }

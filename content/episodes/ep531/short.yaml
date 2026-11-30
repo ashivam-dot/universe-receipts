@@ -2,8 +2,7 @@ id: ep531
 title: NASA Vaporized a Spacecraft to Save Aliens
 series: Mission Files
 format: v3
-description: To protect potential life on the moon Europa, NASA sent the Galileo spacecraft on a final, high-speed plunge
-  into Jupiter's atmosphere.
+description: To protect potential life on Europa, NASA sent the Galileo spacecraft on a final, high-speed dive into Jupiter.
 sources:
 - https://en.wikipedia.org/wiki/Galileo_(spacecraft)
 - https://web.archive.org/web/20230930032039/https://www2.jpl.nasa.gov/galileo/news/thiswk/today030921.html
@@ -13,7 +12,7 @@ sources:
 - https://web.archive.org/web/20210126152333/http://www.dartmouth.edu/~chance/course/Syllabi/97Dartmouth/day-6/sagan.html
 hashtags:
 - '#space'
-- '#nasa'
+- '#galileo'
 - '#jupiter'
 tags:
 - galileo spacecraft
@@ -21,7 +20,6 @@ tags:
 - europa
 - alien life
 - nasa mission
-- space exploration
 - planetary protection
 voice:
   engine: gemini
@@ -49,11 +47,11 @@ beats:
     fallbacks:
     - color
     motion: zoom_out
-    focus_x: 0.5
+    focus_x: 0.45
     focus_y: 0.5
-- text: The ship might've carried Earth bacteria to the moon Europa.
+- text: The unsterilized ship could have carried Earth microbes to Europa.
   emphasis:
-  - Earth bacteria
+  - Earth microbes
   visual:
     source: url
     url: https://upload.wikimedia.org/wikipedia/commons/5/54/Europa-moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
@@ -68,7 +66,7 @@ beats:
     motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
-- text: Galileo spent eight years exploring Jupiter and its strange moons.
+- text: Galileo spent eight years exploring Jupiter and its icy moons.
   emphasis:
   - eight years
   sfx: whoosh
@@ -86,10 +84,10 @@ beats:
     motion: pan_down
     focus_x: 0.5
     focus_y: 0.5
-- text: It found active volcanoes and a sea under Europa's ice.
+- text: It discovered active volcanoes and a vast sea hidden beneath ice.
   emphasis:
   - active volcanoes
-  - sea
+  - vast sea
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/PIA01081-Color_Mosaic_and_Active_Volcanic_Plumes_on_Io.jpg/1280px-PIA01081-Color_Mosaic_and_Active_Volcanic_Plumes_on_Io.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -103,54 +101,47 @@ beats:
     - card
     - color
     motion: pan_up
-    focus_x: 0.5
-    focus_y: 0.5
+    focus_x: 0.1
+    focus_y: 0.55
+    box:
+    - 0.0
+    - 0.45
+    - 0.2
+    - 0.65
     card:
       kind: fact
       big: Salty Ocean
       small: found on Europa
-- text: Operating in September 2003, the craft ran low on fuel and radiation.
+- text: Operating until September 2003, the craft ran low on fuel while taking heavy radiation.
   emphasis:
   - September 2003
-  - low on fuel
+  - heavy radiation
   visual:
-    source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/JPL%27s_Space_Flight_Operations_Facility_-_GPN-2003-00064.jpg/1280px-JPL%27s_Space_Flight_Operations_Facility_-_GPN-2003-00064.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit:
-      source: Wikimedia Commons
-      title: JPL's Space Flight Operations Facility - GPN-2003-00064.jpg
-      credit: NASA
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:JPL%27s_Space_Flight_Operations_Facility_-_GPN-2003-00064.jpg
-    fallbacks:
-    - card
-    - color
-    motion: pan_right
-    focus_x: 0.5
-    focus_y: 0.5
+    source: card
     card:
       kind: dateline
       big: September 2003
       small: Galileo Mission End
-- text: NASA steered the ship into a final, high-speed suicide dive.
+    motion: zoom_in
+- text: NASA steered the probe into a final, high-speed suicide dive.
   emphasis:
   - suicide dive
   sfx: riser
   visual:
     source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/f/f3/Galileo_Descent_Module_enters_Jupiter%27s_atmosphere%2C_artwork_%28AC89-0146-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    url: https://upload.wikimedia.org/wikipedia/commons/9/98/Galileo_End.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Galileo Descent Module enters Jupiter's atmosphere, artwork (AC89-0146-1).jpg
-      credit: NASA
+      title: Galileo End.jpg
+      credit: 'Image Credit: NASA'
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Galileo_Descent_Module_enters_Jupiter%27s_atmosphere,_artwork_(AC89-0146-1).jpg
+      url: https://commons.wikimedia.org/wiki/File:Galileo_End.jpg
     fallbacks:
     - color
     motion: pan_left
     focus_x: 0.5
     focus_y: 0.5
-- text: It slammed into Jupiter's atmosphere at 108,000 miles per hour.
+- text: It slammed into Jupiter's dense clouds at 108,000 miles per hour.
   emphasis:
   - 108,000 miles
   sfx: pop
@@ -174,34 +165,33 @@ beats:
       kind: fact
       big: 108,000 MPH
       small: Impact Speed
-- text: Extreme friction instantly vaporized the entire spacecraft.
+- text: Extreme friction completely vaporized the entire spacecraft.
   emphasis:
-  - instantly vaporized
+  - completely vaporized
   sfx: pop
   pause_after: 0.4
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/ISS-36_HTV-4_reentry.jpg/3840px-ISS-36_HTV-4_reentry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Galileo_Probe_Entry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: ISS-36 HTV-4 reentry.jpg
-      credit: NASA
+      title: Galileo Probe Entry.jpg
+      credit: NASA/Ames Research Center
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:ISS-36_HTV-4_reentry.jpg
+      url: https://commons.wikimedia.org/wiki/File:Galileo_Probe_Entry.jpg
     fallbacks:
     - color
     motion: pan_left
     focus_x: 0.5
     focus_y: 0.5
-- text: It was the ultimate price to pay for that alien ocean.
+- text: It was destroyed to protect that potential alien ocean.
   emphasis:
-  - ultimate price
   - alien ocean
   sfx: whoosh
   visual:
     reuse: 1
     motion: zoom_in
-    focus_x: 0.5
+    focus_x: 0.45
     focus_y: 0.5
 look: bold
 music:

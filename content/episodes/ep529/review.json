@@ -1,0 +1,109 @@
+{
+  "rounds": [
+    {
+      "at": "2026-11-30T17:26:50+05:30",
+      "check": {
+        "duration": 31.1,
+        "words": 91,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'engle' heard as 'angle' after 'replaced pilot joe'",
+          "'littrow' heard as 'litro' after 'lander in taurus'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong curiosity hook regarding a bumped astronaut.",
+        "clarity": "Clear linear narrative that is easy to follow.",
+        "payoff": "Satisfying reveal of Schmitt being the sole scientist on the Moon.",
+        "visuals": "Beat 3 misidentifies Harrison Schmitt with a photo of Joe Engle.",
+        "loop": "Smooth audio transition connecting the end line back to the start."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "Shows a portrait of astronaut Joe Engle instead of Harrison Schmitt."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Provides a more compelling human-interest narrative than recent mission-focused episodes.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-11-30T17:34:03+05:30",
+      "check": {
+        "duration": 33.02,
+        "words": 91,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.7,
+        "warnings": [],
+        "speech_differences": [
+          "'engle' heard as 'engel' after 'replaced pilot joe'",
+          "'littrow' heard as 'litro' after 'lander in taurus'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Clear premise but needs more urgency.",
+        "clarity": "Logical sequence makes it easy to follow.",
+        "payoff": "The geologist's unique status provides a good finish.",
+        "visuals": "Mission images are good but one shows later gear.",
+        "loop": "Seamlessly transitions from the conclusion to the start."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "Portrait shows Shuttle-era flight suit rather than Apollo gear."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: NASA kicked a pilot off their final Moon mission for a scientist."
+      ],
+      "better_than_last": "Stronger character narrative compared to the technical description in ep516.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1
+}

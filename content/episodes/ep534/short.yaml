@@ -1,20 +1,21 @@
 id: ep534
-title: The Invisible 95% of Space
+title: The Mystery of the Invisible 95%
 series: Scale Breaker
 format: v3
-description: Intergalactic space appears empty, but it hides a massive cosmic secret.
+description: Intergalactic space looks empty, but 95% of our universe is actually invisible.
 sources:
 - https://en.wikipedia.org/wiki/Outer_space
 - https://science.nasa.gov/astrophysics/focus-areas/what-is-dark-energy/
 hashtags:
 - '#space'
-- '#cosmos'
 - '#darkmatter'
+- '#cosmology'
 tags:
 - dark matter
 - dark energy
-- intergalactic space
 - universe
+- cosmic voids
+- NASA
 - astronomy
 voice:
   engine: gemini
@@ -48,49 +49,62 @@ beats:
       kind: fact
       big: 5%
       small: ordinary matter
-- text: The rest is an invisible ocean of dark matter and energy.
+- text: The voids between galaxies look like they contain absolutely nothing.
   emphasis:
-  - dark matter
+  - absolutely nothing
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Large_scale_structure_of_dark_matter.tif/lossy-page1-500px-Large_scale_structure_of_dark_matter.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Simulation_of_large_scale_structure_%28eso1438b%29.tiff/lossy-page1-3840px-Simulation_of_large_scale_structure_%28eso1438b%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Large scale structure of dark matter.tif
-      credit: NASA, ESA, and R. Massey (California Institute of Technology)
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Large_scale_structure_of_dark_matter.tif
+      title: Simulation of large scale structure (eso1438b).tiff
+      credit: Illustris Collaboration
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Simulation_of_large_scale_structure_(eso1438b).tiff
     fallbacks:
-    - card
     - color
     motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
-    card:
-      kind: fact
-      big: 95%
-      small: invisible universe
-- text: Intergalactic voids between galaxies are near-perfect vacuums.
+- text: There is often just one single atom per cubic meter.
   emphasis:
-  - near-perfect vacuums
-  sfx: whoosh
+  - single atom
   visual:
     source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/9/9d/Structure_of_the_Universe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hubble_Ultra_Deep_Field_part_d.jpg/960px-Hubble_Ultra_Deep_Field_part_d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Structure of the Universe.jpg
-      credit: NASA, ESA, and E. Hallman (University of Colorado, Boulder)
+      title: Hubble Ultra Deep Field part d.jpg
+      credit: NASA, ESA, S. Beckwith (STScI) and the HUDF Team
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Structure_of_the_Universe.jpg
+      url: https://commons.wikimedia.org/wiki/File:Hubble_Ultra_Deep_Field_part_d.jpg
     fallbacks:
     - color
     motion: zoom_out
     focus_x: 0.5
     focus_y: 0.5
-- text: Dark matter acts as a giant gravitational glue.
+- text: Yet galaxies stay held together instead of flying apart.
+  emphasis:
+  - held together
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Andromeda_Galaxy_%28M31%29_wide-field_image_%28heic0512d%29.jpg/1920px-Andromeda_Galaxy_%28M31%29_wide-field_image_%28heic0512d%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Andromeda Galaxy (M31) wide-field image (heic0512d).jpg
+      credit: ÷ 2002 R. Gendler, Photo by R. Gendler
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(M31)_wide-field_image_(heic0512d).jpg
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.52
+    focus_y: 0.47
+- text: Invisible dark matter provides the gravitational glue to keep them whole.
   emphasis:
   - gravitational glue
+  sfx: riser
   visual:
     source: url
     url: https://upload.wikimedia.org/wikipedia/commons/a/a8/1e0657_scale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
@@ -102,49 +116,70 @@ beats:
       url: https://commons.wikimedia.org/wiki/File:1e0657_scale.jpg
     fallbacks:
     - color
-    motion: pan_left
+    motion: pan_right
     focus_x: 0.5
     focus_y: 0.5
-- text: Dark energy pushes the universe to expand faster every day.
+- text: Even all light in the cosmos is just a tiny speck.
   emphasis:
-  - expand faster
-  sfx: riser
-  visual:
-    source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/CMB_universe_expansion.png/1920px-CMB_universe_expansion.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit:
-      source: Wikimedia Commons
-      title: CMB universe expansion.png
-      credit: NASA/WMAP Science Team/ Art by Dana Berry
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:CMB_universe_expansion.png
-    fallbacks:
-    - color
-    motion: pan_down
-    focus_x: 0.5
-    focus_y: 0.5
-- text: Every visible star is just a speck in the unknown.
-  emphasis:
-  - just a speck
+  - tiny speck
   sfx: pop
   pause_after: 0.4
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Andromeda_galaxy.jpg/3840px-Andromeda_galaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/0/04/Cosmic_Microwave_Background_%28CMB%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Andromeda galaxy.jpg
-      credit: NASA/JPL/California Institute of Technology
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Andromeda_galaxy.jpg
+      title: Cosmic Microwave Background (CMB).jpeg
+      credit: ESA and the Planck Collaboration
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(CMB).jpeg
     fallbacks:
     - color
-    motion: zoom_in
+    motion: pan_left
     focus_x: 0.5
     focus_y: 0.5
-- text: That is why everything visible makes up only 5% of the universe.
+- text: Dark energy is pushing it all apart right now.
   emphasis:
-  - only 5%
+  - pushing it all apart
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/History_of_the_Universe_%28opo0652c%29.jpg/1280px-History_of_the_Universe_%28opo0652c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: History of the Universe (opo0652c).jpg
+      credit: NASA, ESA, and A. Feild (STScI)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:History_of_the_Universe_(opo0652c).jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: This invisible 95 percent is the true master of our entire reality.
+  emphasis:
+  - true master
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/6/60/CMB_Timeline75.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: CMB Timeline75.jpg
+      credit: NASA/WMAP Science Team
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:CMB_Timeline75.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 95%
+      small: invisible energy
+- text: Our telescopes only see a tiny fraction of the cosmos.
+  emphasis:
+  - tiny fraction
   sfx: pop
   pause_after: 0.4
   visual:

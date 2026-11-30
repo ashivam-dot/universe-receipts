@@ -1,0 +1,141 @@
+{
+  "rounds": [
+    {
+      "at": "2026-11-30T17:21:40+05:30",
+      "check": {
+        "duration": 26.63,
+        "words": 81,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.6,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The term blinded creates immediate intrigue about the spacecraft.",
+        "clarity": "The sequence from the photo to the shutdown is easy to follow.",
+        "payoff": "The reason is practical but lacks a strong narrative punch.",
+        "visuals": "Uses relevant historical photos and clear technical diagrams.",
+        "loop": "Phrasing transitions smoothly from the final state back to the action."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [
+        "Beat 7: To save power for instruments that sense the stars, NASA cut the camera heaters forever.",
+        "Beat 8: This is why our most distant explorer now travels in total darkness."
+      ],
+      "better_than_last": "This script connects a technical mission decision to a famous cultural milestone more effectively than recent episodes.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-11-30T17:25:02+05:30",
+      "check": {
+        "duration": 28.6,
+        "words": 84,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.7,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Mystery regarding a famous mission is compelling.",
+        "clarity": "Chronological narrative is easy to follow.",
+        "payoff": "Technical reason for shutdown lacks surprise.",
+        "visuals": "Archival imagery provides good historical context.",
+        "loop": "Ending flows reasonably well into the start."
+      },
+      "frames": [
+        {
+          "beat": 7,
+          "problem": "technical diagram text is too small for mobile"
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: This is why, since that final photo..."
+      ],
+      "better_than_last": "Utilizes more iconic historical imagery than recent Mars lander shorts.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-11-30T17:33:27+05:30",
+      "check": {
+        "duration": 29.8,
+        "words": 85,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "Starting with the shutdown of a famous probe's 'eyes' is a strong curiosity gap.",
+        "clarity": "The timeline from Sagan's request to the final power-saving measure is very easy to follow.",
+        "payoff": "Connecting the most famous space photo to the literal death of the camera system is satisfying.",
+        "visuals": "Excellent use of historical photos and diagrams, though beat 7 is slightly text-heavy for mobile.",
+        "loop": "The transition from 'travels in darkness' back to 'turned off the cameras' is seamless."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This script achieves a more poetic and seamless loop than the recent Mars lander shorts.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
+    }
+  ],
+  "best_round": 3
+}

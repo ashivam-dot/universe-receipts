@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-11-30T17:13:34+05:30",
+  "updated_at": "2026-11-30T23:06:46+05:30",
   "day": 60,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M8P3S82JW635G55YGESSRX2R",
+    "id": "ta-01M8PRCFWCN5DSS6GM4N3ERWJR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-11-30T17:05:12+05:30",
-    "started_at_utc": "2026-11-30T11:35:12+00:00",
-    "seconds": 502
+    "started_at": "2026-11-30T23:05:12+05:30",
+    "started_at_utc": "2026-11-30T17:35:12+00:00",
+    "seconds": 94
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.8
+      "seconds": 1.2
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "139 posts",
-      "seconds": 1.2
+      "seconds": 1.7
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 3.9
+      "seconds": 4.4
     },
     {
       "name": "languages",
@@ -40,61 +40,19 @@
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep450 at 6 h: not shown yet: 8 views in 12 hours (no source data yet). YouTube hasn't tested it in the Shorts feed, so this says nothing about the script; ep451 at 6 h: ahead of the channel's earlier Shorts at this age: 969 views against a median of 632 (1.5x)",
-      "seconds": 4.0
+      "detail": "no checkpoint due",
+      "seconds": 2.7
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep532 rejected (research: only 0 claims have two different sites); ep533 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep534 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
-      "seconds": 13.3
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "138 subscribers",
-      "seconds": 13.3
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Reviewed 10 recent Shorts (ep494 to ep512) to assess hook conflict, mid-video retention drops, and loop payoffs against channel medians.",
-      "seconds": 308.8
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 3.0
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "0 added",
-      "seconds": 26.1
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 46.0
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-060.md",
-      "seconds": 3.9
+      "detail": "ep526 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep527 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep528 rejected (low scores: visuals); ep529 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash",
+      "seconds": 30.2
     },
     {
       "name": "buffer channel",
@@ -106,119 +64,91 @@
       "name": "preflight ep457",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.8
+      "seconds": 0.5
+    },
+    {
+      "name": "preflight ep466",
+      "ok": true,
+      "detail": "video downloads whole (18 MB in 0 s)",
+      "seconds": 0.7
+    },
+    {
+      "name": "preflight ep468",
+      "ok": true,
+      "detail": "video downloads whole (15 MB in 0 s)",
+      "seconds": 0.5
     },
     {
       "name": "preflight ep495",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.6
+      "seconds": 0.5
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 2.9
+      "seconds": 2.6
     },
     {
-      "name": "start ep526",
+      "name": "start ep538",
       "ok": true,
-      "detail": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
-      "seconds": 1.9
+      "detail": "Apollo 12 (1969): lightning struck the rocket twice seconds after liftoff, knocking out all power before crew action saved it",
+      "seconds": 0.7
     },
     {
-      "name": "start ep527",
+      "name": "start ep539",
       "ok": true,
-      "detail": "Jupiter (1610): Jupiter is so massive that every other planet in the solar system combined could fit inside it twice over",
-      "seconds": 1.8
+      "detail": "Hawking radiation (1974): theoretical proof revealed black holes are not completely black, but slowly leak thermal radiation until they explode and evaporate",
+      "seconds": 0.7
     },
     {
-      "name": "start ep528",
+      "name": "start ep540",
       "ok": true,
-      "detail": "Big Dipper (1869): the stars of the famous asterism are not physically bound together in space, and their differing velocities will bend the handle and break the spoon apart over time",
-      "seconds": 1.7
-    },
-    {
-      "name": "start ep529",
-      "ok": true,
-      "detail": "Apollo 17 (1972): on Dec 7, NASA launched humanity's final Apollo moon mission, carrying Harrison Schmitt, the first and only professional geologist to walk on the Moon",
-      "seconds": 1.6
-    },
-    {
-      "name": "start ep530",
-      "ok": true,
-      "detail": "Apollo 17 (1972): the final crewed flight to the Moon, whose astronauts snapped the iconic whole-Earth Blue Marble photograph",
-      "seconds": 1.6
-    },
-    {
-      "name": "start ep531",
-      "ok": true,
-      "detail": "Galileo (spacecraft) (1995): dropped a probe directly into Jupiter's atmosphere that survived 1,000-degree heat and crushing pressures before being vaporized",
-      "seconds": 1.6
-    },
-    {
-      "name": "start ep533",
-      "ok": true,
-      "detail": "Voyager 1 (1990): after taking the iconic 'Pale Blue Dot' photo, NASA permanently turned off the probe's cameras to conserve power",
-      "seconds": 1.6
-    },
-    {
-      "name": "start ep534",
-      "ok": true,
-      "detail": "Intergalactic space: the voids between galaxies are so empty that there is often only one single atom of matter per cubic meter",
-      "seconds": 1.6
-    },
-    {
-      "name": "start ep535",
-      "ok": true,
-      "detail": "Galileo (spacecraft) (1991): its main high-gain antenna failed to unfold in deep space, forcing engineers to rewrite mission software from Earth",
-      "seconds": 1.6
-    },
-    {
-      "name": "start ep536",
-      "ok": true,
-      "detail": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
-      "seconds": 1.5
-    },
-    {
-      "name": "start ep537",
-      "ok": true,
-      "detail": "Rosetta (spacecraft) (2014): tracked a comet for two years and deployed the first lander on its surface",
-      "seconds": 1.6
+      "detail": "NGC 7129 (1794): newborn stars blasting supersonic gas jets that carve glowing cosmic bubbles out of interstellar dust",
+      "seconds": 0.7
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 3.0
+      "seconds": 2.6
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "ep533 stopped on Gemini's free quota; it resumes in a later run",
+    "ep526 stopped on Gemini's free quota; it resumes in a later run",
+    "ep527 stopped on Gemini's free quota; it resumes in a later run",
+    "ep529 stopped on Gemini's free quota; it resumes in a later run",
+    "ep531 stopped on Gemini's free quota; it resumes in a later run",
     "ep534 stopped on Gemini's free quota; it resumes in a later run",
-    "Buffer is full (10 queued); 30 waiting",
-    "Buffer is full (10 queued); 30 waiting"
+    "ep535 stopped on Gemini's free quota; it resumes in a later run",
+    "ep536 stopped on Gemini's free quota; it resumes in a later run",
+    "ep537 stopped on Gemini's free quota; it resumes in a later run",
+    "Buffer is full (10 queued); 32 waiting",
+    "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset",
+    "Buffer is full (10 queued); 32 waiting"
   ],
   "inventory": {
-    "total": 40,
+    "total": 42,
     "in_buffer": 10,
-    "waiting": 30,
+    "waiting": 32,
     "target": 14,
-    "making": [],
-    "remote": [
+    "making": [
       "ep526",
       "ep527",
-      "ep528",
       "ep529",
-      "ep530",
       "ep531",
-      "ep533",
       "ep534",
       "ep535",
       "ep536",
       "ep537"
+    ],
+    "remote": [
+      "ep538",
+      "ep539",
+      "ep540"
     ]
   },
   "queue": [
@@ -453,27 +383,115 @@
       "title": "Vampire Stars Reverse Aging in This Collapsed Cluster",
       "series": "Space Got Weird",
       "score": 22
+    },
+    {
+      "id": "ep530",
+      "title": "The Mystery of Apollo 17's Morning Moonquakes",
+      "series": "Mission Files",
+      "score": 20
+    },
+    {
+      "id": "ep533",
+      "title": "Why NASA Permanently Blinded Voyager 1",
+      "series": "Mission Files",
+      "score": 22
     }
   ],
   "made": [
     {
-      "id": "ep532",
-      "outcome": "rejected",
-      "topic": "Neptune (2011): the ice giant completed its very first full orbit around the Sun since its human discovery in 1846, taking 165 Earth years to circle once",
-      "reason": "research: only 0 claims have two different sites"
-    },
-    {
-      "id": "ep533",
+      "id": "ep526",
       "outcome": "unfinished",
-      "topic": "Voyager 1 (1990): after taking the iconic 'Pale Blue Dot' photo, NASA permanently turned off the probe's cameras to conserve power",
+      "topic": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
     },
     {
+      "id": "ep527",
+      "outcome": "unfinished",
+      "topic": "Jupiter (1610): Jupiter is so massive that every other planet in the solar system combined could fit inside it twice over",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep528",
+      "outcome": "rejected",
+      "topic": "Big Dipper (1869): the stars of the famous asterism are not physically bound together in space, and their differing velocities will bend the handle and break the spoon apart over time",
+      "reason": "low scores: visuals"
+    },
+    {
+      "id": "ep529",
+      "outcome": "unfinished",
+      "topic": "Apollo 17 (1972): on Dec 7, NASA launched humanity's final Apollo moon mission, carrying Harrison Schmitt, the first and only professional geologist to walk on the Moon",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep530",
+      "outcome": "ready",
+      "topic": "Apollo 17 (1972): the final crewed flight to the Moon, whose astronauts snapped the iconic whole-Earth Blue Marble photograph",
+      "title": "The Mystery of Apollo 17's Morning Moonquakes",
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796040140/universereceipts/ep530-acf548a8.mp4"
+    },
+    {
+      "id": "ep531",
+      "outcome": "unfinished",
+      "topic": "Galileo (spacecraft) (1995): dropped a probe directly into Jupiter's atmosphere that survived 1,000-degree heat and crushing pressures before being vaporized",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep533",
+      "outcome": "ready",
+      "topic": "Voyager 1 (1990): after taking the iconic 'Pale Blue Dot' photo, NASA permanently turned off the probe's cameras to conserve power",
+      "title": "Why NASA Permanently Blinded Voyager 1",
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796040208/universereceipts/ep533-a373864a.mp4"
+    },
+    {
       "id": "ep534",
       "outcome": "unfinished",
       "topic": "Intergalactic space: the voids between galaxies are so empty that there is often only one single atom of matter per cubic meter",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep535",
+      "outcome": "unfinished",
+      "topic": "Galileo (spacecraft) (1991): its main high-gain antenna failed to unfold in deep space, forcing engineers to rewrite mission software from Earth",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep536",
+      "outcome": "unfinished",
+      "topic": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep537",
+      "outcome": "unfinished",
+      "topic": "Rosetta (spacecraft) (2014): tracked a comet for two years and deployed the first lander on its surface",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
@@ -481,116 +499,36 @@
   ],
   "spawned": [
     {
-      "id": "ep526",
-      "topic": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
-      "call_id": "fc-01M8P485P63RDKPCPWN1MZKFWC"
+      "id": "ep538",
+      "topic": "Apollo 12 (1969): lightning struck the rocket twice seconds after liftoff, knocking out all power before crew action saved it",
+      "call_id": "fc-01M8PRFCHPJQQRFYCFTSCXZW10"
     },
     {
-      "id": "ep527",
-      "topic": "Jupiter (1610): Jupiter is so massive that every other planet in the solar system combined could fit inside it twice over",
-      "call_id": "fc-01M8P487DRP2MV0VF4P47XFBV0"
+      "id": "ep539",
+      "topic": "Hawking radiation (1974): theoretical proof revealed black holes are not completely black, but slowly leak thermal radiation until they explode and evaporate",
+      "call_id": "fc-01M8PRFD6R9SK7CX4MWWA1RRQX"
     },
     {
-      "id": "ep528",
-      "topic": "Big Dipper (1869): the stars of the famous asterism are not physically bound together in space, and their differing velocities will bend the handle and break the spoon apart over time",
-      "call_id": "fc-01M8P4892NZEE99824BX57AE1X"
-    },
-    {
-      "id": "ep529",
-      "topic": "Apollo 17 (1972): on Dec 7, NASA launched humanity's final Apollo moon mission, carrying Harrison Schmitt, the first and only professional geologist to walk on the Moon",
-      "call_id": "fc-01M8P48AM7THT5RQ6BG69JM8BM"
-    },
-    {
-      "id": "ep530",
-      "topic": "Apollo 17 (1972): the final crewed flight to the Moon, whose astronauts snapped the iconic whole-Earth Blue Marble photograph",
-      "call_id": "fc-01M8P48C5M16BM8KCW0KERT4KS"
-    },
-    {
-      "id": "ep531",
-      "topic": "Galileo (spacecraft) (1995): dropped a probe directly into Jupiter's atmosphere that survived 1,000-degree heat and crushing pressures before being vaporized",
-      "call_id": "fc-01M8P48DPG1K757A7QW4A5E4C7"
-    },
-    {
-      "id": "ep533",
-      "topic": "Voyager 1 (1990): after taking the iconic 'Pale Blue Dot' photo, NASA permanently turned off the probe's cameras to conserve power",
-      "call_id": "fc-01M8P48F8NP4Q87G7FGWK1AWTV"
-    },
-    {
-      "id": "ep534",
-      "topic": "Intergalactic space: the voids between galaxies are so empty that there is often only one single atom of matter per cubic meter",
-      "call_id": "fc-01M8P48GVK1089K883K9X1DV4H"
-    },
-    {
-      "id": "ep535",
-      "topic": "Galileo (spacecraft) (1991): its main high-gain antenna failed to unfold in deep space, forcing engineers to rewrite mission software from Earth",
-      "call_id": "fc-01M8P48JE3MT1WYM45JFHY3YW8"
-    },
-    {
-      "id": "ep536",
-      "topic": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
-      "call_id": "fc-01M8P48KYFNQX5N96W3ZWPEFX7"
-    },
-    {
-      "id": "ep537",
-      "topic": "Rosetta (spacecraft) (2014): tracked a comet for two years and deployed the first lander on its surface",
-      "call_id": "fc-01M8P48NG4K7DE3J79PTAAH4SV"
+      "id": "ep540",
+      "topic": "NGC 7129 (1794): newborn stars blasting supersonic gas jets that carve glowing cosmic bubbles out of interstellar dust",
+      "call_id": "fc-01M8PRFDVVQKTYDNGENF133EVS"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep526",
-      "topic": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
-      "spawned_at": "2026-11-30T17:13:09+05:30"
+      "id": "ep538",
+      "topic": "Apollo 12 (1969): lightning struck the rocket twice seconds after liftoff, knocking out all power before crew action saved it",
+      "spawned_at": "2026-11-30T23:06:37+05:30"
     },
     {
-      "id": "ep527",
-      "topic": "Jupiter (1610): Jupiter is so massive that every other planet in the solar system combined could fit inside it twice over",
-      "spawned_at": "2026-11-30T17:13:11+05:30"
+      "id": "ep539",
+      "topic": "Hawking radiation (1974): theoretical proof revealed black holes are not completely black, but slowly leak thermal radiation until they explode and evaporate",
+      "spawned_at": "2026-11-30T23:06:38+05:30"
     },
     {
-      "id": "ep528",
-      "topic": "Big Dipper (1869): the stars of the famous asterism are not physically bound together in space, and their differing velocities will bend the handle and break the spoon apart over time",
-      "spawned_at": "2026-11-30T17:13:13+05:30"
-    },
-    {
-      "id": "ep529",
-      "topic": "Apollo 17 (1972): on Dec 7, NASA launched humanity's final Apollo moon mission, carrying Harrison Schmitt, the first and only professional geologist to walk on the Moon",
-      "spawned_at": "2026-11-30T17:13:14+05:30"
-    },
-    {
-      "id": "ep530",
-      "topic": "Apollo 17 (1972): the final crewed flight to the Moon, whose astronauts snapped the iconic whole-Earth Blue Marble photograph",
-      "spawned_at": "2026-11-30T17:13:16+05:30"
-    },
-    {
-      "id": "ep531",
-      "topic": "Galileo (spacecraft) (1995): dropped a probe directly into Jupiter's atmosphere that survived 1,000-degree heat and crushing pressures before being vaporized",
-      "spawned_at": "2026-11-30T17:13:17+05:30"
-    },
-    {
-      "id": "ep533",
-      "topic": "Voyager 1 (1990): after taking the iconic 'Pale Blue Dot' photo, NASA permanently turned off the probe's cameras to conserve power",
-      "spawned_at": "2026-11-30T17:13:19+05:30"
-    },
-    {
-      "id": "ep534",
-      "topic": "Intergalactic space: the voids between galaxies are so empty that there is often only one single atom of matter per cubic meter",
-      "spawned_at": "2026-11-30T17:13:21+05:30"
-    },
-    {
-      "id": "ep535",
-      "topic": "Galileo (spacecraft) (1991): its main high-gain antenna failed to unfold in deep space, forcing engineers to rewrite mission software from Earth",
-      "spawned_at": "2026-11-30T17:13:22+05:30"
-    },
-    {
-      "id": "ep536",
-      "topic": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
-      "spawned_at": "2026-11-30T17:13:24+05:30"
-    },
-    {
-      "id": "ep537",
-      "topic": "Rosetta (spacecraft) (2014): tracked a comet for two years and deployed the first lander on its surface",
-      "spawned_at": "2026-11-30T17:13:25+05:30"
+      "id": "ep540",
+      "topic": "NGC 7129 (1794): newborn stars blasting supersonic gas jets that carve glowing cosmic bubbles out of interstellar dust",
+      "spawned_at": "2026-11-30T23:06:38+05:30"
     }
   ],
   "published": [],
@@ -598,34 +536,35 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 17,
+    "calls": 61,
     "by_model": {
       "gemini-3.6-flash": 5,
-      "gemini-3.5-flash-lite": 10,
-      "gemini-3-flash-preview": 2
+      "gemini-3-flash-preview": 30,
+      "gemini-3.5-flash-lite": 21,
+      "gemini-3.5-flash": 5
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 2,
+    "modal": 23,
     "runner": 0
   },
   "daily_done": "2026-11-30",
   "minutes_this_month": 9.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 18.8,
+    "metered": 19.57,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 76,
+    "cloud": 70,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 9.21
+    "modal_credit_left": 8.43
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 34,
-  "parked_topics": 45
+  "open_topics": 32,
+  "parked_topics": 44
 }
