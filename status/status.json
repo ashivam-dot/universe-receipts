@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-30T23:06:46+05:30",
-  "day": 60,
+  "updated_at": "2026-12-01T05:06:30+05:30",
+  "day": 61,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M8PRCFWCN5DSS6GM4N3ERWJR",
+    "id": "ta-01M8QCZMH72YZ68CGX23NFV2MR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-11-30T23:05:12+05:30",
-    "started_at_utc": "2026-11-30T17:35:12+00:00",
-    "seconds": 94
+    "started_at": "2026-12-01T05:05:12+05:30",
+    "started_at_utc": "2026-11-30T23:35:12+00:00",
+    "seconds": 78
   },
   "stages": [
     {
@@ -22,13 +22,13 @@
       "name": "sync",
       "ok": true,
       "detail": "139 posts",
-      "seconds": 1.7
+      "seconds": 0.8
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.4
+      "seconds": 4.3
     },
     {
       "name": "languages",
@@ -46,86 +46,79 @@
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 2.7
+      "seconds": 2.8
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep526 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep527 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep528 rejected (low scores: visuals); ep529 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash",
-      "seconds": 30.2
+      "detail": "ep538 rejected (research: only 3 claims have two different sites); ep539 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep540 rejected (research: only 6 claims have two different sites)",
+      "seconds": 12.7
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "preflight ep457",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.5
+      "seconds": 0.3
     },
     {
       "name": "preflight ep466",
       "ok": true,
-      "detail": "video downloads whole (18 MB in 0 s)",
-      "seconds": 0.7
+      "detail": "video still hosted",
+      "seconds": 0.4
     },
     {
       "name": "preflight ep468",
       "ok": true,
-      "detail": "video downloads whole (15 MB in 0 s)",
-      "seconds": 0.5
+      "detail": "video still hosted",
+      "seconds": 0.2
     },
     {
       "name": "preflight ep495",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.5
+      "seconds": 0.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 2.6
+      "seconds": 2.8
     },
     {
-      "name": "start ep538",
+      "name": "start ep541",
       "ok": true,
-      "detail": "Apollo 12 (1969): lightning struck the rocket twice seconds after liftoff, knocking out all power before crew action saved it",
+      "detail": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
       "seconds": 0.7
     },
     {
-      "name": "start ep539",
+      "name": "start ep542",
       "ok": true,
-      "detail": "Hawking radiation (1974): theoretical proof revealed black holes are not completely black, but slowly leak thermal radiation until they explode and evaporate",
-      "seconds": 0.7
+      "detail": "Cydonia (region of Mars) (1976): high-resolution satellite imagery proved the spooky 'Face on Mars' was just an eroded rock mesa illuminated by sunlight",
+      "seconds": 0.6
     },
     {
-      "name": "start ep540",
+      "name": "start ep543",
       "ok": true,
-      "detail": "NGC 7129 (1794): newborn stars blasting supersonic gas jets that carve glowing cosmic bubbles out of interstellar dust",
-      "seconds": 0.7
+      "detail": "Eta Carinae (2026): new X-ray data revealed that a hidden companion star is repeatedly crashing through the giant's atmosphere, causing its violent and mysterious outbursts",
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 2.6
+      "seconds": 2.7
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "ep526 stopped on Gemini's free quota; it resumes in a later run",
-    "ep527 stopped on Gemini's free quota; it resumes in a later run",
-    "ep529 stopped on Gemini's free quota; it resumes in a later run",
-    "ep531 stopped on Gemini's free quota; it resumes in a later run",
-    "ep534 stopped on Gemini's free quota; it resumes in a later run",
-    "ep535 stopped on Gemini's free quota; it resumes in a later run",
-    "ep536 stopped on Gemini's free quota; it resumes in a later run",
-    "ep537 stopped on Gemini's free quota; it resumes in a later run",
+    "ep539 stopped on Gemini's free quota; it resumes in a later run",
     "Buffer is full (10 queued); 32 waiting",
     "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset",
     "Buffer is full (10 queued); 32 waiting"
@@ -143,12 +136,13 @@
       "ep534",
       "ep535",
       "ep536",
-      "ep537"
+      "ep537",
+      "ep539"
     ],
     "remote": [
-      "ep538",
-      "ep539",
-      "ep540"
+      "ep541",
+      "ep542",
+      "ep543"
     ]
   },
   "queue": [
@@ -399,136 +393,58 @@
   ],
   "made": [
     {
-      "id": "ep526",
-      "outcome": "unfinished",
-      "topic": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep527",
-      "outcome": "unfinished",
-      "topic": "Jupiter (1610): Jupiter is so massive that every other planet in the solar system combined could fit inside it twice over",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep528",
+      "id": "ep538",
       "outcome": "rejected",
-      "topic": "Big Dipper (1869): the stars of the famous asterism are not physically bound together in space, and their differing velocities will bend the handle and break the spoon apart over time",
-      "reason": "low scores: visuals"
+      "topic": "Apollo 12 (1969): lightning struck the rocket twice seconds after liftoff, knocking out all power before crew action saved it",
+      "reason": "research: only 3 claims have two different sites"
     },
     {
-      "id": "ep529",
+      "id": "ep539",
       "outcome": "unfinished",
-      "topic": "Apollo 17 (1972): on Dec 7, NASA launched humanity's final Apollo moon mission, carrying Harrison Schmitt, the first and only professional geologist to walk on the Moon",
+      "topic": "Hawking radiation (1974): theoretical proof revealed black holes are not completely black, but slowly leak thermal radiation until they explode and evaporate",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
     },
     {
-      "id": "ep530",
-      "outcome": "ready",
-      "topic": "Apollo 17 (1972): the final crewed flight to the Moon, whose astronauts snapped the iconic whole-Earth Blue Marble photograph",
-      "title": "The Mystery of Apollo 17's Morning Moonquakes",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796040140/universereceipts/ep530-acf548a8.mp4"
-    },
-    {
-      "id": "ep531",
-      "outcome": "unfinished",
-      "topic": "Galileo (spacecraft) (1995): dropped a probe directly into Jupiter's atmosphere that survived 1,000-degree heat and crushing pressures before being vaporized",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep533",
-      "outcome": "ready",
-      "topic": "Voyager 1 (1990): after taking the iconic 'Pale Blue Dot' photo, NASA permanently turned off the probe's cameras to conserve power",
-      "title": "Why NASA Permanently Blinded Voyager 1",
-      "scores": {
-        "hook": 4,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796040208/universereceipts/ep533-a373864a.mp4"
-    },
-    {
-      "id": "ep534",
-      "outcome": "unfinished",
-      "topic": "Intergalactic space: the voids between galaxies are so empty that there is often only one single atom of matter per cubic meter",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep535",
-      "outcome": "unfinished",
-      "topic": "Galileo (spacecraft) (1991): its main high-gain antenna failed to unfold in deep space, forcing engineers to rewrite mission software from Earth",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep536",
-      "outcome": "unfinished",
-      "topic": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep537",
-      "outcome": "unfinished",
-      "topic": "Rosetta (spacecraft) (2014): tracked a comet for two years and deployed the first lander on its surface",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
+      "id": "ep540",
+      "outcome": "rejected",
+      "topic": "NGC 7129 (1794): newborn stars blasting supersonic gas jets that carve glowing cosmic bubbles out of interstellar dust",
+      "reason": "research: only 6 claims have two different sites"
     }
   ],
   "spawned": [
     {
-      "id": "ep538",
-      "topic": "Apollo 12 (1969): lightning struck the rocket twice seconds after liftoff, knocking out all power before crew action saved it",
-      "call_id": "fc-01M8PRFCHPJQQRFYCFTSCXZW10"
+      "id": "ep541",
+      "topic": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
+      "call_id": "fc-01M8QD21ZQ116A11M369ATSACG"
     },
     {
-      "id": "ep539",
-      "topic": "Hawking radiation (1974): theoretical proof revealed black holes are not completely black, but slowly leak thermal radiation until they explode and evaporate",
-      "call_id": "fc-01M8PRFD6R9SK7CX4MWWA1RRQX"
+      "id": "ep542",
+      "topic": "Cydonia (region of Mars) (1976): high-resolution satellite imagery proved the spooky 'Face on Mars' was just an eroded rock mesa illuminated by sunlight",
+      "call_id": "fc-01M8QD22KMRB7KRWSYP22GZ3QV"
     },
     {
-      "id": "ep540",
-      "topic": "NGC 7129 (1794): newborn stars blasting supersonic gas jets that carve glowing cosmic bubbles out of interstellar dust",
-      "call_id": "fc-01M8PRFDVVQKTYDNGENF133EVS"
+      "id": "ep543",
+      "topic": "Eta Carinae (2026): new X-ray data revealed that a hidden companion star is repeatedly crashing through the giant's atmosphere, causing its violent and mysterious outbursts",
+      "call_id": "fc-01M8QD237XYFEQ0B6QS6ZA9AAK"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep538",
-      "topic": "Apollo 12 (1969): lightning struck the rocket twice seconds after liftoff, knocking out all power before crew action saved it",
-      "spawned_at": "2026-11-30T23:06:37+05:30"
+      "id": "ep541",
+      "topic": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
+      "spawned_at": "2026-12-01T05:06:20+05:30"
     },
     {
-      "id": "ep539",
-      "topic": "Hawking radiation (1974): theoretical proof revealed black holes are not completely black, but slowly leak thermal radiation until they explode and evaporate",
-      "spawned_at": "2026-11-30T23:06:38+05:30"
+      "id": "ep542",
+      "topic": "Cydonia (region of Mars) (1976): high-resolution satellite imagery proved the spooky 'Face on Mars' was just an eroded rock mesa illuminated by sunlight",
+      "spawned_at": "2026-12-01T05:06:21+05:30"
     },
     {
-      "id": "ep540",
-      "topic": "NGC 7129 (1794): newborn stars blasting supersonic gas jets that carve glowing cosmic bubbles out of interstellar dust",
-      "spawned_at": "2026-11-30T23:06:38+05:30"
+      "id": "ep543",
+      "topic": "Eta Carinae (2026): new X-ray data revealed that a hidden companion star is repeatedly crashing through the giant's atmosphere, causing its violent and mysterious outbursts",
+      "spawned_at": "2026-12-01T05:06:22+05:30"
     }
   ],
   "published": [],
@@ -536,35 +452,33 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 61,
+    "calls": 8,
     "by_model": {
-      "gemini-3.6-flash": 5,
-      "gemini-3-flash-preview": 30,
-      "gemini-3.5-flash-lite": 21,
-      "gemini-3.5-flash": 5
+      "gemini-3.5-flash-lite": 7,
+      "gemini-3-flash-preview": 1
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 23,
+    "modal": 1,
     "runner": 0
   },
   "daily_done": "2026-11-30",
   "minutes_this_month": 9.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 19.57,
+    "metered": 19.61,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 70,
+    "cloud": 69,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 8.43
+    "modal_credit_left": 8.39
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 32,
-  "parked_topics": 44
+  "open_topics": 31,
+  "parked_topics": 42
 }
