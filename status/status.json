@@ -1,132 +1,138 @@
 {
-  "updated_at": "2026-12-01T05:06:30+05:30",
+  "updated_at": "2026-12-01T11:08:54+05:30",
   "day": 61,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M8QCZMH72YZ68CGX23NFV2MR",
+    "id": "ta-01M8R1JTMBXNSBNFNCFZ5YNGYR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-01T05:05:12+05:30",
-    "started_at_utc": "2026-11-30T23:35:12+00:00",
-    "seconds": 78
+    "started_at": "2026-12-01T11:05:13+05:30",
+    "started_at_utc": "2026-12-01T05:35:13+00:00",
+    "seconds": 221
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.2
+      "seconds": 1.6
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "139 posts",
-      "seconds": 0.8
+      "seconds": 2.5
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.3
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep457 to 'Space Got Weird'; added ep495 to 'Space Got Weird'",
+      "seconds": 5.5
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.6
+      "seconds": 0.4
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 2.8
+      "detail": "ep442 at 72 h: level with the channel's earlier Shorts at this age: 936 views against a median of 1018 (0.9x); ep450 at 24 h: behind the channel's earlier Shorts at this age: 10 views against a median of 838 (0.0x); ep451 at 24 h: ahead of the channel's earlier Shorts at this age: 1012 views against a median of 829 (1.2x); ep460 at 72 h: behind the channel's earlier Shorts at this age: 116 views against a median of 1016 (0.1x); learnings: Updated review tracking with latest batch data, reinforcing the requirement for ticking-clock hooks and circular loops.",
+      "seconds": 54.3
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep538 rejected (research: only 3 claims have two different sites); ep539 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep540 rejected (research: only 6 claims have two different sites)",
-      "seconds": 12.7
+      "detail": "ep541 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep542 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep543 unfinished (LookupError: unknown encoding: BIG-5)",
+      "seconds": 12.9
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.1
-    },
-    {
-      "name": "preflight ep457",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "name": "preflight ep466",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.4
+      "seconds": 0.6
     },
     {
       "name": "preflight ep468",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.2
-    },
-    {
-      "name": "preflight ep495",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.3
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 2.8
+      "seconds": 7.8
     },
     {
-      "name": "start ep541",
+      "name": "schedule ep530",
       "ok": true,
-      "detail": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
+      "detail": "2026-12-07T19:00:00-05:00",
       "seconds": 0.7
     },
     {
-      "name": "start ep542",
+      "name": "schedule ep491",
       "ok": true,
-      "detail": "Cydonia (region of Mars) (1976): high-resolution satellite imagery proved the spooky 'Face on Mars' was just an eroded rock mesa illuminated by sunlight",
+      "detail": "2026-12-04T21:30:00-05:00",
       "seconds": 0.6
     },
     {
       "name": "start ep543",
       "ok": true,
       "detail": "Eta Carinae (2026): new X-ray data revealed that a hidden companion star is repeatedly crashing through the giant's atmosphere, causing its violent and mysterious outbursts",
-      "seconds": 0.6
+      "seconds": 78.5
+    },
+    {
+      "name": "start ep544",
+      "ok": true,
+      "detail": "Vehicle Assembly Building (1966): a structure so massive that humid air inside can create its own rain clouds near the ceiling",
+      "seconds": 1.6
+    },
+    {
+      "name": "start ep545",
+      "ok": true,
+      "detail": "Space Shuttle Endeavour (1992): built from spare structural parts after the Challenger disaster, it navigated 12 miles of urban Los Angeles streets to reach its final museum display",
+      "seconds": 1.6
+    },
+    {
+      "name": "start ep546",
+      "ok": true,
+      "detail": "Moon illusion (1962): the Moon on the horizon isn't magnified by Earth's atmosphere, but is an optical illusion created by the human brain that stays the exact same size in photos",
+      "seconds": 1.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 2.7
+      "seconds": 3.0
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "ep539 stopped on Gemini's free quota; it resumes in a later run",
-    "Buffer is full (10 queued); 32 waiting",
+    "ep541 stopped on Gemini's free quota; it resumes in a later run",
+    "ep542 stopped on Gemini's free quota; it resumes in a later run",
     "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset",
-    "Buffer is full (10 queued); 32 waiting"
+    "Buffer is full (10 queued); 30 waiting"
   ],
   "inventory": {
-    "total": 42,
+    "total": 40,
     "in_buffer": 10,
-    "waiting": 32,
+    "waiting": 30,
     "target": 14,
     "making": [
       "ep526",
@@ -137,25 +143,18 @@
       "ep535",
       "ep536",
       "ep537",
-      "ep539"
+      "ep539",
+      "ep541",
+      "ep542"
     ],
     "remote": [
-      "ep541",
-      "ep542",
-      "ep543"
+      "ep543",
+      "ep544",
+      "ep545",
+      "ep546"
     ]
   },
   "queue": [
-    {
-      "id": "ep495",
-      "title": "The Space Rock That Struck a Woman and Sparked a Lawsuit",
-      "due_at": "2026-11-30T19:00:00-05:00"
-    },
-    {
-      "id": "ep457",
-      "title": "The Truth Behind Apollo 14's Famous Moon Golf Shot",
-      "due_at": "2026-11-30T21:30:00-05:00"
-    },
     {
       "id": "ep466",
       "title": "The Eerie Hum Voyager 1 Found in Interstellar Space",
@@ -192,9 +191,19 @@
       "due_at": "2026-12-04T19:00:00-05:00"
     },
     {
+      "id": "ep491",
+      "title": "Why Astronauts See 16 Sunrises Every Day",
+      "due_at": "2026-12-04T21:30:00-05:00"
+    },
+    {
       "id": "ep519",
       "title": "The Spacecraft That Bombed an Asteroid",
       "due_at": "2026-12-06T19:00:00-05:00"
+    },
+    {
+      "id": "ep530",
+      "title": "The Mystery of Apollo 17's Morning Moonquakes",
+      "due_at": "2026-12-07T19:00:00-05:00"
     }
   ],
   "waiting": [
@@ -349,12 +358,6 @@
       "score": 20
     },
     {
-      "id": "ep491",
-      "title": "Why Astronauts See 16 Sunrises Every Day",
-      "series": "Scale Breaker",
-      "score": 25
-    },
-    {
       "id": "ep499",
       "title": "The quasar wall that breaks the rules",
       "series": "Scale Breaker",
@@ -379,12 +382,6 @@
       "score": 22
     },
     {
-      "id": "ep530",
-      "title": "The Mystery of Apollo 17's Morning Moonquakes",
-      "series": "Mission Files",
-      "score": 20
-    },
-    {
       "id": "ep533",
       "title": "Why NASA Permanently Blinded Voyager 1",
       "series": "Mission Files",
@@ -393,92 +390,124 @@
   ],
   "made": [
     {
-      "id": "ep538",
-      "outcome": "rejected",
-      "topic": "Apollo 12 (1969): lightning struck the rocket twice seconds after liftoff, knocking out all power before crew action saved it",
-      "reason": "research: only 3 claims have two different sites"
-    },
-    {
-      "id": "ep539",
+      "id": "ep541",
       "outcome": "unfinished",
-      "topic": "Hawking radiation (1974): theoretical proof revealed black holes are not completely black, but slowly leak thermal radiation until they explode and evaporate",
+      "topic": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
     },
     {
-      "id": "ep540",
-      "outcome": "rejected",
-      "topic": "NGC 7129 (1794): newborn stars blasting supersonic gas jets that carve glowing cosmic bubbles out of interstellar dust",
-      "reason": "research: only 6 claims have two different sites"
+      "id": "ep542",
+      "outcome": "unfinished",
+      "topic": "Cydonia (region of Mars) (1976): high-resolution satellite imagery proved the spooky 'Face on Mars' was just an eroded rock mesa illuminated by sunlight",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep543",
+      "outcome": "unfinished",
+      "topic": "Eta Carinae (2026): new X-ray data revealed that a hidden companion star is repeatedly crashing through the giant's atmosphere, causing its violent and mysterious outbursts",
+      "reason": "LookupError: unknown encoding: BIG-5",
+      "quota": false,
+      "overloaded": false
     }
   ],
   "spawned": [
     {
-      "id": "ep541",
-      "topic": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
-      "call_id": "fc-01M8QD21ZQ116A11M369ATSACG"
-    },
-    {
-      "id": "ep542",
-      "topic": "Cydonia (region of Mars) (1976): high-resolution satellite imagery proved the spooky 'Face on Mars' was just an eroded rock mesa illuminated by sunlight",
-      "call_id": "fc-01M8QD22KMRB7KRWSYP22GZ3QV"
-    },
-    {
       "id": "ep543",
       "topic": "Eta Carinae (2026): new X-ray data revealed that a hidden companion star is repeatedly crashing through the giant's atmosphere, causing its violent and mysterious outbursts",
-      "call_id": "fc-01M8QD237XYFEQ0B6QS6ZA9AAK"
+      "call_id": "fc-01M8R1SGG3TW9NQQJHTVPBQDDB"
+    },
+    {
+      "id": "ep544",
+      "topic": "Vehicle Assembly Building (1966): a structure so massive that humid air inside can create its own rain clouds near the ceiling",
+      "call_id": "fc-01M8R1SJ2HRS4YZBN2ZSV5ZP0S"
+    },
+    {
+      "id": "ep545",
+      "topic": "Space Shuttle Endeavour (1992): built from spare structural parts after the Challenger disaster, it navigated 12 miles of urban Los Angeles streets to reach its final museum display",
+      "call_id": "fc-01M8R1SKKT412B8EYBAQZBT4NK"
+    },
+    {
+      "id": "ep546",
+      "topic": "Moon illusion (1962): the Moon on the horizon isn't magnified by Earth's atmosphere, but is an optical illusion created by the human brain that stays the exact same size in photos",
+      "call_id": "fc-01M8R1SN578F863XKG11DZKVEK"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep541",
-      "topic": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
-      "spawned_at": "2026-12-01T05:06:20+05:30"
-    },
-    {
-      "id": "ep542",
-      "topic": "Cydonia (region of Mars) (1976): high-resolution satellite imagery proved the spooky 'Face on Mars' was just an eroded rock mesa illuminated by sunlight",
-      "spawned_at": "2026-12-01T05:06:21+05:30"
-    },
-    {
       "id": "ep543",
       "topic": "Eta Carinae (2026): new X-ray data revealed that a hidden companion star is repeatedly crashing through the giant's atmosphere, causing its violent and mysterious outbursts",
-      "spawned_at": "2026-12-01T05:06:22+05:30"
+      "spawned_at": "2026-12-01T11:08:40+05:30"
+    },
+    {
+      "id": "ep544",
+      "topic": "Vehicle Assembly Building (1966): a structure so massive that humid air inside can create its own rain clouds near the ceiling",
+      "spawned_at": "2026-12-01T11:08:42+05:30"
+    },
+    {
+      "id": "ep545",
+      "topic": "Space Shuttle Endeavour (1992): built from spare structural parts after the Challenger disaster, it navigated 12 miles of urban Los Angeles streets to reach its final museum display",
+      "spawned_at": "2026-12-01T11:08:44+05:30"
+    },
+    {
+      "id": "ep546",
+      "topic": "Moon illusion (1962): the Moon on the horizon isn't magnified by Earth's atmosphere, but is an optical illusion created by the human brain that stays the exact same size in photos",
+      "spawned_at": "2026-12-01T11:08:45+05:30"
     }
   ],
-  "published": [],
-  "live": 129,
+  "published": [
+    {
+      "id": "ep530",
+      "title": "The Mystery of Apollo 17's Morning Moonquakes",
+      "due_at": "2026-12-07T19:00:00-05:00"
+    },
+    {
+      "id": "ep491",
+      "title": "Why Astronauts See 16 Sunrises Every Day",
+      "due_at": "2026-12-04T21:30:00-05:00"
+    }
+  ],
+  "live": 131,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 8,
+    "calls": 16,
     "by_model": {
-      "gemini-3.5-flash-lite": 7,
+      "gemini-3.5-flash-lite": 15,
       "gemini-3-flash-preview": 1
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3-flash-preview",
+      "gemini-3.5-flash",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "gemini-flash-latest"
+    ]
   },
   "renders": {
-    "modal": 1,
+    "modal": 2,
     "runner": 0
   },
   "daily_done": "2026-11-30",
-  "minutes_this_month": 9.0,
+  "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 19.61,
+    "metered": 0.01,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 69,
+    "cloud": 233,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 8.39
+    "modal_credit_left": 28.0
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 31,
-  "parked_topics": 42
+  "open_topics": 30,
+  "parked_topics": 40
 }
