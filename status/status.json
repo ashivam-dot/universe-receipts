@@ -1,143 +1,113 @@
 {
-  "updated_at": "2026-12-01T23:07:55+05:30",
-  "day": 61,
+  "updated_at": "2026-12-02T05:07:12+05:30",
+  "day": 62,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M8SAS62W9KTFBQZ4C64P8H3R",
+    "id": "ta-01M8SZCAV6FS48FQQBPMN2J9ER",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-01T23:05:12+05:30",
-    "started_at_utc": "2026-12-01T17:35:12+00:00",
-    "seconds": 163
+    "started_at": "2026-12-02T05:05:19+05:30",
+    "started_at_utc": "2026-12-01T23:35:19+00:00",
+    "seconds": 112
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.6
+      "seconds": 3.4
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "141 posts",
-      "seconds": 0.9
+      "seconds": 1.5
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.5
+      "seconds": 5.7
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.7
+      "seconds": 0.5
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep513 at 72 h: level with the channel's earlier Shorts at this age: 893 views against a median of 1014 (0.9x); learnings: Updated learning log with latest short reviews, reinforcing existing high-stakes rules and mid-retention hypotheses.",
-      "seconds": 30.1
+      "detail": "no checkpoint due",
+      "seconds": 2.9
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep526 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep527 rejected (low scores: payoff, visuals; 2 frame problems); ep529 ready; ep531 rejected (low scores: visuals); ep534 rejected (low scores: visuals; 2 frame problems); ep535 ready; ep536 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep537 unfinished",
-      "seconds": 63.5
+      "detail": "ep555 rejected (research: The provided sources only contain 8 claims supported by two different sites, which falls short of the required 10 claims.); ep556 rejected (research: only 5 claims have two different sites); ep557 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep558 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free qu",
+      "seconds": 38.0
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.4
+      "seconds": 0.3
     },
     {
       "name": "preflight ep466",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.2
+      "seconds": 1.0
     },
     {
       "name": "preflight ep468",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.2
+      "seconds": 0.9
     },
     {
       "name": "preflight ep475",
       "ok": true,
-      "detail": "video downloads whole (12 MB in 0 s)",
-      "seconds": 0.6
+      "detail": "video still hosted",
+      "seconds": 0.7
     },
     {
       "name": "preflight ep510",
       "ok": true,
-      "detail": "video downloads whole (14 MB in 0 s)",
-      "seconds": 0.6
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
-      "seconds": 3.1
-    },
-    {
-      "name": "start ep555",
-      "ok": true,
-      "detail": "NGC 206 (1786): a star cloud in Andromeda so colossal it contains hundreds of supergiant stars visible across two million light-years",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep556",
-      "ok": true,
-      "detail": "Apollo 15 postal covers incident (1971): the entire crew was permanently banned from space after smuggling hundreds of unauthorized postage stamps to the Moon to sell for profit",
+      "detail": "video still hosted",
       "seconds": 0.7
     },
     {
-      "name": "start ep557",
+      "name": "publish",
       "ok": true,
-      "detail": "Juno (spacecraft) (2016): a solar-powered probe braving Jupiter's lethal radiation belts to discover Earth-sized polar cyclones locked in a stable geometric dance",
-      "seconds": 0.6
+      "detail": "",
+      "seconds": 2.9
     },
     {
-      "name": "start ep558",
+      "name": "start ep559",
       "ok": true,
-      "detail": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
-      "seconds": 0.6
+      "detail": "Pluto (1930): despite being famous worldwide as a planet for 76 years, Pluto's total surface area is smaller than the country of Russia",
+      "seconds": 2.7
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 3.0
+      "seconds": 2.9
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "ep526 stopped on Gemini's free quota; it resumes in a later run",
-    "ep536 stopped on Gemini's free quota; it resumes in a later run",
-    "ep537 stopped on Gemini's free quota; it resumes in a later run",
-    "ep539 stopped on Gemini's free quota; it resumes in a later run",
-    "ep541 stopped on Gemini's free quota; it resumes in a later run",
-    "ep542 stopped on Gemini's free quota; it resumes in a later run",
-    "ep545 stopped on Gemini's free quota; it resumes in a later run",
-    "ep546 stopped on Gemini's free quota; it resumes in a later run",
-    "ep547 stopped on Gemini's free quota; it resumes in a later run",
-    "ep548 stopped on Gemini's free quota; it resumes in a later run",
-    "ep551 stopped on Gemini's free quota; it resumes in a later run",
-    "ep552 stopped on Gemini's free quota; it resumes in a later run",
-    "ep553 stopped on Gemini's free quota; it resumes in a later run",
-    "ep554 stopped on Gemini's free quota; it resumes in a later run",
+    "ep557 stopped on Gemini's free quota; it resumes in a later run",
+    "ep558 stopped on Gemini's free quota; it resumes in a later run",
     "Buffer is full (10 queued); 33 waiting",
     "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset",
     "Buffer is full (10 queued); 33 waiting"
@@ -161,13 +131,12 @@
       "ep551",
       "ep552",
       "ep553",
-      "ep554"
-    ],
-    "remote": [
-      "ep555",
-      "ep556",
+      "ep554",
       "ep557",
       "ep558"
+    ],
+    "remote": [
+      "ep559"
     ]
   },
   "queue": [
@@ -424,193 +393,29 @@
   ],
   "made": [
     {
-      "id": "ep526",
-      "outcome": "unfinished",
-      "topic": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep527",
+      "id": "ep555",
       "outcome": "rejected",
-      "topic": "Jupiter (1610): Jupiter is so massive that every other planet in the solar system combined could fit inside it twice over",
-      "reason": "low scores: payoff, visuals; 2 frame problems"
+      "topic": "NGC 206 (1786): a star cloud in Andromeda so colossal it contains hundreds of supergiant stars visible across two million light-years",
+      "reason": "research: The provided sources only contain 8 claims supported by two different sites, which falls short of the required 10 claims."
     },
     {
-      "id": "ep529",
-      "outcome": "ready",
-      "topic": "Apollo 17 (1972): on Dec 7, NASA launched humanity's final Apollo moon mission, carrying Harrison Schmitt, the first and only professional geologist to walk on the Moon",
-      "title": "The Only Scientist on the Moon",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 5,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796126101/universereceipts/ep529-f7d6e22a.mp4"
-    },
-    {
-      "id": "ep531",
+      "id": "ep556",
       "outcome": "rejected",
-      "topic": "Galileo (spacecraft) (1995): dropped a probe directly into Jupiter's atmosphere that survived 1,000-degree heat and crushing pressures before being vaporized",
-      "reason": "low scores: visuals"
+      "topic": "Apollo 15 postal covers incident (1971): the entire crew was permanently banned from space after smuggling hundreds of unauthorized postage stamps to the Moon to sell for profit",
+      "reason": "research: only 5 claims have two different sites"
     },
     {
-      "id": "ep534",
-      "outcome": "rejected",
-      "topic": "Intergalactic space: the voids between galaxies are so empty that there is often only one single atom of matter per cubic meter",
-      "reason": "low scores: visuals; 2 frame problems"
-    },
-    {
-      "id": "ep535",
-      "outcome": "ready",
-      "topic": "Galileo (spacecraft) (1991): its main high-gain antenna failed to unfold in deep space, forcing engineers to rewrite mission software from Earth",
-      "title": "The Spacecraft Brain Transplant",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796125697/universereceipts/ep535-c8f4ccef.mp4"
-    },
-    {
-      "id": "ep536",
+      "id": "ep557",
       "outcome": "unfinished",
-      "topic": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
+      "topic": "Juno (spacecraft) (2016): a solar-powered probe braving Jupiter's lethal radiation belts to discover Earth-sized polar cyclones locked in a stable geometric dance",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
     },
     {
-      "id": "ep537",
+      "id": "ep558",
       "outcome": "unfinished",
-      "topic": "Rosetta (spacecraft) (2014): tracked a comet for two years and deployed the first lander on its surface",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep539",
-      "outcome": "unfinished",
-      "topic": "Hawking radiation (1974): theoretical proof revealed black holes are not completely black, but slowly leak thermal radiation until they explode and evaporate",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep541",
-      "outcome": "unfinished",
-      "topic": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep542",
-      "outcome": "unfinished",
-      "topic": "Cydonia (region of Mars) (1976): high-resolution satellite imagery proved the spooky 'Face on Mars' was just an eroded rock mesa illuminated by sunlight",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep543",
-      "outcome": "unfinished",
-      "topic": "Eta Carinae (2026): new X-ray data revealed that a hidden companion star is repeatedly crashing through the giant's atmosphere, causing its violent and mysterious outbursts",
-      "reason": "LookupError: unknown encoding: BIG-5",
-      "quota": false,
-      "overloaded": false
-    },
-    {
-      "id": "ep544",
-      "outcome": "ready",
-      "topic": "Vehicle Assembly Building (1966): a structure so massive that humid air inside can create its own rain clouds near the ceiling",
-      "title": "The Rocket Factory That Makes Rain",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796126056/universereceipts/ep544-cac8004f.mp4"
-    },
-    {
-      "id": "ep545",
-      "outcome": "unfinished",
-      "topic": "Space Shuttle Endeavour (1992): built from spare structural parts after the Challenger disaster, it navigated 12 miles of urban Los Angeles streets to reach its final museum display",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep546",
-      "outcome": "unfinished",
-      "topic": "Moon illusion (1962): the Moon on the horizon isn't magnified by Earth's atmosphere, but is an optical illusion created by the human brain that stays the exact same size in photos",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep547",
-      "outcome": "unfinished",
-      "topic": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep548",
-      "outcome": "unfinished",
-      "topic": "Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep549",
-      "outcome": "rejected",
-      "topic": "Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles",
-      "reason": "low scores: visuals; 2 frame problems"
-    },
-    {
-      "id": "ep550",
-      "outcome": "rejected",
-      "topic": "Gemini 4 (1965): after the first American spacewalk, the capsule hatch mechanism jammed open, nearly preventing the astronauts from sealing the cabin before re-entry",
-      "reason": "research: The sources cannot support the story because the central drama of the hatch jamming open is mentioned exclusively in [S1], while [S2] contains only bibliographic citations, [S3] focuses on Omega wristwatches, and [S4] addresses mission patches, leaving far fewer than 10 claims with two independent sites."
-    },
-    {
-      "id": "ep551",
-      "outcome": "unfinished",
-      "topic": "Scintillation (astronomy) (1953): stars don't actually flicker or pulsate in space, as their steady light is distorted entirely by turbulent pockets of air in Earth's atmosphere",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep552",
-      "outcome": "unfinished",
-      "topic": "CfA2 Great Wall (1989): a colossal sheet of galaxies over 500 million light-years long that was the largest structure in the universe when discovered",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep553",
-      "outcome": "unfinished",
-      "topic": "Fallen Astronaut (1971): a secret aluminum sculpture is the only confirmed art piece left on the Moon, placed there without NASA's permission as a memorial that sparked a massive legal controversy",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep554",
-      "outcome": "unfinished",
-      "topic": "Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind",
+      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
@@ -618,46 +423,16 @@
   ],
   "spawned": [
     {
-      "id": "ep555",
-      "topic": "NGC 206 (1786): a star cloud in Andromeda so colossal it contains hundreds of supergiant stars visible across two million light-years",
-      "call_id": "fc-01M8SAY504T52Q9DGYW0QAWZCG"
-    },
-    {
-      "id": "ep556",
-      "topic": "Apollo 15 postal covers incident (1971): the entire crew was permanently banned from space after smuggling hundreds of unauthorized postage stamps to the Moon to sell for profit",
-      "call_id": "fc-01M8SAY5MTWR3BB9MRNAAZPB23"
-    },
-    {
-      "id": "ep557",
-      "topic": "Juno (spacecraft) (2016): a solar-powered probe braving Jupiter's lethal radiation belts to discover Earth-sized polar cyclones locked in a stable geometric dance",
-      "call_id": "fc-01M8SAY68X9KHT7EPVN2YV057K"
-    },
-    {
-      "id": "ep558",
-      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
-      "call_id": "fc-01M8SAY6X4D77YDGKMAZN4PNW3"
+      "id": "ep559",
+      "topic": "Pluto (1930): despite being famous worldwide as a planet for 76 years, Pluto's total surface area is smaller than the country of Russia",
+      "call_id": "fc-01M8SZG2QX8GAWAF9G86VEB9FX"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep555",
-      "topic": "NGC 206 (1786): a star cloud in Andromeda so colossal it contains hundreds of supergiant stars visible across two million light-years",
-      "spawned_at": "2026-12-01T23:07:44+05:30"
-    },
-    {
-      "id": "ep556",
-      "topic": "Apollo 15 postal covers incident (1971): the entire crew was permanently banned from space after smuggling hundreds of unauthorized postage stamps to the Moon to sell for profit",
-      "spawned_at": "2026-12-01T23:07:45+05:30"
-    },
-    {
-      "id": "ep557",
-      "topic": "Juno (spacecraft) (2016): a solar-powered probe braving Jupiter's lethal radiation belts to discover Earth-sized polar cyclones locked in a stable geometric dance",
-      "spawned_at": "2026-12-01T23:07:45+05:30"
-    },
-    {
-      "id": "ep558",
-      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
-      "spawned_at": "2026-12-01T23:07:46+05:30"
+      "id": "ep559",
+      "topic": "Pluto (1930): despite being famous worldwide as a planet for 76 years, Pluto's total surface area is smaller than the country of Russia",
+      "spawned_at": "2026-12-02T05:07:03+05:30"
     }
   ],
   "published": [],
@@ -665,43 +440,32 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 76,
+    "calls": 12,
     "by_model": {
-      "gemini-3.5-flash-lite": 38,
-      "gemini-3-flash-preview": 25,
-      "gemini-3.6-flash": 8,
-      "gemini-3.5-flash": 2,
-      "gemini-3.8-flash": 3
+      "gemini-3.5-flash-lite": 12
     },
-    "out_of_quota": [
-      "gemini-3-flash-preview",
-      "gemini-3.5-flash",
-      "gemini-3.6-flash",
-      "gemini-3.7-flash",
-      "gemini-3.8-flash",
-      "gemini-flash-latest"
-    ]
+    "out_of_quota": []
   },
   "renders": {
-    "modal": 32,
+    "modal": 2,
     "runner": 0
   },
   "daily_done": "2026-12-01",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 1.0,
+    "metered": 1.06,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 225,
+    "cloud": 224,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 27.0
+    "modal_credit_left": 26.94
   },
   "starved": 0,
   "made_here": 0,
   "open_topics": 29,
-  "parked_topics": 39
+  "parked_topics": 38
 }
