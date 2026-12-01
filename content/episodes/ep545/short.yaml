@@ -1,0 +1,157 @@
+id: ep545
+title: When a Pickup Truck Towed Space Shuttle Endeavour
+series: Mission Files
+format: v3
+description: Discover how Space Shuttle Endeavour had to be towed by a pickup truck and navigate city streets.
+sources:
+- https://en.wikipedia.org/wiki/Space_Shuttle_Endeavour
+- https://www.space.com/18123-space-shuttle-endeavour.html
+- https://web.archive.org/web/20200222025959/https://www.nasa.gov/centers/kennedy/shuttleoperations/orbiters/endeavour-info.html
+- https://www.latimes.com/archives/la-xpm-2010-aug-14-la-na-space-shuttle-20100815-story.html
+- https://www.americaspace.com/2020/09/20/northrop-grumman-donates-flight-proven-srbs-to-endeavour-exhibit-at-csc/
+- https://www.smithsonianmag.com/smart-news/see-the-space-shuttle-endeavour-in-a-unique-vertical-display-before-its-new-exhibition-launches-at-the-california-science-center-180989073/
+hashtags:
+- '#space'
+- '#nasa'
+- '#spaceshuttle'
+tags:
+- Space Shuttle Endeavour
+- NASA
+- Los Angeles
+- Toyota Tundra
+- Mission Files
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: A pickup truck had to tow a space shuttle.
+  emphasis:
+  - pickup truck
+  - space shuttle
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2014_Toyota_Tundra_5.7_V8.jpg/1920px-2014_Toyota_Tundra_5.7_V8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: 2014 Toyota Tundra 5.7 V8.jpg
+      credit: Rutger van der Maar
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:2014_Toyota_Tundra_5.7_V8.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Congress approved building Endeavour in 1987 as a replacement for Challenger.
+  emphasis:
+  - Congress approved
+  - replacement for Challenger
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/4/44/Space_Shuttle_Challenger_%2804-04-1983%29.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Space Shuttle Challenger (04-04-1983).JPEG
+      credit: Unknown authorUnknown author
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Space_Shuttle_Challenger_(04-04-1983).JPEG
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: '1987'
+      small: Congress Authorization
+- text: The brand-new orbiter cost 1.7 billion dollars and flew 25 missions.
+  emphasis:
+  - 1.7 billion dollars
+  - 25 missions
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/STS-118_approaching_ISS.jpg/1280px-STS-118_approaching_ISS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: STS-118 approaching ISS.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:STS-118_approaching_ISS.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: '25'
+      small: Total missions flown
+- text: After retirement, NASA awarded the giant spacecraft to a Los Angeles museum.
+  emphasis:
+  - Los Angeles museum
+  sfx: riser
+  visual:
+    source: card
+    card:
+      kind: dateline
+      big: April 2011
+      small: Museum Award
+    motion: zoom_in
+- text: Crews had to chop down over 400 trees along the 12-mile city route.
+  emphasis:
+  - over 400 trees
+  - 12-mile city route
+  sfx: whoosh
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 400 trees
+      small: Removed along street route
+    motion: zoom_in
+- text: An unmodified Toyota Tundra pulled the shuttle across a bridge.
+  emphasis:
+  - unmodified Toyota Tundra
+  - pulled the shuttle
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Toyota_Tundra_%28XK70%29_Washington_DC_Metro_Area%2C_USA_%282%29.jpg/1280px-Toyota_Tundra_%28XK70%29_Washington_DC_Metro_Area%2C_USA_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Toyota Tundra (XK70) Washington DC Metro Area, USA (2).jpg
+      credit: OWS Photography
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Toyota_Tundra_(XK70)_Washington_DC_Metro_Area,_USA_(2).jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: A pickup truck really towed a space shuttle.
+  emphasis:
+  - pickup truck
+  - towed a space shuttle
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150

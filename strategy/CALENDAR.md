@@ -60,7 +60,7 @@ unexplained, not alien.
 | 2026-11-02 | Cosmic ray visual phenomena (1969): Apollo astronauts trying to sleep in deep space saw bizarre flashes of light slicing through their closed eyelids, caused by high-energy particles piercing their retinas — dropped (ep497) | Space Got Weird | Follow-up to ep265, which broke out (1,155 views in 9 h, 25.1x the median) |
 | 2026-11-02 | Moonquake (1969): when Apollo astronauts intentionally crashed a spent lunar module into the surface, seismic detectors revealed the dry, rigid Moon rang like a bell for over an hour — dropped (ep326) | Space Got Weird | Follow-up to ep265, which broke out (1,155 views in 9 h, 25.1x the median) |
 | 2026-11-02 | Moon illusion (1962): the Moon on the horizon isn't magnified by Earth's atmosphere, but is an optical illusion created by the human brain that stays the exact same size in photos — making (ep546) | Space Myths, Busted | Follow-up to ep266, which broke out (1,064 views in 12 h, 23.1x the median) |
-| 2026-11-02 | Scintillation (astronomy) (1953): stars don't actually flicker or pulsate in space, as their steady light is distorted entirely by turbulent pockets of air in Earth's atmosphere — parked (ep320) | Space Myths, Busted | Follow-up to ep266, which broke out (1,064 views in 12 h, 23.1x the median) |
+| 2026-11-02 | Scintillation (astronomy) (1953): stars don't actually flicker or pulsate in space, as their steady light is distorted entirely by turbulent pockets of air in Earth's atmosphere — making (ep551) | Space Myths, Busted | Follow-up to ep266, which broke out (1,064 views in 12 h, 23.1x the median) |
 | 2026-11-02 | Arsia Mons (1971): a giant Martian volcano that creates a mysterious water-ice cloud over 1,000 miles long every spring — dropped (ep481) | Space Got Weird | Featured on NASA APOD highlighting the volcano's recurring 1,100-mile-long cloud. |
 | 2026-11-03 | Event horizon (1916): you would not instantly notice crossing the edge of a giant black hole, feeling no crushing forces until deep inside — done (ep463) | Space Myths, Busted | Follow-up to ep263, which broke out (1,048 views in 12 h, 25.3x the median) |
 | 2026-11-03 | Supermassive black hole (1963): they do not sit exclusively at the hearts of galaxies, as some roam through intergalactic space entirely alone — dropped (ep328) | Space Myths, Busted | Follow-up to ep263, which broke out (1,048 views in 12 h, 25.3x the median) |
@@ -96,9 +96,15 @@ unexplained, not alien.
 | 2026-11-25 | BepiColombo (2018): a dual-probe mission executing nine planetary flybys over seven years just to brake against the Sun's immense gravity — parked (ep509) | Mission Files | Trending on Wikipedia following recent flyby milestones and orbital insertion preparations. |
 | 2026-11-27 | Tiangong space station (2021): a fully modular space station built in orbit after US law barred Chinese astronauts from the International Space Station — done (ep512) | Mission Files | Trending on English Wikipedia today with over 18,000 page views. |
 | 2026-11-27 | Richat Structure (1965): a 25-mile-wide geological dome in the Sahara so distinct from orbit that early astronauts used it as a visual landmark — done (ep513) | Space Got Weird | Featured in recent NASA Earth observation imagery taken from the International Space Station. |
-| 2026-11-28 | Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind | Mission Files | Follow-up to ep429, which broke out (1,020 views in 36 h, 5.9x the median) |
-| 2026-11-28 | Gemini 4 (1965): after the first American spacewalk, the capsule hatch mechanism jammed open, nearly preventing the astronauts from sealing the cabin before re-entry | Mission Files | Follow-up to ep429, which broke out (1,020 views in 36 h, 5.9x the median) |
+| 2026-11-28 | Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind — making (ep554) | Mission Files | Follow-up to ep429, which broke out (1,020 views in 36 h, 5.9x the median) |
+| 2026-11-28 | Gemini 4 (1965): after the first American spacewalk, the capsule hatch mechanism jammed open, nearly preventing the astronauts from sealing the cabin before re-entry — making (ep550) | Mission Files | Follow-up to ep429, which broke out (1,020 views in 36 h, 5.9x the median) |
 | 2026-11-29 | Vehicle Assembly Building (1966): a structure so massive that humid air inside can create its own rain clouds near the ceiling — making (ep544) | Scale Breaker | Featured in recent NASA news as Artemis III astronauts visit the historic facility to inspect flight hardware. |
+| 2026-12-01 | Apollo 15 postal covers incident (1971): the entire crew was permanently banned from space after smuggling hundreds of unauthorized postage stamps to the Moon to sell for profit | Space Got Weird | Follow-up to ep457, which broke out (1,272 views in 9 h, 6.0x the median) |
+| 2026-12-01 | Fallen Astronaut (1971): a secret aluminum sculpture is the only confirmed art piece left on the Moon, placed there without NASA's permission as a memorial that sparked a massive legal controversy — making (ep553) | Space Got Weird | Follow-up to ep457, which broke out (1,272 views in 9 h, 6.0x the median) |
+| 2026-12-01 | STS-51-A (1984): NASA astronauts executed a first-of-its-kind salvage mission to physically capture two lost satellites and bring them back to Earth for an insurance payout | Space Got Weird | Follow-up to ep495, which broke out (1,094 views in 12 h, 5.1x the median) |
+| 2026-12-01 | Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications | Space Got Weird | Follow-up to ep495, which broke out (1,094 views in 12 h, 5.1x the median) |
+| 2026-12-01 | Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles — making (ep549) | Space Got Weird | NASA's APOD featured high-resolution images of the impact's global reshaping effect today. |
+| 2026-12-01 | Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through — making (ep547) | Space Myths, Busted | The cluster is trending following yesterday's APOD of a rare Supermoon-Pleiades conjunction. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -134,6 +140,7 @@ unexplained, not alien.
 | Jan 15 | New Horizons (2006): the mission to Pluto launched toward the outer solar system | Mission Files |
 | Jan 15 | Stardust (spacecraft) (2006): on Jan 15, NASA's Stardust capsule parachuted back to Earth carrying humanity's first pristine sample of comet dust | Mission Files |
 | Jan 15 | Lunokhod 2 (1973): on Jan 15, a Soviet lunar rover landed on the Moon and drove 37 kilometers, setting an off-world distance record that stood for 40 years | Mission Files |
+| Jan 19 | New Horizons (2006): on this day, NASA launched the fastest-ever spacecraft carrying a small container of the ashes of the man who discovered Pluto | Mission Files |
 | Jan 20 | Planet Nine (2016): on Jan 20, astronomers published mathematical evidence pointing to a massive ninth planet hiding in the deep fringes of our solar system | Scale Breaker |
 | Oct 29 | 951 Gaspra (1991): became the first asteroid ever visited by a spacecraft when Galileo flew past it on this day — parked (ep217) | Mission Files |
 | Nov 3 | Mariner 10 (1973): the first mission to use a "gravity assist," stealing momentum from Venus to reach Mercury — done (ep252) | Mission Files |
@@ -266,7 +273,7 @@ unexplained, not alien.
 - Huge-LQG (2013): a structure of 73 quasars so vast it spans four billion light-years and breaks the basic cosmological rules of universe uniformity — done (ep499)
 - Coma Cluster (1933): a massive city of thousands of galaxies whose missing invisible mass provided the very first evidence for dark matter — done (ep347)
 - Lyman-alpha blob (2000): enormous clouds of glowing gas, some of the largest objects in the universe, that are ten times larger than the Milky Way — done (ep484)
-- CfA2 Great Wall (1989): a colossal sheet of galaxies over 500 million light-years long that was the largest structure in the universe when discovered — parked (ep344)
+- CfA2 Great Wall (1989): a colossal sheet of galaxies over 500 million light-years long that was the largest structure in the universe when discovered — making (ep552)
 - Oort cloud (1950): a colossal shell of icy objects that is so far away it takes sunlight over a year to reach its outer edge — done (ep260)
 - Great Red Spot (1831): this massive storm on Jupiter is currently shrinking, but it is still large enough to swallow the entire Earth — dropped (ep461)
 - Earth (1970): the brilliant pale blue dot that is invisible from beyond our solar system without special optics — done (ep356)
@@ -295,6 +302,7 @@ unexplained, not alien.
 - Voyager 1 (1998): became the most distant human-made object in history, overtaking Pioneer 10 while traveling over 38,000 miles per hour relative to the Sun — parked (ep498)
 - Solar eclipse: the Sun is roughly 400 times wider than the Moon and 400 times farther away, creating a near-perfect cosmic matching size in our sky — done (ep504)
 - Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop — making (ep536)
+- Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth — making (ep548)
 
 ### Mission Files
 
