@@ -53,12 +53,29 @@ beats:
   emphasis:
   - escape their grip
   visual:
-    source: card
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Black_hole_-_Messier_87.jpg/3840px-Black_hole_-_Messier_87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Black hole - Messier 87.jpg
+      credit: Event Horizon Telescope
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.3
+    - 0.2
+    - 0.7
+    - 0.8
     card:
       kind: dateline
       big: Before 1974
       small: Scientific consensus
-    motion: zoom_in
 - text: Then in 1974, physicist Stephen Hawking published a shocking paper.
   emphasis:
   - Stephen Hawking
@@ -107,19 +124,9 @@ beats:
 - text: If one escapes, the black hole slowly leaks thermal radiation.
   emphasis:
   - thermal radiation
-  sfx: whoosh
   visual:
-    source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mbqc-fig-single_qubit_pattern.jpg/1920px-Mbqc-fig-single_qubit_pattern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit:
-      source: Wikimedia Commons
-      title: Mbqc-fig-single qubit pattern.jpg
-      credit: Institute for Quantum Computing, Baidu Inc.
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Mbqc-fig-single_qubit_pattern.jpg
-    fallbacks:
-    - color
-    motion: pan_right
+    reuse: 4
+    motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
 - text: Most stellar black holes are still growing by absorbing cosmic heat.
@@ -139,21 +146,21 @@ beats:
     motion: pan_left
     focus_x: 0.5
     focus_y: 0.5
-- text: Given enough time, every single black hole will completely evaporate.
+- text: Eventually, even the most massive monsters will fade into nothingness.
   emphasis:
-  - completely evaporate
+  - fade into nothingness
   sfx: pop
   pause_after: 0.4
   visual:
     source: card
     card:
       kind: fact
-      big: Evaporate
-      small: Thermal radiation loss
+      big: 10^67 years
+      small: Time to evaporate
     motion: zoom_in
-- text: That is how black holes glow with heat and eventually disappear.
+- text: This slow decay means that eventually they all vanish.
   emphasis:
-  - eventually disappear
+  - all vanish
   visual:
     reuse: 1
     motion: zoom_out

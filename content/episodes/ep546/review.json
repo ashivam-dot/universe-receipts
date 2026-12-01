@@ -1,0 +1,61 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-01T17:25:50+05:30",
+      "check": {
+        "duration": 25.83,
+        "words": 67,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.5,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong mental image, but the visual fails to show the pebble.",
+        "clarity": "The progression from historical myths to scientific facts is logical.",
+        "payoff": "The explanation of distance cues is informative but lacks impact.",
+        "visuals": "Diagrams are technical and the third beat features the sun.",
+        "loop": "The final statement transitions perfectly back to the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "The subject mentioned (pebble) is missing from the frame."
+        },
+        {
+          "beat": 3,
+          "problem": "The diagram displays the sun instead of the moon."
+        },
+        {
+          "beat": 6,
+          "problem": "The frame consists of a technical diagram with too much text."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 6: Your brain thinks the horizon is further away than the sky above."
+      ],
+      "better_than_last": "The narrative loop is more seamless than the structure in ep533.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1
+}

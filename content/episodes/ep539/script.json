@@ -40,7 +40,7 @@
       "claims": [
         1
       ],
-      "visual": "artist's concept of a black hole with glowing accretion disk, 2020",
+      "visual": "artist's concept of a black hole with a glowing accretion disk, 2020",
       "subjects": [
         "Black hole"
       ],
@@ -65,7 +65,7 @@
       "claims": [
         1
       ],
-      "visual": "Schwarzschild black hole structure diagram showing event horizon",
+      "visual": "Schwarzschild black hole structure diagram showing the event horizon",
       "subjects": [
         "Event horizon"
       ],
@@ -115,7 +115,7 @@
       "claims": [
         4
       ],
-      "visual": "quantum fluctuations virtual particles diagram near black hole",
+      "visual": "3D animation showing virtual particle pairs popping in and out of existence",
       "subjects": [
         "Quantum fluctuation",
         "Virtual particle"
@@ -136,13 +136,13 @@
       "emphasis": [
         "thermal radiation"
       ],
-      "sfx": "whoosh",
+      "sfx": "none",
       "pause_after": 0.12,
       "claims": [
         3,
         5
       ],
-      "visual": "Hawking radiation diagram showing escaping particle and shrinking mass",
+      "visual": "artist's concept showing a glowing halo leaking away from a black hole's edge",
       "subjects": [
         "Hawking radiation"
       ],
@@ -165,6 +165,7 @@
       "sfx": "none",
       "pause_after": 0.12,
       "claims": [
+        10,
         11
       ],
       "visual": "Planck cosmic microwave background temperature map, 2013",
@@ -183,18 +184,18 @@
       }
     },
     {
-      "text": "Given enough time, every single black hole will completely evaporate.",
+      "text": "Eventually, even the most massive monsters will fade into nothingness.",
       "emphasis": [
-        "completely evaporate"
+        "fade into nothingness"
       ],
       "sfx": "pop",
       "pause_after": 0.4,
       "claims": [
         9
       ],
-      "visual": "artist concept of a shrinking evaporating black hole",
+      "visual": "artist's concept of a shrinking, evaporating black hole",
       "subjects": [
-        "Black hole evaporation"
+        "Black hole"
       ],
       "year": 0,
       "queries": [
@@ -203,29 +204,31 @@
       ],
       "card": {
         "kind": "fact",
-        "big": "Evaporate",
-        "small": "Thermal radiation loss"
+        "big": "10^67 years",
+        "small": "Time to evaporate"
       }
     },
     {
-      "text": "That is how black holes glow with heat and eventually disappear.",
+      "text": "This slow decay means that eventually they all vanish.",
       "emphasis": [
-        "eventually disappear"
+        "all vanish"
       ],
       "sfx": "none",
       "pause_after": 0.12,
       "claims": [
-        3,
-        9
+        1,
+        9,
+        12
       ],
-      "visual": "gamma ray burst NASA artist concept",
+      "visual": "artist's concept of a violent energy burst from a vanishing black hole, 2010",
       "subjects": [
-        "Gamma-ray burst"
+        "Gamma-ray burst",
+        "Black hole"
       ],
       "year": 0,
       "queries": [
-        "gamma ray burst NASA artist concept",
-        "black hole explosion illustration"
+        "black hole explosion illustration",
+        "gamma ray burst NASA artist concept"
       ],
       "card": {
         "kind": "none",
@@ -236,5 +239,5 @@
   ],
   "hook_text": "NOT COMPLETELY BLACK",
   "loop": true,
-  "better_than_last": "Applied clean visual scale transitions and a strong contradiction hook without technical quantum jargon to maintain high engaged share."
+  "better_than_last": "Applied a strict circular loop by finishing with a complete sentence that resets the hook's premise while incorporating specific reviewer visual requests for particle fluctuations."
 }

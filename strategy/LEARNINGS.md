@@ -88,17 +88,17 @@ contradiction.
 | ep412 | Space Got Weird | statement, mystery | 292 | 49% | 77.3% | 126% | 0 | – |
 | ep413 | Mission Files | statement, mystery | 144 | 50% | 78.3% | 125% | 0 | – |
 | ep494 | Mission Files | statement, record | 239 | 44% | 63.4% | 113% | 0 | – |
-| ep414 | Mission Files | statement, record | 160 | 44% | 87.8% | 140% | 0 | Topic selection had potential but pacing was destroyed by dry dimensions and orbit stats; loop failed due to a passive ending that lacked emotional punch. |
-| ep409 | Scale Breaker | statement, scale_ladder | 135 | 49% | 57.2% | 112% | 0 | Hook successfully stopped swiping with high early retention, but pacing suffered from a slow technical setup in beat two; loop behavior was non-existent. |
-| ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 94.5% | 144% | 4 | Hook was strong and visuals were algorithm-friendly, but topic lacked social proof; loop behavior was suppressed by a factual summary instead of a cliffhanger. |
-| ep429 | Mission Files | statement, mystery | 995 | 49% | 75.3% | 124% | 0 | Hook was too static for distribution reach; pacing held the middle well but the loop lacked momentum to drive rewatch metrics above median. |
-| ep460 | Mission Files | statement, story | 90 | 33% | 66.6% | 116% | 0 | Hook captured interest, but pacing was killed by descriptive fluff between key beats; visuals and topic failed to convert early interest into distribution. |
-| ep442 | Scale Breaker | statement, story | 870 | 47% | 70.5% | 127% | 1 | Hook worked well for topic discovery, but pacing was slowed by technical jargon about electrostatic charges; visuals were effective but loop was average. |
-| ep513 | Space Got Weird | statement, mystery | 860 | 48% | 117.9% | 174% | 0 | Hook and topic drove high early reach, but pacing/visuals failed on sentiment; loop was too conclusive, killing comment engagement and likes. |
-| ep472 | Mission Files | statement, myth_vs_fact | 108 | 38% | 75.8% | 130% | 0 | Hook was too dry and factual to gain feed share; visuals were high quality and pacing was good, but early reach suffered from lack of mystery. |
-| ep512 | Mission Files | statement, mystery | 110 | 40% | 85.7% | 125% | 0 | Hook lacked personal stake or direct conflict, resulting in low early retention; pacing and visuals failed to break out of baseline performance levels. |
+| ep414 | Mission Files | statement, record | 160 | 44% | 87.8% | 140% | 0 | Dry orbit stats hurt mid-retention and passive ending killed loops. |
+| ep409 | Scale Breaker | statement, scale_ladder | 135 | 49% | 57.2% | 112% | 0 | Strong initial hook failed due to a steep mid-video retention drop. |
+| ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 94.5% | 144% | 4 | Good algorithm pickup but weak emotional punch and zero rewatch value. |
+| ep429 | Mission Files | statement, mystery | 995 | 49% | 75.3% | 124% | 0 | Low initial viewer retention and minimal feed share hindered growth. |
+| ep460 | Mission Files | statement, story | 90 | 33% | 66.6% | 116% | 0 | Steep middle drop in audience retention caused the algorithm to pull reach. |
+| ep442 | Scale Breaker | statement, story | 870 | 47% | 70.5% | 127% | 1 | Technical details slowed down narrative pacing through the middle beats. |
+| ep513 | Space Got Weird | statement, mystery | 860 | 48% | 117.9% | 174% | 0 | Strong retention throughout but failed to prompt interactive engagement. |
+| ep472 | Mission Files | statement, myth_vs_fact | 108 | 38% | 75.8% | 130% | 0 | Dry factual hook caused viewers to swipe past early on. |
+| ep512 | Mission Files | statement, mystery | 110 | 40% | 85.7% | 125% | 0 | Weak initial engagement and low viewer retention limited distribution. |
 | ep450 | Scale Breaker | statement, mystery | 10 | – | – | – | – | – |
-| ep451 | The Universe Is Terrifying | statement, mystery | 1012 | – | – | – | – | Hook mystery statement successfully drove top-tier early reach; topic and pacing matched current top-performing Shorts in the mystery category. |
+| ep451 | The Universe Is Terrifying | statement, mystery | 1012 | – | – | – | – | Strong initial mystery statement drove solid early-stage performance. |
 
 ## Log
 
@@ -284,3 +284,4 @@ contradiction.
 - 2026-11-30: Reviewed 10 recent Shorts (ep494 to ep512) to assess hook conflict, mid-video retention drops, and loop payoffs against channel medians.
 - 2026-12-01: Updated review tracking with latest batch data, reinforcing the requirement for ticking-clock hooks and circular loops.
 - 2026-12-01: Updated median benchmarks and analyzed 10 new Shorts, identifying mystery sustaining and ticking-clock pacing as critical for retention.
+- 2026-12-01: Updated learning log with latest short reviews, reinforcing existing high-stakes rules and mid-retention hypotheses.

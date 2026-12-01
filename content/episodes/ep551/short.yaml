@@ -1,0 +1,222 @@
+id: ep551
+title: The Great Starlight Illusion
+series: Space Myths, Busted
+format: v3
+description: Stars look like they flicker from Earth, but the truth is only found high above our atmosphere.
+sources:
+- https://www.scientificamerican.com/article.cfm?id=why-do-stars-twinkle
+- https://space.worldatlas.com/space/why-don-t-stars-twinkle-in-space.html
+- https://scienceprojectideasforkids.com/2010/stellar-scintillation-twinkling-stars/
+- https://www.astronomy.com/science/simply-scintillating/
+- https://arxiv.org/html/2412.19816v1
+- https://en.wikipedia.org/wiki/Twinkling
+- https://web.archive.org/web/20131004215902/http://www.isa.org/InTechTemplate.cfm?Section=Article_Index1&template=/ContentManagement/ContentDisplay.cfm&ContentID=44354
+hashtags:
+- '#space'
+- '#astronomy'
+- '#starlight'
+tags:
+- scintillation
+- atmosphere
+- stars
+- aristotle
+- planets
+- astronomy facts
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Stars never actually flicker or pulse in space.
+  emphasis:
+  - never actually
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/The_Hubble_Space_Telescope_in_orbit_%2828247098826%29.jpg/1920px-The_Hubble_Space_Telescope_in_orbit_%2828247098826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: The Hubble Space Telescope in orbit (28247098826).jpg
+      credit: Hubble ESA
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:The_Hubble_Space_Telescope_in_orbit_(28247098826).jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.4
+    box:
+    - 0.25
+    - 0.25
+    - 0.75
+    - 0.75
+- text: For centuries, people thought twinkling was a property of the stars.
+  emphasis:
+  - property
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Milky_way_in_Elbrus.jpg/1920px-Milky_way_in_Elbrus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Milky way in Elbrus.jpg
+      credit: oliwok
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Milky_way_in_Elbrus.jpg
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.4
+- text: Aristotle claimed starlight was so distant it made human sight tremble.
+  emphasis:
+  - sight tremble
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/1280px-Aristotle_Altemps_Inv8575.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Aristotle Altemps Inv8575.jpg
+      credit: After Lysippos
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.35
+    box:
+    - 0.35
+    - 0.15
+    - 0.65
+    - 0.55
+- text: But nearby planets always shine with a perfectly steady glow.
+  emphasis:
+  - steady glow
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Montage_of_Our_Solar_System.jpg/1920px-Montage_of_Our_Solar_System.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Montage of Our Solar System.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Montage_of_Our_Solar_System.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: Steady glow
+      small: Planets
+- text: The mystery ends when starlight hits Earth's turbulent atmosphere.
+  emphasis:
+  - turbulent atmosphere
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Fiery_South_Atlantic_Sunset.jpg/3840px-Fiery_South_Atlantic_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Fiery South Atlantic Sunset.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Fiery_South_Atlantic_Sunset.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.4
+- text: Our air acts like a series of moving lenses and prisms.
+  emphasis:
+  - moving lenses
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/4/44/Cascada_de_Energ%C3%ADa.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Cascada de Energía.png
+      credit: OverG
+      license: CC BY 3.0
+      url: https://commons.wikimedia.org/wiki/File:Cascada_de_Energ%C3%ADa.png
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Stars are tiny points easily diverted by these shifting air pockets.
+  emphasis:
+  - tiny points
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Zeta_bootis_short_exposure.png/960px-Zeta_bootis_short_exposure.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Zeta bootis short exposure.png
+      credit: Unknown author
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Zeta_bootis_short_exposure.png
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.3
+    - 0.3
+    - 0.7
+    - 0.7
+- text: Planets are large disks that average out the atmospheric distortion.
+  emphasis:
+  - large disks
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Jupiter_OPAL_2024.png/1280px-Jupiter_OPAL_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Jupiter OPAL 2024.png
+      credit: NASA/STSCI (S.T.A.R.S)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.1
+    - 0.1
+    - 0.9
+    - 0.9
+    card:
+      kind: fact
+      big: Resolved disks
+      small: Planets
+- text: Beyond our sky, every star shines perfectly still.
+  emphasis:
+  - perfectly still
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.4
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: STARS DO NOT TWINKLE

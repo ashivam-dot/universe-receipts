@@ -1,0 +1,197 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-01T17:22:29+05:30",
+      "check": {
+        "duration": 28.83,
+        "words": 88,
+        "integrated_lufs": -13.8,
+        "true_peak_dbfs": 1.6,
+        "warnings": [
+          "true peak 1.6 dBFS is above -1"
+        ],
+        "speech_differences": [
+          "'moonlet' heard as 'moonlit' after 'pyramid sized asteroid'",
+          "'moonlet' heard as 'moonlit' after 'reshaped the whole'",
+          "'moonlet' heard as 'moonlit' after 'nasa smashes a'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong start with a clear, active mission statement.",
+        "clarity": "Logical sequence from impact to scientific discovery.",
+        "payoff": "Effective reveal of the moonlet's complete transformation.",
+        "visuals": "Several frames contain text or charts too small for phones.",
+        "loop": "Natural linguistic transition back to the starting sentence."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Technical chart is too dense and small for mobile screens."
+        },
+        {
+          "beat": 5,
+          "problem": "Labeled diagram text is illegible at phone scale."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This Short provides a more distinct physical transformation than the recent Voyager or Apollo mission facts.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-01T17:24:07+05:30",
+      "check": {
+        "duration": 28.83,
+        "words": 88,
+        "integrated_lufs": -13.8,
+        "true_peak_dbfs": 1.6,
+        "warnings": [
+          "true peak 1.6 dBFS is above -1"
+        ],
+        "speech_differences": [
+          "'moonlet' heard as 'moonlit' after 'pyramid sized asteroid'",
+          "'moonlet' heard as 'moonlit' after 'reshaped the whole'",
+          "'moonlet' heard as 'moonlit' after 'nasa smashes a'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The opening describes the event well but lacks a compelling reason to stay.",
+        "clarity": "The narrative arc from the DART impact to the Hera discovery is logical.",
+        "payoff": "The transformation into a watermelon shape is a good twist but lacks emphasis.",
+        "visuals": "Repetitive and generic imagery in the latter half reduces the video's impact.",
+        "loop": "The final sentence transitions smoothly back into the initial action."
+      },
+      "frames": [
+        {
+          "beat": 7,
+          "problem": "Shows a generic distant binary system instead of the specific watermelon shape described."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: NASA crashed a spacecraft into a moonlet and fundamentally changed its shape.",
+        "Beat 7: The crash didn't just leave a crater; it reshaped the entire moonlet."
+      ],
+      "better_than_last": "It incorporates much more recent mission data regarding internal asteroid structure than ep519.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-01T17:27:51+05:30",
+      "check": {
+        "duration": 30.18,
+        "words": 87,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'moonlet' heard as 'moonlit' after 'fundamentally changed a'",
+          "'moonlet' heard as 'moonlit' after 'the pyramid sized'",
+          "'moonlet' heard as 'moonlit' after 'into space the'",
+          "'hera mission' heard as 'hair emission' after 'rubble esa is'",
+          "'moonlet dimorphos' heard as 'moonlit dymorphous' after 'reshaped the entire'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 5,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "A strong, direct opening that clearly establishes the impact of the NASA mission.",
+        "clarity": "Logical flow that explains the transition from expected results to the surprising discovery.",
+        "payoff": "The 'tumbling watermelon' comparison is a perfect mind-bending visual for this channel's style.",
+        "visuals": "Technical graphs in beats 3 and 8 are far too small and text-heavy for a phone screen.",
+        "loop": "Excellent circular structure that makes the transition back to the beginning feel seamless."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "The scientific chart is too text-dense and illegible at phone size."
+        },
+        {
+          "beat": 8,
+          "problem": "The multi-panel diagram is too small and cluttered to clearly show the watermelon shape."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 1,
+          "word": "moonlet",
+          "respelling": "moon let"
+        },
+        {
+          "beat": 6,
+          "word": "Hera",
+          "respelling": "hair uh"
+        },
+        {
+          "beat": 8,
+          "word": "Dimorphos",
+          "respelling": "die more fuss"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "This Short provides a much more memorable and concrete visual metaphor for its discovery than the technical descriptions in the Voyager or moonquake episodes.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: visuals; 2 frame problems",
+  "rejected_at": "2026-12-01T17:27:51+05:30"
+}

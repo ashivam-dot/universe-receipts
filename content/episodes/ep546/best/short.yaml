@@ -1,0 +1,176 @@
+id: ep546
+title: Why the Moon illusion fools your brain
+series: Space Myths, Busted
+format: v3
+description: Discover how a simple pebble proves the horizon moon is just a trick of the human mind.
+sources:
+- https://en.wikipedia.org/wiki/Moon_illusion
+- https://web.archive.org/web/20210126141939/http://www.nasa.gov/vision/universe/watchtheskies/20jun_moonillusion.html
+- https://web.archive.org/web/20090221135719/http://www.lhup.edu/~dsimanek/3d/moonillu.htm
+- http://www.straightdope.com/columns/read/831/why-does-the-moon-appear-bigger-near-the-horizon
+- http://www.xs4all.nl/~carlkop/moonillu.html
+- https://web.archive.org/web/20160303230520/http://www.research.utoronto.ca/harvest-moon/
+hashtags:
+- '#space'
+- '#moon'
+- '#nasa'
+tags:
+- Moon
+- Moon illusion
+- astronomy
+- science
+- optical illusion
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: A tiny pebble completely covers the giant horizon moon.
+  emphasis:
+  - tiny pebble
+  - horizon moon
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/A_full_moon_rises_%28potw2402a%29.tiff/lossy-page1-3840px-A_full_moon_rises_%28potw2402a%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: A full moon rises (potw2402a).tiff
+      credit: P. Horálek/ESO
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:A_full_moon_rises_(potw2402a).tiff
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.38
+- text: Thinkers have puzzled over this giant illusion for over two thousand years.
+  emphasis:
+  - giant illusion
+  - two thousand years
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/c/c1/Ptolemaeus_Claudius_in_Sebastian_M%C3%BCnster%E2%80%99s_Geographia_Universalis_1545.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Ptolemaeus Claudius in Sebastian Münster’s Geographia Universalis 1545.jpg
+      credit: Sebastian Münster
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Ptolemaeus_Claudius_in_Sebastian_M%C3%BCnster%E2%80%99s_Geographia_Universalis_1545.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.35
+    box:
+    - 0.22
+    - 0.17
+    - 0.77
+    - 0.65
+    card:
+      kind: fact
+      big: 2,000 YEARS
+      small: of recorded wonder
+- text: Aristotle and Ptolemy blamed atmospheric lenses for the magical swelling.
+  emphasis:
+  - atmospheric lenses
+  - magical swelling
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/e/e8/Posn_Setting_Sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Posn Setting Sun.jpg
+      credit: Robert P. O'Shea
+      license: CC BY 3.0
+      url: https://commons.wikimedia.org/wiki/File:Posn_Setting_Sun.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.6
+    focus_y: 0.5
+- text: Yet precise instruments prove the Moon never actually changes size.
+  emphasis:
+  - never actually changes size
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Full_moon_by_Ram_Samudrala.jpg/1920px-Full_moon_by_Ram_Samudrala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Full moon by Ram Samudrala.jpg
+      credit: Ram samudrala
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Full_moon_by_Ram_Samudrala.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Researchers Kaufman and Rock exposed the real secret in 1962.
+  emphasis:
+  - Kaufman and Rock
+  - real secret
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/9/94/Ponzo_Illusion_%C3%A1bra_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Ponzo Illusion ábra 4.jpg
+      credit: Süle Krisztina
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Ponzo_Illusion_%C3%A1bra_4.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: '1962'
+      small: Kaufman and Rock experiments
+- text: Distance cues from earthly terrain trick our brains completely.
+  emphasis:
+  - Distance cues
+  - trick our brains
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ecliptic_1_%28PSF%29.png/960px-Ecliptic_1_%28PSF%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Ecliptic 1 (PSF).png
+      credit: Pearson Scott Foresman
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Ecliptic_1_(PSF).png
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Your mind creates the giant horizon moon.
+  emphasis:
+  - Your mind creates
+  - giant horizon moon
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.38
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150

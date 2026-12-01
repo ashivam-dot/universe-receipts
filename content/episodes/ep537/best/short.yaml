@@ -1,0 +1,236 @@
+id: ep537
+title: The Robot That Bounced Off a Comet
+series: Mission Files
+format: v3
+description: The Rosetta mission made history by landing on a comet, but things didn't go exactly to plan when the lander
+  hit the surface.
+sources:
+- https://en.wikipedia.org/wiki/Rosetta_(spacecraft)
+- https://web.archive.org/web/20210618224748/https://solarsystem.nasa.gov/missions/rosetta-philae/in-depth/
+- https://www.esa.int/Enabling_Support/Operations/Rosetta
+- https://www.space.com/34254-rosetta-crash-lands-on-comet-mission-ends.html
+- https://en.wikipedia.org/wiki/Philae_(spacecraft)
+- https://web.archive.org/web/20240222151546/https://skyandtelescope.org/astronomy-news/philae-lander-success-11152014/
+hashtags:
+- '#space'
+- '#rosetta'
+- '#comet'
+tags:
+- Rosetta
+- Philae
+- Comet 67P
+- ESA
+- landing
+- astronomy
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: A spacecraft bounced off a comet and into space.
+  emphasis:
+  - bounced off a comet
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/b/bc/67P_Churyumov-Gerasimenko_-_Rosetta_%2832755885495%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: 67P Churyumov-Gerasimenko - Rosetta (32755885495).png
+      credit: Justin Cowart
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:67P_Churyumov-Gerasimenko_-_Rosetta_(32755885495).png
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Philae reached the rock in 2014 to land.
+  emphasis:
+  - '2014'
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Philae_lander_front_view_-_Vorderansicht_Kometenlander_Philae_%2815471306086%29.jpeg/1280px-Philae_lander_front_view_-_Vorderansicht_Kometenlander_Philae_%2815471306086%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Philae lander front view - Vorderansicht Kometenlander Philae (15471306086).jpeg
+      credit: DLR_de
+      license: CC BY 3.0 de
+      url: https://commons.wikimedia.org/wiki/File:Philae_lander_front_view_-_Vorderansicht_Kometenlander_Philae_(15471306086).jpeg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.45
+    box:
+    - 0.2
+    - 0.1
+    - 0.9
+    - 0.9
+    card:
+      kind: dateline
+      big: '2014'
+      small: Comet 67P
+- text: It was supposed to harpoon the icy surface.
+  emphasis:
+  - harpoon
+  visual:
+    source: url
+    url: https://live.staticflickr.com/3932/15491287061_51dea4dd71_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: Philae lander rear view / Rückansicht Kometenlander Philae
+      credit: DLR_de
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/48213136@N06/15491287061
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.73
+    focus_y: 0.65
+    box:
+    - 0.65
+    - 0.45
+    - 0.8
+    - 0.95
+- text: Instead, it hit a world with tiny gravity.
+  emphasis:
+  - tiny gravity
+  visual:
+    source: url
+    url: https://live.staticflickr.com/407/32370930490_be28cd1072_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: 67P/C-G - March 28 2015
+      credit: Kevin M. Gill
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/53460575@N03/32370930490
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Philae rocketed nearly a kilometer back into the dark.
+  emphasis:
+  - nearly a kilometer
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Der_Kometenlander_Philae_15307871607_fce3f9bfe1_o.jpg/1280px-Der_Kometenlander_Philae_15307871607_fce3f9bfe1_o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Der Kometenlander Philae 15307871607 fce3f9bfe1 o.jpg
+      credit: DLR, CC-BY 3.0
+      license: CC BY 3.0 de
+      url: https://commons.wikimedia.org/wiki/File:Der_Kometenlander_Philae_15307871607_fce3f9bfe1_o.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.25
+    - 0.25
+    - 0.75
+    - 0.85
+    card:
+      kind: fact
+      big: 1 Kilometer
+      small: Bounce Height
+- text: The lander hit the surface three times before stopping.
+  emphasis:
+  - three times
+  visual:
+    source: url
+    url: https://live.staticflickr.com/1928/31154347798_499e561b74_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: Comet landscape
+      credit: europeanspaceagency
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/37472264@N04/31154347798
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The probe ended up wedged sideways in a crevice.
+  emphasis:
+  - wedged sideways
+  visual:
+    source: url
+    url: https://live.staticflickr.com/625/23394483629_bebdbcb017_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: 67P Churyumov-Gerasimenko - Rosetta
+      credit: jccwrt
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/132160802@N06/23394483629
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.6
+- text: Rosetta stayed until 2016 to watch.
+  emphasis:
+  - '2016'
+  sfx: riser
+  visual:
+    source: url
+    url: https://live.staticflickr.com/3696/11963361864_a224359167_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: Rosetta richtet die Antenne aus
+      credit: DLR_de
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/48213136@N06/11963361864
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.65
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: '2016'
+      small: Comet 67P
+- text: Then the mothership dived down and crashed there, too.
+  emphasis:
+  - crashed there
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/8/86/Comet_67P-CHURYUMOV-GERASIMENKO_-_ESA_Rosetta_%2853877127171%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Comet 67P-CHURYUMOV-GERASIMENKO - ESA Rosetta (53877127171).png
+      credit: Andrea Luck
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:Comet_67P-CHURYUMOV-GERASIMENKO_-_ESA_Rosetta_(53877127171).png
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: That is how a robot once bounced into space.
+  emphasis:
+  - bounced into space
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: FIRST COMET LANDING GOES WRONG

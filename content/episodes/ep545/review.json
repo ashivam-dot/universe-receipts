@@ -1,0 +1,60 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-01T17:20:47+05:30",
+      "check": {
+        "duration": 26.96,
+        "words": 74,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'endeavour' heard as 'endeavor' after 'congress approved building'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Interesting concept, but the initial static image lacks immediate drama.",
+        "clarity": "Logical sequence of historical context leading to the main event.",
+        "payoff": "The Toyota Tundra detail offers a moderate concluding twist.",
+        "visuals": "Images feature stock vehicles rather than actual shuttle transport photos.",
+        "loop": "Closing phrasing seamlessly bridges back into the first beat."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "Shows a parked pickup truck without the space shuttle."
+        },
+        {
+          "beat": 6,
+          "problem": "Shows an isolated truck rather than the shuttle towing event."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: An unmodified Toyota Tundra had to tow a space shuttle.",
+        "Beat 7: That is how a pickup truck towed a space shuttle."
+      ],
+      "better_than_last": "Offers a distinct real-world engineering story compared to typical space history topics.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 1
+}

@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-01T17:15:22+05:30",
+  "updated_at": "2026-12-01T23:07:55+05:30",
   "day": 61,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M8RP5ZG5R47BRZ31YG0TR6VR",
+    "id": "ta-01M8SAS62W9KTFBQZ4C64P8H3R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-01T17:05:17+05:30",
-    "started_at_utc": "2026-12-01T11:35:17+00:00",
-    "seconds": 605
+    "started_at": "2026-12-01T23:05:12+05:30",
+    "started_at_utc": "2026-12-01T17:35:12+00:00",
+    "seconds": 163
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.9
+      "seconds": 2.6
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "141 posts",
-      "seconds": 1.3
+      "seconds": 0.9
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.9
+      "seconds": 4.5
     },
     {
       "name": "languages",
@@ -45,56 +45,14 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep457 at 6 h: ahead of the channel's earlier Shorts at this age: 1272 views against a median of 657 (1.9x); ep495 at 6 h: ahead of the channel's earlier Shorts at this age: 1094 views against a median of 658 (1.7x)",
-      "seconds": 4.0
+      "detail": "ep513 at 72 h: level with the channel's earlier Shorts at this age: 893 views against a median of 1014 (0.9x); learnings: Updated learning log with latest short reviews, reinforcing existing high-stakes rules and mid-retention hypotheses.",
+      "seconds": 30.1
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep543 unfinished (LookupError: unknown encoding: BIG-5); ep544 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep545 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep546 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-prev",
-      "seconds": 16.8
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "138 subscribers",
-      "seconds": 9.0
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Updated median benchmarks and analyzed 10 new Shorts, identifying mystery sustaining and ticking-clock pacing as critical for retention.",
-      "seconds": 287.8
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "ep457 \"The Truth Behind Apollo 14's Famous Moon Golf Shot\" broke out: 1,272 views 9 hours after going live, 6.0x the median of its peers at that age (213); queued Apollo 15 postal covers incident (1971): the entire crew was permanently banned from space after smuggling hundreds of unauthorized posta",
-      "seconds": 73.2
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "\"How Scientists Photographed a Monster Black Hole\" (MR3qc0Eq9Q8) has 13 views after 36 hours: YouTube reports no restriction: public, processed, not for kids, not age-restricted, no blocked countries",
-      "seconds": 0.1
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 53.0
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 62.0
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-061.md",
-      "seconds": 3.9
+      "detail": "ep526 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep527 rejected (low scores: payoff, visuals; 2 frame problems); ep529 ready; ep531 rejected (low scores: visuals); ep534 rejected (low scores: visuals; 2 frame problems); ep535 ready; ep536 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep537 unfinished",
+      "seconds": 63.5
     },
     {
       "name": "buffer channel",
@@ -106,204 +64,110 @@
       "name": "preflight ep466",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.6
+      "seconds": 0.2
     },
     {
       "name": "preflight ep468",
       "ok": true,
       "detail": "video still hosted",
+      "seconds": 0.2
+    },
+    {
+      "name": "preflight ep475",
+      "ok": true,
+      "detail": "video downloads whole (12 MB in 0 s)",
       "seconds": 0.6
     },
     {
-      "name": "publish",
+      "name": "preflight ep510",
       "ok": true,
-      "detail": "",
-      "seconds": 3.2
-    },
-    {
-      "name": "start ep526",
-      "ok": true,
-      "detail": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
-      "seconds": 1.7
-    },
-    {
-      "name": "start ep527",
-      "ok": true,
-      "detail": "Jupiter (1610): Jupiter is so massive that every other planet in the solar system combined could fit inside it twice over",
-      "seconds": 1.6
-    },
-    {
-      "name": "start ep529",
-      "ok": true,
-      "detail": "Apollo 17 (1972): on Dec 7, NASA launched humanity's final Apollo moon mission, carrying Harrison Schmitt, the first and only professional geologist to walk on the Moon",
-      "seconds": 1.6
-    },
-    {
-      "name": "start ep531",
-      "ok": true,
-      "detail": "Galileo (spacecraft) (1995): dropped a probe directly into Jupiter's atmosphere that survived 1,000-degree heat and crushing pressures before being vaporized",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep534",
-      "ok": true,
-      "detail": "Intergalactic space: the voids between galaxies are so empty that there is often only one single atom of matter per cubic meter",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep535",
-      "ok": true,
-      "detail": "Galileo (spacecraft) (1991): its main high-gain antenna failed to unfold in deep space, forcing engineers to rewrite mission software from Earth",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep536",
-      "ok": true,
-      "detail": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep537",
-      "ok": true,
-      "detail": "Rosetta (spacecraft) (2014): tracked a comet for two years and deployed the first lander on its surface",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep539",
-      "ok": true,
-      "detail": "Hawking radiation (1974): theoretical proof revealed black holes are not completely black, but slowly leak thermal radiation until they explode and evaporate",
-      "seconds": 1.4
-    },
-    {
-      "name": "start ep541",
-      "ok": true,
-      "detail": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep542",
-      "ok": true,
-      "detail": "Cydonia (region of Mars) (1976): high-resolution satellite imagery proved the spooky 'Face on Mars' was just an eroded rock mesa illuminated by sunlight",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep543",
-      "ok": true,
-      "detail": "Eta Carinae (2026): new X-ray data revealed that a hidden companion star is repeatedly crashing through the giant's atmosphere, causing its violent and mysterious outbursts",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep544",
-      "ok": true,
-      "detail": "Vehicle Assembly Building (1966): a structure so massive that humid air inside can create its own rain clouds near the ceiling",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep545",
-      "ok": true,
-      "detail": "Space Shuttle Endeavour (1992): built from spare structural parts after the Challenger disaster, it navigated 12 miles of urban Los Angeles streets to reach its final museum display",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep546",
-      "ok": true,
-      "detail": "Moon illusion (1962): the Moon on the horizon isn't magnified by Earth's atmosphere, but is an optical illusion created by the human brain that stays the exact same size in photos",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep547",
-      "ok": true,
-      "detail": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep548",
-      "ok": true,
-      "detail": "Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep549",
-      "ok": true,
-      "detail": "Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep550",
-      "ok": true,
-      "detail": "Gemini 4 (1965): after the first American spacewalk, the capsule hatch mechanism jammed open, nearly preventing the astronauts from sealing the cabin before re-entry",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep551",
-      "ok": true,
-      "detail": "Scintillation (astronomy) (1953): stars don't actually flicker or pulsate in space, as their steady light is distorted entirely by turbulent pockets of air in Earth's atmosphere",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep552",
-      "ok": true,
-      "detail": "CfA2 Great Wall (1989): a colossal sheet of galaxies over 500 million light-years long that was the largest structure in the universe when discovered",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep553",
-      "ok": true,
-      "detail": "Fallen Astronaut (1971): a secret aluminum sculpture is the only confirmed art piece left on the Moon, placed there without NASA's permission as a memorial that sparked a massive legal controversy",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep554",
-      "ok": true,
-      "detail": "Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind",
-      "seconds": 0.9
+      "detail": "video downloads whole (14 MB in 0 s)",
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
       "seconds": 3.1
+    },
+    {
+      "name": "start ep555",
+      "ok": true,
+      "detail": "NGC 206 (1786): a star cloud in Andromeda so colossal it contains hundreds of supergiant stars visible across two million light-years",
+      "seconds": 0.8
+    },
+    {
+      "name": "start ep556",
+      "ok": true,
+      "detail": "Apollo 15 postal covers incident (1971): the entire crew was permanently banned from space after smuggling hundreds of unauthorized postage stamps to the Moon to sell for profit",
+      "seconds": 0.7
+    },
+    {
+      "name": "start ep557",
+      "ok": true,
+      "detail": "Juno (spacecraft) (2016): a solar-powered probe braving Jupiter's lethal radiation belts to discover Earth-sized polar cyclones locked in a stable geometric dance",
+      "seconds": 0.6
+    },
+    {
+      "name": "start ep558",
+      "ok": true,
+      "detail": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
+      "seconds": 0.6
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 3.0
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "ep544 stopped on Gemini's free quota; it resumes in a later run",
+    "ep526 stopped on Gemini's free quota; it resumes in a later run",
+    "ep536 stopped on Gemini's free quota; it resumes in a later run",
+    "ep537 stopped on Gemini's free quota; it resumes in a later run",
+    "ep539 stopped on Gemini's free quota; it resumes in a later run",
+    "ep541 stopped on Gemini's free quota; it resumes in a later run",
+    "ep542 stopped on Gemini's free quota; it resumes in a later run",
     "ep545 stopped on Gemini's free quota; it resumes in a later run",
     "ep546 stopped on Gemini's free quota; it resumes in a later run",
-    "Buffer is full (10 queued); 30 waiting",
-    "Buffer is full (10 queued); 30 waiting"
+    "ep547 stopped on Gemini's free quota; it resumes in a later run",
+    "ep548 stopped on Gemini's free quota; it resumes in a later run",
+    "ep551 stopped on Gemini's free quota; it resumes in a later run",
+    "ep552 stopped on Gemini's free quota; it resumes in a later run",
+    "ep553 stopped on Gemini's free quota; it resumes in a later run",
+    "ep554 stopped on Gemini's free quota; it resumes in a later run",
+    "Buffer is full (10 queued); 33 waiting",
+    "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset",
+    "Buffer is full (10 queued); 33 waiting"
   ],
   "inventory": {
-    "total": 40,
+    "total": 43,
     "in_buffer": 10,
-    "waiting": 30,
+    "waiting": 33,
     "target": 14,
-    "making": [],
-    "remote": [
+    "making": [
       "ep526",
-      "ep527",
-      "ep529",
-      "ep531",
-      "ep534",
-      "ep535",
       "ep536",
       "ep537",
       "ep539",
       "ep541",
       "ep542",
-      "ep543",
-      "ep544",
       "ep545",
       "ep546",
       "ep547",
       "ep548",
-      "ep549",
-      "ep550",
       "ep551",
       "ep552",
       "ep553",
       "ep554"
+    ],
+    "remote": [
+      "ep555",
+      "ep556",
+      "ep557",
+      "ep558"
     ]
   },
   "queue": [
@@ -534,13 +398,125 @@
       "score": 22
     },
     {
+      "id": "ep529",
+      "title": "The Only Scientist on the Moon",
+      "series": "Mission Files",
+      "score": 24
+    },
+    {
       "id": "ep533",
       "title": "Why NASA Permanently Blinded Voyager 1",
       "series": "Mission Files",
       "score": 22
+    },
+    {
+      "id": "ep535",
+      "title": "The Spacecraft Brain Transplant",
+      "series": "Mission Files",
+      "score": 23
+    },
+    {
+      "id": "ep544",
+      "title": "The Rocket Factory That Makes Rain",
+      "series": "Scale Breaker",
+      "score": 20
     }
   ],
   "made": [
+    {
+      "id": "ep526",
+      "outcome": "unfinished",
+      "topic": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep527",
+      "outcome": "rejected",
+      "topic": "Jupiter (1610): Jupiter is so massive that every other planet in the solar system combined could fit inside it twice over",
+      "reason": "low scores: payoff, visuals; 2 frame problems"
+    },
+    {
+      "id": "ep529",
+      "outcome": "ready",
+      "topic": "Apollo 17 (1972): on Dec 7, NASA launched humanity's final Apollo moon mission, carrying Harrison Schmitt, the first and only professional geologist to walk on the Moon",
+      "title": "The Only Scientist on the Moon",
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 5,
+        "loop": 5
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796126101/universereceipts/ep529-f7d6e22a.mp4"
+    },
+    {
+      "id": "ep531",
+      "outcome": "rejected",
+      "topic": "Galileo (spacecraft) (1995): dropped a probe directly into Jupiter's atmosphere that survived 1,000-degree heat and crushing pressures before being vaporized",
+      "reason": "low scores: visuals"
+    },
+    {
+      "id": "ep534",
+      "outcome": "rejected",
+      "topic": "Intergalactic space: the voids between galaxies are so empty that there is often only one single atom of matter per cubic meter",
+      "reason": "low scores: visuals; 2 frame problems"
+    },
+    {
+      "id": "ep535",
+      "outcome": "ready",
+      "topic": "Galileo (spacecraft) (1991): its main high-gain antenna failed to unfold in deep space, forcing engineers to rewrite mission software from Earth",
+      "title": "The Spacecraft Brain Transplant",
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796125697/universereceipts/ep535-c8f4ccef.mp4"
+    },
+    {
+      "id": "ep536",
+      "outcome": "unfinished",
+      "topic": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep537",
+      "outcome": "unfinished",
+      "topic": "Rosetta (spacecraft) (2014): tracked a comet for two years and deployed the first lander on its surface",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep539",
+      "outcome": "unfinished",
+      "topic": "Hawking radiation (1974): theoretical proof revealed black holes are not completely black, but slowly leak thermal radiation until they explode and evaporate",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep541",
+      "outcome": "unfinished",
+      "topic": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep542",
+      "outcome": "unfinished",
+      "topic": "Cydonia (region of Mars) (1976): high-resolution satellite imagery proved the spooky 'Face on Mars' was just an eroded rock mesa illuminated by sunlight",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
     {
       "id": "ep543",
       "outcome": "unfinished",
@@ -551,11 +527,17 @@
     },
     {
       "id": "ep544",
-      "outcome": "unfinished",
+      "outcome": "ready",
       "topic": "Vehicle Assembly Building (1966): a structure so massive that humid air inside can create its own rain clouds near the ceiling",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
+      "title": "The Rocket Factory That Makes Rain",
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796126056/universereceipts/ep544-cac8004f.mp4"
     },
     {
       "id": "ep545",
@@ -569,6 +551,66 @@
       "id": "ep546",
       "outcome": "unfinished",
       "topic": "Moon illusion (1962): the Moon on the horizon isn't magnified by Earth's atmosphere, but is an optical illusion created by the human brain that stays the exact same size in photos",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep547",
+      "outcome": "unfinished",
+      "topic": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep548",
+      "outcome": "unfinished",
+      "topic": "Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep549",
+      "outcome": "rejected",
+      "topic": "Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles",
+      "reason": "low scores: visuals; 2 frame problems"
+    },
+    {
+      "id": "ep550",
+      "outcome": "rejected",
+      "topic": "Gemini 4 (1965): after the first American spacewalk, the capsule hatch mechanism jammed open, nearly preventing the astronauts from sealing the cabin before re-entry",
+      "reason": "research: The sources cannot support the story because the central drama of the hatch jamming open is mentioned exclusively in [S1], while [S2] contains only bibliographic citations, [S3] focuses on Omega wristwatches, and [S4] addresses mission patches, leaving far fewer than 10 claims with two independent sites."
+    },
+    {
+      "id": "ep551",
+      "outcome": "unfinished",
+      "topic": "Scintillation (astronomy) (1953): stars don't actually flicker or pulsate in space, as their steady light is distorted entirely by turbulent pockets of air in Earth's atmosphere",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep552",
+      "outcome": "unfinished",
+      "topic": "CfA2 Great Wall (1989): a colossal sheet of galaxies over 500 million light-years long that was the largest structure in the universe when discovered",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep553",
+      "outcome": "unfinished",
+      "topic": "Fallen Astronaut (1971): a secret aluminum sculpture is the only confirmed art piece left on the Moon, placed there without NASA's permission as a memorial that sparked a massive legal controversy",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep554",
+      "outcome": "unfinished",
+      "topic": "Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
@@ -576,236 +618,46 @@
   ],
   "spawned": [
     {
-      "id": "ep526",
-      "topic": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
-      "call_id": "fc-01M8RPR15KQYB08QW3S6R1STK1"
+      "id": "ep555",
+      "topic": "NGC 206 (1786): a star cloud in Andromeda so colossal it contains hundreds of supergiant stars visible across two million light-years",
+      "call_id": "fc-01M8SAY504T52Q9DGYW0QAWZCG"
     },
     {
-      "id": "ep527",
-      "topic": "Jupiter (1610): Jupiter is so massive that every other planet in the solar system combined could fit inside it twice over",
-      "call_id": "fc-01M8RPR2Q1WK4PMJKTYRMZW45M"
+      "id": "ep556",
+      "topic": "Apollo 15 postal covers incident (1971): the entire crew was permanently banned from space after smuggling hundreds of unauthorized postage stamps to the Moon to sell for profit",
+      "call_id": "fc-01M8SAY5MTWR3BB9MRNAAZPB23"
     },
     {
-      "id": "ep529",
-      "topic": "Apollo 17 (1972): on Dec 7, NASA launched humanity's final Apollo moon mission, carrying Harrison Schmitt, the first and only professional geologist to walk on the Moon",
-      "call_id": "fc-01M8RPR483K3SP3P5GEZSAGHBD"
+      "id": "ep557",
+      "topic": "Juno (spacecraft) (2016): a solar-powered probe braving Jupiter's lethal radiation belts to discover Earth-sized polar cyclones locked in a stable geometric dance",
+      "call_id": "fc-01M8SAY68X9KHT7EPVN2YV057K"
     },
     {
-      "id": "ep531",
-      "topic": "Galileo (spacecraft) (1995): dropped a probe directly into Jupiter's atmosphere that survived 1,000-degree heat and crushing pressures before being vaporized",
-      "call_id": "fc-01M8RPR537ZPNNY9AYZWV05BQD"
-    },
-    {
-      "id": "ep534",
-      "topic": "Intergalactic space: the voids between galaxies are so empty that there is often only one single atom of matter per cubic meter",
-      "call_id": "fc-01M8RPR5YHM044PRB7021VHXYR"
-    },
-    {
-      "id": "ep535",
-      "topic": "Galileo (spacecraft) (1991): its main high-gain antenna failed to unfold in deep space, forcing engineers to rewrite mission software from Earth",
-      "call_id": "fc-01M8RPR6S8ZFACA1879EAGYWZ4"
-    },
-    {
-      "id": "ep536",
-      "topic": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
-      "call_id": "fc-01M8RPR7M2SBH82MA3V2A6T7QY"
-    },
-    {
-      "id": "ep537",
-      "topic": "Rosetta (spacecraft) (2014): tracked a comet for two years and deployed the first lander on its surface",
-      "call_id": "fc-01M8RPR8DMB4TXRSFZB25607GF"
-    },
-    {
-      "id": "ep539",
-      "topic": "Hawking radiation (1974): theoretical proof revealed black holes are not completely black, but slowly leak thermal radiation until they explode and evaporate",
-      "call_id": "fc-01M8RPR9RYTZEVV8FBM8KHM7CY"
-    },
-    {
-      "id": "ep541",
-      "topic": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
-      "call_id": "fc-01M8RPRAJE3JV45QDMCT46MBRE"
-    },
-    {
-      "id": "ep542",
-      "topic": "Cydonia (region of Mars) (1976): high-resolution satellite imagery proved the spooky 'Face on Mars' was just an eroded rock mesa illuminated by sunlight",
-      "call_id": "fc-01M8RPRBD972ZR4JZGFD223XA3"
-    },
-    {
-      "id": "ep543",
-      "topic": "Eta Carinae (2026): new X-ray data revealed that a hidden companion star is repeatedly crashing through the giant's atmosphere, causing its violent and mysterious outbursts",
-      "call_id": "fc-01M8RPRC7TM80RE34A4GX36KGP"
-    },
-    {
-      "id": "ep544",
-      "topic": "Vehicle Assembly Building (1966): a structure so massive that humid air inside can create its own rain clouds near the ceiling",
-      "call_id": "fc-01M8RPRD1KQAPT0BP80E3ZYXG5"
-    },
-    {
-      "id": "ep545",
-      "topic": "Space Shuttle Endeavour (1992): built from spare structural parts after the Challenger disaster, it navigated 12 miles of urban Los Angeles streets to reach its final museum display",
-      "call_id": "fc-01M8RPRDVQ460H2AM2ZGJVVYK6"
-    },
-    {
-      "id": "ep546",
-      "topic": "Moon illusion (1962): the Moon on the horizon isn't magnified by Earth's atmosphere, but is an optical illusion created by the human brain that stays the exact same size in photos",
-      "call_id": "fc-01M8RPREPV7TGP952C1VZRGENH"
-    },
-    {
-      "id": "ep547",
-      "topic": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
-      "call_id": "fc-01M8RPRFH16774EJ5T9J89M46W"
-    },
-    {
-      "id": "ep548",
-      "topic": "Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth",
-      "call_id": "fc-01M8RPRGC8VFS114HMV292083C"
-    },
-    {
-      "id": "ep549",
-      "topic": "Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles",
-      "call_id": "fc-01M8RPRH8GZAYM56MSKD1T178P"
-    },
-    {
-      "id": "ep550",
-      "topic": "Gemini 4 (1965): after the first American spacewalk, the capsule hatch mechanism jammed open, nearly preventing the astronauts from sealing the cabin before re-entry",
-      "call_id": "fc-01M8RPRJ3EWV0S2DRWCGPG497V"
-    },
-    {
-      "id": "ep551",
-      "topic": "Scintillation (astronomy) (1953): stars don't actually flicker or pulsate in space, as their steady light is distorted entirely by turbulent pockets of air in Earth's atmosphere",
-      "call_id": "fc-01M8RPRJY5TMKSAE6E88G7BDA7"
-    },
-    {
-      "id": "ep552",
-      "topic": "CfA2 Great Wall (1989): a colossal sheet of galaxies over 500 million light-years long that was the largest structure in the universe when discovered",
-      "call_id": "fc-01M8RPRKSFKF03A0H64KKXV34Z"
-    },
-    {
-      "id": "ep553",
-      "topic": "Fallen Astronaut (1971): a secret aluminum sculpture is the only confirmed art piece left on the Moon, placed there without NASA's permission as a memorial that sparked a massive legal controversy",
-      "call_id": "fc-01M8RPRMMCZ28TXGAQ0G1R71VP"
-    },
-    {
-      "id": "ep554",
-      "topic": "Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind",
-      "call_id": "fc-01M8RPRNF8NNB88WNEK6JBN6KY"
+      "id": "ep558",
+      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
+      "call_id": "fc-01M8SAY6X4D77YDGKMAZN4PNW3"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep526",
-      "topic": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
-      "spawned_at": "2026-12-01T17:14:52+05:30"
+      "id": "ep555",
+      "topic": "NGC 206 (1786): a star cloud in Andromeda so colossal it contains hundreds of supergiant stars visible across two million light-years",
+      "spawned_at": "2026-12-01T23:07:44+05:30"
     },
     {
-      "id": "ep527",
-      "topic": "Jupiter (1610): Jupiter is so massive that every other planet in the solar system combined could fit inside it twice over",
-      "spawned_at": "2026-12-01T17:14:54+05:30"
+      "id": "ep556",
+      "topic": "Apollo 15 postal covers incident (1971): the entire crew was permanently banned from space after smuggling hundreds of unauthorized postage stamps to the Moon to sell for profit",
+      "spawned_at": "2026-12-01T23:07:45+05:30"
     },
     {
-      "id": "ep529",
-      "topic": "Apollo 17 (1972): on Dec 7, NASA launched humanity's final Apollo moon mission, carrying Harrison Schmitt, the first and only professional geologist to walk on the Moon",
-      "spawned_at": "2026-12-01T17:14:55+05:30"
+      "id": "ep557",
+      "topic": "Juno (spacecraft) (2016): a solar-powered probe braving Jupiter's lethal radiation belts to discover Earth-sized polar cyclones locked in a stable geometric dance",
+      "spawned_at": "2026-12-01T23:07:45+05:30"
     },
     {
-      "id": "ep531",
-      "topic": "Galileo (spacecraft) (1995): dropped a probe directly into Jupiter's atmosphere that survived 1,000-degree heat and crushing pressures before being vaporized",
-      "spawned_at": "2026-12-01T17:14:56+05:30"
-    },
-    {
-      "id": "ep534",
-      "topic": "Intergalactic space: the voids between galaxies are so empty that there is often only one single atom of matter per cubic meter",
-      "spawned_at": "2026-12-01T17:14:57+05:30"
-    },
-    {
-      "id": "ep535",
-      "topic": "Galileo (spacecraft) (1991): its main high-gain antenna failed to unfold in deep space, forcing engineers to rewrite mission software from Earth",
-      "spawned_at": "2026-12-01T17:14:58+05:30"
-    },
-    {
-      "id": "ep536",
-      "topic": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
-      "spawned_at": "2026-12-01T17:14:59+05:30"
-    },
-    {
-      "id": "ep537",
-      "topic": "Rosetta (spacecraft) (2014): tracked a comet for two years and deployed the first lander on its surface",
-      "spawned_at": "2026-12-01T17:14:59+05:30"
-    },
-    {
-      "id": "ep539",
-      "topic": "Hawking radiation (1974): theoretical proof revealed black holes are not completely black, but slowly leak thermal radiation until they explode and evaporate",
-      "spawned_at": "2026-12-01T17:15:01+05:30"
-    },
-    {
-      "id": "ep541",
-      "topic": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
-      "spawned_at": "2026-12-01T17:15:02+05:30"
-    },
-    {
-      "id": "ep542",
-      "topic": "Cydonia (region of Mars) (1976): high-resolution satellite imagery proved the spooky 'Face on Mars' was just an eroded rock mesa illuminated by sunlight",
-      "spawned_at": "2026-12-01T17:15:02+05:30"
-    },
-    {
-      "id": "ep543",
-      "topic": "Eta Carinae (2026): new X-ray data revealed that a hidden companion star is repeatedly crashing through the giant's atmosphere, causing its violent and mysterious outbursts",
-      "spawned_at": "2026-12-01T17:15:03+05:30"
-    },
-    {
-      "id": "ep544",
-      "topic": "Vehicle Assembly Building (1966): a structure so massive that humid air inside can create its own rain clouds near the ceiling",
-      "spawned_at": "2026-12-01T17:15:04+05:30"
-    },
-    {
-      "id": "ep545",
-      "topic": "Space Shuttle Endeavour (1992): built from spare structural parts after the Challenger disaster, it navigated 12 miles of urban Los Angeles streets to reach its final museum display",
-      "spawned_at": "2026-12-01T17:15:05+05:30"
-    },
-    {
-      "id": "ep546",
-      "topic": "Moon illusion (1962): the Moon on the horizon isn't magnified by Earth's atmosphere, but is an optical illusion created by the human brain that stays the exact same size in photos",
-      "spawned_at": "2026-12-01T17:15:06+05:30"
-    },
-    {
-      "id": "ep547",
-      "topic": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
-      "spawned_at": "2026-12-01T17:15:07+05:30"
-    },
-    {
-      "id": "ep548",
-      "topic": "Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth",
-      "spawned_at": "2026-12-01T17:15:08+05:30"
-    },
-    {
-      "id": "ep549",
-      "topic": "Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles",
-      "spawned_at": "2026-12-01T17:15:08+05:30"
-    },
-    {
-      "id": "ep550",
-      "topic": "Gemini 4 (1965): after the first American spacewalk, the capsule hatch mechanism jammed open, nearly preventing the astronauts from sealing the cabin before re-entry",
-      "spawned_at": "2026-12-01T17:15:09+05:30"
-    },
-    {
-      "id": "ep551",
-      "topic": "Scintillation (astronomy) (1953): stars don't actually flicker or pulsate in space, as their steady light is distorted entirely by turbulent pockets of air in Earth's atmosphere",
-      "spawned_at": "2026-12-01T17:15:10+05:30"
-    },
-    {
-      "id": "ep552",
-      "topic": "CfA2 Great Wall (1989): a colossal sheet of galaxies over 500 million light-years long that was the largest structure in the universe when discovered",
-      "spawned_at": "2026-12-01T17:15:11+05:30"
-    },
-    {
-      "id": "ep553",
-      "topic": "Fallen Astronaut (1971): a secret aluminum sculpture is the only confirmed art piece left on the Moon, placed there without NASA's permission as a memorial that sparked a massive legal controversy",
-      "spawned_at": "2026-12-01T17:15:12+05:30"
-    },
-    {
-      "id": "ep554",
-      "topic": "Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind",
-      "spawned_at": "2026-12-01T17:15:13+05:30"
+      "id": "ep558",
+      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
+      "spawned_at": "2026-12-01T23:07:46+05:30"
     }
   ],
   "published": [],
@@ -813,33 +665,43 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 19,
+    "calls": 76,
     "by_model": {
-      "gemini-3-flash-preview": 6,
-      "gemini-3.5-flash-lite": 13
+      "gemini-3.5-flash-lite": 38,
+      "gemini-3-flash-preview": 25,
+      "gemini-3.6-flash": 8,
+      "gemini-3.5-flash": 2,
+      "gemini-3.8-flash": 3
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3-flash-preview",
+      "gemini-3.5-flash",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "gemini-flash-latest"
+    ]
   },
   "renders": {
-    "modal": 3,
+    "modal": 32,
     "runner": 0
   },
   "daily_done": "2026-12-01",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 0.13,
+    "metered": 1.0,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 232,
+    "cloud": 225,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 27.86
+    "modal_credit_left": 27.0
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 32,
-  "parked_topics": 38
+  "open_topics": 29,
+  "parked_topics": 39
 }

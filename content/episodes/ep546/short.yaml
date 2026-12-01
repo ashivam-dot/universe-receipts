@@ -47,7 +47,7 @@ beats:
     - color
     motion: pan_right
     focus_x: 0.5
-    focus_y: 0.38
+    focus_y: 0.35
 - text: Thinkers have puzzled over this giant illusion for over two thousand years.
   emphasis:
   - giant illusion
@@ -92,7 +92,7 @@ beats:
     fallbacks:
     - color
     motion: pan_right
-    focus_x: 0.6
+    focus_x: 0.65
     focus_y: 0.5
 - text: Yet precise instruments prove the Moon never actually changes size.
   emphasis:
@@ -136,10 +136,10 @@ beats:
       kind: dateline
       big: '1962'
       small: Kaufman and Rock experiments
-- text: Distance cues from earthly terrain trick our brains completely.
+- text: Your brain thinks the horizon is further away than the sky above.
   emphasis:
-  - Distance cues
-  - trick our brains
+  - horizon is further away
+  - sky above
   sfx: pop
   pause_after: 0.4
   visual:
@@ -166,7 +166,7 @@ beats:
     reuse: 1
     motion: zoom_out
     focus_x: 0.5
-    focus_y: 0.38
+    focus_y: 0.35
 look: bold
 music:
   path: bed:chase
@@ -174,3 +174,4 @@ music:
   fade_out: 1.0
 captions:
   hook_size: 150
+hook_text: 3 ASTRONAUTS, 1 DYING SHIP

@@ -1,13 +1,12 @@
 id: ep542
-title: The Truth Behind the Face on Mars
+title: The Truth About the Face on Mars
 series: Space Myths, Busted
 format: v3
-description: High-resolution satellite imagery proved the spooky Face on Mars was just an eroded rock mesa illuminated by
-  sunlight.
+description: NASA high-resolution imagery eventually proved the spooky Face on Mars was actually a natural rock formation.
 sources:
 - https://en.wikipedia.org/wiki/Cydonia_(Mars)
-- https://news.bbc.co.uk/2/hi/science/nature/1351319.stm
 - http://www.esa.int/Our_Activities/Space_Science/Mars_Express/Cydonia_-_the_face_on_Mars
+- https://news.bbc.co.uk/2/hi/science/nature/1351319.stm
 - http://viewer.mars.asu.edu/planetview/inst/viking/035A72#P=035A72&T=2
 - http://www.cnn.com/2006/TECH/space/09/22/mars.face/index.html
 hashtags:
@@ -19,8 +18,8 @@ tags:
 - Cydonia
 - Face on Mars
 - Viking 1
-- Mars Global Surveyor
-- space myth
+- NASA
+- Space Myths
 voice:
   engine: gemini
   voice: Zubenelgenubi
@@ -30,67 +29,83 @@ voice:
   direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
     and playful, natural rises and falls, never an announcer or documentary voice
 beats:
-- text: The Face on Mars was just a rock mesa.
+- text: NASA once found a giant face on Mars.
   emphasis:
-  - Face on Mars
+  - giant face
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mars_face_HiRISE_MRO.png/1280px-Mars_face_HiRISE_MRO.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mars_face.png/1920px-Mars_face.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Mars face HiRISE MRO.png
-      credit: NASA/JPL/University of Arizona.
+      title: Mars face.png
+      credit: NASA / JPL / Malin Space Science Systems
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Mars_face_HiRISE_MRO.png
+      url: https://commons.wikimedia.org/wiki/File:Mars_face.png
     fallbacks:
     - color
-    motion: pan_right
+    motion: zoom_out
     focus_x: 0.5
     focus_y: 0.5
-- text: Viking 1 captured the two-kilometer-long formation in 1976.
+- text: This two-kilometer rock mesa stared out from the Cydonia region.
   emphasis:
-  - Viking 1
-  - two-kilometer-long
+  - rock mesa
   sfx: whoosh
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Viking_spacecraft.jpg/1280px-Viking_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/1/17/%22Face_on_Mars%22_and_Surrounding_Cydonia_Region_-_July_22_2006_%2833001468226%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Viking spacecraft.jpg
-      credit: NASA
+      title: '"Face on Mars" and Surrounding Cydonia Region - July 22 2006 (33001468226).jpg'
+      credit: Kevin Gill from Los Angeles, CA, United States
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:%22Face_on_Mars%22_and_Surrounding_Cydonia_Region_-_July_22_2006_(33001468226).jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.55
+    focus_y: 0.45
+- text: Viking 1 captured the eerie photo in 1976.
+  emphasis:
+  - Viking 1
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Viking_Orbiter_mapping_Mars_%2847928425411%29.jpg/1920px-Viking_Orbiter_mapping_Mars_%2847928425411%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Viking Orbiter mapping Mars (47928425411).jpg
+      credit: Cygni_18
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Viking_spacecraft.jpg
+      url: https://commons.wikimedia.org/wiki/File:Viking_Orbiter_mapping_Mars_(47928425411).jpg
     fallbacks:
     - card
     - color
-    motion: pan_left
+    motion: zoom_out
     focus_x: 0.5
-    focus_y: 0.5
+    focus_y: 0.35
     card:
       kind: dateline
       big: '1976'
       small: Viking 1 Mission
-- text: Sunlight shadows created the illusion of eyes and a mouth.
+- text: Sunlight shadows created the perfect illusion of eyes and a mouth.
   emphasis:
-  - eyes and a mouth
+  - perfect illusion
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESP_080970_2210-different_views_of_the_face_on_Mars_02.jpg/1280px-ESP_080970_2210-different_views_of_the_face_on_Mars_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/3/38/Martian_face_viking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: ESP 080970 2210-different views of the face on Mars 02.jpg
-      credit: 'Jim Secosky found these on a NASA site.  The image credit should be:  NASA/JPL-Caltech/University of Arizona'
+      title: Martian face viking.jpg
+      credit: Viking 1, NASA
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:ESP_080970_2210-different_views_of_the_face_on_Mars_02.jpg
+      url: https://commons.wikimedia.org/wiki/File:Martian_face_viking.jpg
     fallbacks:
     - color
-    motion: pan_right
-    focus_x: 0.5
-    focus_y: 0.5
-- text: Enthusiasts argued an ancient civilization built it.
+    motion: pan_left
+    focus_x: 0.53
+    focus_y: 0.28
+- text: People insisted it was a monument built by an ancient civilization.
   emphasis:
-  - ancient civilization
+  - monument
   sfx: riser
   visual:
     source: url
@@ -103,12 +118,17 @@ beats:
       url: https://commons.wikimedia.org/wiki/File:Cydonian_city.png
     fallbacks:
     - color
-    motion: zoom_in
-    focus_x: 0.5
-    focus_y: 0.5
-- text: Then the Mars Global Surveyor returned in 1998.
+    motion: zoom_out
+    focus_x: 0.43
+    focus_y: 0.55
+    box:
+    - 0.35
+    - 0.45
+    - 0.5
+    - 0.65
+- text: Mars Global Surveyor returned in 1998 with cameras ten times sharper.
   emphasis:
-  - Mars Global Surveyor
+  - ten times sharper
   sfx: whoosh
   visual:
     source: url
@@ -122,16 +142,16 @@ beats:
     fallbacks:
     - card
     - color
-    motion: zoom_out
+    motion: zoom_in
     focus_x: 0.5
-    focus_y: 0.5
+    focus_y: 0.4
     card:
       kind: dateline
       big: '1998'
-      small: Mars Global Surveyor
-- text: New cameras were ten times sharper than before.
+      small: Global Surveyor
+- text: High-resolution images revealed natural landslides and piles of rock.
   emphasis:
-  - ten times sharper
+  - natural landslides
   sfx: pop
   pause_after: 0.4
   visual:
@@ -144,38 +164,35 @@ beats:
       license: Public domain
       url: https://commons.wikimedia.org/wiki/File:Face-of-mars2.jpg
     fallbacks:
-    - card
-    - color
-    motion: pan_left
-    focus_x: 0.5
-    focus_y: 0.5
-    card:
-      kind: fact
-      big: 10x
-      small: Sharper Resolution
-- text: The mysterious face was simply an eroded hill.
-  emphasis:
-  - eroded hill
-  visual:
-    source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Mars_Express_over_Tharsis_volcanoes.jpg/3840px-Mars_Express_over_Tharsis_volcanoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit:
-      source: Wikimedia Commons
-      title: Mars Express over Tharsis volcanoes.jpg
-      credit: NASA/JPL/ESA, Corby Waste
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Mars_Express_over_Tharsis_volcanoes.jpg
-    fallbacks:
     - color
     motion: pan_right
     focus_x: 0.5
     focus_y: 0.5
-- text: That is how a famous Martian rock mesa fooled the world.
+- text: The world was fooled until we saw it was just a hill.
   emphasis:
-  - rock mesa
+  - just a hill
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/ESP_080970_2210-different_views_of_the_face_on_Mars_01.jpg/1920px-ESP_080970_2210-different_views_of_the_face_on_Mars_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: ESP 080970 2210-different views of the face on Mars 01.jpg
+      credit: 'Jim Secosky found these on a NASA site.  The image credit should be:  NASA/JPL-Caltech/University of Arizona'
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:ESP_080970_2210-different_views_of_the_face_on_Mars_01.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The mystery began when this mesa showed a giant face.
+  emphasis:
+  - mystery began
   visual:
     reuse: 1
-    motion: zoom_out
+    motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
 look: bold
@@ -185,4 +202,4 @@ music:
   fade_out: 1.0
 captions:
   hook_size: 150
-hook_text: MARTIAN ILLUSION UNMASKED
+hook_text: THE FACE REVEALED

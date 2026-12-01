@@ -1,0 +1,105 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-01T17:22:57+05:30",
+      "check": {
+        "duration": 24.17,
+        "words": 69,
+        "integrated_lufs": -14.2,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [
+          "'(nothing)' heard as 'and' after 'in 1976 sunlight'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 2,
+        "clarity": 4,
+        "payoff": 2,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The opening spoils the mystery immediately, reducing interest.",
+        "clarity": "The sequence of historical events is easy to track.",
+        "payoff": "The ending lacks impact because the reveal was spoiled.",
+        "visuals": "Imagery accurately represents the specific missions and locations mentioned.",
+        "loop": "Phrasing allows the end to lead directly back to the start."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: NASA once found a giant face on Mars.",
+        "Beat 8: The world was fooled until we saw..."
+      ],
+      "better_than_last": "Offers a clearer visual progression of technological improvement than the Voyager 1 story.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-01T17:27:57+05:30",
+      "check": {
+        "duration": 30.8,
+        "words": 90,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.2,
+        "warnings": [],
+        "speech_differences": [
+          "'cydonia' heard as 'sedonia' after 'out from the'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 3,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Effective visual and verbal hook.",
+        "clarity": "Final beat contradicts the debunking fact.",
+        "payoff": "Historical resolution lacks a sharp finish.",
+        "visuals": "Accurate mission-specific imagery used throughout.",
+        "loop": "Repetitive wording at transition disrupts flow."
+      },
+      "frames": [],
+      "speech": [
+        {
+          "beat": 2,
+          "word": "Cydonia",
+          "respelling": "sigh doe nee ah"
+        }
+      ],
+      "rewrite": [
+        "Beat 9: The mystery first began when"
+      ],
+      "better_than_last": "Leverages highly iconic imagery more effectively than recent technical mission stories.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 2
+}
