@@ -1,0 +1,122 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-02T05:14:37+05:30",
+      "check": {
+        "duration": 32.72,
+        "words": 91,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.5,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The size fact is well-known and could be framed more provocatively to stop scrolls.",
+        "clarity": "Narrative flow is logical with a clear focus on Pluto's scale and history.",
+        "payoff": "The ending provides a standard summary rather than a surprising new revelation.",
+        "visuals": "Images are high quality and historically accurate to the people and objects mentioned.",
+        "loop": "The phrasing creates a seamless verbal and conceptual bridge back to the start."
+      },
+      "frames": [
+        {
+          "beat": 9,
+          "problem": "Image shows Eris and Ceres but omits Pluto, making the reclassification point confusing."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Pluto is so small that seven different moons in our solar system are actually larger.",
+        "Beat 10: Yet we often forget that it's smaller than every one of those seven moons."
+      ],
+      "better_than_last": "The conceptual loop is much tighter than the weather factory episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-02T05:19:58+05:30",
+      "check": {
+        "duration": 30.82,
+        "words": 95,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.7,
+        "warnings": [],
+        "speech_differences": [
+          "'tombaugh' heard as 'tombas' after 'moon astronomer clyde'",
+          "'faint speck' heard as 'feints back' after 'tombaugh spotted the'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Clear comparison but lacks an urgent, punchy curiosity gap.",
+        "clarity": "Logical chronological narrative that is easy to follow.",
+        "payoff": "Concludes by restating the opening fact without a strong twist.",
+        "visuals": "Multiple beats rely on dense, illegible charts.",
+        "loop": "Beat 10 duplicates beat 1 rather than completing a seamless sentence."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Illegible chart with tiny text and axes at phone scale."
+        },
+        {
+          "beat": 6,
+          "problem": "Technical orbit diagram with unreadable labels."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 3,
+          "word": "Tombaugh",
+          "respelling": "tom baw"
+        }
+      ],
+      "rewrite": [
+        "Beat 9: Replace with: 'We spent seventy-six years calling it a planet.'",
+        "Beat 10: Replace with: 'Completely ignoring the fact that:'"
+      ],
+      "better_than_last": "",
+      "judge": "gemini-flash-latest",
+      "passed": false
+    }
+  ],
+  "best_round": 1
+}

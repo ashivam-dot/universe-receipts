@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-02T05:07:12+05:30",
+  "updated_at": "2026-12-02T11:08:36+05:30",
   "day": 62,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M8SZCAV6FS48FQQBPMN2J9ER",
+    "id": "ta-01M8TM0RHEQC9300AT2NPXZ46R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-02T05:05:19+05:30",
-    "started_at_utc": "2026-12-01T23:35:19+00:00",
-    "seconds": 112
+    "started_at": "2026-12-02T11:05:53+05:30",
+    "started_at_utc": "2026-12-02T05:35:53+00:00",
+    "seconds": 164
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 3.4
+      "seconds": 1.2
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "141 posts",
-      "seconds": 1.5
+      "seconds": 1.1
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.7
+      "seconds": 4.1
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.5
+      "detail": "ep450 language en/None -> en",
+      "seconds": 0.9
     },
     {
       "name": "on youtube",
@@ -45,77 +45,75 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 2.9
+      "detail": "ep457 at 24 h: ahead of the channel's earlier Shorts at this age: 1464 views against a median of 838 (1.7x); ep472 at 72 h: behind the channel's earlier Shorts at this age: 112 views against a median of 1012 (0.1x); ep495 at 24 h: ahead of the channel's earlier Shorts at this age: 1130 views against a median of 847 (1.3x); ep512 at 72 h: behind the channel's earlier Shorts at this age: 169 views against a median of 1012 (0.2x); learnings: Updated playbook rules and hypotheses using latest review feedback, highlighting the need for immediate action hooks and stronger engagement loops.",
+      "seconds": 71.1
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep555 rejected (research: The provided sources only contain 8 claims supported by two different sites, which falls short of the required 10 claims.); ep556 rejected (research: only 5 claims have two different sites); ep557 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep558 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free qu",
-      "seconds": 38.0
+      "detail": "ep559 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
+      "seconds": 9.0
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.3
-    },
-    {
-      "name": "preflight ep466",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 1.0
-    },
-    {
-      "name": "preflight ep468",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.9
+      "seconds": 0.1
     },
     {
       "name": "preflight ep475",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.7
+      "seconds": 0.4
     },
     {
       "name": "preflight ep510",
       "ok": true,
       "detail": "video still hosted",
+      "seconds": 0.3
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 13.7
+    },
+    {
+      "name": "schedule ep529",
+      "ok": true,
+      "detail": "2026-12-07T21:30:00-05:00",
+      "seconds": 0.8
+    },
+    {
+      "name": "schedule ep544",
+      "ok": true,
+      "detail": "2026-12-02T12:30:00-05:00",
+      "seconds": 1.2
+    },
+    {
+      "name": "start ep560",
+      "ok": true,
+      "detail": "Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data",
       "seconds": 0.7
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 2.9
-    },
-    {
-      "name": "start ep559",
-      "ok": true,
-      "detail": "Pluto (1930): despite being famous worldwide as a planet for 76 years, Pluto's total surface area is smaller than the country of Russia",
-      "seconds": 2.7
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
-      "seconds": 2.9
+      "seconds": 3.2
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "ep557 stopped on Gemini's free quota; it resumes in a later run",
-    "ep558 stopped on Gemini's free quota; it resumes in a later run",
-    "Buffer is full (10 queued); 33 waiting",
+    "ep559 stopped on Gemini's free quota; it resumes in a later run",
     "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset",
-    "Buffer is full (10 queued); 33 waiting"
+    "Buffer is full (10 queued); 31 waiting"
   ],
   "inventory": {
-    "total": 43,
+    "total": 41,
     "in_buffer": 10,
-    "waiting": 33,
+    "waiting": 31,
     "target": 14,
     "making": [
       "ep526",
@@ -133,22 +131,18 @@
       "ep553",
       "ep554",
       "ep557",
-      "ep558"
+      "ep558",
+      "ep559"
     ],
     "remote": [
-      "ep559"
+      "ep560"
     ]
   },
   "queue": [
     {
-      "id": "ep466",
-      "title": "The Eerie Hum Voyager 1 Found in Interstellar Space",
-      "due_at": "2026-12-01T19:00:00-05:00"
-    },
-    {
-      "id": "ep468",
-      "title": "The Triple Secret of the North Star",
-      "due_at": "2026-12-01T21:30:00-05:00"
+      "id": "ep544",
+      "title": "The Rocket Factory That Makes Rain",
+      "due_at": "2026-12-02T12:30:00-05:00"
     },
     {
       "id": "ep510",
@@ -189,6 +183,11 @@
       "id": "ep530",
       "title": "The Mystery of Apollo 17's Morning Moonquakes",
       "due_at": "2026-12-07T19:00:00-05:00"
+    },
+    {
+      "id": "ep529",
+      "title": "The Only Scientist on the Moon",
+      "due_at": "2026-12-07T21:30:00-05:00"
     }
   ],
   "waiting": [
@@ -367,12 +366,6 @@
       "score": 22
     },
     {
-      "id": "ep529",
-      "title": "The Only Scientist on the Moon",
-      "series": "Mission Files",
-      "score": 24
-    },
-    {
       "id": "ep533",
       "title": "Why NASA Permanently Blinded Voyager 1",
       "series": "Mission Files",
@@ -383,39 +376,13 @@
       "title": "The Spacecraft Brain Transplant",
       "series": "Mission Files",
       "score": 23
-    },
-    {
-      "id": "ep544",
-      "title": "The Rocket Factory That Makes Rain",
-      "series": "Scale Breaker",
-      "score": 20
     }
   ],
   "made": [
     {
-      "id": "ep555",
-      "outcome": "rejected",
-      "topic": "NGC 206 (1786): a star cloud in Andromeda so colossal it contains hundreds of supergiant stars visible across two million light-years",
-      "reason": "research: The provided sources only contain 8 claims supported by two different sites, which falls short of the required 10 claims."
-    },
-    {
-      "id": "ep556",
-      "outcome": "rejected",
-      "topic": "Apollo 15 postal covers incident (1971): the entire crew was permanently banned from space after smuggling hundreds of unauthorized postage stamps to the Moon to sell for profit",
-      "reason": "research: only 5 claims have two different sites"
-    },
-    {
-      "id": "ep557",
+      "id": "ep559",
       "outcome": "unfinished",
-      "topic": "Juno (spacecraft) (2016): a solar-powered probe braving Jupiter's lethal radiation belts to discover Earth-sized polar cyclones locked in a stable geometric dance",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep558",
-      "outcome": "unfinished",
-      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
+      "topic": "Pluto (1930): despite being famous worldwide as a planet for 76 years, Pluto's total surface area is smaller than the country of Russia",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
@@ -423,49 +390,71 @@
   ],
   "spawned": [
     {
-      "id": "ep559",
-      "topic": "Pluto (1930): despite being famous worldwide as a planet for 76 years, Pluto's total surface area is smaller than the country of Russia",
-      "call_id": "fc-01M8SZG2QX8GAWAF9G86VEB9FX"
+      "id": "ep560",
+      "topic": "Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data",
+      "call_id": "fc-01M8TM5THTDA2FEFZSGT80ENED"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep559",
-      "topic": "Pluto (1930): despite being famous worldwide as a planet for 76 years, Pluto's total surface area is smaller than the country of Russia",
-      "spawned_at": "2026-12-02T05:07:03+05:30"
+      "id": "ep560",
+      "topic": "Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data",
+      "spawned_at": "2026-12-02T11:08:27+05:30"
     }
   ],
-  "published": [],
-  "live": 131,
+  "published": [
+    {
+      "id": "ep529",
+      "title": "The Only Scientist on the Moon",
+      "due_at": "2026-12-07T21:30:00-05:00"
+    },
+    {
+      "id": "ep544",
+      "title": "The Rocket Factory That Makes Rain",
+      "due_at": "2026-12-02T12:30:00-05:00"
+    }
+  ],
+  "live": 133,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 12,
+    "calls": 20,
     "by_model": {
-      "gemini-3.5-flash-lite": 12
+      "gemini-3-flash-preview": 4,
+      "gemini-3.5-flash-lite": 11,
+      "gemini-3.8-flash": 1,
+      "gemini-3.6-flash": 3,
+      "gemini-flash-latest": 1
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3-flash-preview",
+      "gemini-3.5-flash",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "gemini-flash-latest"
+    ]
   },
   "renders": {
-    "modal": 2,
+    "modal": 3,
     "runner": 0
   },
   "daily_done": "2026-12-01",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 1.06,
+    "metered": 1.19,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 224,
+    "cloud": 223,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 26.94
+    "modal_credit_left": 26.81
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 29,
+  "open_topics": 28,
   "parked_topics": 38
 }
