@@ -1,8 +1,8 @@
 id: ep558
-title: When America Built a Copper Ring Around Earth
+title: The Military Ring of 500 Million Copper Needles
 series: Space Got Weird
 format: v3
-description: Discover how the U.S. military launched nearly 500 million copper needles into orbit during the Cold War.
+description: Discover how the U.S. military launched nearly 500 million copper needles into orbit to protect Cold War communications.
 sources:
 - https://en.wikipedia.org/wiki/Project_West_Ford
 - https://www.sciencing.com/2242229/project-west-ford-60s-us-launched-millions-needles-space-didnt-expect-what-happened/
@@ -12,14 +12,14 @@ sources:
 - https://web.archive.org/web/20181107122231/https://www.wired.com/2013/08/project-west-ford/
 hashtags:
 - '#space'
-- '#nasa'
 - '#coldwar'
+- '#military'
 tags:
 - Project West Ford
-- space debris
-- military satellites
-- orbit
+- MIT
 - copper needles
+- space debris
+- orbital ring
 voice:
   engine: gemini
   voice: Zubenelgenubi
@@ -29,27 +29,27 @@ voice:
   direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
     and playful, natural rises and falls, never an announcer or documentary voice
 beats:
-- text: Earth once wore a ring made of copper needles.
+- text: The U.S. military once gave Earth a copper ring.
   emphasis:
-  - copper needles
+  - copper ring
   sfx: whoosh
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Fomalhaut_ring_artwork_-_annotated_%28opo0510g%29.jpg/1280px-Fomalhaut_ring_artwork_-_annotated_%28opo0510g%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Debris-GEO1280.jpg/960px-Debris-GEO1280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Fomalhaut ring artwork - annotated (opo0510g).jpg
-      credit: NASA, ESA and A. Feild (STScI)
+      title: Debris-GEO1280.jpg
+      credit: NASA image
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Fomalhaut_ring_artwork_-_annotated_(opo0510g).jpg
+      url: https://commons.wikimedia.org/wiki/File:Debris-GEO1280.jpg
     fallbacks:
     - color
     motion: zoom_out
     focus_x: 0.5
     focus_y: 0.5
-- text: Most people assume space always stayed an empty vacuum.
+- text: We usually picture orbit as empty before modern satellites.
   emphasis:
-  - empty vacuum
+  - empty
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Debris-LEO1280.jpg/960px-Debris-LEO1280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -64,42 +64,59 @@ beats:
     motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
-- text: MIT Lincoln Laboratory engineered Project West Ford to protect radio signals.
+- text: But MIT researchers launched 480 million copper needles into space.
   emphasis:
-  - MIT Lincoln Laboratory
+  - 480 million
+  sfx: whoosh
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Admiral_Christopher_Grady%2C_Vice_Chairman_of_the_Joint_Chiefs_of_Staff%2C_visits_various_locations_in_the_Eastern_United_States_in_April_2024_-_33.jpg/3840px-Admiral_Christopher_Grady%2C_Vice_Chairman_of_the_Joint_Chiefs_of_Staff%2C_visits_various_locations_in_the_Eastern_United_States_in_April_2024_-_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/2/25/William_Shockley_1959_lecture_%28wh478sd1288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Admiral Christopher Grady, Vice Chairman of the Joint Chiefs of Staff, visits various locations in the Eastern
-        United States in April 2024 - 33.jpg
-      credit: Chairman of the Joint Chiefs of Staff
-      license: CC BY 2.0
-      url: https://commons.wikimedia.org/wiki/File:Admiral_Christopher_Grady,_Vice_Chairman_of_the_Joint_Chiefs_of_Staff,_visits_various_locations_in_the_Eastern_United_States_in_April_2024_-_33.jpg
+      title: William Shockley 1959 lecture (wh478sd1288).jpg
+      credit: William Shockley
+      license: CC BY 3.0
+      url: https://commons.wikimedia.org/wiki/File:William_Shockley_1959_lecture_(wh478sd1288).jpg
     fallbacks:
     - card
     - color
-    motion: pan_right
-    focus_x: 0.5
-    focus_y: 0.5
-    card:
-      kind: dateline
-      big: '1958'
-      small: MIT Lincoln Laboratory
-- text: Engineers loaded nearly 480 million tiny dipole antennas into space.
-  emphasis:
-  - 480 million
-  visual:
-    source: card
+    motion: zoom_out
+    focus_x: 0.33
+    focus_y: 0.45
+    box:
+    - 0.15
+    - 0.19
+    - 0.52
+    - 0.92
     card:
       kind: fact
-      big: 1.78 cm
-      small: Length of each needle
-    motion: zoom_in
-- text: Each needle measured 1.78 centimeters long to match 8 GHz waves.
+      big: 480 Million
+      small: Copper Dipoles
+- text: Each wire served as an antenna for military radio.
   emphasis:
-  - 1.78 centimeters
+  - antenna
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Relay_1_antenna_USA.jpg/960px-Relay_1_antenna_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Relay 1 antenna USA.jpg
+      credit: Unknown authorUnknown author
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Relay_1_antenna_USA.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.4
+    box:
+    - 0.1
+    - 0.2
+    - 0.9
+    - 0.7
+- text: A successful 1963 launch created a man-made belt around the planet.
+  emphasis:
+  - 1963 launch
   sfx: riser
   visual:
     source: url
@@ -111,56 +128,23 @@ beats:
       license: Public domain
       url: https://commons.wikimedia.org/wiki/File:Atlas_Agena_launching_Lunar_Orbiter_4.jpg
     fallbacks:
+    - card
     - color
     motion: zoom_out
     focus_x: 0.5
-    focus_y: 0.5
-- text: A failed 1961 test left them stuck, but the 1963 launch succeeded.
-  emphasis:
-  - 1963 launch succeeded
-  sfx: whoosh
-  visual:
-    source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/AERIAL_VIEW_OF_SLC-3_WEST_FROM_THE_SOUTHEAST_-_Vandenberg_Air_Force_Base%2C_Space_Launch_Complex_3%2C_Napa_and_Alden_Roads%2C_Lompoc%2C_Santa_Barbara_County%2C_CA_HAER_CAL%2C42-LOMP%2C1-6_%28cropped%29.tiff/lossy-page1-1280px-thumbnail.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit:
-      source: Wikimedia Commons
-      title: AERIAL VIEW OF SLC-3 WEST FROM THE SOUTHEAST - Vandenberg Air Force Base, Space Launch Complex 3, Napa and Alden
-        Roads, Lompoc, Santa Barbara County, CA HAER CAL,42-LOMP,1-6 (cropped).tiff
-      credit: 'White, John
-
-        Related names:
-
-
-        Parsons, Ralph M
-
-        Wells Benz, Incorporated
-
-        U.S. Air Force
-
-        U.S. Navy
-
-        H.E. Robertson Company
-
-        Air Research and Development Command
-
-        Ballistic Missile Division
-
-        Space and Missile '
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:AERIAL_VIEW_OF_SLC-3_WEST_FROM_THE_SOUTHEAST_-_Vandenberg_Air_Force_Base,_Space_Launch_Complex_3,_Napa_and_Alden_Roads,_Lompoc,_Santa_Barbara_County,_CA_HAER_CAL,42-LOMP,1-6_(cropped).tiff
-    fallbacks:
-    - card
-    - color
-    motion: pan_left
-    focus_x: 0.5
-    focus_y: 0.5
+    focus_y: 0.25
+    box:
+    - 0.45
+    - 0.05
+    - 0.55
+    - 0.4
     card:
       kind: dateline
-      big: May 9, 1963
-      small: Successful Payload Release
-- text: The ring briefly bounced voice transmissions across the United States.
+      big: '1963'
+      small: Project West Ford
+- text: The ring worked, relaying voice calls from Massachusetts to California.
   emphasis:
-  - voice transmissions
+  - voice calls
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Telstar_1_replica.jpg/960px-Telstar_1_replica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -173,26 +157,60 @@ beats:
       url: https://commons.wikimedia.org/wiki/File:Telstar_1_replica.jpg
     fallbacks:
     - color
-    motion: zoom_out
+    motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
-- text: Astronomers and Soviet newspaper Pravda protested the sudden metal pollution.
+- text: Astronomers and the Soviet Union protested this metal pollution.
   emphasis:
-  - Pravda protested
+  - metal pollution
   sfx: pop
   pause_after: 0.4
   visual:
-    source: card
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Soviet_Newspapers_20_January_1970.jpg/1280px-Soviet_Newspapers_20_January_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Soviet Newspapers 20 January 1970.jpg
+      credit: Главархив Москвы
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Soviet_Newspapers_20_January_1970.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.15
+    focus_y: 0.35
+    box:
+    - 0.02
+    - 0.25
+    - 0.28
+    - 0.45
     card:
       kind: quote
       big: U.S.A. Dirties Space
       small: Pravda Headline
-    motion: zoom_in
-- text: Proving that long before modern debris concerns,
+- text: Many needles clumped together and still orbit as debris today.
   emphasis:
-  - debris concerns
+  - clumped together
   sfx: pop
   pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Navigating_the_Orbital_Racetrack-_How_the_18th_Space_Defense_Squadron_Finds_and_Tracks_Debris_%288126582%29.jpg/1280px-Navigating_the_Orbital_Racetrack-_How_the_18th_Space_Defense_Squadron_Finds_and_Tracks_Debris_%288126582%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Navigating the Orbital Racetrack- How the 18th Space Defense Squadron Finds and Tracks Debris (8126582).jpg
+      credit: U.S. Space Force SBD1 by [null Courtesy]
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Navigating_the_Orbital_Racetrack-_How_the_18th_Space_Defense_Squadron_Finds_and_Tracks_Debris_(8126582).jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It proved that the era of space debris began with that copper ring.
+  emphasis:
+  - space debris
   visual:
     reuse: 1
     motion: zoom_in
@@ -205,4 +223,3 @@ music:
   fade_out: 1.0
 captions:
   hook_size: 150
-hook_text: 500 MILLION COPPER NEEDLES

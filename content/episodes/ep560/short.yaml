@@ -1,8 +1,8 @@
 id: ep560
-title: The Silent Planet Crash of 1965
+title: The Silent Impact on Venus
 series: Mission Files
 format: v3
-description: Discover how Venera 3 became the first human-made object to strike another world while remaining completely silent.
+description: Venera 3 made history as the first human-made object to strike another world, but it went down completely silent.
 sources:
 - https://en.wikipedia.org/wiki/Venera_3
 - https://en.wikipedia.org/wiki/Venera_program
@@ -10,15 +10,14 @@ sources:
 - https://thedailyperspective.org/article/2026-03-07-sixty-years-on-humanitys-first-touch-of-another-planet-marks-an-unlikely-milesto-317ca276
 hashtags:
 - '#space'
-- '#venera'
 - '#venus'
+- '#venera'
 tags:
 - Venera 3
 - Venus
-- Soviet space program
-- spacecraft impact
-- planetary probe
-- '1965'
+- Soviet Union
+- space exploration
+- planetary impact
 voice:
   engine: gemini
   voice: Zubenelgenubi
@@ -28,56 +27,40 @@ voice:
   direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
     and playful, natural rises and falls, never an announcer or documentary voice
 beats:
-- text: A Soviet probe became the first to strike another planet.
+- text: A Soviet probe was the first to strike another planet.
   emphasis:
   - first
   - strike another planet
   sfx: whoosh
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/PIA23791-Venus-RealAndEnhancedContrastViews-20200608_%28cropped%29.jpg/960px-PIA23791-Venus-RealAndEnhancedContrastViews-20200608_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Venus_globe.jpg/3840px-Venus_globe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: PIA23791-Venus-RealAndEnhancedContrastViews-20200608 (cropped).jpg
-      credit: NASA/JPL-Caltech
+      title: Venus globe.jpg
+      credit: NASA/JPL
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg
+      url: https://commons.wikimedia.org/wiki/File:Venus_globe.jpg
     fallbacks:
     - color
     motion: zoom_out
     focus_x: 0.5
     focus_y: 0.5
-- text: The spacecraft weighed nine hundred sixty kilograms on its historic journey.
+- text: It weighed nearly one thousand kilograms and carried a tiny metal globe.
   emphasis:
-  - nine hundred sixty kilograms
+  - one thousand kilograms
+  - metal globe
   visual:
-    source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/d/d3/N1_1M1_mockup_on_the_launch_pad_at_the_Baikonur_Cosmodrome_in_late_1967.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit:
-      source: Wikimedia Commons
-      title: N1 1M1 mockup on the launch pad at the Baikonur Cosmodrome in late 1967.jpg
-      credit: National Reconnaissance Office
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:N1_1M1_mockup_on_the_launch_pad_at_the_Baikonur_Cosmodrome_in_late_1967.jpg
-    fallbacks:
-    - card
-    - color
-    motion: pan_up
-    focus_x: 0.5
-    focus_y: 0.5
-    box:
-    - 0.3
-    - 0.0
-    - 0.7
-    - 1.0
+    source: card
     card:
       kind: fact
       big: 960 kg
       small: Spacecraft weight
-- text: It carried a seventy-millimeter commemorative sphere bearing the Soviet coat of arms.
+    motion: zoom_in
+- text: That seventy-millimeter sphere was etched with the Soviet coat of arms.
   emphasis:
   - seventy-millimeter
-  - commemorative sphere
+  - coat of arms
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Coats_of_arms_of_the_Soviet_Union_1956.jpg/960px-Coats_of_arms_of_the_Soviet_Union_1956.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -97,63 +80,59 @@ beats:
       kind: fact
       big: 70 mm
       small: Commemorative sphere
-- text: Ground stations contacted the craft sixty-three times during deep space flight.
+- text: Mission control successfully contacted the craft sixty-three times from Earth.
   emphasis:
   - sixty-three times
-  sfx: riser
   visual:
-    source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Woomera_1964_0%281%29.jpg/1280px-Woomera_1964_0%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit:
-      source: Wikimedia Commons
-      title: Woomera 1964 0(1).jpg
-      credit: NASA
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Woomera_1964_0(1).jpg
-    fallbacks:
-    - card
-    - color
-    motion: zoom_in
-    focus_x: 0.5
-    focus_y: 0.5
+    source: card
     card:
       kind: fact
       big: 63 times
       small: Successful contacts
-- text: Internal components overheated and communication permanently failed before arrival.
+    motion: zoom_in
+- text: But internal systems overheated and all communications suddenly went dead.
   emphasis:
   - overheated
-  - permanently failed
-  sfx: whoosh
+  - went dead
+  sfx: riser
   visual:
-    reuse: 4
-    motion: zoom_out
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Cut-away_model_of_a_Soviet_Venera_12_lander.jpg/1280px-Cut-away_model_of_a_Soviet_Venera_12_lander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Cut-away model of a Soviet Venera 12 lander.jpg
+      credit: Don S. Montgomery, U.S. Navy (Ret.)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Cut-away_model_of_a_Soviet_Venera_12_lander.jpg
+    fallbacks:
+    - color
+    motion: pan_down
     focus_x: 0.5
     focus_y: 0.5
-- text: It smashed into Venus totally dead and sent zero data.
+- text: The craft struck Venus in total silence, sending zero data back home.
   emphasis:
-  - totally dead
+  - total silence
   - zero data
   sfx: pop
   pause_after: 0.4
   visual:
     source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Venus_globe_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    url: https://upload.wikimedia.org/wikipedia/commons/5/59/Space_probe_Venera_on_the_venus_surface_%28artist_recreation%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Venus globe crop.jpg
-      credit: NASA/JPL
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Venus_globe_crop.jpg
+      title: Space probe Venera on the venus surface (artist recreation).jpg
+      credit: wewewegrafikbaydeh (Reimund Bertrams)
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Space_probe_Venera_on_the_venus_surface_(artist_recreation).jpg
     fallbacks:
     - color
-    motion: zoom_in
+    motion: pan_left
     focus_x: 0.5
     focus_y: 0.5
-- text: That silent metal impact created history.
+- text: Long before that silent metal impact, it was destined to strike another planet.
   emphasis:
   - silent metal impact
-  - created history
+  - strike another planet
   visual:
     reuse: 1
     motion: zoom_in
@@ -166,3 +145,4 @@ music:
   fade_out: 1.0
 captions:
   hook_size: 150
+hook_text: FIRST PLANETARY IMPACT

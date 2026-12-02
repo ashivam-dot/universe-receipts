@@ -2,11 +2,11 @@
   "hooks": [
     {
       "style": "statement",
-      "text": "A tiny pebble completely covers the giant horizon moon."
+      "text": "A tiny pebble at arm's length hides the giant moon."
     },
     {
       "style": "question",
-      "text": "Why does the horizon moon look massive in photos?"
+      "text": "Why does the massive horizon moon look so big?"
     },
     {
       "style": "contradiction",
@@ -15,26 +15,26 @@
   ],
   "hook_style": "statement",
   "structure": "story",
-  "title": "Why the Moon illusion fools your brain",
-  "description": "Discover how a simple pebble proves the horizon moon is just a trick of the human mind.",
+  "title": "The Giant Horizon Moon Is a Lie",
+  "description": "Discover why the massive Moon you see on the horizon is actually a trick played by your brain.",
   "hashtags": [
     "#space",
     "#moon",
-    "#nasa"
+    "#science"
   ],
   "tags": [
-    "Moon",
     "Moon illusion",
     "astronomy",
-    "science",
-    "optical illusion"
+    "optical illusion",
+    "Kaufman and Rock",
+    "science facts",
+    "lunar"
   ],
   "beats": [
     {
-      "text": "A tiny pebble completely covers the giant horizon moon.",
+      "text": "A tiny pebble at arm's length hides the giant moon.",
       "emphasis": [
-        "tiny pebble",
-        "horizon moon"
+        "tiny pebble"
       ],
       "sfx": "whoosh",
       "pause_after": 0.12,
@@ -42,15 +42,15 @@
         1,
         5
       ],
-      "visual": "Full moon rising over a dark horizon landscape, photograph, 2020",
+      "visual": "A person's hand holding a small pebble at arm's length against a giant rising moon",
       "subjects": [
-        "Moon",
-        "Moon illusion"
+        "Moon illusion",
+        "Moon"
       ],
-      "year": 2020,
+      "year": 2024,
       "queries": [
-        "Full moon rising horizon",
-        "Moonrise landscape"
+        "Pebble moon illusion",
+        "Full moon horizon"
       ],
       "card": {
         "kind": "none",
@@ -59,9 +59,84 @@
       }
     },
     {
-      "text": "Thinkers have puzzled over this giant illusion for over two thousand years.",
+      "text": "That giant sphere is technically smaller than when it’s overhead.",
       "emphasis": [
-        "giant illusion",
+        "technically smaller"
+      ],
+      "sfx": "pop",
+      "pause_after": 0.4,
+      "claims": [
+        3
+      ],
+      "visual": "Diagram showing Earth's radius and Moon distance at different viewing angles",
+      "subjects": [
+        "Lunar distance"
+      ],
+      "year": 2024,
+      "queries": [
+        "Moon distance horizon vs zenith diagram",
+        "Lunar parallax"
+      ],
+      "card": {
+        "kind": "none",
+        "big": "",
+        "small": ""
+      }
+    },
+    {
+      "text": "Precise instruments prove the Moon never actually changes size.",
+      "emphasis": [
+        "never actually changes"
+      ],
+      "sfx": "none",
+      "pause_after": 0.12,
+      "claims": [
+        4
+      ],
+      "visual": "Side-by-side comparison of a moonrise photo and an overhead moon photo",
+      "subjects": [
+        "Moon illusion"
+      ],
+      "year": 2015,
+      "queries": [
+        "Moon illusion comparison",
+        "Lunar size photography"
+      ],
+      "card": {
+        "kind": "none",
+        "big": "",
+        "small": ""
+      }
+    },
+    {
+      "text": "It only looks huge because our brains miscalculate the distance.",
+      "emphasis": [
+        "miscalculate the distance"
+      ],
+      "sfx": "none",
+      "pause_after": 0.12,
+      "claims": [
+        9,
+        12
+      ],
+      "visual": "Illustration of the human brain's visual cortex processing depth information",
+      "subjects": [
+        "Visual perception"
+      ],
+      "year": 2024,
+      "queries": [
+        "Brain visual cortex perception diagram",
+        "Depth perception brain"
+      ],
+      "card": {
+        "kind": "none",
+        "big": "",
+        "small": ""
+      }
+    },
+    {
+      "text": "People have puzzled over this for two thousand years.",
+      "emphasis": [
         "two thousand years"
       ],
       "sfx": "none",
@@ -69,120 +144,65 @@
       "claims": [
         2
       ],
-      "visual": "Engraving of ancient astronomer Ptolemy working with instruments, historical art",
+      "visual": "Historical woodcut portrait of the ancient astronomer Ptolemy with a quadrant",
       "subjects": [
-        "Ptolemy",
-        "Almagest"
+        "Ptolemy"
       ],
       "year": 150,
       "queries": [
-        "Ptolemy astronomer engraving",
+        "Ptolemy astronomer woodcut",
         "Ancient astronomy manuscript"
       ],
       "card": {
         "kind": "fact",
         "big": "2,000 YEARS",
-        "small": "of recorded wonder"
+        "small": "of confusion"
       }
     },
     {
-      "text": "Aristotle and Ptolemy blamed atmospheric lenses for the magical swelling.",
+      "text": "Kaufman and Rock finally solved the mystery in 1962.",
       "emphasis": [
-        "atmospheric lenses",
-        "magical swelling"
-      ],
-      "sfx": "none",
-      "pause_after": 0.12,
-      "claims": [
-        6,
-        11
-      ],
-      "visual": "Diagram of atmospheric refraction bending light, physics illustration",
-      "subjects": [
-        "Atmospheric refraction"
-      ],
-      "year": 150,
-      "queries": [
-        "Atmospheric refraction diagram",
-        "Light bending physics illustration"
-      ],
-      "card": {
-        "kind": "none",
-        "big": "",
-        "small": ""
-      }
-    },
-    {
-      "text": "Yet precise instruments prove the Moon never actually changes size.",
-      "emphasis": [
-        "never actually changes size"
-      ],
-      "sfx": "riser",
-      "pause_after": 0.12,
-      "claims": [
-        4
-      ],
-      "visual": "Telescopic photograph of the full moon high in the sky, 2022",
-      "subjects": [
-        "Moon"
-      ],
-      "year": 2022,
-      "queries": [
-        "Full moon telescope photograph",
-        "Lunar crater close up"
-      ],
-      "card": {
-        "kind": "none",
-        "big": "",
-        "small": ""
-      }
-    },
-    {
-      "text": "Researchers Kaufman and Rock exposed the real secret in 1962.",
-      "emphasis": [
-        "Kaufman and Rock",
-        "real secret"
+        "solved the mystery"
       ],
       "sfx": "whoosh",
       "pause_after": 0.12,
       "claims": [
         9
       ],
-      "visual": "Ponzo illusion diagram showing perspective lines and bars, 1913",
+      "visual": "Scientific American cover or title page of the 1962 moon illusion study",
       "subjects": [
-        "Ponzo illusion"
+        "Irvin Rock"
       ],
       "year": 1962,
       "queries": [
-        "Ponzo illusion diagram",
-        "Perspective illusion lines"
+        "Psychology laboratory 1960s",
+        "Scientific American cover 1962"
       ],
       "card": {
         "kind": "dateline",
         "big": "1962",
-        "small": "Kaufman and Rock experiments"
+        "small": "KAUFMAN AND ROCK"
       }
     },
     {
-      "text": "Your brain thinks the horizon is further away than the sky above.",
+      "text": "Your mind uses ground cues to inflate the perceived scale.",
       "emphasis": [
-        "horizon is further away",
-        "sky above"
+        "perceived scale"
       ],
-      "sfx": "pop",
-      "pause_after": 0.4,
+      "sfx": "riser",
+      "pause_after": 0.12,
       "claims": [
         9,
-        12
+        10
       ],
-      "visual": "Flattened sky dome model diagram for astronomical illusions",
+      "visual": "The Ponzo illusion diagram showing two identical bars on converging lines",
       "subjects": [
-        "Celestial dome"
+        "Ponzo illusion"
       ],
-      "year": 1962,
+      "year": 1913,
       "queries": [
-        "Flattened sky dome model diagram",
-        "Celestial dome astronomy"
+        "Ponzo illusion diagram",
+        "Perspective lines illusion"
       ],
       "card": {
         "kind": "none",
@@ -191,10 +211,9 @@
       }
     },
     {
-      "text": "Your mind creates the giant horizon moon.",
+      "text": "This creates a massive orb that isn't actually there.",
       "emphasis": [
-        "Your mind creates",
-        "giant horizon moon"
+        "massive orb"
       ],
       "sfx": "pop",
       "pause_after": 0.4,
@@ -202,15 +221,39 @@
         1,
         12
       ],
-      "visual": "Full moon rising over silhouetted city skyline, photograph, 2021",
+      "visual": "Full moon rising over silhouetted trees and terrain",
       "subjects": [
-        "Moon",
         "Moon illusion"
       ],
-      "year": 2021,
+      "year": 2024,
       "queries": [
-        "Moon illusion city skyline silhouette",
-        "Full moon horizon urban"
+        "Full moon rising horizon trees",
+        "Moonrise silhouette"
+      ],
+      "card": {
+        "kind": "none",
+        "big": "",
+        "small": ""
+      }
+    },
+    {
+      "text": "Testing the theory is as simple as reaching out.",
+      "emphasis": [
+        "reaching out"
+      ],
+      "sfx": "none",
+      "pause_after": 0.12,
+      "claims": [
+        5
+      ],
+      "visual": "A person reaching out toward the horizon moon with a small object",
+      "subjects": [
+        "Moon illusion"
+      ],
+      "year": 2024,
+      "queries": [
+        "Pebble moon test",
+        "Hand reaching toward moon"
       ],
       "card": {
         "kind": "none",
@@ -219,7 +262,7 @@
       }
     }
   ],
-  "hook_text": "3 ASTRONAUTS, 1 DYING SHIP",
+  "hook_text": "",
   "loop": true,
-  "better_than_last": "Updated beat 6 to precisely reflect the psychological perceived distance mechanism required by reviewer notes while maintaining a tight narrative loop."
+  "better_than_last": "Fixed the repetitive loop by creating a lead-in sentence for the hook and corrected the emphasis phrases to match the text exactly."
 }

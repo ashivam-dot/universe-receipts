@@ -1,0 +1,189 @@
+id: ep562
+title: The Astronauts Who Stole Two Satellites
+series: Space Got Weird
+format: v3
+description: In 1984, NASA executed a first-of-its-kind salvage mission to capture two stranded satellites for an insurance
+  payout.
+sources:
+- https://en.wikipedia.org/wiki/STS-51-A
+- https://www.nasa.gov/mission/sts-51a/
+- https://economictimes.indiatimes.com/news/international/us/in-1984-two-shuttle-deployed-satellites-became-stranded-when-their-rocket-stages-failed-months-later-discovery-astronauts-captured-both-and-returned-them-to-the-shuttle/articleshow/133564867.cms
+- http://spacefacts.de/mission/english/sts-51a.htm
+hashtags:
+- '#space'
+- '#nasa'
+- '#discovery'
+tags:
+- STS-51-A
+- satellite
+- jetpack
+- discovery
+- repossession
+- astronaut
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: NASA astronauts once wrestled two dead satellites into a shuttle.
+  emphasis:
+  - wrestled
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/2/22/Satellites_For_Sale_-_GPN-2000-001036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Satellites For Sale - GPN-2000-001036.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Satellites_For_Sale_-_GPN-2000-001036.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.38
+    - 0.35
+    - 0.62
+    - 0.62
+- text: This mission was the first orbital repossession funded by insurance companies.
+  emphasis:
+  - first orbital repossession
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: REPO JOB
+      small: First orbital repossession
+    motion: zoom_in
+- text: Two communication satellites had been stranded in the wrong orbits in 1984.
+  emphasis:
+  - stranded
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/STS-62A_Crew.jpg/1920px-STS-62A_Crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: STS-62A Crew.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:STS-62A_Crew.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: '1984'
+      small: Space Shuttle Discovery
+- text: Joseph Allen and Dale Gardner used untethered jetpacks to fly toward them.
+  emphasis:
+  - untethered jetpacks
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/STS-41-B_MMU.jpg/1920px-STS-41-B_MMU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: STS-41-B MMU.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:STS-41-B_MMU.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: They docked a metal "stinger" tool directly into each satellite's rocket nozzle.
+  emphasis:
+  - '"stinger" tool'
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/9/90/51A-40-068_-_STS-51A_-_51A_EVA_and_satellite_-_DPLA_-_5225318302a51ac5f99909202bdd3578.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: 51A-40-068 - STS-51A - 51A EVA and satellite - DPLA - 5225318302a51ac5f99909202bdd3578.jpg
+      credit: National Aeronautics and Space Administration. Lyndon B. Johnson Space Center. 2/17/1973
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:51A-40-068_-_STS-51A_-_51A_EVA_and_satellite_-_DPLA_-_5225318302a51ac5f99909202bdd3578.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.3
+    - 0.2
+    - 0.6
+    - 0.6
+- text: When a bracket failed, the crew manually wrestled the machines into place.
+  emphasis:
+  - manually wrestled
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/STS-51-A_Westar_6_retrieval.jpg/3840px-STS-51-A_Westar_6_retrieval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: STS-51-A Westar 6 retrieval.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:STS-51-A_Westar_6_retrieval.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Once they were secured, Dale Gardner held up a "For Sale" sign.
+  emphasis:
+  - '"For Sale"'
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Astronauts_Gardner_and_Allen_on_the_RMS_after_recapture_of_Westar_VI.jpg/1920px-Astronauts_Gardner_and_Allen_on_the_RMS_after_recapture_of_Westar_VI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Astronauts Gardner and Allen on the RMS after recapture of Westar VI.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Astronauts_Gardner_and_Allen_on_the_RMS_after_recapture_of_Westar_VI.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.4
+    box:
+    - 0.3
+    - 0.2
+    - 0.6
+    - 0.6
+    card:
+      kind: quote
+      big: FOR SALE
+      small: Astronaut Dale Gardner
+- text: The crew flew home after wrestling the satellites into the shuttle.
+  emphasis:
+  - into the shuttle
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: ORBITAL REPO JOB

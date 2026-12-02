@@ -139,42 +139,28 @@ beats:
   emphasis:
   - moving lenses
   visual:
-    source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/4/44/Cascada_de_Energ%C3%ADa.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit:
-      source: Wikimedia Commons
-      title: Cascada de Energía.png
-      credit: OverG
-      license: CC BY 3.0
-      url: https://commons.wikimedia.org/wiki/File:Cascada_de_Energ%C3%ADa.png
-    fallbacks:
-    - color
-    motion: pan_left
+    reuse: 5
+    motion: zoom_in
     focus_x: 0.5
-    focus_y: 0.5
+    focus_y: 0.4
 - text: Stars are tiny points easily diverted by these shifting air pockets.
   emphasis:
   - tiny points
   sfx: riser
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Zeta_bootis_short_exposure.png/960px-Zeta_bootis_short_exposure.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Sirius.15sec.ohneIS.P1186694.jpg/1280px-Sirius.15sec.ohneIS.P1186694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Zeta bootis short exposure.png
-      credit: Unknown author
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Zeta_bootis_short_exposure.png
+      title: Sirius.15sec.ohneIS.P1186694.jpg
+      credit: Bautsch
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Sirius.15sec.ohneIS.P1186694.jpg
     fallbacks:
     - color
-    motion: zoom_out
+    motion: pan_right
     focus_x: 0.5
     focus_y: 0.5
-    box:
-    - 0.3
-    - 0.3
-    - 0.7
-    - 0.7
 - text: Planets are large disks that average out the atmospheric distortion.
   emphasis:
   - large disks

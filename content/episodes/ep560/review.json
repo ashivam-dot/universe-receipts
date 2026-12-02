@@ -1,0 +1,57 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-02T17:17:36+05:30",
+      "check": {
+        "duration": 27.53,
+        "words": 69,
+        "integrated_lufs": -13.8,
+        "true_peak_dbfs": -3.0,
+        "warnings": [],
+        "speech_differences": [
+          "'probe' heard as 'pro' after 'a soviet'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Effective historical opening.",
+        "clarity": "Clear mission progression.",
+        "payoff": "Ending lacks a punchy conclusion.",
+        "visuals": "On-topic historical imagery.",
+        "loop": "Poor grammatical transition back to start."
+      },
+      "frames": [],
+      "speech": [
+        {
+          "beat": 1,
+          "word": "probe",
+          "respelling": "prohb"
+        }
+      ],
+      "rewrite": [
+        "Beat 6: It struck Venus in total silence, sending zero data back home.",
+        "Beat 7: Long before that silent metal impact..."
+      ],
+      "better_than_last": "",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1
+}

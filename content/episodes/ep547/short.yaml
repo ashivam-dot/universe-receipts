@@ -30,11 +30,13 @@ voice:
   max_pause: 0.25
   direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
     and playful, natural rises and falls, never an announcer or documentary voice
+  say:
+    merely: meer lee
 beats:
-- text: Those famous Seven Sisters aren't a family in isolated gas.
+- text: Seven Sisters stars face a giant cosmic lie.
   emphasis:
   - Seven Sisters
-  - isolated gas
+  - cosmic lie
   sfx: whoosh
   visual:
     source: url
@@ -106,16 +108,14 @@ beats:
   - dozens of hidden stars
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/A_diamond_in_the_dust.jpg/960px-A_diamond_in_the_dust.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/6/6a/A_young_star_takes_centre_stage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: A diamond in the dust.jpg
-      credit: 'ESA/Hubble & NASA
-
-
-        Acknowledgement: Judy Schmidt'
+      title: A young star takes centre stage.jpg
+      credit: ESA/Hubble, NASA, Karl Stapelfeldt (GSFC), B. Stecklum and A. Choudhary (Thüringer Landessternwarte Tautenburg,
+        Germany)
       license: CC BY 4.0
-      url: https://commons.wikimedia.org/wiki/File:A_diamond_in_the_dust.jpg
+      url: https://commons.wikimedia.org/wiki/File:A_young_star_takes_centre_stage.jpg
     fallbacks:
     - color
     motion: zoom_in
@@ -149,16 +149,16 @@ beats:
   sfx: riser
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/ISS043-E-58549_-_View_of_Earth.jpg/3840px-ISS043-E-58549_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/3/32/Reflection.nebula.arp.750pix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: ISS043-E-58549 - View of Earth.jpg
-      credit: Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center
+      title: Reflection.nebula.arp.750pix.jpg
+      credit: NASA/Gary Stevens, picture prepared by Adrian Pingstone
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:ISS043-E-58549_-_View_of_Earth.jpg
+      url: https://commons.wikimedia.org/wiki/File:Reflection.nebula.arp.750pix.jpg
     fallbacks:
     - color
-    motion: pan_left
+    motion: pan_up
     focus_x: 0.5
     focus_y: 0.5
 - text: Data proved it is just an unrelated cosmic dust cloud.
@@ -187,21 +187,22 @@ beats:
   pause_after: 0.4
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/M45_%28Pleiades%29_%E2%80%93_2020-03-24_%2855247431954%29.png/3840px-M45_%28Pleiades%29_%E2%80%93_2020-03-24_%2855247431954%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/M45_filip.jpg/960px-M45_filip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: M45 (Pleiades) – 2020-03-24 (55247431954).png
-      credit: horizon_productions_sfl
-      license: CC0
-      url: https://commons.wikimedia.org/wiki/File:M45_(Pleiades)_%E2%80%93_2020-03-24_(55247431954).png
+      title: M45 filip.jpg
+      credit: "Filip Lolić\n\nPermission from Filip Lolić\nWith this statement I, Filip Lolic, approve to Vedran Vrhovac full\
+        \ rights to use, and modify my \n\n astrophotographs for commercial and non-commercial purposes."
+      license: CC BY 3.0
+      url: https://commons.wikimedia.org/wiki/File:M45_filip.jpg
     fallbacks:
     - color
     motion: pan_left
     focus_x: 0.5
     focus_y: 0.5
-- text: Isolated gas never made them a family.
+- text: The stars and that gas were never a family.
   emphasis:
-  - Isolated gas
+  - never a family
   visual:
     reuse: 1
     motion: zoom_out

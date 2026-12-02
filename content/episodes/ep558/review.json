@@ -1,0 +1,62 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-02T17:16:17+05:30",
+      "check": {
+        "duration": 35.5,
+        "words": 89,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'ghz' heard as 'gigahertz' after 'to match 8'",
+          "'(nothing)' heard as 'it was not the case of the u s and the u s and the u s and the u s and the u s and the u s and the u s and the u s and the u s and the u s and the u s' after 'modern debris concerns'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Intriguing visual premise and specific scale of 500 million.",
+        "clarity": "Logical narrative flow from construction to consequences.",
+        "payoff": "The ending feels more like a summary than a twist.",
+        "visuals": "Several shots depict the wrong astronomical objects and hardware.",
+        "loop": "The script ends on a sentence fragment that doesn't transition."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "Incorrect object; frame shows the star Fomalhaut instead of Earth."
+        },
+        {
+          "beat": 7,
+          "problem": "Incorrect object; shows a spherical satellite instead of a needle cloud."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 9: proving that the era of space debris began when"
+      ],
+      "better_than_last": "Provides stronger historical context by including the specific Soviet reaction to the mission.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1
+}

@@ -1,0 +1,168 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-01T17:22:49+05:30",
+      "check": {
+        "duration": 29.85,
+        "words": 80,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "A strong contradictory statement that immediately challenges common knowledge about black holes.",
+        "clarity": "Complex physics is simplified well, though the transition from particles to evaporation is very fast.",
+        "payoff": "The revelation that these permanent-seeming monsters eventually vanish provides a satisfying cosmic conclusion.",
+        "visuals": "Several beats use charts that are too dense with text or irrelevant to the specific narration.",
+        "loop": "The sentence flows perfectly from the end of beat 8 back into the start of beat 1."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "The infographic shown is a size and mass comparison chart, not a visual representation of virtual particle pairs."
+        },
+        {
+          "beat": 5,
+          "problem": "Mostly text; shows an abstract quantum state table rather than a black hole leaking radiation."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This Short features a more seamless narrative loop than the Voyager 1 episode by perfectly aligning the concluding thought with the opening hook.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-01T17:24:26+05:30",
+      "check": {
+        "duration": 29.7,
+        "words": 80,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 2,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Strong opening statement that challenges a common space misconception.",
+        "clarity": "Logical progression from history to the mechanisms of Hawking radiation.",
+        "payoff": "The conclusion feels like a summary rather than a surprising revelation.",
+        "visuals": "Abstract mathematical diagrams are too technical and dull for mobile viewers.",
+        "loop": "The final sentence ends the thought without a seamless lead-in."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Mathematical vector diagrams are too abstract and text-heavy for a general audience."
+        },
+        {
+          "beat": 5,
+          "problem": "Technical physics charts are unengaging and difficult to interpret at phone size."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 7: Replace with 'Eventually, even the most massive monsters will fade into nothingness.'",
+        "Beat 8: Replace with 'This slow decay means that eventually...' to lead into beat 1.",
+        "Beat 4 visual: Use a 3D animation showing particles popping in and out of existence.",
+        "Beat 5 visual: Show a glowing halo leaking away from the black hole's edge."
+      ],
+      "better_than_last": "This script breaks down a complex physics concept more effectively than the technical Apollo 17 moonquake explanation.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-02T17:21:03+05:30",
+      "check": {
+        "duration": 28.43,
+        "words": 78,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Good mystery setup, though visual lacks immediate punch.",
+        "clarity": "Core physics concept is easy to follow.",
+        "payoff": "Informative ending, but lacks a striking revelation.",
+        "visuals": "Multiple frames use diagrams with illegible phone-scale text.",
+        "loop": "Connects back logically, but speech phrasing is slightly jarring."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "Diagram contains tiny, unreadable body text on mobile."
+        },
+        {
+          "beat": 4,
+          "problem": "Infographic text is far too small to read on standard screens."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: Change to 'Meaning in the end, black holes aren't eternal,' to improve loop transition into Beat 1."
+      ],
+      "better_than_last": "Explains a complex quantum phenomenon with clearer step-by-step logic than recent entries.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 1,
+  "verdict": "rejected",
+  "reason": "low scores: hook, payoff, visuals, loop; 2 frame problems",
+  "rejected_at": "2026-12-02T17:21:03+05:30"
+}

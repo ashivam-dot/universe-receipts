@@ -1,0 +1,207 @@
+id: ep552
+title: The Hidden Wall 500 Million Light-Years Long
+series: Scale Breaker
+format: v3
+description: Astronomers discovered the CfA2 Great Wall, a colossal sheet of galaxies, but our own Milky Way hides its true
+  size.
+sources:
+- https://en.wikipedia.org/wiki/CfA2_Great_Wall
+- https://www.skyatnightmagazine.com/space-science/cfa2-great-wall-galaxies
+- https://handwiki.org/wiki/Astronomy:CfA2_Great_Wall
+- https://lweb.cfa.harvard.edu/~dfabricant/huchra/zcat/
+- https://fastcosmos.us/universe/coma-cluster-and-great-wall/
+hashtags:
+- '#space'
+- '#astronomy'
+- '#darkmatter'
+tags:
+- galaxies
+- Great Wall
+- cosmology
+- Margaret Geller
+- John Huchra
+- Milky Way
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: A sheet of galaxies spans 500 million light-years.
+  emphasis:
+  - 500 million
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/The_southern_plane_of_the_Milky_Way_from_the_ATLASGAL_survey_%28annotated%29_%28eso1606c%29.tiff/lossy-page1-3840px-The_southern_plane_of_the_Milky_Way_from_the_ATLASGAL_survey_%28annotated%29_%28eso1606c%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: The southern plane of the Milky Way from the ATLASGAL survey (annotated) (eso1606c).tiff
+      credit: ESO/APEX/ATLASGAL consortium/NASA/GLIMPSE consortium/ESA/Planck
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:The_southern_plane_of_the_Milky_Way_from_the_ATLASGAL_survey_(annotated)_(eso1606c).tiff
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Astronomers found this massive shape while mapping the stars in 1989.
+  emphasis:
+  - '1989'
+  sfx: whoosh
+  visual:
+    source: card
+    card:
+      kind: dateline
+      big: '1989'
+      small: CfA Redshift Survey
+    motion: zoom_in
+- text: They expected scatter, but galaxies formed a solid sheet.
+  emphasis:
+  - solid sheet
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/1/1a/The_FLAMINGO_project_%E2%80%93_cosmological_hydrodynamical_simulations_for_large-scale_structure_and_galaxy_cluster_surveys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: The FLAMINGO project – cosmological hydrodynamical simulations for large-scale structure and galaxy cluster surveys.jpg
+      credit: 'Authors of the study: Schaye, Joop ; Kugel, Roi ; Schaller, Matthieu ; Helly, John C. ; Braspenning, Joey ;
+        Elbers, Willem ; McCarthy, Ian G. ; van Daalen, Marcel P. ; Vandenbroucke, Bert ; Frenk, Car'
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:The_FLAMINGO_project_%E2%80%93_cosmological_hydrodynamical_simulations_for_large-scale_structure_and_galaxy_cluster_surveys.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: This Great Wall is 15 million light-years thick.
+  emphasis:
+  - 15 million
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 15 MILLION
+      small: Light-years thick
+    motion: zoom_in
+- text: It anchors the giant Coma Cluster.
+  emphasis:
+  - Coma Cluster
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Clusters_within_clusters_-_Coma_Cluster.jpg/3840px-Clusters_within_clusters_-_Coma_Cluster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Clusters within clusters - Coma Cluster.jpg
+      credit: NASA, ESA, J. Mack, and J. Madrid et al.
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Clusters_within_clusters_-_Coma_Cluster.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: COMA CLUSTER
+      small: Giant Galaxy Hub
+- text: But when they traced its edges, the map stopped.
+  emphasis:
+  - map stopped
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Southern_plane_of_the_Milky_Way_from_the_ATLASGAL_survey.jpg/3840px-Southern_plane_of_the_Milky_Way_from_the_ATLASGAL_survey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Southern plane of the Milky Way from the ATLASGAL survey.jpg
+      credit: ESO/APEX/ATLASGAL consortium/NASA/GLIMPSE consortium/ESA/Planck
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Southern_plane_of_the_Milky_Way_from_the_ATLASGAL_survey.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Thick dust in our Milky Way blocks the view.
+  emphasis:
+  - Milky Way
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/VISTA_gigapixel_mosaic_of_the_central_parts_of_the_Milky_Way-Eso1242a.tif/lossy-page1-3840px-VISTA_gigapixel_mosaic_of_the_central_parts_of_the_Milky_Way-Eso1242a.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: VISTA gigapixel mosaic of the central parts of the Milky Way-Eso1242a.tif
+      credit: 'ESO/VVV Survey/D. MinnitiAcknowledgement: Ignacio Toledo, Martin Kornmesser'
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:VISTA_gigapixel_mosaic_of_the_central_parts_of_the_Milky_Way-Eso1242a.tif
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: ZONE OF AVOIDANCE
+      small: Milky Way Dust
+- text: Invisible dark matter likely pulls the sheet into shape.
+  emphasis:
+  - dark matter
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Three-dimensional_distribution_of_dark_matter_in_the_Universe_%28artist%27s_impression%29_%28heic0701a%29.jpg/1920px-Three-dimensional_distribution_of_dark_matter_in_the_Universe_%28artist%27s_impression%29_%28heic0701a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Three-dimensional distribution of dark matter in the Universe (artist's impression) (heic0701a).jpg
+      credit: NASA, ESA and R. Massey (California Institute of Technology)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Three-dimensional_distribution_of_dark_matter_in_the_Universe_(artist%27s_impression)_(heic0701a).jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: We don't know where the massive structure actually ends.
+  emphasis:
+  - actually ends
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/View_of_the_Galactic_Plane_from_the_ATLASGAL_survey_%28annotated_and_in_five_sections%29.jpg/1920px-View_of_the_Galactic_Plane_from_the_ATLASGAL_survey_%28annotated_and_in_five_sections%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: View of the Galactic Plane from the ATLASGAL survey (annotated and in five sections).jpg
+      credit: ESO/APEX & MSX/IPAC/NASA
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:View_of_the_Galactic_Plane_from_the_ATLASGAL_survey_(annotated_and_in_five_sections).jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: UNKNOWN
+      small: Total Length
+- text: We're still mapping this sheet of galaxies.
+  emphasis:
+  - mapping
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: THE HIDDEN 500 MILLION LY WALL

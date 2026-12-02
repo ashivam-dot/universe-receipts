@@ -1,0 +1,58 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-02T17:17:25+05:30",
+      "check": {
+        "duration": 28.03,
+        "words": 78,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Grabs attention quickly with a vivid physical detail.",
+        "clarity": "Narrative sequence is straightforward and easy to digest.",
+        "payoff": "The weight loss stat provides a solid concluding impact.",
+        "visuals": "Several frames show water recovery instead of the spacewalk.",
+        "loop": "The trailing phrase leads adequately back into the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "Shows ocean splashdown instead of spacewalk imagery."
+        },
+        {
+          "beat": 6,
+          "problem": "Shows water recovery instead of helmet or visor details."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: Change 'Leaving behind a legacy where' to 'This all happened because'."
+      ],
+      "better_than_last": "Features a more visceral physical hook than recent technical episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 1
+}
