@@ -101,10 +101,12 @@ unexplained, not alien.
 | 2026-11-29 | Vehicle Assembly Building (1966): a structure so massive that humid air inside can create its own rain clouds near the ceiling — done (ep544) | Scale Breaker | Featured in recent NASA news as Artemis III astronauts visit the historic facility to inspect flight hardware. |
 | 2026-12-01 | Apollo 15 postal covers incident (1971): the entire crew was permanently banned from space after smuggling hundreds of unauthorized postage stamps to the Moon to sell for profit — dropped (ep556) | Space Got Weird | Follow-up to ep457, which broke out (1,272 views in 9 h, 6.0x the median) |
 | 2026-12-01 | Fallen Astronaut (1971): a secret aluminum sculpture is the only confirmed art piece left on the Moon, placed there without NASA's permission as a memorial that sparked a massive legal controversy — making (ep553) | Space Got Weird | Follow-up to ep457, which broke out (1,272 views in 9 h, 6.0x the median) |
-| 2026-12-01 | STS-51-A (1984): NASA astronauts executed a first-of-its-kind salvage mission to physically capture two lost satellites and bring them back to Earth for an insurance payout | Space Got Weird | Follow-up to ep495, which broke out (1,094 views in 12 h, 5.1x the median) |
+| 2026-12-01 | STS-51-A (1984): NASA astronauts executed a first-of-its-kind salvage mission to physically capture two lost satellites and bring them back to Earth for an insurance payout — making (ep562) | Space Got Weird | Follow-up to ep495, which broke out (1,094 views in 12 h, 5.1x the median) |
 | 2026-12-01 | Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications — making (ep558) | Space Got Weird | Follow-up to ep495, which broke out (1,094 views in 12 h, 5.1x the median) |
 | 2026-12-01 | Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles — parked (ep549) | Space Got Weird | NASA's APOD featured high-resolution images of the impact's global reshaping effect today. |
 | 2026-12-01 | Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through — making (ep547) | Space Myths, Busted | The cluster is trending following yesterday's APOD of a rare Supermoon-Pleiades conjunction. |
+| 2026-12-02 | Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle — making (ep561) | Space Myths, Busted | Follow-up to ep468, which broke out (1,104 views in 9 h, 3.9x the median) |
+| 2026-12-02 | Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built | Space Myths, Busted | Follow-up to ep468, which broke out (1,104 views in 9 h, 3.9x the median) |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -142,6 +144,7 @@ unexplained, not alien.
 | Jan 15 | Lunokhod 2 (1973): on Jan 15, a Soviet lunar rover landed on the Moon and drove 37 kilometers, setting an off-world distance record that stood for 40 years | Mission Files |
 | Jan 19 | New Horizons (2006): on this day, NASA launched the fastest-ever spacecraft carrying a small container of the ashes of the man who discovered Pluto | Mission Files |
 | Jan 20 | Planet Nine (2016): on Jan 20, astronomers published mathematical evidence pointing to a massive ninth planet hiding in the deep fringes of our solar system | Scale Breaker |
+| Jan 25 | Opportunity (rover) (2004): on Jan 25, NASA's Opportunity rover landed on Mars inside a small crater, making a cosmic hole-in-one | Mission Files |
 | Oct 29 | 951 Gaspra (1991): became the first asteroid ever visited by a spacecraft when Galileo flew past it on this day — parked (ep217) | Mission Files |
 | Nov 3 | Mariner 10 (1973): the first mission to use a "gravity assist," stealing momentum from Venus to reach Mercury — done (ep252) | Mission Files |
 | Nov 8 | 2005 YU55 (2011): on this day, a giant 1,200-foot asteroid swept past Earth inside the orbit of the Moon, close enough to be tracked with commercial radar — parked (ep271) | Near Misses |
@@ -330,7 +333,7 @@ unexplained, not alien.
 - Stardust (spacecraft) (1999): NASA captured cometary dust at hypersonic speeds using 'frozen smoke' aerogel and safely parachuted the samples back to Earth — done (ep190)
 - Venera 4 (1967): the first probe to enter another planet's atmosphere and send back data, transmitting as it fell through Venus's crushing skies — done (ep352)
 - 2001 Mars Odyssey (2001): the longest-continually active spacecraft at another planet has been mapping the Martian surface for over 23 years — dropped (ep489)
-- Project Echo (1960): NASA's first communication satellites were giant, 100-foot-wide metallic balloons that reflected radio signals back to Earth — parked (ep353)
+- Project Echo (1960): NASA's first communication satellites were giant, 100-foot-wide metallic balloons that reflected radio signals back to Earth — making (ep563)
 - Deep Space 1 (1998): NASA launched an experimental probe that used autonomous artificial intelligence to navigate deep space without human commands — done (ep351)
 - Ulysses (spacecraft) (1990): the first probe to fly over the Sun's poles, discovering that solar winds travel twice as fast at the poles than at the equator — dropped (ep502)
 - Apollo 11 (1969): the astronauts were quarantined for three weeks after returning because NASA feared they might bring back Moon germs — dropped (ep431)
