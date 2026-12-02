@@ -1,0 +1,165 @@
+id: ep564
+title: The Forgotten North Star of the Pyramids
+series: Space Myths, Busted
+format: v3
+description: Ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North
+  Star when they were built.
+sources:
+- https://en.wikipedia.org/wiki/Pole_star
+- http://www.space.com/15567-north-star-polaris.html
+- http://stars.astro.illinois.edu/sow/thuban.html
+- https://en.wikipedia.org/wiki/Thuban
+- http://www-istp.gsfc.nasa.gov/stargaze/Sprecess.htm
+hashtags:
+- '#space'
+- '#pyramids'
+- '#astronomy'
+tags:
+- Thuban
+- North Star
+- ancient Egypt
+- Draco
+- pyramids
+- precession
+- stars
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: The pyramids weren't built to match our North Star.
+  emphasis:
+  - North Star
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Spelterini_Pyramids.jpg/1280px-Spelterini_Pyramids.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Spelterini Pyramids.jpg
+      credit: Eduard Spelterini
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Spelterini_Pyramids.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.52
+    focus_y: 0.25
+    box:
+    - 0.38
+    - 0.12
+    - 0.72
+    - 0.35
+- text: Instead, builders aligned giant monuments to a faint star in Draco called Thuban.
+  emphasis:
+  - faint star
+  - Thuban
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Draco-Fieldbook_of_Stars-055.png/1920px-Draco-Fieldbook_of_Stars-055.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Draco-Fieldbook of Stars-055.png
+      credit: William Tyler Olcott
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Draco-Fieldbook_of_Stars-055.png
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.35
+    focus_y: 0.52
+    box:
+    - 0.22
+    - 0.45
+    - 0.42
+    - 0.62
+- text: Earth's rotational axis undergoes a slow twenty-six thousand year wobble.
+  emphasis:
+  - wobble
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/N_pole_precession.png/960px-N_pole_precession.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: N pole precession.png
+      credit: Voproshatel
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:N_pole_precession.png
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 26,000 years
+      small: axial wobble cycle
+- text: This cycle is known as astronomical precession.
+  emphasis:
+  - precession
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/5/51/In_the_High_Heavens_-_Ball_%281910%29_-_Figure_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: In the High Heavens - Ball (1910) - Figure 10.jpg
+      credit: Unknown authorUnknown author
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:In_the_High_Heavens_-_Ball_(1910)_-_Figure_10.jpg
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Around twenty-seven hundred BC, that cosmic shift put Thuban right at the pole.
+  emphasis:
+  - Thuban
+  - pole
+  sfx: riser
+  visual:
+    source: card
+    card:
+      kind: dateline
+      big: 2700 BC
+      small: ancient pyramid era
+    motion: zoom_in
+- text: Today it's too dim to see.
+  emphasis:
+  - too dim
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Hubble_image_of_the_globular_star_cluster_NGC_3201_%28unannotated%29_%28eso1802e%29.jpg/1920px-Hubble_image_of_the_globular_star_cluster_NGC_3201_%28unannotated%29_%28eso1802e%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Hubble image of the globular star cluster NGC 3201 (unannotated) (eso1802e).jpg
+      credit: ESA/NASA
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Hubble_image_of_the_globular_star_cluster_NGC_3201_(unannotated)_(eso1802e).jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Yet ancient pyramids still point to our lost North Star.
+  emphasis:
+  - lost North Star
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.52
+    focus_y: 0.25
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: THE PYRAMIDS' LOST NORTH STAR
