@@ -40,8 +40,9 @@ At most 8. Each is tested against the current rules on comparable Shorts before 
 - End scripts with an explicit provocative question or debate prompt to increase likes per 100 views and stimulate comments.
 - Frame hooks with active crisis or high-stakes action lines rather than static statements to maximize early retention at 5 seconds.
 - Replace final summary beats with a circular cliffhanger loop bridging directly back into the opening hook to improve end retention.
-- Delay scientific debunking until the final seconds in mystery stories to sustain narrative tension and community debate.
 - Move the script's subversion or major discovery to the very first sentence to increase early-second retention and feed distribution.
+- Phrase hooks as curiosity-gap questions rather than negative contradictions to improve viewer emotional payoff and like rates.
+- Delay scientific debunking until the final seconds in mystery stories to sustain narrative tension and community debate.
 - Immediately reward the curiosity raised by the hook in beat 2 to prevent early viewer drop-off.
 
 ## Scoreboard
@@ -87,17 +88,17 @@ contradiction.
 | ep409 | Scale Breaker | statement, scale_ladder | 135 | 49% | 57.2% | 112% | 0 | – |
 | ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 94.5% | 144% | 4 | – |
 | ep429 | Mission Files | statement, mystery | 995 | 49% | 75.3% | 124% | 0 | – |
-| ep460 | Mission Files | statement, story | 90 | 34% | 62.2% | 113% | 0 | Mid-video retention dropped steeply due to slow pacing in descriptive beats, resulting in low distribution. |
-| ep442 | Scale Breaker | statement, story | 870 | 48% | 69.5% | 126% | 1 | Technical details about electrostatic charges slowed narrative pacing and caused retention to fall through the midpoint. |
-| ep513 | Space Got Weird | statement, mystery | 860 | 48% | 114.1% | 170% | 0 | Strong mystery hook and high retention maintained viewership, but the script lacked a prompt for interactive engagement. |
-| ep472 | Mission Files | statement, myth_vs_fact | 108 | 49% | 59.7% | 120% | 1 | Mid-video retention dropped significantly before the conclusion due to slow narrative progression. |
-| ep512 | Mission Files | statement, mystery | 110 | 49% | 74.7% | 120% | 0 | Middle and ending beats failed to maintain viewer retention, lowering average view duration. |
+| ep460 | Mission Files | statement, story | 90 | 34% | 62.2% | 113% | 0 | Quirky hook held early interest, but slow middle pacing and descriptive fluff before the crash sequence caused retention to collapse (AVP 62.18%), severely suppressing early reach. |
+| ep442 | Scale Breaker | statement, story | 870 | 48% | 69.5% | 126% | 1 | Sensory gunpowder hook stopped the swipe, achieving median reach (870 at 27.1h), but electrostatic jargon dragged mid-video pacing and lowered average percentage viewed. |
+| ep513 | Space Got Weird | statement, mystery | 860 | 48% | 114.1% | 170% | 0 | Sahara mystery hook and sustained pacing drove exceptional retention (AVP 114.13%), but a passive ending without an interaction prompt resulted in very low likes. |
+| ep472 | Mission Files | statement, myth_vs_fact | 108 | 49% | 59.7% | 118% | 1 | Decent early hook hold, but delayed payoff of the dead Martian surface slowed mid-pacing, causing steep retention drops (AVP 59.68%) and cutting distribution. |
+| ep512 | Mission Files | statement, mystery | 110 | 49% | 74.7% | 120% | 0 | Political ban hook held early retention, but filler sentences about experiment modules slowed middle momentum and an unclosed loop stunted reach. |
 | ep450 | Scale Breaker | statement, mystery | 10 | 54% | 59.2% | – | 0 | – |
-| ep451 | The Universe Is Terrifying | statement, mystery | 1012 | 42% | 73.0% | 116% | 0 | Explanation beats slowed down the pacing, causing mid-video retention to fall significantly. |
-| ep495 | Space Got Weird | statement, story | 1130 | 44% | 64.9% | 111% | 0 | Strong early reach and total views, but the ending script loop failed to prompt adequate viewer likes. |
-| ep457 | Space Got Weird | contradiction, myth_vs_fact | 1464 | 48% | 94.5% | 128% | 0 | Contradiction hook drove high early reach and views, but resolution timing and ending payload limited likes. |
-| ep466 | The Universe Is Terrifying | statement, mystery | 844 | – | – | – | – | Initial hook secured healthy initial distribution, but the lack of an open question resulted in zero comments. |
-| ep468 | Space Myths, Busted | statement, mystery | 1251 | – | – | – | – | Hook text effectively prevented early swipes and achieved high early reach, though middle transitions lost momentum. |
+| ep451 | The Universe Is Terrifying | statement, mystery | 1012 | 42% | 73.0% | 116% | 0 | Sudden star dimming hook drove strong early reach (1012 at 27.1h) and high likes, though transitional fluff in the plasma explanation softened midpoint retention. |
+| ep495 | Space Got Weird | statement, story | 1130 | 44% | 64.9% | 111% | 0 | High-stakes human drama hook drove strong reach (1130 at 29.6h), but resolving on a passive factual summary depressed like conversions below median. |
+| ep457 | Space Got Weird | contradiction, myth_vs_fact | 1464 | 48% | 94.5% | 128% | 0 | Apollo contradiction hook captured top early reach (1464 at 27.1h) and strong rewatches (AVP 94.55%), though delaying the photo analysis payoff limited comments. |
+| ep466 | The Universe Is Terrifying | statement, mystery | 844 | – | – | – | – | Deep-space hum mystery drove steady reach (844 at 29.5h) and solid likes, but omitting an explicit philosophical debate prompt led to zero comments. |
+| ep468 | Space Myths, Busted | statement, mystery | 1251 | – | – | – | – | Strong paradox hook drove high distribution (1251 at 27.1h) and solid likes, though intermediate star-count statistics slightly slowed transition into the reveal. |
 
 ## Log
 
@@ -287,3 +288,4 @@ contradiction.
 - 2026-12-02: Updated playbook rules and hypotheses using latest review feedback, highlighting the need for immediate action hooks and stronger engagement loops.
 - 2026-12-02: Reviewed 10 recent Shorts (ep488, ep429, ep460, ep442, ep513, ep472, ep512, ep451, ep495, ep457), adding hypotheses on pacing, seamless loops, and engagement calls.
 - 2026-12-03: Updated learning log and reviewed recent performance metrics to refine pacing and engagement hypotheses.
+- 2026-12-03: Logged diagnosis reviews for ep460 through ep468, recomputed recent channel medians, and added curiosity-gap hook framing to hypotheses.

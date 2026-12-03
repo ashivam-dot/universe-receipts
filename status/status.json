@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-03T11:07:05+05:30",
+  "updated_at": "2026-12-03T17:19:50+05:30",
   "day": 63,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M8X6C8014ZF48SXVVW4BD41R",
+    "id": "ta-01M8XTZD5DAQC7N05VV0V4J0FR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-03T11:05:17+05:30",
-    "started_at_utc": "2026-12-03T05:35:17+00:00",
-    "seconds": 108
+    "started_at": "2026-12-03T17:05:14+05:30",
+    "started_at_utc": "2026-12-03T11:35:14+00:00",
+    "seconds": 876
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.7
+      "seconds": 1.9
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "144 posts",
-      "seconds": 2.4
+      "detail": "146 posts",
+      "seconds": 1.4
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep475 to 'Mission Files'; added ep510 to 'Mission Files'",
-      "seconds": 4.8
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 6.1
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep457 language en/None -> en; ep495 language en/None -> en",
-      "seconds": 1.7
+      "detail": "every live Short is in English",
+      "seconds": 0.5
     },
     {
       "name": "on youtube",
@@ -45,14 +45,56 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep450 at 72 h: behind the channel's earlier Shorts at this age: 14 views against a median of 1011 (0.0x); ep451 at 72 h: level with the channel's earlier Shorts at this age: 1056 views against a median of 1010 (1.0x); ep466 at 24 h: level with the channel's earlier Shorts at this age: 844 views against a median of 854 (1.0x); ep468 at 24 h: ahead of the channel's earlier Shorts at this age: 1251 views against a median of 847 (1.5x); learnings: Updated learning log and reviewed recent performance metrics to refine pacing and engagement hypotheses.",
-      "seconds": 47.2
+      "detail": "ep475 at 6 h: not shown yet: 3 views in 9 hours (no source data yet). YouTube hasn't tested it in the Shorts feed, so this says nothing about the script; ep510 at 6 h: ahead of the channel's earlier Shorts at this age: 1246 views against a median of 659 (1.9x)",
+      "seconds": 4.3
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 5.4
+      "seconds": 6.9
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "139 subscribers",
+      "seconds": 12.7
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Logged diagnosis reviews for ep460 through ep468, recomputed recent channel medians, and added curiosity-gap hook framing to hypotheses.",
+      "seconds": 97.6
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "ep510 \"The Astronaut Who Threw a Solar Panel into Space\" broke out: 1,241 views 12 hours after going live, 5.2x the median of its peers at that age (239); queued STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite wit",
+      "seconds": 160.5
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "2 added",
+      "seconds": 406.8
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "2 added",
+      "seconds": 75.0
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-063.md",
+      "seconds": 4.2
     },
     {
       "name": "buffer channel",
@@ -76,30 +118,154 @@
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 10.6
+      "seconds": 3.4
     },
     {
-      "name": "schedule ep422",
+      "name": "start ep536",
       "ok": true,
-      "detail": "2026-12-05T21:30:00-05:00",
-      "seconds": 0.9
+      "detail": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
+      "seconds": 1.8
     },
     {
-      "name": "schedule ep423",
+      "name": "start ep541",
       "ok": true,
-      "detail": "2026-12-06T21:30:00-05:00",
-      "seconds": 0.6
+      "detail": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
+      "seconds": 1.3
+    },
+    {
+      "name": "start ep545",
+      "ok": true,
+      "detail": "Space Shuttle Endeavour (1992): built from spare structural parts after the Challenger disaster, it navigated 12 miles of urban Los Angeles streets to reach its final museum display",
+      "seconds": 1.2
+    },
+    {
+      "name": "start ep546",
+      "ok": true,
+      "detail": "Moon illusion (1962): the Moon on the horizon isn't magnified by Earth's atmosphere, but is an optical illusion created by the human brain that stays the exact same size in photos",
+      "seconds": 1.2
+    },
+    {
+      "name": "start ep547",
+      "ok": true,
+      "detail": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
+      "seconds": 1.4
+    },
+    {
+      "name": "start ep548",
+      "ok": true,
+      "detail": "Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth",
+      "seconds": 1.3
+    },
+    {
+      "name": "start ep551",
+      "ok": true,
+      "detail": "Scintillation (astronomy) (1953): stars don't actually flicker or pulsate in space, as their steady light is distorted entirely by turbulent pockets of air in Earth's atmosphere",
+      "seconds": 1.2
+    },
+    {
+      "name": "start ep552",
+      "ok": true,
+      "detail": "CfA2 Great Wall (1989): a colossal sheet of galaxies over 500 million light-years long that was the largest structure in the universe when discovered",
+      "seconds": 1.3
+    },
+    {
+      "name": "start ep553",
+      "ok": true,
+      "detail": "Fallen Astronaut (1971): a secret aluminum sculpture is the only confirmed art piece left on the Moon, placed there without NASA's permission as a memorial that sparked a massive legal controversy",
+      "seconds": 1.3
+    },
+    {
+      "name": "start ep554",
+      "ok": true,
+      "detail": "Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind",
+      "seconds": 1.2
+    },
+    {
+      "name": "start ep558",
+      "ok": true,
+      "detail": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
+      "seconds": 1.2
+    },
+    {
+      "name": "start ep559",
+      "ok": true,
+      "detail": "Pluto (1930): despite being famous worldwide as a planet for 76 years, Pluto's total surface area is smaller than the country of Russia",
+      "seconds": 1.4
+    },
+    {
+      "name": "start ep560",
+      "ok": true,
+      "detail": "Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data",
+      "seconds": 1.3
+    },
+    {
+      "name": "start ep561",
+      "ok": true,
+      "detail": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
+      "seconds": 1.2
+    },
+    {
+      "name": "start ep562",
+      "ok": true,
+      "detail": "STS-51-A (1984): NASA astronauts executed a first-of-its-kind salvage mission to physically capture two lost satellites and bring them back to Earth for an insurance payout",
+      "seconds": 1.2
+    },
+    {
+      "name": "start ep563",
+      "ok": true,
+      "detail": "Project Echo (1960): NASA's first communication satellites were giant, 100-foot-wide metallic balloons that reflected radio signals back to Earth",
+      "seconds": 1.2
+    },
+    {
+      "name": "start ep564",
+      "ok": true,
+      "detail": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
+      "seconds": 1.2
+    },
+    {
+      "name": "start ep565",
+      "ok": true,
+      "detail": "Voyager 2 (2018): on Dec 10, Voyager 2 crossed the heliopause into interstellar space with its working plasma instrument intact, giving scientists their first direct look at deep space particle flow",
+      "seconds": 1.2
+    },
+    {
+      "name": "start ep566",
+      "ok": true,
+      "detail": "Betelgeuse (2022): the iconic red supergiant is so vast that if swapped with our Sun, its surface would swallow the orbit of Jupiter",
+      "seconds": 1.3
+    },
+    {
+      "name": "start ep567",
+      "ok": true,
+      "detail": "International Space Station (2018): astronauts discovered a mysterious, man-made drill hole in a docked capsule that was slowly leaking the station's air into the vacuum of space",
+      "seconds": 1.2
+    },
+    {
+      "name": "start ep568",
+      "ok": true,
+      "detail": "T Coronae Borealis (1946): a 'Blaze Star' that is currently priming for a massive, naked-eye explosion",
+      "seconds": 1.4
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 3.4
     }
   ],
   "errors": [],
   "owner_action": [],
-  "notes": [],
+  "notes": [
+    "Buffer is full (10 queued); 31 waiting",
+    "Buffer is full (10 queued); 31 waiting"
+  ],
   "inventory": {
     "total": 41,
     "in_buffer": 10,
     "waiting": 31,
     "target": 14,
-    "making": [
+    "making": [],
+    "remote": [
       "ep536",
       "ep541",
       "ep545",
@@ -116,9 +282,12 @@
       "ep561",
       "ep562",
       "ep563",
-      "ep564"
-    ],
-    "remote": []
+      "ep564",
+      "ep565",
+      "ep566",
+      "ep567",
+      "ep568"
+    ]
   },
   "queue": [
     {
@@ -361,52 +530,252 @@
     }
   ],
   "made": [],
-  "spawned": [],
-  "in_cloud": [],
-  "published": [
+  "spawned": [
     {
-      "id": "ep422",
-      "title": "Saturn Glows With Its Own Internal Rain",
-      "due_at": "2026-12-05T21:30:00-05:00"
+      "id": "ep536",
+      "topic": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
+      "call_id": "fc-01M8XVSFHA03NA31PQ34ZHAGWA"
     },
     {
-      "id": "ep423",
-      "title": "Why Our Galaxy's Giant Black Hole Is Tiny",
-      "due_at": "2026-12-06T21:30:00-05:00"
+      "id": "ep541",
+      "topic": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
+      "call_id": "fc-01M8XVSGV537XC4NTRNE5V6B7C"
+    },
+    {
+      "id": "ep545",
+      "topic": "Space Shuttle Endeavour (1992): built from spare structural parts after the Challenger disaster, it navigated 12 miles of urban Los Angeles streets to reach its final museum display",
+      "call_id": "fc-01M8XVSJ0J6P2T03PZ1N5YVFDD"
+    },
+    {
+      "id": "ep546",
+      "topic": "Moon illusion (1962): the Moon on the horizon isn't magnified by Earth's atmosphere, but is an optical illusion created by the human brain that stays the exact same size in photos",
+      "call_id": "fc-01M8XVSK7MY21K16B1F0CZNJ5F"
+    },
+    {
+      "id": "ep547",
+      "topic": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
+      "call_id": "fc-01M8XVSMKT2ZMZ4WBCFZAPMP66"
+    },
+    {
+      "id": "ep548",
+      "topic": "Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth",
+      "call_id": "fc-01M8XVSNW0WVG7FP5DTAYV2Z3B"
+    },
+    {
+      "id": "ep551",
+      "topic": "Scintillation (astronomy) (1953): stars don't actually flicker or pulsate in space, as their steady light is distorted entirely by turbulent pockets of air in Earth's atmosphere",
+      "call_id": "fc-01M8XVSQ2S031SEQ3FXFKTQH0Q"
+    },
+    {
+      "id": "ep552",
+      "topic": "CfA2 Great Wall (1989): a colossal sheet of galaxies over 500 million light-years long that was the largest structure in the universe when discovered",
+      "call_id": "fc-01M8XVSRAMMN34DXA696Z4C338"
+    },
+    {
+      "id": "ep553",
+      "topic": "Fallen Astronaut (1971): a secret aluminum sculpture is the only confirmed art piece left on the Moon, placed there without NASA's permission as a memorial that sparked a massive legal controversy",
+      "call_id": "fc-01M8XVSSHTEEZ804T1DZ3Q9S3X"
+    },
+    {
+      "id": "ep554",
+      "topic": "Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind",
+      "call_id": "fc-01M8XVSTR25JY72Z5WVBMBFRVY"
+    },
+    {
+      "id": "ep558",
+      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
+      "call_id": "fc-01M8XVSVYK4TC4CDQ4EVGBHARS"
+    },
+    {
+      "id": "ep559",
+      "topic": "Pluto (1930): despite being famous worldwide as a planet for 76 years, Pluto's total surface area is smaller than the country of Russia",
+      "call_id": "fc-01M8XVSXA1724BQ1085Y4P6F2X"
+    },
+    {
+      "id": "ep560",
+      "topic": "Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data",
+      "call_id": "fc-01M8XVSYH7H1XH2NQAAGMEXE01"
+    },
+    {
+      "id": "ep561",
+      "topic": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
+      "call_id": "fc-01M8XVSZRCPJ6WSTB1XJX4V8G9"
+    },
+    {
+      "id": "ep562",
+      "topic": "STS-51-A (1984): NASA astronauts executed a first-of-its-kind salvage mission to physically capture two lost satellites and bring them back to Earth for an insurance payout",
+      "call_id": "fc-01M8XVT0YJSWQ379Y062JJRKNB"
+    },
+    {
+      "id": "ep563",
+      "topic": "Project Echo (1960): NASA's first communication satellites were giant, 100-foot-wide metallic balloons that reflected radio signals back to Earth",
+      "call_id": "fc-01M8XVT254Y3B8N06PXCFKTC77"
+    },
+    {
+      "id": "ep564",
+      "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
+      "call_id": "fc-01M8XVT3BKV1RD9V7ER0VCF2E3"
+    },
+    {
+      "id": "ep565",
+      "topic": "Voyager 2 (2018): on Dec 10, Voyager 2 crossed the heliopause into interstellar space with its working plasma instrument intact, giving scientists their first direct look at deep space particle flow",
+      "call_id": "fc-01M8XVT4HR9TWJ51ZQ1CYEDGJH"
+    },
+    {
+      "id": "ep566",
+      "topic": "Betelgeuse (2022): the iconic red supergiant is so vast that if swapped with our Sun, its surface would swallow the orbit of Jupiter",
+      "call_id": "fc-01M8XVT5S1JECNY5V4CVSEKZ9F"
+    },
+    {
+      "id": "ep567",
+      "topic": "International Space Station (2018): astronauts discovered a mysterious, man-made drill hole in a docked capsule that was slowly leaking the station's air into the vacuum of space",
+      "call_id": "fc-01M8XVT6YSZDBKEH8P4P8YJNG7"
+    },
+    {
+      "id": "ep568",
+      "topic": "T Coronae Borealis (1946): a 'Blaze Star' that is currently priming for a massive, naked-eye explosion",
+      "call_id": "fc-01M8XVT895J5DYABPPWNBADCTP"
     }
   ],
+  "in_cloud": [
+    {
+      "id": "ep536",
+      "topic": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
+      "spawned_at": "2026-12-03T17:19:14+05:30"
+    },
+    {
+      "id": "ep541",
+      "topic": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
+      "spawned_at": "2026-12-03T17:19:16+05:30"
+    },
+    {
+      "id": "ep545",
+      "topic": "Space Shuttle Endeavour (1992): built from spare structural parts after the Challenger disaster, it navigated 12 miles of urban Los Angeles streets to reach its final museum display",
+      "spawned_at": "2026-12-03T17:19:17+05:30"
+    },
+    {
+      "id": "ep546",
+      "topic": "Moon illusion (1962): the Moon on the horizon isn't magnified by Earth's atmosphere, but is an optical illusion created by the human brain that stays the exact same size in photos",
+      "spawned_at": "2026-12-03T17:19:18+05:30"
+    },
+    {
+      "id": "ep547",
+      "topic": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
+      "spawned_at": "2026-12-03T17:19:20+05:30"
+    },
+    {
+      "id": "ep548",
+      "topic": "Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth",
+      "spawned_at": "2026-12-03T17:19:21+05:30"
+    },
+    {
+      "id": "ep551",
+      "topic": "Scintillation (astronomy) (1953): stars don't actually flicker or pulsate in space, as their steady light is distorted entirely by turbulent pockets of air in Earth's atmosphere",
+      "spawned_at": "2026-12-03T17:19:22+05:30"
+    },
+    {
+      "id": "ep552",
+      "topic": "CfA2 Great Wall (1989): a colossal sheet of galaxies over 500 million light-years long that was the largest structure in the universe when discovered",
+      "spawned_at": "2026-12-03T17:19:23+05:30"
+    },
+    {
+      "id": "ep553",
+      "topic": "Fallen Astronaut (1971): a secret aluminum sculpture is the only confirmed art piece left on the Moon, placed there without NASA's permission as a memorial that sparked a massive legal controversy",
+      "spawned_at": "2026-12-03T17:19:25+05:30"
+    },
+    {
+      "id": "ep554",
+      "topic": "Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind",
+      "spawned_at": "2026-12-03T17:19:26+05:30"
+    },
+    {
+      "id": "ep558",
+      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
+      "spawned_at": "2026-12-03T17:19:27+05:30"
+    },
+    {
+      "id": "ep559",
+      "topic": "Pluto (1930): despite being famous worldwide as a planet for 76 years, Pluto's total surface area is smaller than the country of Russia",
+      "spawned_at": "2026-12-03T17:19:29+05:30"
+    },
+    {
+      "id": "ep560",
+      "topic": "Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data",
+      "spawned_at": "2026-12-03T17:19:30+05:30"
+    },
+    {
+      "id": "ep561",
+      "topic": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
+      "spawned_at": "2026-12-03T17:19:31+05:30"
+    },
+    {
+      "id": "ep562",
+      "topic": "STS-51-A (1984): NASA astronauts executed a first-of-its-kind salvage mission to physically capture two lost satellites and bring them back to Earth for an insurance payout",
+      "spawned_at": "2026-12-03T17:19:32+05:30"
+    },
+    {
+      "id": "ep563",
+      "topic": "Project Echo (1960): NASA's first communication satellites were giant, 100-foot-wide metallic balloons that reflected radio signals back to Earth",
+      "spawned_at": "2026-12-03T17:19:34+05:30"
+    },
+    {
+      "id": "ep564",
+      "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
+      "spawned_at": "2026-12-03T17:19:35+05:30"
+    },
+    {
+      "id": "ep565",
+      "topic": "Voyager 2 (2018): on Dec 10, Voyager 2 crossed the heliopause into interstellar space with its working plasma instrument intact, giving scientists their first direct look at deep space particle flow",
+      "spawned_at": "2026-12-03T17:19:36+05:30"
+    },
+    {
+      "id": "ep566",
+      "topic": "Betelgeuse (2022): the iconic red supergiant is so vast that if swapped with our Sun, its surface would swallow the orbit of Jupiter",
+      "spawned_at": "2026-12-03T17:19:37+05:30"
+    },
+    {
+      "id": "ep567",
+      "topic": "International Space Station (2018): astronauts discovered a mysterious, man-made drill hole in a docked capsule that was slowly leaking the station's air into the vacuum of space",
+      "spawned_at": "2026-12-03T17:19:38+05:30"
+    },
+    {
+      "id": "ep568",
+      "topic": "T Coronae Borealis (1946): a 'Blaze Star' that is currently priming for a massive, naked-eye explosion",
+      "spawned_at": "2026-12-03T17:19:40+05:30"
+    }
+  ],
+  "published": [],
   "live": 136,
   "failed_posts": [],
   "not_live": [],
   "llm": {
     "calls": 4,
     "by_model": {
-      "gemini-3.5-flash-lite": 4
+      "gemini-3.7-flash": 1,
+      "gemini-3-flash-preview": 3
     },
-    "out_of_quota": [
-      "gemini-3-flash-preview",
-      "gemini-3.5-flash",
-      "gemini-3.6-flash",
-      "gemini-3.7-flash",
-      "gemini-3.8-flash",
-      "gemini-flash-latest"
-    ]
+    "out_of_quota": []
   },
   "renders": {
     "modal": 0,
     "runner": 0
   },
-  "daily_done": "2026-12-02",
+  "daily_done": "2026-12-03",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 2.11,
+    "metered": 2.15,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": null,
+  "capacity": {
+    "cloud": 215,
+    "runner": 0,
+    "runner_minutes": 0,
+    "modal_credit_left": 25.85
+  },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 28,
-  "parked_topics": 38
+  "open_topics": 31,
+  "parked_topics": 37
 }
