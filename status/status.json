@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-03T23:09:11+05:30",
-  "day": 63,
+  "updated_at": "2026-12-04T05:06:20+05:30",
+  "day": 64,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M8YFJJV1X9YGN8ETGGB9G3VR",
+    "id": "ta-01M8Z45W8BHWNDEZWZND1S9C9R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-03T23:05:15+05:30",
-    "started_at_utc": "2026-12-03T17:35:15+00:00",
-    "seconds": 236
+    "started_at": "2026-12-04T05:05:15+05:30",
+    "started_at_utc": "2026-12-03T23:35:15+00:00",
+    "seconds": 65
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.3
+      "seconds": 1.3
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "146 posts",
-      "seconds": 1.3
+      "seconds": 0.7
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 3.8
+      "seconds": 4.2
     },
     {
       "name": "languages",
@@ -40,108 +40,62 @@
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep544 at 24 h: behind the channel's earlier Shorts at this age: 146 views against a median of 854 (0.2x); learnings: Reviewed recent performance data across latest Shorts and maintained active rules and hypotheses without adding premature promotions.",
-      "seconds": 90.5
+      "detail": "no checkpoint due",
+      "seconds": 2.9
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep536 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep541 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep545 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ",
-      "seconds": 68.5
+      "detail": "ep564 unfinished (RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10); ep569 rejected (research: only 0 claims have two different sites); ep570 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep571 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has fr",
+      "seconds": 14.7
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "preflight ep482",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 1.7
+      "seconds": 0.4
     },
     {
       "name": "preflight ep491",
       "ok": true,
-      "detail": "video downloads whole (14 MB in 1 s)",
-      "seconds": 1.6
+      "detail": "video still hosted",
+      "seconds": 0.3
     },
     {
       "name": "preflight ep515",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.6
+      "seconds": 0.3
     },
     {
       "name": "preflight ep516",
       "ok": true,
-      "detail": "video downloads whole (11 MB in 2 s)",
-      "seconds": 1.9
+      "detail": "video still hosted",
+      "seconds": 0.4
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 2.7
-    },
-    {
-      "name": "start ep564",
-      "ok": true,
-      "detail": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
-      "seconds": 4.0
-    },
-    {
-      "name": "start ep569",
-      "ok": true,
-      "detail": "Abell 35 (1966): a ghostly planetary nebula that is being physically abandoned by its own star",
-      "seconds": 1.4
-    },
-    {
-      "name": "start ep570",
-      "ok": true,
-      "detail": "COSTAR (1993): to fix the blurry vision of the Hubble Space Telescope, NASA installed a device containing ten tiny, high-precision mirrors that acted like a pair of prescription glasses",
-      "seconds": 1.3
-    },
-    {
-      "name": "start ep571",
-      "ok": true,
-      "detail": "STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed",
-      "seconds": 1.7
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
-      "seconds": 2.7
+      "seconds": 3.0
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "ep536 stopped on Gemini's free quota; it resumes in a later run",
-    "ep541 stopped on Gemini's free quota; it resumes in a later run",
-    "ep545 stopped on Gemini's free quota; it resumes in a later run",
-    "ep548 stopped on Gemini's free quota; it resumes in a later run",
-    "ep552 stopped on Gemini's free quota; it resumes in a later run",
-    "ep553 stopped on Gemini's free quota; it resumes in a later run",
-    "ep554 stopped on Gemini's free quota; it resumes in a later run",
-    "ep558 stopped on Gemini's free quota; it resumes in a later run",
-    "ep559 stopped on Gemini's free quota; it resumes in a later run",
-    "ep560 stopped on Gemini's free quota; it resumes in a later run",
-    "ep563 stopped on Gemini's free quota; it resumes in a later run",
-    "ep565 stopped on Gemini's free quota; it resumes in a later run",
-    "ep566 stopped on Gemini's free quota; it resumes in a later run",
-    "ep567 stopped on Gemini's free quota; it resumes in a later run",
-    "ep568 stopped on Gemini's free quota; it resumes in a later run",
-    "Buffer is full (10 queued); 33 waiting",
-    "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset",
-    "room for 4 of the 5 Shorts wanted: Modal's credit covers 209, this run's share of the Actions minutes 0",
+    "ep570 stopped on Gemini's free quota; it resumes in a later run",
+    "ep571 stopped on Gemini's free quota; it resumes in a later run",
     "Buffer is full (10 queued); 33 waiting"
   ],
   "inventory": {
@@ -161,17 +115,15 @@
       "ep559",
       "ep560",
       "ep563",
+      "ep564",
       "ep565",
       "ep566",
       "ep567",
-      "ep568"
-    ],
-    "remote": [
-      "ep564",
-      "ep569",
+      "ep568",
       "ep570",
       "ep571"
-    ]
+    ],
+    "remote": []
   },
   "queue": [
     {
@@ -427,266 +379,64 @@
   ],
   "made": [
     {
-      "id": "ep536",
+      "id": "ep564",
       "outcome": "unfinished",
-      "topic": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep541",
-      "outcome": "unfinished",
-      "topic": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep545",
-      "outcome": "unfinished",
-      "topic": "Space Shuttle Endeavour (1992): built from spare structural parts after the Challenger disaster, it navigated 12 miles of urban Los Angeles streets to reach its final museum display",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep546",
-      "outcome": "rejected",
-      "topic": "Moon illusion (1962): the Moon on the horizon isn't magnified by Earth's atmosphere, but is an optical illusion created by the human brain that stays the exact same size in photos",
-      "reason": "low scores: visuals"
-    },
-    {
-      "id": "ep547",
-      "outcome": "rejected",
-      "topic": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
-      "reason": "low scores: visuals; 3 frame problems"
-    },
-    {
-      "id": "ep548",
-      "outcome": "unfinished",
-      "topic": "Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep551",
-      "outcome": "ready",
-      "topic": "Scintillation (astronomy) (1953): stars don't actually flicker or pulsate in space, as their steady light is distorted entirely by turbulent pockets of air in Earth's atmosphere",
-      "title": "The Great Starlight Illusion",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796299479/universereceipts/ep551-4e14c6c9.mp4"
-    },
-    {
-      "id": "ep552",
-      "outcome": "unfinished",
-      "topic": "CfA2 Great Wall (1989): a colossal sheet of galaxies over 500 million light-years long that was the largest structure in the universe when discovered",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep553",
-      "outcome": "unfinished",
-      "topic": "Fallen Astronaut (1971): a secret aluminum sculpture is the only confirmed art piece left on the Moon, placed there without NASA's permission as a memorial that sparked a massive legal controversy",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep554",
-      "outcome": "unfinished",
-      "topic": "Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep558",
-      "outcome": "unfinished",
-      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep559",
-      "outcome": "unfinished",
-      "topic": "Pluto (1930): despite being famous worldwide as a planet for 76 years, Pluto's total surface area is smaller than the country of Russia",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep560",
-      "outcome": "unfinished",
-      "topic": "Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep561",
-      "outcome": "unfinished",
-      "topic": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
+      "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
       "reason": "RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10",
       "quota": false,
       "overloaded": false
     },
     {
-      "id": "ep562",
-      "outcome": "ready",
-      "topic": "STS-51-A (1984): NASA astronauts executed a first-of-its-kind salvage mission to physically capture two lost satellites and bring them back to Earth for an insurance payout",
-      "title": "The Astronauts Who Stole Two Satellites",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796299468/universereceipts/ep562-e7be1faa.mp4"
-    },
-    {
-      "id": "ep563",
-      "outcome": "unfinished",
-      "topic": "Project Echo (1960): NASA's first communication satellites were giant, 100-foot-wide metallic balloons that reflected radio signals back to Earth",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep564",
-      "outcome": "unfinished",
-      "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
-      "reason": "RuntimeError: ep564: every take said things that aren't in the script",
-      "quota": false,
-      "overloaded": false
-    },
-    {
-      "id": "ep565",
-      "outcome": "unfinished",
-      "topic": "Voyager 2 (2018): on Dec 10, Voyager 2 crossed the heliopause into interstellar space with its working plasma instrument intact, giving scientists their first direct look at deep space particle flow",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep566",
-      "outcome": "unfinished",
-      "topic": "Betelgeuse (2022): the iconic red supergiant is so vast that if swapped with our Sun, its surface would swallow the orbit of Jupiter",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep567",
-      "outcome": "unfinished",
-      "topic": "International Space Station (2018): astronauts discovered a mysterious, man-made drill hole in a docked capsule that was slowly leaking the station's air into the vacuum of space",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep568",
-      "outcome": "unfinished",
-      "topic": "T Coronae Borealis (1946): a 'Blaze Star' that is currently priming for a massive, naked-eye explosion",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    }
-  ],
-  "spawned": [
-    {
-      "id": "ep564",
-      "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
-      "call_id": "fc-01M8YFSVPMQNEH44NMVV0DXZ9T"
-    },
-    {
       "id": "ep569",
+      "outcome": "rejected",
       "topic": "Abell 35 (1966): a ghostly planetary nebula that is being physically abandoned by its own star",
-      "call_id": "fc-01M8YFSX3XSWMYM2FHC2XCGN3N"
+      "reason": "research: only 0 claims have two different sites"
     },
     {
       "id": "ep570",
+      "outcome": "unfinished",
       "topic": "COSTAR (1993): to fix the blurry vision of the Hubble Space Telescope, NASA installed a device containing ten tiny, high-precision mirrors that acted like a pair of prescription glasses",
-      "call_id": "fc-01M8YFSYD6NX1EFWQFT08B4SCQ"
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
     },
     {
       "id": "ep571",
+      "outcome": "unfinished",
       "topic": "STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed",
-      "call_id": "fc-01M8YFT02J8TDGMTK0TZ2G4RT9"
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
     }
   ],
-  "in_cloud": [
-    {
-      "id": "ep564",
-      "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
-      "spawned_at": "2026-12-03T23:08:58+05:30"
-    },
-    {
-      "id": "ep569",
-      "topic": "Abell 35 (1966): a ghostly planetary nebula that is being physically abandoned by its own star",
-      "spawned_at": "2026-12-03T23:09:00+05:30"
-    },
-    {
-      "id": "ep570",
-      "topic": "COSTAR (1993): to fix the blurry vision of the Hubble Space Telescope, NASA installed a device containing ten tiny, high-precision mirrors that acted like a pair of prescription glasses",
-      "spawned_at": "2026-12-03T23:09:01+05:30"
-    },
-    {
-      "id": "ep571",
-      "topic": "STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed",
-      "spawned_at": "2026-12-03T23:09:03+05:30"
-    }
-  ],
+  "spawned": [],
+  "in_cloud": [],
   "published": [],
   "live": 136,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 48,
+    "calls": 13,
     "by_model": {
-      "gemini-3.5-flash-lite": 27,
-      "gemini-3.7-flash": 2,
-      "gemini-3.6-flash": 5,
-      "gemini-3.8-flash": 1,
-      "gemini-3-flash-preview": 12,
-      "gemini-3.5-flash": 1
+      "gemini-3.5-flash-lite": 8,
+      "gemini-flash-lite-latest": 5
     },
-    "out_of_quota": [
-      "gemini-3-flash-preview",
-      "gemini-3.5-flash",
-      "gemini-3.7-flash",
-      "gemini-flash-latest"
-    ]
+    "out_of_quota": []
   },
   "renders": {
-    "modal": 27,
+    "modal": 2,
     "runner": 0
   },
   "daily_done": "2026-12-03",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 2.9,
+    "metered": 2.97,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": {
-    "cloud": 209,
-    "runner": 0,
-    "runner_minutes": 0,
-    "modal_credit_left": 25.1
-  },
-  "starved": 1,
+  "capacity": null,
+  "starved": 0,
   "made_here": 0,
   "open_topics": 28,
   "parked_topics": 39

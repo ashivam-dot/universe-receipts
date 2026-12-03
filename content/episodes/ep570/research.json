@@ -1,0 +1,188 @@
+{
+  "viable": true,
+  "reason": "The sources provide enough verifiable facts to construct a 45-second script with more than 10 well-supported claims.",
+  "story": "When NASA launched the Hubble Space Telescope in 1990, its primary mirror was ground to the wrong shape, introducing severe spherical aberration that crippled its vision and turned the agency into a laughingstock. Desperate for a fix, an optical engineer named James Crocker was taking a shower in a German hotel when he noticed how an adjustable showerhead slid along a vertical rod. That inspired COSTAR: a telephone booth-sized device containing ten tiny, high-precision mirrors. Flown up on space shuttle mission STS-61 in December 1993, COSTAR folded out on robotic arms to intercept and correct the distorted beams of light for Hubble's remaining instruments. Paired with a separate fix in the new Wide Field Planetary Camera 2, the rescue mission worked beyond expectations. Senator Barbara Mikulski famously declared it was like putting on contact lenses, completely redeeming NASA and saving the telescope.",
+  "angle": "An engineer solved a multi-million-dollar NASA crisis by looking at a hotel showerhead.",
+  "claims": [
+    {
+      "claim": "The Hubble Space Telescope was launched in the spring of 1990.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The primary mirror of the Hubble Space Telescope was ground to the wrong shape, causing spherical aberration.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "James Crocker, a senior optical engineer at Ball Aerospace Corporation, conceived of the COSTAR design while taking a shower in a German hotel.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The budgeted cost of the COSTAR was US$50,000,000.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "To fit COSTAR onto the telescope, the High Speed Photometer was removed.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "COSTAR was roughly the size of a telephone booth.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "COSTAR utilized a total of ten correction mirrors with diameters ranging from approximately 18 to 24 mm.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "COSTAR was flown to the telescope on the Space Shuttle Endeavour during servicing mission STS-61 on December 2, 1993.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Ball Aerospace Corp. was selected as the prime contractor for COSTAR, taking 26 months to develop.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Senator Barbara Mikulski compared the post-repair images to putting on glasses or contact lenses.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "COSTAR was removed from Hubble in 2009 during the fifth servicing mission and placed on display in the Smithsonian's National Air and Space Museum.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The mirror defect was later determined to be caused by a small, undocumented 3 mm-wide washer in a null corrector used during fabrication.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "disputed": [
+    "Source S3 asserts that the Wide Field Planetary Camera 2 (WFPC 2) was the true hero that saved Hubble's reputation through public pictures, whereas S1 and S2 emphasize the collective triumph of the servicing mission and COSTAR. The script should attribute the viewpoint regarding WFPC 2 as the primary public savior according to certain program scientists."
+  ],
+  "visuals": [
+    {
+      "subject": "Hubble Space Telescope in orbit",
+      "queries": [
+        "Hubble Space Telescope in orbit",
+        "HST deployed from Discovery"
+      ]
+    },
+    {
+      "subject": "COSTAR hardware illustration",
+      "queries": [
+        "COSTAR instrument Hubble",
+        "Corrective Optics Space Telescope Axial Replacement"
+      ]
+    },
+    {
+      "subject": "Space Shuttle mission STS-61 patch",
+      "queries": [
+        "STS-61 mission patch",
+        "STS 61 insignia"
+      ]
+    },
+    {
+      "subject": "Astronaut working on Hubble during servicing mission",
+      "queries": [
+        "STS-61 spacewalk Hubble",
+        "Story Musgrave Hubble repair"
+      ]
+    },
+    {
+      "subject": "Before and after comparison of Hubble blurry star image",
+      "queries": [
+        "Hubble spherical aberration before after",
+        "Hubble first light blurry star"
+      ]
+    },
+    {
+      "subject": "Wide Field Planetary Camera 2",
+      "queries": [
+        "WFPC2 instrument Hubble",
+        "Wide Field Planetary Camera 2"
+      ]
+    },
+    {
+      "subject": "National Air and Space Museum exhibition",
+      "queries": [
+        "COSTAR Smithsonian National Air and Space Museum",
+        "Hubble backup hardware Smithsonian"
+      ]
+    },
+    {
+      "subject": "Canadarm deploying instruments on Hubble",
+      "queries": [
+        "Canadarm Hubble servicing mission",
+        "STS-61 robot arm Hubble"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1",
+      "url": "https://en.wikipedia.org/wiki/Corrective_Optics_Space_Telescope_Axial_Replacement",
+      "title": "Corrective Optics Space Telescope Axial Replacement",
+      "site": "wikipedia.org"
+    },
+    {
+      "label": "S2",
+      "url": "https://history.nasa.gov/SP-4219/Chapter16.html",
+      "title": "The Hubble Space Telescope Servicing Mission",
+      "site": "nasa.gov"
+    },
+    {
+      "label": "S3",
+      "url": "https://www.cbsnews.com/news/an-ingenius-fix-for-hubbles-famously-flawed-vision/",
+      "title": "How NASA fixed Hubble's flawed vision - and reputation",
+      "site": "cbsnews.com"
+    }
+  ],
+  "topic": "COSTAR (1993): to fix the blurry vision of the Hubble Space Telescope, NASA installed a device containing ten tiny, high-precision mirrors that acted like a pair of prescription glasses",
+  "series": "Mission Files"
+}
