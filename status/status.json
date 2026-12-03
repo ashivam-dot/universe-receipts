@@ -1,105 +1,103 @@
 {
-  "updated_at": "2026-12-03T05:06:40+05:30",
+  "updated_at": "2026-12-03T11:07:05+05:30",
   "day": 63,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M8WHS1YP7X7ECFY1SJ9D9F7R",
+    "id": "ta-01M8X6C8014ZF48SXVVW4BD41R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-03T05:05:21+05:30",
-    "started_at_utc": "2026-12-02T23:35:21+00:00",
-    "seconds": 79
+    "started_at": "2026-12-03T11:05:17+05:30",
+    "started_at_utc": "2026-12-03T05:35:17+00:00",
+    "seconds": 108
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 3.5
+      "seconds": 2.7
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "144 posts",
-      "seconds": 2.5
+      "seconds": 2.4
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.7
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep475 to 'Mission Files'; added ep510 to 'Mission Files'",
+      "seconds": 4.8
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.6
+      "detail": "ep457 language en/None -> en; ep495 language en/None -> en",
+      "seconds": 1.7
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep544 at 6 h: not shown yet: 0 views in 6 hours (no source data yet). YouTube hasn't tested it in the Shorts feed, so this says nothing about the script",
-      "seconds": 4.8
+      "detail": "ep450 at 72 h: behind the channel's earlier Shorts at this age: 14 views against a median of 1011 (0.0x); ep451 at 72 h: level with the channel's earlier Shorts at this age: 1056 views against a median of 1010 (1.0x); ep466 at 24 h: level with the channel's earlier Shorts at this age: 844 views against a median of 854 (1.0x); ep468 at 24 h: ahead of the channel's earlier Shorts at this age: 1251 views against a median of 847 (1.5x); learnings: Updated learning log and reviewed recent performance metrics to refine pacing and engagement hypotheses.",
+      "seconds": 47.2
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep561 unfinished (RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10); ep564 unfinished (RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-lite-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10)",
-      "seconds": 15.8
+      "detail": "nothing in the cloud",
+      "seconds": 5.4
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.6
-    },
-    {
-      "name": "preflight ep475",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 1.0
+      "seconds": 0.2
     },
     {
       "name": "preflight ep482",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.7
-    },
-    {
-      "name": "preflight ep510",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.7
+      "seconds": 0.6
     },
     {
       "name": "preflight ep515",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.7
+      "seconds": 0.5
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 3.2
+      "seconds": 10.6
+    },
+    {
+      "name": "schedule ep422",
+      "ok": true,
+      "detail": "2026-12-05T21:30:00-05:00",
+      "seconds": 0.9
+    },
+    {
+      "name": "schedule ep423",
+      "ok": true,
+      "detail": "2026-12-06T21:30:00-05:00",
+      "seconds": 0.6
     }
   ],
   "errors": [],
   "owner_action": [],
-  "notes": [
-    "Buffer is full (10 queued); 33 waiting"
-  ],
+  "notes": [],
   "inventory": {
-    "total": 43,
+    "total": 41,
     "in_buffer": 10,
-    "waiting": 33,
+    "waiting": 31,
     "target": 14,
     "making": [
       "ep536",
@@ -123,16 +121,6 @@
     "remote": []
   },
   "queue": [
-    {
-      "id": "ep510",
-      "title": "The Astronaut Who Threw a Solar Panel into Space",
-      "due_at": "2026-12-02T19:00:00-05:00"
-    },
-    {
-      "id": "ep475",
-      "title": "Waking Voyager 1 Engines After 37 Years",
-      "due_at": "2026-12-02T21:30:00-05:00"
-    },
     {
       "id": "ep515",
       "title": "The NASA Lander That Cut Its Own Engines",
@@ -159,9 +147,19 @@
       "due_at": "2026-12-05T19:00:00-05:00"
     },
     {
+      "id": "ep422",
+      "title": "Saturn Glows With Its Own Internal Rain",
+      "due_at": "2026-12-05T21:30:00-05:00"
+    },
+    {
       "id": "ep519",
       "title": "The Spacecraft That Bombed an Asteroid",
       "due_at": "2026-12-06T19:00:00-05:00"
+    },
+    {
+      "id": "ep423",
+      "title": "Why Our Galaxy's Giant Black Hole Is Tiny",
+      "due_at": "2026-12-06T21:30:00-05:00"
     },
     {
       "id": "ep530",
@@ -198,18 +196,6 @@
       "title": "How NASA Slung Voyager 1 Into Deep Space",
       "series": "Mission Files",
       "score": 20
-    },
-    {
-      "id": "ep422",
-      "title": "Saturn Glows With Its Own Internal Rain",
-      "series": "Space Got Weird",
-      "score": 24
-    },
-    {
-      "id": "ep423",
-      "title": "Why Our Galaxy's Giant Black Hole Is Tiny",
-      "series": "Scale Breaker",
-      "score": 24
     },
     {
       "id": "ep425",
@@ -374,36 +360,37 @@
       "score": 23
     }
   ],
-  "made": [
-    {
-      "id": "ep561",
-      "outcome": "unfinished",
-      "topic": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
-      "reason": "RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10",
-      "quota": false,
-      "overloaded": false
-    },
-    {
-      "id": "ep564",
-      "outcome": "unfinished",
-      "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
-      "reason": "RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-lite-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10",
-      "quota": false,
-      "overloaded": false
-    }
-  ],
+  "made": [],
   "spawned": [],
   "in_cloud": [],
-  "published": [],
-  "live": 134,
+  "published": [
+    {
+      "id": "ep422",
+      "title": "Saturn Glows With Its Own Internal Rain",
+      "due_at": "2026-12-05T21:30:00-05:00"
+    },
+    {
+      "id": "ep423",
+      "title": "Why Our Galaxy's Giant Black Hole Is Tiny",
+      "due_at": "2026-12-06T21:30:00-05:00"
+    }
+  ],
+  "live": 136,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 7,
+    "calls": 4,
     "by_model": {
-      "gemini-3.5-flash-lite": 7
+      "gemini-3.5-flash-lite": 4
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3-flash-preview",
+      "gemini-3.5-flash",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "gemini-flash-latest"
+    ]
   },
   "renders": {
     "modal": 0,
