@@ -1,8 +1,8 @@
 id: ep560
-title: The Silent Impact on Venus
+title: The Soviet Ghost Ship on Venus
 series: Mission Files
 format: v3
-description: Venera 3 made history as the first human-made object to strike another world, but it went down completely silent.
+description: Venera 3 made history by being the first human-made object to hit another planet, but it arrived in total silence.
 sources:
 - https://en.wikipedia.org/wiki/Venera_3
 - https://en.wikipedia.org/wiki/Venera_program
@@ -11,13 +11,13 @@ sources:
 hashtags:
 - '#space'
 - '#venus'
-- '#venera'
+- '#sovietunion'
 tags:
 - Venera 3
-- Venus
-- Soviet Union
-- space exploration
-- planetary impact
+- Venus landing
+- space history
+- Soviet space program
+- planetary science
 voice:
   engine: gemini
   voice: Zubenelgenubi
@@ -27,10 +27,9 @@ voice:
   direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
     and playful, natural rises and falls, never an announcer or documentary voice
 beats:
-- text: A Soviet probe was the first to strike another planet.
+- text: A Soviet spacecraft was the first to strike another planet.
   emphasis:
-  - first
-  - strike another planet
+  - first to strike
   sfx: whoosh
   visual:
     source: url
@@ -46,10 +45,9 @@ beats:
     motion: zoom_out
     focus_x: 0.5
     focus_y: 0.5
-- text: It weighed nearly one thousand kilograms and carried a tiny metal globe.
+- text: It weighed nearly one thousand kilograms and carried a secret cargo.
   emphasis:
   - one thousand kilograms
-  - metal globe
   visual:
     source: card
     card:
@@ -57,10 +55,9 @@ beats:
       big: 960 kg
       small: Spacecraft weight
     motion: zoom_in
-- text: That seventy-millimeter sphere was etched with the Soviet coat of arms.
+- text: Inside sat a tiny metal globe etched with the Soviet coat of arms.
   emphasis:
-  - seventy-millimeter
-  - coat of arms
+  - metal globe
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Coats_of_arms_of_the_Soviet_Union_1956.jpg/960px-Coats_of_arms_of_the_Soviet_Union_1956.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -80,7 +77,7 @@ beats:
       kind: fact
       big: 70 mm
       small: Commemorative sphere
-- text: Mission control successfully contacted the craft sixty-three times from Earth.
+- text: Engineers successfully talked to the probe sixty-three times during its flight.
   emphasis:
   - sixty-three times
   visual:
@@ -90,10 +87,9 @@ beats:
       big: 63 times
       small: Successful contacts
     motion: zoom_in
-- text: But internal systems overheated and all communications suddenly went dead.
+- text: Then internal components overheated and all radio signals suddenly went dead.
   emphasis:
-  - overheated
-  - went dead
+  - suddenly went dead
   sfx: riser
   visual:
     source: url
@@ -109,30 +105,28 @@ beats:
     motion: pan_down
     focus_x: 0.5
     focus_y: 0.5
-- text: The craft struck Venus in total silence, sending zero data back home.
+- text: The craft slammed into Venus completely silent, leaving scientists with no signal.
   emphasis:
-  - total silence
-  - zero data
+  - completely silent
   sfx: pop
   pause_after: 0.4
   visual:
     source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/5/59/Space_probe_Venera_on_the_venus_surface_%28artist_recreation%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    url: https://upload.wikimedia.org/wikipedia/commons/a/af/Art_By_Don_Davis_Artist%27s_concept_of_one_of_the_probes_on_the_hot_surface_of_Venus_%28ARC-1977-AC77-0475-9%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Space probe Venera on the venus surface (artist recreation).jpg
-      credit: wewewegrafikbaydeh (Reimund Bertrams)
-      license: CC0
-      url: https://commons.wikimedia.org/wiki/File:Space_probe_Venera_on_the_venus_surface_(artist_recreation).jpg
+      title: Art By Don Davis Artist's concept of one of the probes on the hot surface of Venus (ARC-1977-AC77-0475-9).jpg
+      credit: NASA Ames Research Center
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Art_By_Don_Davis_Artist%27s_concept_of_one_of_the_probes_on_the_hot_surface_of_Venus_(ARC-1977-AC77-0475-9).jpg
     fallbacks:
     - color
     motion: pan_left
-    focus_x: 0.5
-    focus_y: 0.5
-- text: Long before that silent metal impact, it was destined to strike another planet.
+    focus_x: 0.31
+    focus_y: 0.71
+- text: This ghost ship was the first to strike another planet.
   emphasis:
-  - silent metal impact
-  - strike another planet
+  - ghost ship
   visual:
     reuse: 1
     motion: zoom_in

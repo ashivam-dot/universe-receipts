@@ -29,6 +29,8 @@ voice:
   max_pause: 0.25
   direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
     and playful, natural rises and falls, never an announcer or documentary voice
+  say:
+    huchra: huck rah
 beats:
 - text: Sheet of galaxies that spans 500 million light-years.
   emphasis:
@@ -126,18 +128,8 @@ beats:
   - map stopped
   sfx: whoosh
   visual:
-    source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Fermi_Catalog_of_Gamma-ray_Pulsars_%28SVS5157_-_pulsar3DMap_2160p30_00200_print%29.jpg/960px-Fermi_Catalog_of_Gamma-ray_Pulsars_%28SVS5157_-_pulsar3DMap_2160p30_00200_print%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit:
-      source: Wikimedia Commons
-      title: Fermi Catalog of Gamma-ray Pulsars (SVS5157 - pulsar3DMap 2160p30 00200 print).jpg
-      credit: NASA's Scientific Visualization Studio - NASA/GSFC/Mark SubbaRao, SSAI/Andrew J Christensen, IPAC/Robert Hurt,
-        KBR Wyle Services, LLC/Scott Wiessinger, University of Maryland College Park/Francis Redd
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Fermi_Catalog_of_Gamma-ray_Pulsars_(SVS5157_-_pulsar3DMap_2160p30_00200_print).jpg
-    fallbacks:
-    - color
-    motion: pan_left
+    reuse: 5
+    motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
 - text: Thick gas and dust inside our Milky Way block everything.

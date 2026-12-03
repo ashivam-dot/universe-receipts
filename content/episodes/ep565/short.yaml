@@ -1,0 +1,162 @@
+id: ep565
+title: Voyager 2's Secret Plasma Survives
+series: Mission Files
+format: v3
+description: Discover how Voyager 2 crossed into interstellar space in 2018 with its plasma instrument still working.
+sources:
+- https://www.nasa.gov/news-release/nasas-voyager-2-probe-enters-interstellar-space/
+- https://www.scientificamerican.com/article/voyager-2-spacecraft-enters-interstellar-space/
+- https://www.space.com/42680-voyager-2-reaches-interstellar-space.html
+- https://en.wikipedia.org/wiki/Voyager_2
+- https://en.wikipedia.org/wiki/Heliosphere
+hashtags:
+- '#space'
+- '#voyager'
+- '#nasa'
+tags:
+- Voyager 2
+- interstellar space
+- heliopause
+- plasma
+- NASA
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Voyager two left the solar system with a working sensor.
+  emphasis:
+  - working sensor
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/a/ac/PIA17036_Voyager_the_Explorer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: PIA17036 Voyager the Explorer.jpg
+      credit: NASA/JPL-Caltech
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:PIA17036_Voyager_the_Explorer.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Its famous twin probe lost that exact plasma instrument decades earlier.
+  emphasis:
+  - plasma instrument
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: '1980'
+      small: Twin's sensor failed
+    motion: zoom_in
+- text: On November five, twenty eighteen, the brave probe crossed the distant heliopause.
+  emphasis:
+  - heliopause
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Voyager_1_entering_heliosheath_region.jpg/1920px-Voyager_1_entering_heliosheath_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Voyager 1 entering heliosheath region.jpg
+      credit: NASA/Walt Feimer
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: November 5, 2018
+      small: Heliopause Crossing
+- text: Radio signals took over sixteen hours just to reach Earth.
+  emphasis:
+  - sixteen hours
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/DSS43_is_a_70-meter-wide_%28230-feet-wide%29_radio_antenna_at_the_Deep_Space_Network%27s_Canberra_facility_in_Australia.jpg/1280px-DSS43_is_a_70-meter-wide_%28230-feet-wide%29_radio_antenna_at_the_Deep_Space_Network%27s_Canberra_facility_in_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: DSS43 is a 70-meter-wide (230-feet-wide) radio antenna at the Deep Space Network's Canberra facility in Australia.jpg
+      credit: NASA/Canberra Deep Space Communication Complex
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:DSS43_is_a_70-meter-wide_(230-feet-wide)_radio_antenna_at_the_Deep_Space_Network%27s_Canberra_facility_in_Australia.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 16 Hours
+      small: Radio signal travel time
+- text: Instruments recorded an abrupt surge in high energy cosmic rays.
+  emphasis:
+  - cosmic rays
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cosmic_ray_event._Photograph_taken_July_1%2C_1960._Bubble_Chamber-924_-_DPLA_-_191460725238ea887116556a03df3aba.jpg/1920px-Cosmic_ray_event._Photograph_taken_July_1%2C_1960._Bubble_Chamber-924_-_DPLA_-_191460725238ea887116556a03df3aba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Cosmic ray event. Photograph taken July 1, 1960. Bubble Chamber-924 - DPLA - 191460725238ea887116556a03df3aba.jpg
+      credit: Department of Energy. Lawrence Berkeley National Laboratory. Public Affairs Department. Strategic Resources
+        Office. Photography Services. 2012
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Cosmic_ray_event._Photograph_taken_July_1,_1960._Bubble_Chamber-924_-_DPLA_-_191460725238ea887116556a03df3aba.jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Solar wind speeds dropped completely down to absolute zero.
+  emphasis:
+  - absolute zero
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/1/1d/Solar_wind_Speed_interplanetary_magnetic_field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Solar wind Speed interplanetary magnetic field.jpg
+      credit: NASA – Marshall Space Flight Center
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Solar_wind_Speed_interplanetary_magnetic_field.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: Zero
+      small: Solar wind speed
+- text: That unique working sensor revealed what lies beyond.
+  emphasis:
+  - working sensor
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: WORKING SENSOR IN DEEP SPACE

@@ -1,0 +1,165 @@
+id: ep568
+title: The Dead Star Priming for a Naked-Eye Explosion
+series: The Universe Is Terrifying
+format: v3
+description: Discover T Coronae Borealis, the Blaze Star that is currently dimming before a massive, naked-eye explosion.
+sources:
+- https://en.wikipedia.org/wiki/T_Coronae_Borealis
+- https://www.nasa.gov/centers-and-facilities/marshall/nasa-global-astronomers-await-rare-nova-explosion/
+- https://web.archive.org/web/20200805151344/skyandtelescope.org/observing/whats-up-with-t-crb04202016/
+- https://www.space.com/stargazing/why-hasnt-the-blaze-star-exploded-yet-astronomers-weigh-in-on-what-to-expect
+- https://www.bbc.com/news/articles/c140exemgk7o
+- https://earthsky.org/space/blaze-star-nova-corona-borealis-how-to-see-it/
+- https://www.livescience.com/space/astronomy/evidence-of-mysterious-recurring-nova-that-could-reappear-in-2024-found-in-medieval-manuscript-from-1217
+hashtags:
+- '#space'
+- '#astronomy'
+- '#stars'
+tags:
+- Blaze Star
+- T Coronae Borealis
+- white dwarf
+- astronomy
+- nova
+- space
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: A dead star is eating its neighbor 3,000 light-years away.
+  emphasis:
+  - dead star
+  - eating its neighbor
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Artist%E2%80%99s_impression_of_the_WDJ0914%2B1914_system.tif/lossy-page1-3840px-Artist%E2%80%99s_impression_of_the_WDJ0914%2B1914_system.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Artist’s impression of the WDJ0914+1914 system.tif
+      credit: ESO/M. Kornmesser
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_WDJ0914%2B1914_system.tif
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 3,000 light-years
+      small: Distance to the system
+- text: It siphons hydrogen from a bloated red giant every single day.
+  emphasis:
+  - siphons hydrogen
+  - bloated red giant
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/e/e7/Illustration_of_Mira_System_%282005-mira-more-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Illustration of Mira System (2005-mira-more-3).jpg
+      credit: '(Credit: NASA/CXC/M.Weiss)'
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Illustration_of_Mira_System_(2005-mira-more-3).jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: That stolen fuel builds immense heat and pressure on the white dwarf.
+  emphasis:
+  - pressure
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/4/4b/Illustration_of_Dwarf_Nova_System_%282020-07-4622%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Illustration of Dwarf Nova System (2020-07-4622).png
+      credit: NASA and L. Hustak
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Illustration_of_Dwarf_Nova_System_(2020-07-4622).png
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The entire system explodes roughly every 80 years in a thermonuclear blast.
+  emphasis:
+  - every 80 years
+  - thermonuclear blast
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Artist%E2%80%99s_Illustration_of_Extragalactic_Recurrent_Nova_%28noirlab2509a%29.jpg/3840px-Artist%E2%80%99s_Illustration_of_Extragalactic_Recurrent_Nova_%28noirlab2509a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Artist’s Illustration of Extragalactic Recurrent Nova (noirlab2509a).jpg
+      credit: International Gemini Observatory/NOIRLab/NSF/AURA/M. Garlick, M. Zamani
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_Illustration_of_Extragalactic_Recurrent_Nova_(noirlab2509a).jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 80 years
+      small: Recurrence interval
+- text: A 15-year-old schoolboy spotted the last major flare in 1946.
+  emphasis:
+  - 15-year-old schoolboy
+  - '1946'
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: card
+    card:
+      kind: dateline
+      big: '1946'
+      small: Last major eruption
+    motion: zoom_in
+- text: Now, the star is dimming again, signaling it is about to blow.
+  emphasis:
+  - dimming again
+  - about to blow
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flammarion_-_Curiosit%C3%A9s_du_ciel_-_fig-097.jpg/1280px-Flammarion_-_Curiosit%C3%A9s_du_ciel_-_fig-097.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Flammarion - Curiosités du ciel - fig-097.jpg
+      credit: F0x1
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Flammarion_-_Curiosit%C3%A9s_du_ciel_-_fig-097.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: That dead star is eating its neighbor right now.
+  emphasis:
+  - dead star
+  - eating its neighbor
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:mystery
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150

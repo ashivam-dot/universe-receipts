@@ -105,7 +105,52 @@
       "better_than_last": "This script uses a more relatable, everyday observation to ground its science than the technical spacecraft repair seen in episode 535.",
       "judge": "gemini-3-flash-preview",
       "passed": false
+    },
+    {
+      "at": "2026-12-03T17:34:39+05:30",
+      "check": {
+        "duration": 31.1,
+        "words": 89,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [
+          "'disks' heard as 'discs' after 'planets are large'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Subverts a common childhood rhyme to pique interest.",
+        "clarity": "Transitions clearly from historical beliefs to atmospheric physics.",
+        "payoff": "Scientific comparison between stars and planets is satisfying.",
+        "visuals": "Imagery and diagrams effectively illustrate complex optical concepts.",
+        "loop": "Ending line connects logically to the opening sentence."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This script offers a more cohesive educational narrative than the Mars Face short.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
     }
   ],
-  "best_round": 1
+  "best_round": 3
 }

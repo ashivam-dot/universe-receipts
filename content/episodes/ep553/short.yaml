@@ -130,10 +130,12 @@ beats:
   - nine hundred replicas
   sfx: riser
   visual:
-    reuse: 4
-    motion: zoom_out
-    focus_x: 0.55
-    focus_y: 0.45
+    source: card
+    card:
+      kind: fact
+      big: 950 REPLICAS
+      small: Attempted commercial sale
+    motion: zoom_in
 - text: NASA hit the crew with official reprimands for commercializing space.
   emphasis:
   - official reprimands

@@ -1,0 +1,167 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-01T17:25:50+05:30",
+      "check": {
+        "duration": 25.83,
+        "words": 67,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.5,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong mental image, but the visual fails to show the pebble.",
+        "clarity": "The progression from historical myths to scientific facts is logical.",
+        "payoff": "The explanation of distance cues is informative but lacks impact.",
+        "visuals": "Diagrams are technical and the third beat features the sun.",
+        "loop": "The final statement transitions perfectly back to the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "The subject mentioned (pebble) is missing from the frame."
+        },
+        {
+          "beat": 3,
+          "problem": "The diagram displays the sun instead of the moon."
+        },
+        {
+          "beat": 6,
+          "problem": "The frame consists of a technical diagram with too much text."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 6: Your brain thinks the horizon is further away than the sky above."
+      ],
+      "better_than_last": "The narrative loop is more seamless than the structure in ep533.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-02T17:17:53+05:30",
+      "check": {
+        "duration": 25.17,
+        "words": 70,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.7,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 2,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 2,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The text overlay '3 ASTRONAUTS, 1 DYING SHIP' completely contradicts the spoken audio and ruins the first impression.",
+        "clarity": "The script clearly guides the viewer from historical misconceptions to the modern psychological explanation.",
+        "payoff": "The explanation of horizon distance perception provides a satisfying resolution to the mystery.",
+        "visuals": "Visuals suffer from a leftover title overlay on beat 1 and an inaccurate diagram on beat 3.",
+        "loop": "The final sentence leads directly back into the opening line for an effortless loop."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "Contains an incorrect on-screen title text overlay ('3 ASTRONAUTS, 1 DYING SHIP') unrelated to the video topic."
+        },
+        {
+          "beat": 3,
+          "problem": "The diagram displays solar atmospheric refraction ('Apparent direction of sun') rather than lunar magnification."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Hold a tiny pebble at arm's length and it completely covers the giant horizon moon."
+      ],
+      "better_than_last": "Provides a clear step-by-step psychological explanation for a familiar everyday sky phenomenon.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-03T17:24:28+05:30",
+      "check": {
+        "duration": 27.66,
+        "words": 85,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'at' heard as 'in' after 'a tiny pebble'",
+          "'s' heard as 'is' after 'than when it'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Rawpixel via Openverse",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Holding a pebble to block the moon creates an immediate, testable visual intrigue.",
+        "clarity": "Explains the optical illusion and brain processing step by step without jargon.",
+        "payoff": "The explanation of how ground cues trick perspective delivers on the mystery.",
+        "visuals": "Beat 6 mistakenly uses a newspaper clipping about economic inflation.",
+        "loop": "Reaching out connects smoothly into the pebble held at arm's length on replay."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "The visual is an article about economic inflation and consumer prices, completely off-topic from Kaufman and Rock's 1962 moon illusion study."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "",
+      "judge": "gemini-3.8-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: visuals",
+  "rejected_at": "2026-12-03T17:24:28+05:30"
+}

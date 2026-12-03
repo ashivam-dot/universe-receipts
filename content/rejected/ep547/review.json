@@ -1,0 +1,194 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-02T17:17:29+05:30",
+      "check": {
+        "duration": 25.83,
+        "words": 86,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.4,
+        "warnings": [],
+        "speech_differences": [
+          "'at' heard as 'a' after 'skywatchers looked up'",
+          "'merely' heard as 'immediately' after 'the stars are'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "Sets up a mystery immediately, though the phrase isolated gas is slightly dense for a first second.",
+        "clarity": "The timeline from ancient observers to Galileo to modern data is very easy to follow.",
+        "payoff": "The reveal that the blue glow is a chance encounter rather than birth material is a great twist.",
+        "visuals": "Technical errors with the footage, including showing Earth instead of a nebula, hurt the quality.",
+        "loop": "The sentence structure flows perfectly from the last beat back into the first."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "the wrong object; this frame shows the light echo of V838 Monocerotis, not the Pleiades"
+        },
+        {
+          "beat": 6,
+          "problem": "off-topic; shows Earth's horizon/atmosphere instead of the stellar nebula described"
+        },
+        {
+          "beat": 8,
+          "problem": "the same picture as another beat (beat 5)"
+        }
+      ],
+      "speech": [
+        {
+          "beat": 8,
+          "word": "merely",
+          "respelling": "meer lee"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "The historical transition from the Nebra Sky Disk to Galileo provides a more engaging narrative hook than the technical focus of Episode 544.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-02T17:20:48+05:30",
+      "check": {
+        "duration": 26.3,
+        "words": 86,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -3.2,
+        "warnings": [],
+        "speech_differences": [
+          "'skywatchers' heard as 'skywashers' after 'isolated gas ancient'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The 'isolated gas' phrasing is clunky and doesn't create a compelling enough mystery to stop a swipe.",
+        "clarity": "The progression from ancient naked-eye astronomy to telescopic discovery is very easy to follow.",
+        "payoff": "The fact that the blue glow is a completely unrelated cloud the stars are passing through is a great twist.",
+        "visuals": "Beat 6 shows a planetary horizon with green airglow, which is unrelated to the Pleiades reflection nebula.",
+        "loop": "The logic connects the end to the start perfectly, though the closing sentence is slightly awkward."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "The image shows a planetary limb with airglow, not the blue reflection nebula of the Pleiades mentioned in the script."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 2,
+          "word": "skywatchers",
+          "respelling": "sky wotchers"
+        }
+      ],
+      "rewrite": [
+        "Beat 1: The famous Seven Sisters are caught in a giant cosmic lie.",
+        "Beat 9: The stars and that gas were never a family."
+      ],
+      "better_than_last": "This Short provides a much clearer historical narrative, moving from ancient sightings to Galileo, compared to the technical focus of the Rocket Factory episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-03T17:24:30+05:30",
+      "check": {
+        "duration": 29.26,
+        "words": 86,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'sisters' heard as 'sister' after '7'",
+          "'face' heard as 'feast' after '7 sisters stars'",
+          "'at' heard as 'a' after 'skywatchers looked up'",
+          "'them' heard as 'him' after 'his telescope at'",
+          "'proved' heard as 'proofed' after 'birth material data'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 5,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "Intriguing claim of a cosmic lie immediately grabs viewer attention.",
+        "clarity": "Easy to follow from ancient observations to modern astronomical proof.",
+        "payoff": "Excellent twist revealing the iconic blue nebula is an unrelated passing dust cloud.",
+        "visuals": "Multiple frames show incorrect astronomical objects like the Witch Head and Orion nebulae.",
+        "loop": "Seamlessly transitions from never a family back into the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "shows a single star light echo instead of multiple stars seen through a telescope"
+        },
+        {
+          "beat": 6,
+          "problem": "shows the Witch Head Nebula instead of the Pleiades reflection nebula"
+        },
+        {
+          "beat": 7,
+          "problem": "shows the Orion Nebula instead of cosmic dust around the Pleiades"
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This episode achieves a stronger payoff than recent episodes by delivering a surprising reveal about a famous astronomical object.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: visuals; 3 frame problems",
+  "rejected_at": "2026-12-03T17:24:30+05:30"
+}

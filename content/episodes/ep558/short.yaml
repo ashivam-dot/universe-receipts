@@ -1,5 +1,5 @@
 id: ep558
-title: The Military Ring of 500 Million Copper Needles
+title: The Military Ring of 500 Million Needles
 series: Space Got Weird
 format: v3
 description: Discover how the U.S. military launched nearly 500 million copper needles into orbit to protect Cold War communications.
@@ -20,6 +20,7 @@ tags:
 - copper needles
 - space debris
 - orbital ring
+- Cold War
 voice:
   engine: gemini
   voice: Zubenelgenubi
@@ -47,151 +48,118 @@ beats:
     motion: zoom_out
     focus_x: 0.5
     focus_y: 0.5
-- text: We usually picture orbit as empty before modern satellites.
+- text: We assume Earth's orbit stayed clean before modern satellites.
   emphasis:
-  - empty
+  - clean
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Debris-LEO1280.jpg/960px-Debris-LEO1280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Plasma_brake_in_low_Earth_orbit.jpg/3840px-Plasma_brake_in_low_Earth_orbit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Debris-LEO1280.jpg
-      credit: NASA employee
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Debris-LEO1280.jpg
-    fallbacks:
-    - color
-    motion: zoom_in
-    focus_x: 0.5
-    focus_y: 0.5
-- text: But MIT researchers launched 480 million copper needles into space.
-  emphasis:
-  - 480 million
-  sfx: whoosh
-  visual:
-    source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/2/25/William_Shockley_1959_lecture_%28wh478sd1288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit:
-      source: Wikimedia Commons
-      title: William Shockley 1959 lecture (wh478sd1288).jpg
-      credit: William Shockley
-      license: CC BY 3.0
-      url: https://commons.wikimedia.org/wiki/File:William_Shockley_1959_lecture_(wh478sd1288).jpg
-    fallbacks:
-    - card
-    - color
-    motion: zoom_out
-    focus_x: 0.33
-    focus_y: 0.45
-    box:
-    - 0.15
-    - 0.19
-    - 0.52
-    - 0.92
-    card:
-      kind: fact
-      big: 480 Million
-      small: Copper Dipoles
-- text: Each wire served as an antenna for military radio.
-  emphasis:
-  - antenna
-  visual:
-    source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Relay_1_antenna_USA.jpg/960px-Relay_1_antenna_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit:
-      source: Wikimedia Commons
-      title: Relay 1 antenna USA.jpg
-      credit: Unknown authorUnknown author
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Relay_1_antenna_USA.jpg
+      title: Plasma brake in low Earth orbit.jpg
+      credit: Space Travel Blog / Anna Maskava, Mario F. Palos, Rute Marta Jansone & Elīza Muzikante.
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Plasma_brake_in_low_Earth_orbit.jpg
     fallbacks:
     - color
     motion: pan_left
     focus_x: 0.5
-    focus_y: 0.4
-    box:
-    - 0.1
-    - 0.2
-    - 0.9
-    - 0.7
-- text: A successful 1963 launch created a man-made belt around the planet.
+    focus_y: 0.5
+- text: But the Pentagon feared Soviets would cut undersea communication cables.
   emphasis:
-  - 1963 launch
-  sfx: riser
+  - Soviets
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Atlas_Agena_launching_Lunar_Orbiter_4.jpg/1280px-Atlas_Agena_launching_Lunar_Orbiter_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/f/f9/The_Bell_System_technical_journal_%281922%29_%2814755857555%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Atlas Agena launching Lunar Orbiter 4.jpg
-      credit: Unknown author
+      title: The Bell System technical journal (1922) (14755857555).jpg
+      credit: American Telephone and Telegraph Company
+      license: No restrictions
+      url: https://commons.wikimedia.org/wiki/File:The_Bell_System_technical_journal_(1922)_(14755857555).jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: So MIT engineers launched four hundred eighty million copper needles.
+  emphasis:
+  - four hundred eighty million
+  sfx: whoosh
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 480 Million
+      small: Copper Needles
+    motion: zoom_in
+- text: Each wire acted as a tiny antenna reflecting radio signals.
+  emphasis:
+  - antenna
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Dipole-standing-wave-4-frame-summary.png/1280px-Dipole-standing-wave-4-frame-summary.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Dipole-standing-wave-4-frame-summary.png
+      credit: 'File:Dipole antenna standing waves animation 1-10fps.gif: Chetvorno
+
+        derivative work: MikeRun'
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Dipole-standing-wave-4-frame-summary.png
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: A successful 1963 launch created a man-made belt around the globe.
+  emphasis:
+  - man-made belt
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/1960s_Atlas-Agena-KH-7_SLC-4_09892K.jpg/1920px-1960s_Atlas-Agena-KH-7_SLC-4_09892K.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: 1960s Atlas-Agena-KH-7 SLC-4 09892K.jpg
+      credit: www.nro.gov
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Atlas_Agena_launching_Lunar_Orbiter_4.jpg
+      url: https://commons.wikimedia.org/wiki/File:1960s_Atlas-Agena-KH-7_SLC-4_09892K.jpg
     fallbacks:
     - card
     - color
-    motion: zoom_out
+    motion: pan_up
     focus_x: 0.5
-    focus_y: 0.25
-    box:
-    - 0.45
-    - 0.05
-    - 0.55
-    - 0.4
+    focus_y: 0.5
     card:
       kind: dateline
       big: '1963'
       small: Project West Ford
-- text: The ring worked, relaying voice calls from Massachusetts to California.
+- text: Astronomers were furious, claiming the U.S. was dirtying space.
   emphasis:
-  - voice calls
+  - dirtying space
+  sfx: riser
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Telstar_1_replica.jpg/960px-Telstar_1_replica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/7/70/Pravda_Trotskiy_Lenin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Telstar 1 replica.jpg
-      credit: This file comes from Science Museum Collections, a website operated by Science Museum Group, a non-departmental
-        public body in the UK. This tag does not indicate the copyright status of the attached w
-      license: CC BY 4.0
-      url: https://commons.wikimedia.org/wiki/File:Telstar_1_replica.jpg
-    fallbacks:
-    - color
-    motion: zoom_in
-    focus_x: 0.5
-    focus_y: 0.5
-- text: Astronomers and the Soviet Union protested this metal pollution.
-  emphasis:
-  - metal pollution
-  sfx: pop
-  pause_after: 0.4
-  visual:
-    source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Soviet_Newspapers_20_January_1970.jpg/1280px-Soviet_Newspapers_20_January_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit:
-      source: Wikimedia Commons
-      title: Soviet Newspapers 20 January 1970.jpg
-      credit: Главархив Москвы
-      license: CC BY 4.0
-      url: https://commons.wikimedia.org/wiki/File:Soviet_Newspapers_20_January_1970.jpg
+      title: Pravda Trotskiy Lenin.jpg
+      credit: Троцкий, Лев Давидович (1879-1940)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Pravda_Trotskiy_Lenin.jpg
     fallbacks:
     - card
     - color
     motion: pan_right
-    focus_x: 0.15
-    focus_y: 0.35
-    box:
-    - 0.02
-    - 0.25
-    - 0.28
-    - 0.45
+    focus_x: 0.5
+    focus_y: 0.5
     card:
       kind: quote
       big: U.S.A. Dirties Space
       small: Pravda Headline
-- text: Many needles clumped together and still orbit as debris today.
+- text: Clumping needles became permanent hazards that still orbit us today.
   emphasis:
-  - clumped together
+  - permanent hazards
   sfx: pop
   pause_after: 0.4
   visual:
@@ -208,9 +176,9 @@ beats:
     motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
-- text: It proved that the era of space debris began with that copper ring.
+- text: The first space junk crisis began with that copper ring.
   emphasis:
-  - space debris
+  - space junk crisis
   visual:
     reuse: 1
     motion: zoom_in
@@ -223,3 +191,4 @@ music:
   fade_out: 1.0
 captions:
   hook_size: 150
+hook_text: 500 MILLION NEEDLES
