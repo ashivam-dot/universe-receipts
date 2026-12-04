@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-04T23:08:32+05:30",
-  "day": 64,
+  "updated_at": "2026-12-05T05:06:50+05:30",
+  "day": 65,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M911ZD8TQJSYQB1QMB0CPNJR",
+    "id": "ta-01M91PJGDRPS94F6JHG1GFW2NR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-04T23:05:24+05:30",
-    "started_at_utc": "2026-12-04T17:35:24+00:00",
-    "seconds": 188
+    "started_at": "2026-12-05T05:05:18+05:30",
+    "started_at_utc": "2026-12-04T23:35:18+00:00",
+    "seconds": 92
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 3.3
+      "seconds": 2.0
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "148 posts",
-      "seconds": 3.4
+      "detail": "149 posts",
+      "seconds": 1.5
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep562 to 'Space Got Weird'",
-      "seconds": 7.1
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 5.3
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.6
+      "detail": "ep475 language en/None -> en; ep510 language en/None -> en",
+      "seconds": 1.7
     },
     {
       "name": "on youtube",
@@ -45,32 +45,32 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.4
+      "detail": "ep562 at 6 h: ahead of the channel's earlier Shorts at this age: 1021 views against a median of 666 (1.5x)",
+      "seconds": 3.8
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep536 rejected (low scores: hook, payoff, visuals); ep541 rejected (low scores: payoff, visuals; 2 frame problems); ep545 rejected (low scores: clarity, payoff, visuals); ep548 ready; ep552 rejected (low scores: hook, payoff, visuals); ep553 ready; ep554 rejected (low scores: visuals); ep558 rejected (low scores: visuals); ep559 rejected (low scores: payoff, visuals); ep560 rejected (low scores: hook, payoff); ep563 ready; ep565 ready; ep566 ready; ep567 ready; ep568 ready; ep570 rejected (low scores: payoff, visuals, loop; 2 frame problems); ep571 rejected; ep572 ready; ep573 ready",
-      "seconds": 84.9
+      "detail": "ep574 ready",
+      "seconds": 9.9
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "name": "preflight ep417",
       "ok": true,
-      "detail": "video downloads whole (12 MB in 2 s)",
-      "seconds": 2.3
+      "detail": "video still hosted",
+      "seconds": 0.5
     },
     {
       "name": "preflight ep422",
       "ok": true,
-      "detail": "video downloads whole (8 MB in 1 s)",
-      "seconds": 1.1
+      "detail": "video still hosted",
+      "seconds": 0.5
     },
     {
       "name": "preflight ep491",
@@ -82,46 +82,41 @@
       "name": "preflight ep516",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.5
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
-      "seconds": 12.4
-    },
-    {
-      "name": "schedule ep565",
-      "ok": true,
-      "detail": "2026-12-10T19:00:00-05:00",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep574",
-      "ok": true,
-      "detail": "Apollo 12 (1969): astronauts pinpoint-landed next to a robotic probe that had sat on the Moon for years, retrieving parts to find Earth bacteria had seemingly survived",
-      "seconds": 2.4
+      "seconds": 0.7
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
       "seconds": 3.4
+    },
+    {
+      "name": "start ep575",
+      "ok": true,
+      "detail": "Great Red Spot (2019): Jupiter's iconic planetary storm is not just wide, but plunges over 200 miles deep into the gas giant's atmosphere",
+      "seconds": 1.5
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 3.3
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "Buffer is full (10 queued); 39 waiting"
+    "Buffer is full (10 queued); 40 waiting",
+    "Buffer is full (10 queued); 40 waiting"
   ],
   "inventory": {
-    "total": 49,
+    "total": 50,
     "in_buffer": 10,
-    "waiting": 39,
+    "waiting": 40,
     "target": 14,
     "making": [],
     "remote": [
-      "ep574"
+      "ep575"
     ]
   },
   "queue": [
@@ -410,146 +405,20 @@
       "title": "The Black Hole Dragging Space Itself",
       "series": "The Universe Is Terrifying",
       "score": 20
+    },
+    {
+      "id": "ep574",
+      "title": "The Apollo Mission That Salvaged a Robot",
+      "series": "Mission Files",
+      "score": 20
     }
   ],
   "made": [
     {
-      "id": "ep536",
-      "outcome": "rejected",
-      "topic": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
-      "reason": "low scores: hook, payoff, visuals"
-    },
-    {
-      "id": "ep541",
-      "outcome": "rejected",
-      "topic": "SpaceX COTS Demo Flight 1 (2010): on Dec 8, SpaceX became the first private company to launch a spacecraft into orbit and recover it intact from the ocean",
-      "reason": "low scores: payoff, visuals; 2 frame problems"
-    },
-    {
-      "id": "ep545",
-      "outcome": "rejected",
-      "topic": "Space Shuttle Endeavour (1992): built from spare structural parts after the Challenger disaster, it navigated 12 miles of urban Los Angeles streets to reach its final museum display",
-      "reason": "low scores: clarity, payoff, visuals"
-    },
-    {
-      "id": "ep548",
+      "id": "ep574",
       "outcome": "ready",
-      "topic": "Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth",
-      "title": "How 2 Trillion Galaxies Fit in Empty Space",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796385292/universereceipts/ep548-80222c7e.mp4"
-    },
-    {
-      "id": "ep552",
-      "outcome": "rejected",
-      "topic": "CfA2 Great Wall (1989): a colossal sheet of galaxies over 500 million light-years long that was the largest structure in the universe when discovered",
-      "reason": "low scores: hook, payoff, visuals"
-    },
-    {
-      "id": "ep553",
-      "outcome": "ready",
-      "topic": "Fallen Astronaut (1971): a secret aluminum sculpture is the only confirmed art piece left on the Moon, placed there without NASA's permission as a memorial that sparked a massive legal controversy",
-      "title": "The Secret Moon Statue That Sparked a Scandal",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796385245/universereceipts/ep553-5b99c7cd.mp4"
-    },
-    {
-      "id": "ep554",
-      "outcome": "rejected",
-      "topic": "Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind",
-      "reason": "low scores: visuals"
-    },
-    {
-      "id": "ep558",
-      "outcome": "rejected",
-      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
-      "reason": "low scores: visuals"
-    },
-    {
-      "id": "ep559",
-      "outcome": "rejected",
-      "topic": "Pluto (1930): despite being famous worldwide as a planet for 76 years, Pluto's total surface area is smaller than the country of Russia",
-      "reason": "low scores: payoff, visuals"
-    },
-    {
-      "id": "ep560",
-      "outcome": "rejected",
-      "topic": "Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data",
-      "reason": "low scores: hook, payoff"
-    },
-    {
-      "id": "ep563",
-      "outcome": "ready",
-      "topic": "Project Echo (1960): NASA's first communication satellites were giant, 100-foot-wide metallic balloons that reflected radio signals back to Earth",
-      "title": "NASA's 100-Foot Orbiting Balloon",
-      "scores": {
-        "hook": 4,
-        "clarity": 5,
-        "payoff": 5,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796385496/universereceipts/ep563-80a9c98c.mp4"
-    },
-    {
-      "id": "ep565",
-      "outcome": "ready",
-      "topic": "Voyager 2 (2018): on Dec 10, Voyager 2 crossed the heliopause into interstellar space with its working plasma instrument intact, giving scientists their first direct look at deep space particle flow",
-      "title": "Voyager 2's Working Sensor in Deep Space",
-      "scores": {
-        "hook": 4,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 5,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796385645/universereceipts/ep565-dee20744.mp4"
-    },
-    {
-      "id": "ep566",
-      "outcome": "ready",
-      "topic": "Betelgeuse (2022): the iconic red supergiant is so vast that if swapped with our Sun, its surface would swallow the orbit of Jupiter",
-      "title": "What Happens If Betelgeuse Replaces Our Sun?",
-      "scores": {
-        "hook": 5,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796385373/universereceipts/ep566-251d6db2.mp4"
-    },
-    {
-      "id": "ep567",
-      "outcome": "ready",
-      "topic": "International Space Station (2018): astronauts discovered a mysterious, man-made drill hole in a docked capsule that was slowly leaking the station's air into the vacuum of space",
-      "title": "The Mysterious Drill Hole Inside the Space Station",
-      "scores": {
-        "hook": 4,
-        "clarity": 5,
-        "payoff": 5,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796385862/universereceipts/ep567-783211a5.mp4"
-    },
-    {
-      "id": "ep568",
-      "outcome": "ready",
-      "topic": "T Coronae Borealis (1946): a 'Blaze Star' that is currently priming for a massive, naked-eye explosion",
-      "title": "The Dead Star Priming for a Naked-Eye Explosion",
+      "topic": "Apollo 12 (1969): astronauts pinpoint-landed next to a robotic probe that had sat on the Moon for years, retrieving parts to find Earth bacteria had seemingly survived",
+      "title": "The Apollo Mission That Salvaged a Robot",
       "scores": {
         "hook": 4,
         "clarity": 4,
@@ -557,105 +426,58 @@
         "visuals": 4,
         "loop": 4
       },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796385420/universereceipts/ep568-7b791484.mp4"
-    },
-    {
-      "id": "ep570",
-      "outcome": "rejected",
-      "topic": "COSTAR (1993): to fix the blurry vision of the Hubble Space Telescope, NASA installed a device containing ten tiny, high-precision mirrors that acted like a pair of prescription glasses",
-      "reason": "low scores: payoff, visuals, loop; 2 frame problems"
-    },
-    {
-      "id": "ep571",
-      "outcome": "rejected",
-      "topic": "STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed",
-      "reason": ""
-    },
-    {
-      "id": "ep572",
-      "outcome": "ready",
-      "topic": "Saturn V (1967): burning 20 tons of propellant every single second at liftoff, this Moon rocket unleashed more raw power than 85 Hoover Dams combined",
-      "title": "NASA never lost the Moon rocket blueprints",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796385859/universereceipts/ep572-5640e61c.mp4"
-    },
-    {
-      "id": "ep573",
-      "outcome": "ready",
-      "topic": "Supermassive black hole (2024): the supermassive black hole at the center of the Milky Way is spinning so fast it warps space into a cosmic funnel",
-      "title": "The Black Hole Dragging Space Itself",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796386128/universereceipts/ep573-ee6c9e30.mp4"
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796407027/universereceipts/ep574-60fa1ded.mp4"
     }
   ],
   "spawned": [
     {
-      "id": "ep574",
-      "topic": "Apollo 12 (1969): astronauts pinpoint-landed next to a robotic probe that had sat on the Moon for years, retrieving parts to find Earth bacteria had seemingly survived",
-      "call_id": "fc-01M9125F3PPJP7TNNKW422WH57"
+      "id": "ep575",
+      "topic": "Great Red Spot (2019): Jupiter's iconic planetary storm is not just wide, but plunges over 200 miles deep into the gas giant's atmosphere",
+      "call_id": "fc-01M91PNHRZ658EB5P09YS2WP3G"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep574",
-      "topic": "Apollo 12 (1969): astronauts pinpoint-landed next to a robotic probe that had sat on the Moon for years, retrieving parts to find Earth bacteria had seemingly survived",
-      "spawned_at": "2026-12-04T23:08:22+05:30"
+      "id": "ep575",
+      "topic": "Great Red Spot (2019): Jupiter's iconic planetary storm is not just wide, but plunges over 200 miles deep into the gas giant's atmosphere",
+      "spawned_at": "2026-12-05T05:06:41+05:30"
     }
   ],
-  "published": [
-    {
-      "id": "ep565",
-      "title": "Voyager 2's Working Sensor in Deep Space",
-      "due_at": "2026-12-10T19:00:00-05:00"
-    }
-  ],
+  "published": [],
   "live": 139,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 69,
+    "calls": 6,
     "by_model": {
-      "gemini-3.6-flash": 28,
-      "gemini-3.5-flash": 4,
-      "gemini-3-flash-preview": 19,
-      "gemini-3.5-flash-lite": 12,
-      "gemini-3.8-flash": 5,
-      "gemini-3.7-flash": 1
+      "gemini-3.8-flash": 1,
+      "gemini-3.6-flash": 2,
+      "gemini-3.5-flash": 1,
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3-flash-preview": 1
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 34,
+    "modal": 1,
     "runner": 0
   },
   "daily_done": "2026-12-04",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 3.97,
+    "metered": 4.02,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 200,
+    "cloud": 199,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 24.03
+    "modal_credit_left": 23.98
   },
   "starved": 0,
   "made_here": 0,
   "open_topics": 30,
-  "parked_topics": 46
+  "parked_topics": 45
 }
