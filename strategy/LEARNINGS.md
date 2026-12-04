@@ -10,11 +10,11 @@ Recompute daily and after each Short's 24- and 72-hour reviews, over Shorts with
 
 | Measure | Where it comes from | Channel median | Target |
 |---|---|---|---|
-| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 48% | 70%+; under 60% rarely takes off |
-| Average percentage viewed | `analytics.averageViewPercentage` | 73.0% | 80%+ (loops can push it past 100%) |
-| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 119% | rising week over week |
+| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 45% | 70%+; under 60% rarely takes off |
+| Average percentage viewed | `analytics.averageViewPercentage` | 74.7% | 80%+ (loops can push it past 100%) |
+| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 124% | rising week over week |
 | Subscribers per 1,000 views | `subscribersGained` / `views` | 0.0 | 2+ |
-| Likes per 100 views | `likes` / `views` | 1.5 | 4+ |
+| Likes per 100 views | `likes` / `views` | 1.6 | 4+ |
 
 ## Rules we've proven
 
@@ -52,9 +52,7 @@ contradiction.
 
 | Short | Series | Hook style | Observed 24-30h views | Engaged share | Avg % viewed | Watching at 10% | Subs gained | Likely reason |
 |---|---|---|---|---|---|---|---|---|
-| ep359 | Space Got Weird | statement, myth_vs_fact | 1580 | 51% | 80.7% | 123% | 0 | – |
-| ep345 | Space Got Weird | statement, scale_ladder | 571 | 46% | 88.7% | 137% | 0 | – |
-| ep355 | Space Myths, Busted | statement, story | 330 | 43% | 75.7% | 124% | 0 | – |
+| ep355 | Space Myths, Busted | statement, story | 330 | 42% | 75.9% | 124% | 0 | – |
 | ep367 | Space Got Weird | statement, scale_ladder | 660 | 52% | 70.5% | 118% | 0 | – |
 | ep352 | Mission Files | statement, scale_ladder | 1372 | 46% | 79.6% | 128% | 0 | – |
 | ep356 | Scale Breaker | statement, story | 2135 | 44% | 94.3% | 138% | 3 | – |
@@ -82,24 +80,26 @@ contradiction.
 | ep396 | Space Got Weird | statement, story | – | 54% | 65.0% | 115% | 0 | – |
 | ep487 | Mission Files | statement, myth_vs_fact | 161 | 44% | 87.4% | 136% | 0 | – |
 | ep412 | Space Got Weird | statement, mystery | 292 | 49% | 77.3% | 126% | 0 | – |
-| ep413 | Mission Files | statement, mystery | 144 | 50% | 78.3% | 125% | 0 | – |
+| ep413 | Mission Files | statement, mystery | 144 | 49% | 78.3% | 125% | 0 | – |
 | ep494 | Mission Files | statement, record | 239 | 44% | 63.4% | 113% | 0 | – |
 | ep414 | Mission Files | statement, record | 160 | 44% | 87.8% | 140% | 0 | – |
 | ep409 | Scale Breaker | statement, scale_ladder | 135 | 49% | 57.2% | 112% | 0 | – |
 | ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 94.5% | 144% | 4 | – |
 | ep429 | Mission Files | statement, mystery | 995 | 49% | 75.3% | 124% | 0 | – |
 | ep460 | Mission Files | statement, story | 90 | 34% | 62.2% | 113% | 0 | – |
-| ep442 | Scale Breaker | statement, story | 870 | 48% | 69.5% | 126% | 1 | – |
-| ep513 | Space Got Weird | statement, mystery | 860 | 48% | 114.1% | 170% | 0 | – |
-| ep472 | Mission Files | statement, myth_vs_fact | 108 | 49% | 59.7% | 118% | 1 | – |
-| ep512 | Mission Files | statement, mystery | 110 | 49% | 74.7% | 120% | 0 | – |
-| ep450 | Scale Breaker | statement, mystery | 10 | 54% | 59.2% | – | 0 | – |
-| ep451 | The Universe Is Terrifying | statement, mystery | 1012 | 42% | 73.0% | 116% | 0 | – |
-| ep495 | Space Got Weird | statement, story | 1130 | 44% | 64.9% | 111% | 0 | – |
-| ep457 | Space Got Weird | contradiction, myth_vs_fact | 1464 | 48% | 94.5% | 128% | 0 | Used contradiction hook and myth_vs_fact style, achieving high early reach and views. |
-| ep466 | The Universe Is Terrifying | statement, mystery | 844 | – | – | – | – | – |
-| ep468 | Space Myths, Busted | statement, mystery | 1251 | – | – | – | – | Strong initial hook stopped early swipes and drove above-median early reach. |
-| ep544 | Scale Breaker | statement, story | 146 | – | – | – | – | Slow early reach due to a weaker opening statement despite decent like ratios later. |
+| ep442 | Scale Breaker | statement, story | 870 | 47% | 69.6% | 126% | 1 | – |
+| ep513 | Space Got Weird | statement, mystery | 860 | 48% | 113.6% | 170% | 0 | – |
+| ep472 | Mission Files | statement, myth_vs_fact | 108 | 49% | 59.7% | 118% | 1 | Mid-video retention dropped significantly, leading to low completion. |
+| ep512 | Mission Files | statement, mystery | 110 | 49% | 74.7% | 120% | 0 | Middle and ending failed to maintain strong viewer retention. |
+| ep450 | Scale Breaker | statement, mystery | 10 | 50% | 59.2% | – | 0 | – |
+| ep451 | The Universe Is Terrifying | statement, mystery | 1012 | 42% | 73.3% | 116% | 0 | Mid-video retention dropped as explanation pacing slowed down. |
+| ep495 | Space Got Weird | statement, story | 1130 | 45% | 64.3% | 110% | 0 | Heavy drop-off during middle narrative beats hurt average duration. |
+| ep457 | Space Got Weird | contradiction, myth_vs_fact | 1464 | 49% | 92.9% | 126% | 0 | Middle and ending beats dragged, creating viewer fatigue. |
+| ep466 | The Universe Is Terrifying | statement, mystery | 844 | 44% | 94.7% | 141% | 2 | Initial hook and view velocity were solid, but zero comments reduced engagement. |
+| ep468 | Space Myths, Busted | statement, mystery | 1251 | 45% | 90.6% | 136% | 0 | Good upper-tier view performance, but middle transition lost momentum. |
+| ep544 | Scale Breaker | statement, story | 146 | – | – | – | – | Low early reach due to standard distribution variance. |
+| ep510 | Mission Files | statement, mystery | 1309 | – | – | – | – | Strong initial viewer interest and reach, but low likes per 100. |
+| ep475 | Mission Files | statement, story | 43 | – | – | – | – | Severely underperformed on early views per hour despite good like ratio. |
 
 ## Log
 
@@ -291,3 +291,4 @@ contradiction.
 - 2026-12-03: Updated learning log and reviewed recent performance metrics to refine pacing and engagement hypotheses.
 - 2026-12-03: Logged diagnosis reviews for ep460 through ep468, recomputed recent channel medians, and added curiosity-gap hook framing to hypotheses.
 - 2026-12-03: Reviewed recent performance data across latest Shorts and maintained active rules and hypotheses without adding premature promotions.
+- 2026-12-04: Reviewed recent short performances and tracked mid-script retention drops, confirming the need for tighter middle pacing.
