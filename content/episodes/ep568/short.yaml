@@ -14,7 +14,7 @@ sources:
 hashtags:
 - '#space'
 - '#astronomy'
-- '#stars'
+- '#blazestar'
 tags:
 - Blaze Star
 - T Coronae Borealis
@@ -75,6 +75,7 @@ beats:
     focus_y: 0.5
 - text: That stolen fuel builds immense heat and pressure on the white dwarf.
   emphasis:
+  - immense heat
   - pressure
   visual:
     source: url
@@ -127,26 +128,26 @@ beats:
       big: '1946'
       small: Last major eruption
     motion: zoom_in
-- text: Now, the star is dimming again, signaling it is about to blow.
+- text: Now it is dimming again, meaning a naked-eye explosion could happen any night.
   emphasis:
   - dimming again
-  - about to blow
+  - naked-eye explosion
   sfx: pop
   pause_after: 0.4
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flammarion_-_Curiosit%C3%A9s_du_ciel_-_fig-097.jpg/1280px-Flammarion_-_Curiosit%C3%A9s_du_ciel_-_fig-097.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Corona.Borealis.P1022217.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Flammarion - Curiosités du ciel - fig-097.jpg
-      credit: F0x1
+      title: Corona.Borealis.P1022217.png
+      credit: Bautsch
       license: CC0
-      url: https://commons.wikimedia.org/wiki/File:Flammarion_-_Curiosit%C3%A9s_du_ciel_-_fig-097.jpg
+      url: https://commons.wikimedia.org/wiki/File:Corona.Borealis.P1022217.png
     fallbacks:
     - color
-    motion: pan_left
-    focus_x: 0.5
-    focus_y: 0.5
+    motion: zoom_out
+    focus_x: 0.43
+    focus_y: 0.83
 - text: That dead star is eating its neighbor right now.
   emphasis:
   - dead star

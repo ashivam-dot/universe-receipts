@@ -1,0 +1,169 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-03T17:23:02+05:30",
+      "check": {
+        "duration": 23.3,
+        "words": 69,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -3.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 3,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The absurdity of a secret wheel of cheese launched into orbit stops swiping immediately.",
+        "clarity": "Saying 'only six nations had ever done it' right after introducing cheese makes it sound like nations were launching dairy rather than recovering spacecraft.",
+        "payoff": "The video fizzles out on flight duration timestamps instead of paying off why the cheese was sent and kept secret.",
+        "visuals": "Beat 2 mistakenly uses a NASA Space Shuttle STS-93 patch rather than SpaceX Falcon 9 or Dragon imagery.",
+        "loop": "The transition back to the first line works, but repeating 'private company' and 'private rocket' feels redundant."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "shows an STS-93 Space Shuttle mission patch instead of SpaceX Falcon 9 or Dragon"
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 2: Before this capsule splashed down, only six nations had ever recovered a spacecraft from orbit.",
+        "Beat 4: The uncrewed Dragon capsule circled Earth before splashing down in the Pacific Ocean.",
+        "Beat 6: Musk only revealed the Monty Python cheese tribute after the flight succeeded.",
+        "Beat 7: He kept it secret so the joke would not overshadow the space achievement."
+      ],
+      "better_than_last": "It leads with an eccentric and amusing piece of human spaceflight trivia that stands out from typical astronomical facts.",
+      "judge": "gemini-3.7-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-04T17:28:17+05:30",
+      "check": {
+        "duration": 26.02,
+        "words": 79,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Gives away the secret immediately, lessening curiosity.",
+        "clarity": "Easy to follow with a simple chronological progression.",
+        "payoff": "Weakened since the payload reveal occurs in the opening frame.",
+        "visuals": "Contains an inaccurate ISS image and repeated control room visual.",
+        "loop": "Ends with a smooth setup that flows right back into beat one."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Shows Dragon attached to the space station, which was not part of this mission."
+        },
+        {
+          "beat": 5,
+          "problem": "Reuses mission control room picture which does not reflect the cheese tribute."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Change to 'A private rocket launched a mystery payload into space.'",
+        "Beat 5: Change to 'It carried a wheel of cheese as a secret Monty Python joke.'",
+        "Beat 6: Change to 'Musk revealed the tribute only after the capsule was recovered.'"
+      ],
+      "better_than_last": "The audio loop connects more naturally back into the start than ep551.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-04T17:33:36+05:30",
+      "check": {
+        "duration": 33.99,
+        "words": 89,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'(nothing)' heard as 'so' after 'it secret so'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 2,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The text overlay effectively creates immediate intrigue.",
+        "clarity": "Linear narrative is easy to follow in one pass.",
+        "payoff": "The reveal happens too early to build maximum tension.",
+        "visuals": "Images show the wrong mission phase and spacecraft model.",
+        "loop": "The closing line leads naturally back to the start."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Shows Dragon at the ISS; this flight only orbited Earth."
+        },
+        {
+          "beat": 7,
+          "problem": "Depicts a modern Dragon rather than the 2010 version."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 4: This historic three-hour mission held a secret no one suspected.",
+        "Beat 5: Hidden inside was a wheel of cheese, a Monty Python joke."
+      ],
+      "better_than_last": "The central trivia is more humorous and unexpected than recent technical entries.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1,
+  "verdict": "rejected",
+  "reason": "low scores: payoff, visuals; 2 frame problems",
+  "rejected_at": "2026-12-04T17:33:36+05:30"
+}

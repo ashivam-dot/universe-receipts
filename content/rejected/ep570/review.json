@@ -1,0 +1,170 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-04T17:25:50+05:30",
+      "check": {
+        "duration": 33.22,
+        "words": 87,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.2,
+        "warnings": [],
+        "speech_differences": [
+          "'assume' heard as 'assumed' after 'the shower most'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "A punchy, quirky hook that immediately grabs attention with the contrast between mundane plumbing and NASA.",
+        "clarity": "The progression from the mirror defect to the mechanical inspiration and installation is simple to follow.",
+        "payoff": "The payoff satisfies the premise by showing COSTAR being installed to rescue the mission.",
+        "visuals": "Beat 6 shows a text-heavy star comparison card prematurely instead of matching the showerhead inspiration.",
+        "loop": "Beat 9 duplicates beat 1 completely, resulting in the exact same sentence playing twice back-to-back on loop."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Mostly text and off-topic before-and-after comparison graphic rather than showing the showerhead mechanism."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 9: 'The clever fix worked because...'"
+      ],
+      "better_than_last": "",
+      "judge": "gemini-3.8-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-04T17:29:20+05:30",
+      "check": {
+        "duration": 26.73,
+        "words": 81,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'shuttle astronauts installed the corrective optics in december 1993' heard as '(nothing)' after '10 tiny mirrors'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Strong curiosity gap about everyday items solving space problems.",
+        "clarity": "Simple linear narrative following the flaw and its discovery.",
+        "payoff": "Resolves the premise well, though the final quote feels abrupt.",
+        "visuals": "Beat 6 and 7 use identical text-heavy technical schematics.",
+        "loop": "Final phrase does not transition cleanly into the opening line."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "mostly text diagram that is difficult to read on mobile"
+        },
+        {
+          "beat": 7,
+          "problem": "same picture as beat 6"
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 9: 'It gave Hubble prescription glasses, all because' to connect directly back to beat 1."
+      ],
+      "better_than_last": "Features a clearer central mechanism and stronger problem-solution narrative than ep562.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-04T17:32:24+05:30",
+      "check": {
+        "duration": 29.93,
+        "words": 80,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Engaging concept that hooks viewers quickly.",
+        "clarity": "Easy to follow the sequence of events.",
+        "payoff": "Lacks a strong final twist since the answer is given early.",
+        "visuals": "Reused graphic across beats 6 and 7.",
+        "loop": "Final statement does not transition smoothly into the start."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "off-topic image showing comparative views instead of a showerhead, and same picture as beat 7"
+        },
+        {
+          "beat": 7,
+          "problem": "same picture as beat 6"
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 9: Before Senator Mikulski hailed the prescription glasses fix,"
+      ],
+      "better_than_last": "Explains a complex historical engineering flaw with an accessible real-world analogy.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 1,
+  "verdict": "rejected",
+  "reason": "low scores: payoff, visuals, loop; 2 frame problems",
+  "rejected_at": "2026-12-04T17:32:24+05:30"
+}

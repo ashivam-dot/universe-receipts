@@ -1,0 +1,170 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-04T17:23:25+05:30",
+      "check": {
+        "duration": 27.52,
+        "words": 71,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.7,
+        "warnings": [],
+        "speech_differences": [
+          "'metallized' heard as 'metalized' after 'nasa launched inflatable'",
+          "'satelloons' heard as 'satellites' after 'satellites known as'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Rawpixel via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Rawpixel via Openverse"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Engaging concept of a giant glowing balloon in the night sky catches attention quickly.",
+        "clarity": "Easy to follow step-by-step narrative explaining passive reflection satellites.",
+        "payoff": "Great twist connecting a basic communications test to discovering the Big Bang's echo.",
+        "visuals": "Beat 1 has visible stock photo watermarks across the frame.",
+        "loop": "The final line seamlessly transitions back into the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "Visible 'rawpixel' stock watermark text across the image."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 2,
+          "word": "satelloons",
+          "respelling": "sat eh loonz"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "It connects historical space race technology to a fundamental cosmic discovery more effectively than recent episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-04T17:25:34+05:30",
+      "check": {
+        "duration": 26.97,
+        "words": 71,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.6,
+        "warnings": [],
+        "speech_differences": [
+          "'satelloons' heard as 'satlunes' after 'satellites known as'",
+          "'it' heard as 'at' after 'brilliant balloon began'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 5,
+        "visuals": 4,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "Intriguing visual hook about a giant shiny sphere lighting up the night sky.",
+        "clarity": "Explains how passive reflective satellites worked and led to an unexpected discovery step by step.",
+        "payoff": "Excellent historical twist connecting early inflatable communication satellites directly to detecting the cosmic microwave background.",
+        "visuals": "Rich archival visuals including the Echo balloon, rocket launchpad, US stamp, horn antenna, and CMB map.",
+        "loop": "The final line seamlessly bridges back into the title card line both grammatically and conceptually."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Shows scientists at a reception instead of featuring the horn antenna or discovery mentioned in the narration."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This Short lands a stronger historical plot twist than recent episodes by tying a simple satellite program directly to the discovery of the Big Bang.",
+      "judge": "gemini-3.6-flash",
+      "passed": true
+    },
+    {
+      "at": "2026-12-04T17:28:15+05:30",
+      "check": {
+        "duration": 27.99,
+        "words": 71,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.1,
+        "warnings": [],
+        "speech_differences": [
+          "'metallized' heard as 'metalized' after 'nasa launched inflatable'",
+          "'satelloons' heard as 'satellites' after 'satellites known as'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Intriguing premise but lacks immediate tension.",
+        "clarity": "Clear narrative arc from tech to discovery.",
+        "payoff": "Great link between hardware and cosmology.",
+        "visuals": "Historical imagery is good; Beat 3 is irrelevant.",
+        "loop": "Seamless transition back to the hook."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "Shows a rocket instead of the 100-foot sphere."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 2,
+          "word": "satelloons",
+          "respelling": "sat uh loonz"
+        }
+      ],
+      "rewrite": [
+        "Beat 1: This giant metallic balloon helped reveal the Big Bang."
+      ],
+      "better_than_last": "Stronger historical narrative arc than the satellite theft episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "kept_round": 2
+}

@@ -1,0 +1,91 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-04T17:23:47+05:30",
+      "check": {
+        "duration": 27.56,
+        "words": 76,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [
+          "'eating' heard as 'heating' after 'dead star is'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong initial mystery that grabs attention immediately.",
+        "clarity": "Logical sequence explaining the cosmic phenomenon clearly.",
+        "payoff": "Decent impending nova reveal, but could feel more dramatic.",
+        "visuals": "Accurate, clean visuals that scale well on mobile screens.",
+        "loop": "Seamless audio and thematic loop back to the opening beat."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [
+        "Beat 6: Change to 'Now the star is dimming again, meaning a naked-eye explosion could happen any night now.'"
+      ],
+      "better_than_last": "This script builds a clearer sense of real-time urgency around an impending astronomical event.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-04T17:26:59+05:30",
+      "check": {
+        "duration": 26.86,
+        "words": 77,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.3,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The personified concept of a star eating its neighbor effectively stops the scroll.",
+        "clarity": "The explanation of the 80-year cycle and the current dimming is easy to follow.",
+        "payoff": "The revelation that a visible explosion is imminent provides a satisfying conclusion.",
+        "visuals": "The artistic renders of the binary system are consistent and high quality.",
+        "loop": "The final line mirrors the opening statement for a smooth transition back to the start."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This episode creates a stronger sense of immediate urgency compared to the recent technical facts about Jupiter or starlight.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
+    }
+  ],
+  "best_round": 2
+}

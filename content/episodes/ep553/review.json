@@ -44,7 +44,7 @@
       "rewrite": [],
       "better_than_last": "This episode tells a compelling story of human drama and controversy, creating a stronger emotional hook than the technical spacecraft updates of recent Shorts.",
       "judge": "gemini-3.6-flash",
-      "passed": false
+      "passed": true
     },
     {
       "at": "2026-12-03T17:24:30+05:30",
@@ -91,7 +91,56 @@
       "better_than_last": "This Short provides a more compelling human-driven narrative compared to the purely geological focus of the polar cyclones episode.",
       "judge": "gemini-3-flash-preview",
       "passed": false
+    },
+    {
+      "at": "2026-12-04T17:24:04+05:30",
+      "check": {
+        "duration": 23.47,
+        "words": 74,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Strong curiosity gap established immediately.",
+        "clarity": "Linear and easy to follow.",
+        "payoff": "The commercial backlash delivers an effective twist.",
+        "visuals": "Multiple archival stills use distracting borders.",
+        "loop": "Beat 7 duplicates beat 1 rather than flowing seamlessly into it."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Graphic displays 950 while narration says nine hundred."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 7: Even after the scandal, that illicit tribute ensures..."
+      ],
+      "better_than_last": "Features stronger narrative conflict and human drama than recent astronomy episodes.",
+      "judge": "gemini-3.8-flash",
+      "passed": false
     }
   ],
-  "best_round": 1
+  "best_round": 1,
+  "kept_round": 1
 }

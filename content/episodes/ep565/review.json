@@ -1,0 +1,98 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-04T17:25:07+05:30",
+      "check": {
+        "duration": 25.07,
+        "words": 70,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Calling out an unspecified 'working sensor' is too mundane to stop viewers from swiping.",
+        "clarity": "The narrative is easy to follow, but calling a speed drop 'absolute zero' misuses a temperature term.",
+        "payoff": "Saying it vaguely 'revealed what lies beyond' underdelivers on the buildup about the twin probe's broken sensor.",
+        "visuals": "Most graphics are solid, but beat 6 displays a published solar wind plot from Ulysses rather than Voyager 2.",
+        "loop": "Beat 7 repeats 'working sensor' awkwardly right before beat 1 without forming a continuous sentence."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Displays a data plot explicitly labeled for the Ulysses mission instead of Voyager 2 data."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Voyager two crossed into interstellar space with a working instrument its twin probe lost decades earlier.",
+        "Beat 6: Solar wind speeds dropped completely to zero as cosmic rays spiked.",
+        "Beat 7: That lone working plasma sensor finally confirmed the exact border where..."
+      ],
+      "better_than_last": "Beat 4's inclusion of the real Canberra tracking dish grounds the abstract sixteen-hour communication lag in tangible hardware better than previous mission shorts.",
+      "judge": "gemini-3.7-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-04T17:30:43+05:30",
+      "check": {
+        "duration": 31.07,
+        "words": 78,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'that' heard as '(nothing)' after 'cosmic rays spiked'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 5,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Setting up the 'working detector' against the twin's failure creates a good immediate hook.",
+        "clarity": "The narrative clearly distinguishes between the two probes and explains the specific data collected.",
+        "payoff": "The explanation of how zero solar wind confirmed interstellar space is a satisfying scientific payoff.",
+        "visuals": "Excellent use of technical diagrams and mission-specific assets like the DSN antenna.",
+        "loop": "The transition from space beginning back to the entry is smooth, if a bit vocabulary-heavy."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This Short provides better technical 'receipts' through hardware-specific diagrams compared to the more general imagery in the stolen satellites episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
+    }
+  ],
+  "best_round": 2
+}

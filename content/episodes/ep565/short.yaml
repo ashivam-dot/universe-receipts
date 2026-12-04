@@ -1,8 +1,9 @@
 id: ep565
-title: Voyager 2's Secret Plasma Survives
+title: Voyager 2's Working Sensor in Deep Space
 series: Mission Files
 format: v3
-description: Discover how Voyager 2 crossed into interstellar space in 2018 with its plasma instrument still working.
+description: Discover how Voyager 2 crossed into interstellar space with a functioning plasma detector after its twin's instrument
+  failed decades earlier.
 sources:
 - https://www.nasa.gov/news-release/nasas-voyager-2-probe-enters-interstellar-space/
 - https://www.scientificamerican.com/article/voyager-2-spacecraft-enters-interstellar-space/
@@ -17,8 +18,9 @@ tags:
 - Voyager 2
 - interstellar space
 - heliopause
-- plasma
+- plasma sensor
 - NASA
+- Voyager 1
 voice:
   engine: gemini
   voice: Zubenelgenubi
@@ -28,9 +30,9 @@ voice:
   direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
     and playful, natural rises and falls, never an announcer or documentary voice
 beats:
-- text: Voyager two left the solar system with a working sensor.
+- text: Voyager two entered interstellar space with a working detector.
   emphasis:
-  - working sensor
+  - working detector
   sfx: whoosh
   visual:
     source: url
@@ -45,18 +47,30 @@ beats:
     - color
     motion: pan_right
     focus_x: 0.5
-    focus_y: 0.5
-- text: Its famous twin probe lost that exact plasma instrument decades earlier.
+    focus_y: 0.45
+- text: Its twin probe lost that exact plasma sensor decades earlier.
   emphasis:
-  - plasma instrument
+  - decades earlier
   visual:
-    source: card
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Voyagers_and_Pioneers_Trajectory.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Voyagers and Pioneers Trajectory.png
+      credit: NASA / JPL
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Voyagers_and_Pioneers_Trajectory.png
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
     card:
       kind: fact
       big: '1980'
-      small: Twin's sensor failed
-    motion: zoom_in
-- text: On November five, twenty eighteen, the brave probe crossed the distant heliopause.
+      small: Twin sensor failed
+- text: The spacecraft reached the heliopause about one hundred twenty astronomical units out.
   emphasis:
   - heliopause
   sfx: whoosh
@@ -77,34 +91,60 @@ beats:
     focus_y: 0.5
     card:
       kind: dateline
-      big: November 5, 2018
-      small: Heliopause Crossing
-- text: Radio signals took over sixteen hours just to reach Earth.
+      big: '2018'
+      small: Heliopause Boundary
+- text: Radio signals took over sixteen hours to reach Earth from that distance.
   emphasis:
   - sixteen hours
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/DSS43_is_a_70-meter-wide_%28230-feet-wide%29_radio_antenna_at_the_Deep_Space_Network%27s_Canberra_facility_in_Australia.jpg/1280px-DSS43_is_a_70-meter-wide_%28230-feet-wide%29_radio_antenna_at_the_Deep_Space_Network%27s_Canberra_facility_in_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Deep_Space_Station_43_%28DSS-43%29_Antenna.png/1280px-Deep_Space_Station_43_%28DSS-43%29_Antenna.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: DSS43 is a 70-meter-wide (230-feet-wide) radio antenna at the Deep Space Network's Canberra facility in Australia.jpg
-      credit: NASA/Canberra Deep Space Communication Complex
+      title: Deep Space Station 43 (DSS-43) Antenna.png
+      credit: NASA/JPL-Caltech
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:DSS43_is_a_70-meter-wide_(230-feet-wide)_radio_antenna_at_the_Deep_Space_Network%27s_Canberra_facility_in_Australia.jpg
+      url: https://commons.wikimedia.org/wiki/File:Deep_Space_Station_43_(DSS-43)_Antenna.png
     fallbacks:
     - card
     - color
     motion: pan_left
-    focus_x: 0.5
-    focus_y: 0.5
+    focus_x: 0.35
+    focus_y: 0.45
+    box:
+    - 0.08
+    - 0.2
+    - 0.53
+    - 0.88
     card:
       kind: fact
       big: 16 Hours
-      small: Radio signal travel time
-- text: Instruments recorded an abrupt surge in high energy cosmic rays.
+      small: Signal travel time
+- text: Scientists waited to see if the ancient instrument could still read deep space.
   emphasis:
-  - cosmic rays
+  - ancient instrument
   sfx: riser
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/d/d8/Voyager_spacecraft_structure.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Voyager spacecraft structure.png
+      credit: 'Voyager_spacecraft_structure.jpg: NASA
+
+        derivative work: Mirecki (talk)'
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_structure.png
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Solar wind speeds dropped completely to zero as cosmic rays spiked.
+  emphasis:
+  - completely to zero
+  sfx: pop
+  pause_after: 0.4
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cosmic_ray_event._Photograph_taken_July_1%2C_1960._Bubble_Chamber-924_-_DPLA_-_191460725238ea887116556a03df3aba.jpg/1920px-Cosmic_ray_event._Photograph_taken_July_1%2C_1960._Bubble_Chamber-924_-_DPLA_-_191460725238ea887116556a03df3aba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -117,41 +157,17 @@ beats:
       url: https://commons.wikimedia.org/wiki/File:Cosmic_ray_event._Photograph_taken_July_1,_1960._Bubble_Chamber-924_-_DPLA_-_191460725238ea887116556a03df3aba.jpg
     fallbacks:
     - color
-    motion: pan_down
+    motion: pan_up
     focus_x: 0.5
     focus_y: 0.5
-- text: Solar wind speeds dropped completely down to absolute zero.
+- text: That lone working sensor captured the exact moment deep space began.
   emphasis:
-  - absolute zero
-  sfx: pop
-  pause_after: 0.4
-  visual:
-    source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/1/1d/Solar_wind_Speed_interplanetary_magnetic_field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit:
-      source: Wikimedia Commons
-      title: Solar wind Speed interplanetary magnetic field.jpg
-      credit: NASA – Marshall Space Flight Center
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Solar_wind_Speed_interplanetary_magnetic_field.jpg
-    fallbacks:
-    - card
-    - color
-    motion: zoom_in
-    focus_x: 0.5
-    focus_y: 0.5
-    card:
-      kind: fact
-      big: Zero
-      small: Solar wind speed
-- text: That unique working sensor revealed what lies beyond.
-  emphasis:
-  - working sensor
+  - lone working sensor
   visual:
     reuse: 1
     motion: zoom_out
     focus_x: 0.5
-    focus_y: 0.5
+    focus_y: 0.45
 look: bold
 music:
   path: bed:chase

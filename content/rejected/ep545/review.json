@@ -1,0 +1,165 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-01T17:20:47+05:30",
+      "check": {
+        "duration": 26.96,
+        "words": 74,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'endeavour' heard as 'endeavor' after 'congress approved building'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Interesting concept, but the initial static image lacks immediate drama.",
+        "clarity": "Logical sequence of historical context leading to the main event.",
+        "payoff": "The Toyota Tundra detail offers a moderate concluding twist.",
+        "visuals": "Images feature stock vehicles rather than actual shuttle transport photos.",
+        "loop": "Closing phrasing seamlessly bridges back into the first beat."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "Shows a parked pickup truck without the space shuttle."
+        },
+        {
+          "beat": 6,
+          "problem": "Shows an isolated truck rather than the shuttle towing event."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: An unmodified Toyota Tundra had to tow a space shuttle.",
+        "Beat 7: That is how a pickup truck towed a space shuttle."
+      ],
+      "better_than_last": "Offers a distinct real-world engineering story compared to typical space history topics.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-02T17:16:49+05:30",
+      "check": {
+        "duration": 27.13,
+        "words": 77,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.7,
+        "warnings": [],
+        "speech_differences": [
+          "'endeavour' heard as 'endeavor' after 'congress approved building'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong contrast between a consumer truck and a space shuttle.",
+        "clarity": "Narrative flows logically from construction history to the transport event.",
+        "payoff": "The ending confirms the hook but lacks a surprising new detail.",
+        "visuals": "Inconsistent truck models used; beat 6 shows a modern generation Tundra.",
+        "loop": "Seamless transition between the concluding summary and the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Shows a 2022 model Tundra instead of the 2012 model from the event."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 6: The truck pulled the 150,000-pound orbiter where heavy tow-rigs were too heavy to go."
+      ],
+      "better_than_last": "This episode uses a familiar terrestrial vehicle to establish scale more effectively than the technical focuses of recent shorts.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-04T17:26:50+05:30",
+      "check": {
+        "duration": 31.07,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "designed card",
+          "designed card",
+          "Flickr via Openverse",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 3,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "A normal pickup truck towing a massive space shuttle is an immediately arresting premise.",
+        "clarity": "Beat 2 takes an unnecessary tangent about Challenger spare parts, and beat 7 confuses who spent three days crawling.",
+        "payoff": "The story gives away the truck in beat 1 and deflates at the end instead of landing the bridge weight dilemma as the climax.",
+        "visuals": "Beat 1 shows an airplane instead of a pickup truck, and beats 5 and 6 are back-to-back plain text title cards.",
+        "loop": "The final line about needing a surprising truck flows smoothly back into the opening line."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "Shows a Boeing 747 Shuttle Carrier Aircraft instead of a Toyota Tundra towing the shuttle."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 2: Endeavour was retiring to a museum after twenty-five space missions.",
+        "Beat 3: Moving the seventy-eight-foot-wide spacecraft through Los Angeles was a logistical nightmare.",
+        "Beat 6: The 150,000-pound orbiter spent three days crawling twelve miles through crowded urban streets.",
+        "Beat 7: The truck pulled the spacecraft where heavy tow-rigs were too heavy to go."
+      ],
+      "better_than_last": "",
+      "judge": "gemini-3.8-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "verdict": "rejected",
+  "reason": "low scores: clarity, payoff, visuals",
+  "rejected_at": "2026-12-04T17:26:50+05:30"
+}

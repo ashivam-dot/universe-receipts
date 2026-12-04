@@ -50,7 +50,116 @@
       "better_than_last": "This Short offers a more gripping narrative mystery compared to the descriptive nature of the Jupiter cyclones video.",
       "judge": "gemini-3-flash-preview",
       "passed": false
+    },
+    {
+      "at": "2026-12-04T17:32:25+05:30",
+      "check": {
+        "duration": 29.7,
+        "words": 90,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.7,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 5,
+        "visuals": 4,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The concept of a human-made hole in the space station is an immediate attention-grabber.",
+        "clarity": "The narrative flows logically from the alarm to the location, the fix, and the investigation.",
+        "payoff": "The revelation that it was caused by a human hand and remains unsolved is a great twist.",
+        "visuals": "Images are mostly high quality and relevant, though one historical diagram is out of place.",
+        "loop": "The transition from the mystery being unsolved back to the start of the story is seamless."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Shows a 1970s diagram for the Apollo-Soyuz Test Project rather than the 2018 Soyuz capsule mentioned."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This Short has a much stronger narrative arc with a genuine mystery and investigation compared to the more descriptive nature of the Jupiter cyclones episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
+    },
+    {
+      "at": "2026-12-04T17:34:21+05:30",
+      "check": {
+        "duration": 30.03,
+        "words": 90,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'ruled' heard as 'rolled' after 'agency officials quickly'",
+          "'air' heard as 'era' after 'leaked space station'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Introduces a high-stakes mystery immediately.",
+        "clarity": "Chronological order facilitates easy comprehension.",
+        "payoff": "Reveals a compelling twist about human error.",
+        "visuals": "Quality imagery of relevant spacecraft.",
+        "loop": "Seamless verbal transition back to the start."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Shows external spacewalk while repair was internal."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 5,
+          "word": "ruled",
+          "respelling": "roold"
+        },
+        {
+          "beat": 8,
+          "word": "air",
+          "respelling": "ayr"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "Constructs a more engaging mystery than the Jupiter cyclones episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
     }
   ],
-  "best_round": 1
+  "best_round": 2,
+  "kept_round": 2
 }

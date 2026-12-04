@@ -1,0 +1,177 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-02T17:17:13+05:30",
+      "check": {
+        "duration": 28.13,
+        "words": 85,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The scale of the structure is impressive but lacks a sense of immediate threat or mystery.",
+        "clarity": "Concepts are well-paced and the relationship between galaxies and the wall is clear.",
+        "payoff": "The ending feels more like a continuation of facts rather than a surprising revelation.",
+        "visuals": "Scientific imagery is accurate and fits the brand, though some survey maps look repetitive.",
+        "loop": "The transition from the final mapping mention back to the hook is grammatically flawless."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "The image is nearly identical to the layout used in beat 1."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 9: We still don't know where this cosmic wall actually ends.",
+        "Beat 10: Because our own galaxy blocks the view of this...",
+        "Beat 1: Sheet of galaxies that spans 500 million light-years."
+      ],
+      "better_than_last": "The loop here is much tighter than ep544, creating a better replay experience.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-03T17:32:36+05:30",
+      "check": {
+        "duration": 32.3,
+        "words": 90,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.6,
+        "warnings": [],
+        "speech_differences": [
+          "'huchra' heard as 'hookra' after 'geller and john'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The massive scale is a strong grabber, though starting with a full sentence would be even punchier.",
+        "clarity": "The progression from the 1989 discovery to the current limitations is very easy to follow.",
+        "payoff": "The reveal that we are blind to the wall's full size because of our own galaxy's dust is a solid conclusion.",
+        "visuals": "Beat 6 is scientifically incorrect, showing a map of pulsars rather than the galaxy wall discussed.",
+        "loop": "The closing line leads perfectly into the opening noun phrase for a seamless circular narrative."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "off-topic; visual shows a pulsar distribution map which is unrelated to the galaxy wall survey."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 3,
+          "word": "huchra",
+          "respelling": "huck rah"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "The narrative loop is more grammatically seamless than the one in the recent Face on Mars episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-04T17:22:45+05:30",
+      "check": {
+        "duration": 30.3,
+        "words": 90,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.6,
+        "warnings": [],
+        "speech_differences": [
+          "'huchra' heard as 'huttress' after 'geller and john'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Starts mid-sentence without a strong upfront hook.",
+        "clarity": "Clear linear narrative that is easy to follow.",
+        "payoff": "Decent reveal regarding the Milky Way obstruction.",
+        "visuals": "Beat 3 image contains cluttered diagram text.",
+        "loop": "Smoothly transitions back to the opening beat."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "image contains technical chart legends and fine text"
+        }
+      ],
+      "speech": [
+        {
+          "beat": 3,
+          "word": "Huchra",
+          "respelling": "who cruh"
+        }
+      ],
+      "rewrite": [
+        "Beat 1: Change to 'A giant sheet of galaxies spans 500 million light-years.'"
+      ],
+      "better_than_last": "Explains cosmic scale and galactic obstruction more directly than recent episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "verdict": "rejected",
+  "reason": "low scores: hook, payoff, visuals",
+  "rejected_at": "2026-12-04T17:22:45+05:30"
+}

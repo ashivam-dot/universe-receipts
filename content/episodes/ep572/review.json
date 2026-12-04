@@ -1,0 +1,106 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-04T17:28:38+05:30",
+      "check": {
+        "duration": 28.67,
+        "words": 87,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'claimed' heard as 'claim' after 'moon rocket rumors'",
+          "'ii' heard as '2' after 'in world war'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The myth-busting premise immediately catches interest, though it answers the main question very early.",
+        "clarity": "Statements are simple and easy to digest, though the middle beats wander into general trivia.",
+        "payoff": "The main mystery is resolved in beat 3, leaving the ending to trail off into unrelated Skylab trivia without a strong final twist.",
+        "visuals": "Includes an awkward crop on beat 4 and a duplicate frame cut on beat 7.",
+        "loop": "Beat 8 transitions smoothly back into the opening line of beat 1."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "The second frame crops out the subject entirely, showing only a pair of suit pants."
+        },
+        {
+          "beat": 7,
+          "problem": "The second frame uses the exact same picture of Skylab as the first frame."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 7: 'Those microfilm plans were even used to convert a third stage into Skylab.'"
+      ],
+      "better_than_last": "The audio loop between beat 8 and beat 1 is smoother than the transition in ep562.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-04T17:34:18+05:30",
+      "check": {
+        "duration": 39.33,
+        "words": 94,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.1,
+        "warnings": [],
+        "speech_differences": [
+          "'wernher' heard as 'werner' after 'alabama chief designer'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Effectively targets a popular conspiracy theory to stop scrolling.",
+        "clarity": "Information is presented in a simple, chronological fashion.",
+        "payoff": "The mention of Skylab provides concrete proof of the designs' utility.",
+        "visuals": "High-quality archival imagery and diagrams match the script beats.",
+        "loop": "The concluding sentence cycles perfectly into the opening hook."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This episode provides a clearer resolution to a common mystery than the starlight illusion short.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
+    }
+  ],
+  "best_round": 2
+}

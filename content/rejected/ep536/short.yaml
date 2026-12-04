@@ -1,0 +1,195 @@
+id: ep536
+title: The Loneliest Moon in the Solar System
+series: Scale Breaker
+format: v3
+description: Neptune's moon Nereid has the most extreme orbit in our solar system, swinging millions of miles away from its
+  planet every year.
+sources:
+- https://en.wikipedia.org/wiki/Nereid_(moon)
+- https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13189092
+- https://tilmanndenk.de/outersaturnianmoons/
+hashtags:
+- '#space'
+- '#neptune'
+- '#nereid'
+tags:
+- Nereid
+- Neptune
+- Triton
+- Astronomy
+- NASA
+- Voyager 2
+- Gerard Kuiper
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+  say:
+    Nereid: neer ee id
+    Kuiper: ky per
+beats:
+- text: A moon swings five million miles away from its planet.
+  emphasis:
+  - five million miles
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Nereid-Neptune.jpg/960px-Nereid-Neptune.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Nereid-Neptune.jpg
+      credit: The Singing Badger
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Nereid-Neptune.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Neptune’s moon Nereid doesn't travel in a neat circle.
+  emphasis:
+  - Nereid
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Neptune_%28Voyager_2%29_%282020-12-4633-Image%29.png/1920px-Neptune_%28Voyager_2%29_%282020-12-4633-Image%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Neptune (Voyager 2) (2020-12-4633-Image).png
+      credit: 'IMAGE: NASA, Caltech'
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Neptune_(Voyager_2)_(2020-12-4633-Image).png
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It starts about three times farther than our Moon.
+  emphasis:
+  - three times
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 3x farther
+      small: than our Moon
+    motion: zoom_in
+- text: Then it slingshots out nearly six million miles.
+  emphasis:
+  - six million miles
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://live.staticflickr.com/4878/45452702185_af487247e4_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: A colorful solar system chart from The Twentieth Century Atlas of Popular Astronomy (1908), by Thomas Heath BA
+        (1861-194
+      credit: Free Public Domain Illustrations by rawpixel
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/153584064@N07/45452702185
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: This lopsided loop takes a full Earth year to finish.
+  emphasis:
+  - Earth year
+  visual:
+    reuse: 4
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Gerard Kuiper spotted this weird outlier in 1949.
+  emphasis:
+  - Gerard Kuiper
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Aankomst_prof_Kuiper_op_Schiphol%2C_prof_Kuiper_bij_de_maanfotos%2C_Bestanddeelnr_916-8171.jpg/1920px-Aankomst_prof_Kuiper_op_Schiphol%2C_prof_Kuiper_bij_de_maanfotos%2C_Bestanddeelnr_916-8171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Aankomst prof Kuiper op Schiphol, prof Kuiper bij de maanfotos, Bestanddeelnr 916-8171.jpg
+      credit: Hugo van Gelderen / Anefo
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Aankomst_prof_Kuiper_op_Schiphol,_prof_Kuiper_bij_de_maanfotos,_Bestanddeelnr_916-8171.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.2
+    - 0.4
+    - 0.75
+    - 0.85
+    card:
+      kind: dateline
+      big: '1949'
+      small: Neptune
+- text: It is likely the last survivor of Neptune's original family.
+  emphasis:
+  - last survivor
+  sfx: riser
+  visual:
+    reuse: 6
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The giant moon Triton smashed everything else to bits.
+  emphasis:
+  - Triton
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Detail_of_Triton_-_GPN-2000-000422.jpg/1920px-Detail_of_Triton_-_GPN-2000-000422.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Detail of Triton - GPN-2000-000422.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Detail_of_Triton_-_GPN-2000-000422.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Only Nereid escaped by being kicked into the deep.
+  emphasis:
+  - kicked
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/1/16/Proteus_Voyager_2_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Proteus Voyager 2 cropped.jpg
+      credit: Voyager 2, NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Proteus_Voyager_2_cropped.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Now it spends forever swinging five million miles away.
+  emphasis:
+  - forever
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: 5 MILLION MILE SWING

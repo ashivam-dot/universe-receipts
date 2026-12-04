@@ -1,41 +1,15 @@
 [
   {
-    "source": "url",
-    "url": "https://images.rawpixel.com/image_1300/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvcGQzNi0xLXBpYTIxMTE0XzEuanBn.jpg",
-    "credit": {
-      "source": "Rawpixel via Openverse",
-      "title": "The first pass of Echo",
-      "credit": "NASA",
-      "license": "CC0",
-      "url": "https://www.rawpixel.com/image/440672/communications-satellite"
+    "source": "card",
+    "card": {
+      "kind": "fact",
+      "big": "metallic balloon",
+      "small": ""
     },
-    "fallbacks": [
-      "color"
-    ],
-    "motion": "pan_right",
-    "focus_x": 0.5,
-    "focus_y": 0.5,
-    "_choice": {
-      "key": "openverse:2d2c1346-4b39-4494-9f0f-21c8eeb5b762",
-      "origin": "openverse",
-      "title": "The first pass of Echo",
-      "width": 1600,
-      "height": 1272,
-      "license": "CC0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "artist": "NASA",
-      "date": "",
-      "year": null,
-      "page": "https://www.rawpixel.com/image/440672/communications-satellite",
-      "route": "openverse",
-      "original": "https://images.rawpixel.com/image_1300/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvcGQzNi0xLXBpYTIxMTE0XzEuanBn.jpg",
-      "source_name": "Rawpixel via Openverse",
-      "historical": 0.001,
-      "match": 0.936
-    },
-    "_fit": "exact",
-    "_shows": "The first pass of Echo satellite bright trail crossing the night sky",
-    "_alternates": []
+    "motion": "zoom_in",
+    "_rejected": [
+      "openverse:2d2c1346-4b39-4494-9f0f-21c8eeb5b762"
+    ]
   },
   {
     "source": "url",
@@ -415,8 +389,6 @@
   },
   {
     "reuse": 1,
-    "motion": "zoom_out",
-    "focus_x": 0.5,
-    "focus_y": 0.5
+    "motion": "zoom_out"
   }
 ]

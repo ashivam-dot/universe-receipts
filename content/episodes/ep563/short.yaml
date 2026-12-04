@@ -30,25 +30,20 @@ voice:
   max_pause: 0.25
   direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
     and playful, natural rises and falls, never an announcer or documentary voice
+  say:
+    satelloons: sat eh loonz
 beats:
 - text: A giant metallic balloon lit up the night sky.
   emphasis:
   - metallic balloon
   sfx: whoosh
   visual:
-    source: url
-    url: https://images.rawpixel.com/image_1300/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvcGQzNi0xLXBpYTIxMTE0XzEuanBn.jpg
-    credit:
-      source: Rawpixel via Openverse
-      title: The first pass of Echo
-      credit: NASA
-      license: CC0
-      url: https://www.rawpixel.com/image/440672/communications-satellite
-    fallbacks:
-    - color
-    motion: pan_right
-    focus_x: 0.5
-    focus_y: 0.5
+    source: card
+    card:
+      kind: fact
+      big: metallic balloon
+      small: ''
+    motion: zoom_in
 - text: NASA launched inflatable metallized balloon satellites known as satelloons.
   emphasis:
   - satelloons
@@ -171,8 +166,6 @@ beats:
   visual:
     reuse: 1
     motion: zoom_out
-    focus_x: 0.5
-    focus_y: 0.5
 look: bold
 music:
   path: bed:chase

@@ -1,0 +1,153 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-02T17:17:36+05:30",
+      "check": {
+        "duration": 27.53,
+        "words": 69,
+        "integrated_lufs": -13.8,
+        "true_peak_dbfs": -3.0,
+        "warnings": [],
+        "speech_differences": [
+          "'probe' heard as 'pro' after 'a soviet'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Effective historical opening.",
+        "clarity": "Clear mission progression.",
+        "payoff": "Ending lacks a punchy conclusion.",
+        "visuals": "On-topic historical imagery.",
+        "loop": "Poor grammatical transition back to start."
+      },
+      "frames": [],
+      "speech": [
+        {
+          "beat": 1,
+          "word": "probe",
+          "respelling": "prohb"
+        }
+      ],
+      "rewrite": [
+        "Beat 6: It struck Venus in total silence, sending zero data back home.",
+        "Beat 7: Long before that silent metal impact..."
+      ],
+      "better_than_last": "",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-03T17:25:19+05:30",
+      "check": {
+        "duration": 27.97,
+        "words": 78,
+        "integrated_lufs": -13.8,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Opening sentence is interesting but lacks an immediate dramatic threat.",
+        "clarity": "Narration flows logically and presents one clear thought per scene.",
+        "payoff": "Ending simply re-states the initial failure without a strong twist.",
+        "visuals": "Imagery is thematic, though frame framing in beat six is cut off.",
+        "loop": "Transitions cleanly from the final phrase back into the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "The main lander subject is partially cropped out on the left edge."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: change to 'A Soviet spacecraft was the first human object to impact another planet.'",
+        "Beat 6: change to 'It slammed into Venus completely silent, leaving scientists with no signal.'"
+      ],
+      "better_than_last": "Maintains tighter pacing and cleaner audio levels compared to recent uploads.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-04T17:32:23+05:30",
+      "check": {
+        "duration": 27.9,
+        "words": 78,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Slightly passive opening; could introduce the mystery faster.",
+        "clarity": "Straightforward linear timeline that is easy to follow.",
+        "payoff": "Ending feels somewhat abrupt rather than a major revelation.",
+        "visuals": "Clear relevant historical imagery and clean title cards.",
+        "loop": "Phrasing transitions smoothly back to the opening line."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Change to 'The first spacecraft to hit another planet arrived completely silent.'",
+        "Beat 6: Change to 'It crashed into Venus leaving behind zero radio signals.'"
+      ],
+      "better_than_last": "This episode maintains a tighter narrative focus and cleaner loop phrasing than recent shorts.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: hook, payoff",
+  "rejected_at": "2026-12-04T17:32:24+05:30"
+}

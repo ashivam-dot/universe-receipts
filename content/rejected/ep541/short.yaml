@@ -1,0 +1,168 @@
+id: ep541
+title: The Secret Payload on SpaceX's First Flight
+series: Mission Files
+format: v3
+description: In 2010, SpaceX became the first private company to launch and recover an orbital spacecraft, which carried a
+  secret wheel of French cheese.
+sources:
+- https://en.wikipedia.org/wiki/SpaceX_COTS_Demo_Flight_1
+- https://www.space.com/10459-wheel-cheese-launched-space-private-spacecraft.html
+- https://web.archive.org/web/20101215010738/http://www.universetoday.com/81559/the-future-is-now-spacex-100-successful/
+- https://www.latimes.com/archives/blogs/technology-blog/story/2010-12-09/spacexs-secret-payload-a-wheel-of-cheese
+- https://web.archive.org/web/20101231003219/https://www.nasaspaceflight.com/2010/12/live-spacex-launch-falcon-9-dragon-cots-demo/
+- http://www.cnn.com/2010/US/12/08/space.flight/index.html
+hashtags:
+- '#space'
+- '#spacex'
+- '#falcon9'
+tags:
+- SpaceX
+- Falcon 9
+- Dragon
+- Elon Musk
+- NASA
+- COTS
+- orbit
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: A private rocket launched a mystery payload into space.
+  emphasis:
+  - mystery payload
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/9/95/COTS_%E2%80%93_Demo_1_Falcon_9_flight_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: COTS – Demo 1 Falcon 9 flight - cropped.jpg
+      credit: Kevin O'Connell
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:COTS_%E2%80%93_Demo_1_Falcon_9_flight_-_cropped.jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.3
+    box:
+    - 0.45
+    - 0.13
+    - 0.55
+    - 0.45
+- text: Before this capsule splashed down, only six nations had ever recovered spacecraft.
+  emphasis:
+  - only six nations
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/c/cf/COTS2_Dragon_is_berthed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: COTS2 Dragon is berthed.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:COTS2_Dragon_is_berthed.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.55
+    focus_y: 0.6
+- text: SpaceX's uncrewed Dragon capsule circled Earth before splashing down in the Pacific.
+  emphasis:
+  - Dragon capsule
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/b/b6/COTS_1_Dragon_recovery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: COTS 1 Dragon recovery.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:COTS_1_Dragon_recovery.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.28
+    focus_y: 0.5
+- text: The entire historic flight lasted 3 hours, 19 minutes, and 52 seconds.
+  emphasis:
+  - 3 hours, 19 minutes
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 3h 19m 52s
+      small: total flight time
+    motion: zoom_in
+- text: It carried a wheel of cheese as a secret Monty Python joke.
+  emphasis:
+  - wheel of cheese
+  sfx: riser
+  visual:
+    reuse: 3
+    motion: zoom_out
+    focus_x: 0.28
+    focus_y: 0.5
+- text: Musk revealed the tribute only after the capsule was recovered.
+  emphasis:
+  - Musk revealed
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Elon_Musk_at_the_SpaceX_CRS-8_post-launch_press_conference_%2825711174644%29.jpg/1920px-Elon_Musk_at_the_SpaceX_CRS-8_post-launch_press_conference_%2825711174644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Elon Musk at the SpaceX CRS-8 post-launch press conference (25711174644).jpg
+      credit: Kim Shiflett
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Elon_Musk_at_the_SpaceX_CRS-8_post-launch_press_conference_(25711174644).jpg
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.4
+    box:
+    - 0.3
+    - 0.2
+    - 0.7
+    - 0.6
+- text: He kept it secret so the joke would not overshadow the achievement.
+  emphasis:
+  - overshadow
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/SpaceX_Crew_Dragon.jpg/3840px-SpaceX_Crew_Dragon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: SpaceX Crew Dragon.jpg
+      credit: NASA/SpaceX
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:SpaceX_Crew_Dragon.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.4
+    focus_y: 0.4
+- text: Nobody suspected what was riding inside that first private rocket.
+  emphasis:
+  - riding inside
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.3
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: SECRET PAYLOAD ON BOARD

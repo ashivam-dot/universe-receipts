@@ -45,8 +45,103 @@
       "rewrite": [],
       "better_than_last": "This uses real observational data from the 2019 dimming event to provide a more satisfying scientific payoff than the Jupiter polar cyclones short.",
       "judge": "gemini-3-flash-preview",
+      "passed": true
+    },
+    {
+      "at": "2026-12-04T17:24:18+05:30",
+      "check": {
+        "duration": 27.69,
+        "words": 77,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.6,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Hypothetical scale scenario grabs attention immediately.",
+        "clarity": "Easy to follow chronological sequence of astronomical observations.",
+        "payoff": "Dust cloud sneeze explanation provides a fun, satisfying twist.",
+        "visuals": "Beat 1 displays an awkwardly cropped graphic with cut-off text.",
+        "loop": "Final size reference transitions naturally back to the opening statement."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "Graphic is improperly cropped with text cut off at the edges."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Blends historical observations with recent astronomical findings more smoothly than recent shorts.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-04T17:26:12+05:30",
+      "check": {
+        "duration": 29.86,
+        "words": 77,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.2,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong scale comparison grabs attention quickly.",
+        "clarity": "Clear narrative arc moving from history to recent findings.",
+        "payoff": "Dust cloud resolution effectively counters the supernova fear.",
+        "visuals": "Beat 6 incorrectly displays the Supernova 1987A remnant.",
+        "loop": "Last line connects smoothly back into the opening premise."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Shows Supernova 1987A remnant instead of Betelgeuse."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Provides a tighter loop transition and clearer thematic focus than recent entries.",
+      "judge": "gemini-3.5-flash",
       "passed": false
     }
   ],
-  "best_round": 1
+  "best_round": 1,
+  "kept_round": 1
 }
