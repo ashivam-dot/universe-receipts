@@ -37,13 +37,13 @@ each promoted on two Shorts; their evidence is kept below.)
 At most 8. Each is tested against the current rules on comparable Shorts before it becomes a rule.
 
 - Tighten the pacing between beats 2 and 4 by stripping transitional fluff and combining exposition directly into the core reveal to sustain retention past 50%.
-- End scripts with an explicit provocative question or counterintuitive gap rather than a closed statement to stimulate comments and lift likes per 100.
-- Frame hooks with active crisis or high-stakes action lines rather than static or passive descriptive statements to prevent early swipes and feed reach.
-- Replace final summary beats with a circular cliffhanger loop bridging directly back into the opening hook to improve end retention.
-- Move the script's subversion or major discovery to the very first sentence to increase early-second retention and feed distribution.
-- Phrase hooks as curiosity-gap questions rather than negative contradictions to improve viewer emotional payoff and like rates.
+- Frame hooks with immediate active crisis or catastrophic stakes rather than passive descriptive statements to prevent early swipe-aways and lift early reach.
+- End scripts with an explicit provocative question or counterintuitive gap rather than a closed statement to stimulate comments and lift likes per 100 above 2.0.
+- Replace final summary beats with an unfinished syntactical bridge into the opening line to sustain watch time past 80%.
+- Move the script's core subversion or catastrophic cost directly into the first sentence to increase early-second retention.
+- Merge secondary legal, procedural, or logistical subplots into single punchy sentences to prevent mid-script audience bleed.
 - Delay scientific debunking until the final seconds in mystery stories to sustain narrative tension and community debate.
-- Immediately reward the curiosity raised by the hook in beat 2 to prevent early viewer drop-off.
+- Immediately reward the curiosity raised by the hook in beat 2 to prevent early viewer drop-off before expanding scale.
 
 ## Scoreboard
 
@@ -89,16 +89,16 @@ contradiction.
 | ep472 | Mission Files | statement, myth_vs_fact | 108 | 49% | 59.7% | 118% | 1 | – |
 | ep512 | Mission Files | statement, mystery | 110 | 49% | 74.7% | 120% | 0 | – |
 | ep450 | Scale Breaker | statement, mystery | 10 | 50% | 59.2% | – | 0 | – |
-| ep451 | The Universe Is Terrifying | statement, mystery | 1012 | 42% | 73.1% | 116% | 0 | Strong initial hook performance but mid-video retention dropped during the explanation beats. |
-| ep495 | Space Got Weird | statement, story | 1130 | 45% | 67.2% | 112% | 0 | Secured solid initial feed share and views, but viewers dropped off heavily during the middle narrative beats. |
-| ep457 | Space Got Weird | contradiction, myth_vs_fact | 1464 | 49% | 92.8% | 126% | 0 | Strong hook style and title prevented early swiping, but middle and ending beats dragged. |
-| ep466 | The Universe Is Terrifying | statement, mystery | 844 | 45% | 89.8% | 136% | 2 | Strong opening and high like conversion, but late-script pacing dragged and lacked a loop mechanic. |
-| ep468 | Space Myths, Busted | statement, mystery | 1251 | 45% | 87.6% | 133% | 0 | Bold hook text and counter-intuitive claim engaged initial traffic well, but mid-video retention dropped steeply. |
-| ep544 | Scale Breaker | statement, story | 146 | 53% | 71.4% | 111% | 0 | Sits within baseline range with solid like rate, though reach was lower due to initial phrasing. |
-| ep510 | Mission Files | statement, mystery | 1309 | 55% | 61.2% | 119% | 1 | Core mystery topic and initial hook successfully captured audience interest, though like conversion was lower. |
-| ep475 | Mission Files | statement, story | 43 | 50% | 20.2% | – | 0 | High audience resonance among few viewers, but stalled significantly in early reach due to passive phrasing. |
-| ep515 | Mission Files | statement, record | 1175 | – | – | – | – | High-stakes engineering premise successfully captured initial distribution, with moderate engagement. |
-| ep482 | Scale Breaker | statement, story | 958 | – | – | – | – | View velocity aligns with the channel's upper performance band through dramatic narrative buildup. |
+| ep451 | The Universe Is Terrifying | statement, mystery | 1012 | 42% | 73.1% | 116% | 0 | Strong mystery hook captured early attention, but slow mid-video explanation pacing caused retention to collapse by beat 5. |
+| ep495 | Space Got Weird | statement, story | 1130 | 45% | 67.2% | 112% | 0 | Dramatic human-interest hook drove solid feed reach, but dragging property-dispute exposition crippled completion retention. |
+| ep457 | Space Got Weird | contradiction, myth_vs_fact | 1464 | 49% | 92.8% | 126% | 0 | Counterintuitive Apollo myth hook beat early reach medians, though overextended closing beats dragged down watch time. |
+| ep466 | The Universe Is Terrifying | statement, mystery | 844 | 45% | 89.8% | 136% | 2 | Eerie cosmic sound hook secured strong distribution and likes, but repetitive middle beats and a non-looping end hurt AVP. |
+| ep468 | Space Myths, Busted | statement, mystery | 1251 | 45% | 87.6% | 133% | 0 | Punchy counterintuitive hook generated above-median reach and likes, but a didactic summary ending suppressed loop rewatches. |
+| ep544 | Scale Breaker | statement, story | 146 | 53% | 71.4% | 111% | 0 | Passive scale statement hook failed to provoke curiosity, stalling early reach drastically below channel medians. |
+| ep510 | Mission Files | statement, mystery | 1309 | 55% | 61.2% | 119% | 1 | Bizarre mission action hook drove upper-tier early reach, but lack of an explicit engagement prompt kept likes subdued. |
+| ep475 | Mission Files | statement, story | 43 | 50% | 20.2% | – | 0 | Passive historical framing in the opening line triggered immediate swipe-aways, stalling reach at single-digit velocity. |
+| ep515 | Mission Files | statement, record | 1175 | – | – | – | – | High-stakes landing failure hook captured excellent initial distribution, though missing an emotional payoff limited like rates. |
+| ep482 | Scale Breaker | statement, story | 958 | – | – | – | – | Expansive cosmic threat narrative sustained upper-tier reach by building momentum smoothly from local scale to supercluster. |
 
 ## Log
 
@@ -293,3 +293,4 @@ contradiction.
 - 2026-12-04: Reviewed recent short performances and tracked mid-script retention drops, confirming the need for tighter middle pacing.
 - 2026-12-04: Logged 10 new Short reviews (ep472-ep475), identifying mid-script retention drop-offs and passive hook reach penalties to prioritize pacing hypotheses.
 - 2026-12-05: Today we maintained strict adherence to established distribution and retention rules while compiling updated performance diagnostics from recent uploads.
+- 2026-12-05: Logged evaluations for ep451 through ep482, reinforcing middle-beat tightening and crisis hooks while maintaining existing proven rules.

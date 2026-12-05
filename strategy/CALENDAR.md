@@ -111,12 +111,14 @@ unexplained, not alien.
 | 2026-12-03 | COSTAR (1993): to fix the blurry vision of the Hubble Space Telescope, NASA installed a device containing ten tiny, high-precision mirrors that acted like a pair of prescription glasses — parked (ep570) | Mission Files | Follow-up to ep510, which broke out (1,241 views in 12 h, 5.2x the median) |
 | 2026-12-03 | Abell 35 (1966): a ghostly planetary nebula that is being physically abandoned by its own star — dropped (ep569) | Space Got Weird | Featured in NASA's APOD for December 2, 2026, highlighting its bizarre star-nebula separation. |
 | 2026-12-03 | T Coronae Borealis (1946): a 'Blaze Star' that is currently priming for a massive, naked-eye explosion — done (ep568) | The Universe Is Terrifying | Highly trending as astronomers track a pre-eruption dip signaling an imminent nova event. |
-| 2026-12-04 | NGC 6164 (2024): a glowing nebula dubbed the 'Dragon's Egg' that was blasted into space when a massive star swallowed its sibling — making (ep576) | Space Got Weird | Featured on NASA's Astronomy Picture of the Day as 'The Dragon's Egg' |
+| 2026-12-04 | NGC 6164 (2024): a glowing nebula dubbed the 'Dragon's Egg' that was blasted into space when a massive star swallowed its sibling — dropped (ep576) | Space Got Weird | Featured on NASA's Astronomy Picture of the Day as 'The Dragon's Egg' |
+| 2026-12-05 | MESSENGER (2004): survived 800-degree solar heat behind a ceramic cloth shield to discover billions of tons of water ice on scorching Mercury | Mission Files | Featured on NASA's Astronomy Picture of the Day highlighting the spacecraft's historic orbital mission at Mercury. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
 | Date | Story | Series |
 |---|---|---|
+| Jan 1 | Ceres (dwarf planet) (1801): on Jan 1, an astronomer spotted a moving point of light between Mars and Jupiter, discovering the first asteroid and the king of the asteroid belt | Scale Breaker |
 | Jan 3 | Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world | Mission Files |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
 | Dec 3 | Mars Polar Lander (1999): NASA lost contact with the probe during descent after a sensor mistakenly triggered engine shutdown early — done (ep515) | Mission Files |
@@ -314,6 +316,7 @@ unexplained, not alien.
 - Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop — parked (ep536)
 - Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth — done (ep548)
 - Saturn V (1967): burning 20 tons of propellant every single second at liftoff, this Moon rocket unleashed more raw power than 85 Hoover Dams combined — done (ep572)
+- Orion Nebula (1610): a stellar nursery 24 light-years across that packs enough dense gas and cosmic dust to build over 2,000 stars like our Sun — making (ep577)
 
 ### Mission Files
 
