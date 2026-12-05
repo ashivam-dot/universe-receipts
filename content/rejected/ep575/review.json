@@ -1,0 +1,186 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-05T05:12:14+05:30",
+      "check": {
+        "duration": 27.17,
+        "words": 83,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.5,
+        "warnings": [],
+        "speech_differences": [
+          "'s' heard as 'is' after 'jupiter'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The atmospheric plug metaphor combined with the depth comparison text is a high-retention opening.",
+        "clarity": "The script does an excellent job focusing on one dimension (depth) to avoid confusing the viewer.",
+        "payoff": "The comparison to Earth's oceans provides a satisfying sense of scale.",
+        "visuals": "The information in some frames is either too dense to read or contradicts the script's timing.",
+        "loop": "Perfectly seamless; the 'ultimate atmospheric plug' phrase transitions perfectly back to the first line."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "shows generic Jovian cloud swirls rather than the Great Red Spot mentioned in the script."
+        },
+        {
+          "beat": 5,
+          "problem": "the technical diagram is too dense with small text to be legible on a phone screen."
+        },
+        {
+          "beat": 8,
+          "problem": "the image is explicitly dated 2008, which contradicts the word 'Recently' in the script."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This Short features a more engaging hook and a significantly tighter loop than the Apollo 12 episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-05T05:14:41+05:30",
+      "check": {
+        "duration": 27.17,
+        "words": 83,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.5,
+        "warnings": [],
+        "speech_differences": [
+          "'s' heard as 'is' after 'jupiter'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The '20x deeper' text overlay is a compelling hook for scrollers.",
+        "clarity": "Information flows logically from outer dimensions to inner depth.",
+        "payoff": "The 'cloud flakes' fact feels like a tangent rather than a conclusion.",
+        "visuals": "Several frames are either too dense for mobile or contain errors.",
+        "loop": "The repetition of 'atmospheric plug' creates a very smooth loop."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Scientific split-screen graphic is too small and detailed for mobile."
+        },
+        {
+          "beat": 5,
+          "problem": "Visual fails to illustrate the ocean trench comparison mentioned in the audio."
+        },
+        {
+          "beat": 7,
+          "problem": "Text overlay incorrectly says 'AT 300 MILES' instead of '300 mph'."
+        },
+        {
+          "beat": 8,
+          "problem": "Image quality is noticeably blurry and distorted."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: Even as it shrinks and sheds red cloud flakes,",
+        "Beat 9: the spot remains the solar system's ultimate atmospheric plug."
+      ],
+      "better_than_last": "The loop transition is more natural than the conclusion of episode 574.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-05T05:17:50+05:30",
+      "check": {
+        "duration": 27.87,
+        "words": 82,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'s' heard as 'is' after 'jupiter'",
+          "'s' heard as 'is' after 'gas giant that'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The term atmospheric plug is an unusual and effective hook combined with the depth overlay.",
+        "clarity": "The script follows a logical progression from width to depth and then to an Earth-based comparison.",
+        "payoff": "Comparing the depth to the Mariana Trench successfully makes the scale feel mind-bending.",
+        "visuals": "The technical diagrams in beats 5 and 7 contain too much small text for a vertical mobile format.",
+        "loop": "Repeating the phrase atmospheric plug at the start and end creates a perfect, seamless transition."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Mostly text and a technical diagram that is difficult to read at phone size."
+        },
+        {
+          "beat": 7,
+          "problem": "Contains small scientific labels and a watermark-like credit block at the bottom."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "The 'atmospheric plug' phrasing allows for a much smoother loop than the recent Apollo 12 or Black Hole shorts.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1,
+  "verdict": "rejected",
+  "reason": "low scores: visuals; 2 frame problems",
+  "rejected_at": "2026-12-05T05:17:50+05:30"
+}

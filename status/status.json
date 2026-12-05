@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-05T05:06:50+05:30",
+  "updated_at": "2026-12-05T11:08:19+05:30",
   "day": 65,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M91PJGDRPS94F6JHG1GFW2NR",
+    "id": "ta-01M92B5PRTMKN8KFTKAC0FC48R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-05T05:05:18+05:30",
-    "started_at_utc": "2026-12-04T23:35:18+00:00",
-    "seconds": 92
+    "started_at": "2026-12-05T11:05:13+05:30",
+    "started_at_utc": "2026-12-05T05:35:13+00:00",
+    "seconds": 186
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.0
+      "seconds": 1.3
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "149 posts",
-      "seconds": 1.5
+      "seconds": 1.7
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep491 to 'Scale Breaker'; added ep516 to 'Mission Files'",
       "seconds": 5.3
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep475 language en/None -> en; ep510 language en/None -> en",
-      "seconds": 1.7
+      "detail": "every live Short is in English",
+      "seconds": 0.5
     },
     {
       "name": "on youtube",
@@ -45,14 +45,14 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep562 at 6 h: ahead of the channel's earlier Shorts at this age: 1021 views against a median of 666 (1.5x)",
-      "seconds": 3.8
+      "detail": "ep466 at 72 h: level with the channel's earlier Shorts at this age: 1005 views against a median of 1012 (1.0x); ep468 at 72 h: ahead of the channel's earlier Shorts at this age: 1268 views against a median of 1012 (1.3x); ep482 at 24 h: level with the channel's earlier Shorts at this age: 958 views against a median of 847 (1.1x); ep515 at 24 h: ahead of the channel's earlier Shorts at this age: 1175 views against a median of 854 (1.4x); learnings: Today we maintained strict adherence to established distribution and retention rules while compiling updated performance diagnostics from recent upl",
+      "seconds": 96.5
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep574 ready",
-      "seconds": 9.9
+      "detail": "ep575 rejected (low scores: visuals; 2 frame problems)",
+      "seconds": 8.3
     },
     {
       "name": "buffer channel",
@@ -64,71 +64,65 @@
       "name": "preflight ep417",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.5
+      "seconds": 0.2
     },
     {
       "name": "preflight ep422",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
-      "name": "preflight ep491",
+      "name": "publish",
       "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.5
+      "detail": "",
+      "seconds": 11.9
     },
     {
-      "name": "preflight ep516",
+      "name": "schedule ep553",
       "ok": true,
-      "detail": "video still hosted",
+      "detail": "2026-12-05T12:30:00-05:00",
       "seconds": 0.7
+    },
+    {
+      "name": "schedule ep568",
+      "ok": true,
+      "detail": "2026-12-06T12:30:00-05:00",
+      "seconds": 0.4
+    },
+    {
+      "name": "start ep576",
+      "ok": true,
+      "detail": "NGC 6164 (2024): a glowing nebula dubbed the 'Dragon's Egg' that was blasted into space when a massive star swallowed its sibling",
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
       "seconds": 3.4
-    },
-    {
-      "name": "start ep575",
-      "ok": true,
-      "detail": "Great Red Spot (2019): Jupiter's iconic planetary storm is not just wide, but plunges over 200 miles deep into the gas giant's atmosphere",
-      "seconds": 1.5
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
-      "seconds": 3.3
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "Buffer is full (10 queued); 40 waiting",
-    "Buffer is full (10 queued); 40 waiting"
+    "Buffer is full (10 queued); 38 waiting"
   ],
   "inventory": {
-    "total": 50,
+    "total": 48,
     "in_buffer": 10,
-    "waiting": 40,
+    "waiting": 38,
     "target": 14,
     "making": [],
     "remote": [
-      "ep575"
+      "ep576"
     ]
   },
   "queue": [
     {
-      "id": "ep516",
-      "title": "The Spacecraft That Bounced Across Mars",
-      "due_at": "2026-12-04T19:00:00-05:00"
-    },
-    {
-      "id": "ep491",
-      "title": "Why Astronauts See 16 Sunrises Every Day",
-      "due_at": "2026-12-04T21:30:00-05:00"
+      "id": "ep553",
+      "title": "The Secret Moon Statue That Sparked a Scandal",
+      "due_at": "2026-12-05T12:30:00-05:00"
     },
     {
       "id": "ep417",
@@ -139,6 +133,11 @@
       "id": "ep422",
       "title": "Saturn Glows With Its Own Internal Rain",
       "due_at": "2026-12-05T21:30:00-05:00"
+    },
+    {
+      "id": "ep568",
+      "title": "The Dead Star Priming for a Naked-Eye Explosion",
+      "due_at": "2026-12-06T12:30:00-05:00"
     },
     {
       "id": "ep519",
@@ -359,12 +358,6 @@
       "score": 20
     },
     {
-      "id": "ep553",
-      "title": "The Secret Moon Statue That Sparked a Scandal",
-      "series": "Space Got Weird",
-      "score": 23
-    },
-    {
       "id": "ep557",
       "title": "Jupiter's Hidden Polar Cyclones",
       "series": "Mission Files",
@@ -389,12 +382,6 @@
       "score": 23
     },
     {
-      "id": "ep568",
-      "title": "The Dead Star Priming for a Naked-Eye Explosion",
-      "series": "The Universe Is Terrifying",
-      "score": 20
-    },
-    {
       "id": "ep572",
       "title": "NASA never lost the Moon rocket blueprints",
       "series": "Scale Breaker",
@@ -415,69 +402,77 @@
   ],
   "made": [
     {
-      "id": "ep574",
-      "outcome": "ready",
-      "topic": "Apollo 12 (1969): astronauts pinpoint-landed next to a robotic probe that had sat on the Moon for years, retrieving parts to find Earth bacteria had seemingly survived",
-      "title": "The Apollo Mission That Salvaged a Robot",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796407027/universereceipts/ep574-60fa1ded.mp4"
+      "id": "ep575",
+      "outcome": "rejected",
+      "topic": "Great Red Spot (2019): Jupiter's iconic planetary storm is not just wide, but plunges over 200 miles deep into the gas giant's atmosphere",
+      "reason": "low scores: visuals; 2 frame problems"
     }
   ],
   "spawned": [
     {
-      "id": "ep575",
-      "topic": "Great Red Spot (2019): Jupiter's iconic planetary storm is not just wide, but plunges over 200 miles deep into the gas giant's atmosphere",
-      "call_id": "fc-01M91PNHRZ658EB5P09YS2WP3G"
+      "id": "ep576",
+      "topic": "NGC 6164 (2024): a glowing nebula dubbed the 'Dragon's Egg' that was blasted into space when a massive star swallowed its sibling",
+      "call_id": "fc-01M92BBE20MHEBJS2H0HK9QRT9"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep575",
-      "topic": "Great Red Spot (2019): Jupiter's iconic planetary storm is not just wide, but plunges over 200 miles deep into the gas giant's atmosphere",
-      "spawned_at": "2026-12-05T05:06:41+05:30"
+      "id": "ep576",
+      "topic": "NGC 6164 (2024): a glowing nebula dubbed the 'Dragon's Egg' that was blasted into space when a massive star swallowed its sibling",
+      "spawned_at": "2026-12-05T11:08:09+05:30"
     }
   ],
-  "published": [],
-  "live": 139,
+  "published": [
+    {
+      "id": "ep553",
+      "title": "The Secret Moon Statue That Sparked a Scandal",
+      "due_at": "2026-12-05T12:30:00-05:00"
+    },
+    {
+      "id": "ep568",
+      "title": "The Dead Star Priming for a Naked-Eye Explosion",
+      "due_at": "2026-12-06T12:30:00-05:00"
+    }
+  ],
+  "live": 141,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 6,
+    "calls": 15,
     "by_model": {
-      "gemini-3.8-flash": 1,
-      "gemini-3.6-flash": 2,
-      "gemini-3.5-flash": 1,
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3-flash-preview": 1
+      "gemini-3.7-flash": 2,
+      "gemini-3.5-flash-lite": 5,
+      "gemini-3-flash-preview": 8
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3-flash-preview",
+      "gemini-3.5-flash",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "gemini-flash-latest"
+    ]
   },
   "renders": {
-    "modal": 1,
+    "modal": 3,
     "runner": 0
   },
   "daily_done": "2026-12-04",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 4.02,
+    "metered": 4.12,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 199,
+    "cloud": 198,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 23.98
+    "modal_credit_left": 23.88
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 30,
+  "open_topics": 29,
   "parked_topics": 45
 }
