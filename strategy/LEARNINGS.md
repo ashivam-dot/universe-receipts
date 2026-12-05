@@ -10,11 +10,11 @@ Recompute daily and after each Short's 24- and 72-hour reviews, over Shorts with
 
 | Measure | Where it comes from | Channel median | Target |
 |---|---|---|---|
-| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 47% | 70%+; under 60% rarely takes off |
-| Average percentage viewed | `analytics.averageViewPercentage` | 72.2% | 80%+ (loops can push it past 100%) |
-| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 119% | rising week over week |
+| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 49% | 70%+; under 60% rarely takes off |
+| Average percentage viewed | `analytics.averageViewPercentage` | 71.4% | 80%+ (loops can push it past 100%) |
+| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 123% | rising week over week |
 | Subscribers per 1,000 views | `subscribersGained` / `views` | 0.0 | 2+ |
-| Likes per 100 views | `likes` / `views` | 2.0 | 4+ |
+| Likes per 100 views | `likes` / `views` | 1.9 | 4+ |
 
 ## Rules we've proven
 
@@ -89,16 +89,17 @@ contradiction.
 | ep472 | Mission Files | statement, myth_vs_fact | 108 | 49% | 59.7% | 118% | 1 | – |
 | ep512 | Mission Files | statement, mystery | 110 | 49% | 74.7% | 120% | 0 | – |
 | ep450 | Scale Breaker | statement, mystery | 10 | 50% | 59.2% | – | 0 | – |
-| ep451 | The Universe Is Terrifying | statement, mystery | 1012 | 42% | 73.1% | 116% | 0 | Strong mystery hook captured early attention, but slow mid-video explanation pacing caused retention to collapse by beat 5. |
-| ep495 | Space Got Weird | statement, story | 1130 | 45% | 67.2% | 112% | 0 | Dramatic human-interest hook drove solid feed reach, but dragging property-dispute exposition crippled completion retention. |
-| ep457 | Space Got Weird | contradiction, myth_vs_fact | 1464 | 49% | 92.8% | 126% | 0 | Counterintuitive Apollo myth hook beat early reach medians, though overextended closing beats dragged down watch time. |
-| ep466 | The Universe Is Terrifying | statement, mystery | 844 | 45% | 89.8% | 136% | 2 | Eerie cosmic sound hook secured strong distribution and likes, but repetitive middle beats and a non-looping end hurt AVP. |
-| ep468 | Space Myths, Busted | statement, mystery | 1251 | 45% | 87.6% | 133% | 0 | Punchy counterintuitive hook generated above-median reach and likes, but a didactic summary ending suppressed loop rewatches. |
-| ep544 | Scale Breaker | statement, story | 146 | 53% | 71.4% | 111% | 0 | Passive scale statement hook failed to provoke curiosity, stalling early reach drastically below channel medians. |
-| ep510 | Mission Files | statement, mystery | 1309 | 55% | 61.2% | 119% | 1 | Bizarre mission action hook drove upper-tier early reach, but lack of an explicit engagement prompt kept likes subdued. |
-| ep475 | Mission Files | statement, story | 43 | 50% | 20.2% | – | 0 | Passive historical framing in the opening line triggered immediate swipe-aways, stalling reach at single-digit velocity. |
-| ep515 | Mission Files | statement, record | 1175 | – | – | – | – | High-stakes landing failure hook captured excellent initial distribution, though missing an emotional payoff limited like rates. |
-| ep482 | Scale Breaker | statement, story | 958 | – | – | – | – | Expansive cosmic threat narrative sustained upper-tier reach by building momentum smoothly from local scale to supercluster. |
+| ep451 | The Universe Is Terrifying | statement, mystery | 1012 | 42% | 73.1% | 116% | 0 | – |
+| ep495 | Space Got Weird | statement, story | 1130 | 45% | 67.2% | 112% | 0 | Hook captured solid initial interest beating median reach, but legal subplot mid-script slowed pacing and collapsed late retention below median. |
+| ep457 | Space Got Weird | contradiction, myth_vs_fact | 1464 | 49% | 92.8% | 126% | 0 | Strong myth-busting hook beat early reach medians, but protracted concluding beats caused audience drop-off before the final loop. |
+| ep466 | The Universe Is Terrifying | statement, mystery | 844 | 45% | 89.8% | 136% | 2 | Compelling mystery hook drove strong feed distribution and likes, but repetitive explanation beats and a missing loop reduced completion rate. |
+| ep468 | Space Myths, Busted | statement, mystery | 1251 | 45% | 87.6% | 133% | 0 | Counterintuitive hook drove above-median early reach and likes, but mid-video pacing sagged and a flat summary line failed to loop. |
+| ep544 | Scale Breaker | statement, story | 146 | 53% | 71.4% | 111% | 0 | Strong opening premise held initial attention, but mid-script architectural digressions bled retention and a verbatim closing repeat killed rewatches. |
+| ep510 | Mission Files | statement, mystery | 1309 | 55% | 61.2% | 119% | 1 | High-velocity mystery hook generated strong reach beating median, though closed ending statement generated low likes per 100 and zero debate. |
+| ep475 | Mission Files | statement, story | 43 | 50% | 20.2% | – | 0 | Passive technical hook failed to convert feed impressions, stalling early reach far below median despite high like ratio among viewers. |
+| ep515 | Mission Files | statement, record | 1175 | – | – | – | – | Crisis engineering hook delivered above-median reach velocity, but linear chronological pacing lacked an engagement prompt to stimulate likes. |
+| ep482 | Scale Breaker | statement, story | 958 | – | – | – | – | Cosmic scale buildup drove solid near-median early reach, though lack of granular retention points masks exact mid-video drop-offs. |
+| ep562 | Space Got Weird | statement, record | 1078 | – | – | – | – | High-tempo heist hook and visual punchline beat reach medians, but flat summary resolution generated zero comments. |
 
 ## Log
 
@@ -294,3 +295,4 @@ contradiction.
 - 2026-12-04: Logged 10 new Short reviews (ep472-ep475), identifying mid-script retention drop-offs and passive hook reach penalties to prioritize pacing hypotheses.
 - 2026-12-05: Today we maintained strict adherence to established distribution and retention rules while compiling updated performance diagnostics from recent uploads.
 - 2026-12-05: Logged evaluations for ep451 through ep482, reinforcing middle-beat tightening and crisis hooks while maintaining existing proven rules.
+- 2026-12-05: Updated review diagnoses for ep495 through ep562, noting retention drops from mid-script digressions and flat summary endings while maintaining core rule set.
