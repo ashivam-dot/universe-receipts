@@ -1,0 +1,147 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-05T23:41:10+05:30",
+      "check": {
+        "duration": 33.62,
+        "words": 89,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -3.6,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "A flat statement of historical fact that lacks the curiosity or urgency needed to stop scrolling.",
+        "clarity": "The progression from orbital mechanics to thermal shielding and final discovery is clear and easy to follow.",
+        "payoff": "Finding water ice and organic material on the solar system's innermost planet delivers a satisfying reveal.",
+        "visuals": "Imagery and cleanroom photography accurately represent MESSENGER and its thermal challenges.",
+        "loop": "Ending beat 11 on 'orbit around Mercury' immediately repeats the same phrase at the start of beat 1."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: 'Orbiting blistering Mercury took nearly five billion miles.'",
+        "Beat 11: 'Until then, no probe had ever braved it.'"
+      ],
+      "better_than_last": "It connects the extreme engineering hurdles directly to the unexpected payoff of discovering water ice on Mercury.",
+      "judge": "gemini-3.8-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-05T23:44:22+05:30",
+      "check": {
+        "duration": 36.23,
+        "words": 93,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.1,
+        "warnings": [],
+        "speech_differences": [
+          "'coated' heard as 'coded' after 'organic materials even'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Engaging distance fact, though lacks an immediate hook punch.",
+        "clarity": "Easy to follow step-by-step mission sequence.",
+        "payoff": "Good surprise discovering ice and organics in intense heat.",
+        "visuals": "Accurate spacecraft and map imagery, though slightly static.",
+        "loop": "Connects reasonably well back to the opening statement."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [
+        "Beat 11: Change to 'No probe before MESSENGER had ever braved standard orbit around blistering Mercury.'"
+      ],
+      "better_than_last": "It delivers a sharper contrast between extreme heat and hidden ice than recent mission overviews.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-05T23:48:17+05:30",
+      "check": {
+        "duration": 33.3,
+        "words": 91,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.3,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong numerical hook about the immense distance required to orbit Mercury.",
+        "clarity": "Logical narrative progression through thermal challenges and scientific findings.",
+        "payoff": "Uncovering water ice and organics on an extreme inner planet provides a solid contrast.",
+        "visuals": "Accurate spacecraft renderings, assembly footage, and scientific polar mapping.",
+        "loop": "Closing statement connects smoothly back to the opening beat."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Provides a sharper narrative contrast between intense heat and hidden ice than recent episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": true
+    }
+  ],
+  "best_round": 3
+}

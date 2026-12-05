@@ -112,7 +112,7 @@ unexplained, not alien.
 | 2026-12-03 | Abell 35 (1966): a ghostly planetary nebula that is being physically abandoned by its own star — dropped (ep569) | Space Got Weird | Featured in NASA's APOD for December 2, 2026, highlighting its bizarre star-nebula separation. |
 | 2026-12-03 | T Coronae Borealis (1946): a 'Blaze Star' that is currently priming for a massive, naked-eye explosion — done (ep568) | The Universe Is Terrifying | Highly trending as astronomers track a pre-eruption dip signaling an imminent nova event. |
 | 2026-12-04 | NGC 6164 (2024): a glowing nebula dubbed the 'Dragon's Egg' that was blasted into space when a massive star swallowed its sibling — dropped (ep576) | Space Got Weird | Featured on NASA's Astronomy Picture of the Day as 'The Dragon's Egg' |
-| 2026-12-05 | MESSENGER (2004): survived 800-degree solar heat behind a ceramic cloth shield to discover billions of tons of water ice on scorching Mercury — making (ep578) | Mission Files | Featured on NASA's Astronomy Picture of the Day highlighting the spacecraft's historic orbital mission at Mercury. |
+| 2026-12-05 | MESSENGER (2004): survived 800-degree solar heat behind a ceramic cloth shield to discover billions of tons of water ice on scorching Mercury — done (ep578) | Mission Files | Featured on NASA's Astronomy Picture of the Day highlighting the spacecraft's historic orbital mission at Mercury. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 

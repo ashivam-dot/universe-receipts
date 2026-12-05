@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-05T23:10:28+05:30",
-  "day": 65,
+  "updated_at": "2026-12-06T05:06:20+05:30",
+  "day": 66,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M93MC23GBFQK4ZY03FRV5P2R",
+    "id": "ta-01M948Z7FKKXNBM2K1KTGXNBER",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-05T23:05:14+05:30",
-    "started_at_utc": "2026-12-05T17:35:14+00:00",
-    "seconds": 314
+    "started_at": "2026-12-06T05:05:17+05:30",
+    "started_at_utc": "2026-12-05T23:35:17+00:00",
+    "seconds": 63
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.5
+      "seconds": 2.2
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "151 posts",
-      "seconds": 1.4
+      "detail": "152 posts",
+      "seconds": 1.5
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.6
+      "seconds": 5.2
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.5
+      "detail": "ep515 language en/None -> en",
+      "seconds": 1.0
     },
     {
       "name": "on youtube",
@@ -45,44 +45,50 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep544 at 72 h: behind the channel's earlier Shorts at this age: 556 views against a median of 1012 (0.5x); ep562 at 24 h: ahead of the channel's earlier Shorts at this age: 1078 views against a median of 860 (1.3x); learnings: Updated review diagnoses for ep495 through ep562, noting retention drops from mid-script digressions and flat summary endings while maintaining core rule set.",
-      "seconds": 221.4
+      "detail": "no checkpoint due",
+      "seconds": 3.0
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep577 ready",
-      "seconds": 9.3
+      "detail": "ep578 ready",
+      "seconds": 9.4
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.3
+      "seconds": 0.2
+    },
+    {
+      "name": "requeue ep553",
+      "ok": true,
+      "detail": "back to waiting after Buffer failed it (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
+      "seconds": 0.7
     },
     {
       "name": "preflight ep417",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.9
+      "seconds": 0.5
     },
     {
       "name": "preflight ep422",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.7
+      "seconds": 0.5
     },
     {
       "name": "preflight ep423",
       "ok": true,
-      "detail": "video downloads whole (11 MB in 1 s)",
-      "seconds": 1.2
+      "detail": "video still hosted",
+      "seconds": 0.5
     },
     {
       "name": "preflight ep519",
       "ok": true,
-      "detail": "video downloads whole (11 MB in 1 s)",
-      "seconds": 1.3
+      "detail": "video still hosted",
+      "seconds": 0.4
     },
     {
       "name": "preflight ep568",
@@ -94,41 +100,21 @@
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 11.7
-    },
-    {
-      "name": "schedule ep434",
-      "ok": true,
-      "detail": "2026-12-08T21:30:00-05:00",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep578",
-      "ok": true,
-      "detail": "MESSENGER (2004): survived 800-degree solar heat behind a ceramic cloth shield to discover billions of tons of water ice on scorching Mercury",
-      "seconds": 1.9
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
       "seconds": 3.1
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "Buffer is full (10 queued); 38 waiting"
+    "Buffer is full (10 queued); 40 waiting"
   ],
   "inventory": {
-    "total": 48,
+    "total": 50,
     "in_buffer": 10,
-    "waiting": 38,
+    "waiting": 40,
     "target": 14,
     "making": [],
-    "remote": [
-      "ep578"
-    ]
+    "remote": []
   },
   "queue": [
     {
@@ -364,6 +350,12 @@
       "score": 20
     },
     {
+      "id": "ep553",
+      "title": "The Secret Moon Statue That Sparked a Scandal",
+      "series": "Space Got Weird",
+      "score": 23
+    },
+    {
       "id": "ep557",
       "title": "Jupiter's Hidden Polar Cyclones",
       "series": "Mission Files",
@@ -410,14 +402,20 @@
       "title": "The Hollow Secret Inside Orion's Sword",
       "series": "Scale Breaker",
       "score": 20
+    },
+    {
+      "id": "ep578",
+      "title": "NASA's 5-Billion-Mile Journey to Mercury's Hidden Ice",
+      "series": "Mission Files",
+      "score": 20
     }
   ],
   "made": [
     {
-      "id": "ep577",
+      "id": "ep578",
       "outcome": "ready",
-      "topic": "Orion Nebula (1610): a stellar nursery 24 light-years across that packs enough dense gas and cosmic dust to build over 2,000 stars like our Sun",
-      "title": "The Hollow Secret Inside Orion's Sword",
+      "topic": "MESSENGER (2004): survived 800-degree solar heat behind a ceramic cloth shield to discover billions of tons of water ice on scorching Mercury",
+      "title": "NASA's 5-Billion-Mile Journey to Mercury's Hidden Ice",
       "scores": {
         "hook": 4,
         "clarity": 4,
@@ -425,60 +423,37 @@
         "visuals": 4,
         "loop": 4
       },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796471580/universereceipts/ep577-81bae4bf.mp4"
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796494703/universereceipts/ep578-58bc5951.mp4"
     }
   ],
-  "spawned": [
-    {
-      "id": "ep578",
-      "topic": "MESSENGER (2004): survived 800-degree solar heat behind a ceramic cloth shield to discover billions of tons of water ice on scorching Mercury",
-      "call_id": "fc-01M93MNQZMG1KGH3F0WVP0H32J"
-    }
-  ],
-  "in_cloud": [
-    {
-      "id": "ep578",
-      "topic": "MESSENGER (2004): survived 800-degree solar heat behind a ceramic cloth shield to discover billions of tons of water ice on scorching Mercury",
-      "spawned_at": "2026-12-05T23:10:19+05:30"
-    }
-  ],
-  "published": [
-    {
-      "id": "ep434",
-      "title": "The Planet That Orbits Completely Sideways",
-      "due_at": "2026-12-08T21:30:00-05:00"
-    }
-  ],
+  "spawned": [],
+  "in_cloud": [],
+  "published": [],
   "live": 141,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 9,
+    "calls": 14,
     "by_model": {
+      "gemini-3.5-flash-lite": 4,
       "gemini-3.8-flash": 4,
-      "gemini-3.7-flash": 4,
-      "gemini-3.5-flash-lite": 1
+      "gemini-3.6-flash": 6
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 2,
+    "modal": 3,
     "runner": 0
   },
   "daily_done": "2026-12-05",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 4.23,
+    "metered": 4.37,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": {
-    "cloud": 198,
-    "runner": 0,
-    "runner_minutes": 0,
-    "modal_credit_left": 23.77
-  },
+  "capacity": null,
   "starved": 0,
   "made_here": 0,
   "open_topics": 30,
