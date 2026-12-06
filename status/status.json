@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-06T05:06:20+05:30",
+  "updated_at": "2026-12-06T11:09:26+05:30",
   "day": 66,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M948Z7FKKXNBM2K1KTGXNBER",
+    "id": "ta-01M94XJD4VRV6H5KQ57QR15VRR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-06T05:05:17+05:30",
-    "started_at_utc": "2026-12-05T23:35:17+00:00",
-    "seconds": 63
+    "started_at": "2026-12-06T11:05:25+05:30",
+    "started_at_utc": "2026-12-06T05:35:25+00:00",
+    "seconds": 241
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.2
+      "seconds": 3.5
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "152 posts",
-      "seconds": 1.5
+      "detail": "151 posts",
+      "seconds": 4.6
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.2
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep417 to 'The Universe Is Terrifying'; added ep422 to 'Space Got Weird'",
+      "seconds": 8.1
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep515 language en/None -> en",
-      "seconds": 1.0
+      "detail": "ep482 language en/None -> en",
+      "seconds": 2.0
     },
     {
       "name": "on youtube",
@@ -45,88 +45,70 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.0
+      "detail": "ep475 at 72 h: behind the channel's earlier Shorts at this age: 156 views against a median of 1012 (0.2x); ep491 at 24 h: behind the channel's earlier Shorts at this age: 661 views against a median of 863 (0.8x); ep510 at 72 h: ahead of the channel's earlier Shorts at this age: 1320 views against a median of 1011 (1.3x); ep516 at 24 h: ahead of the channel's earlier Shorts at this age: 1038 views against a median of 860 (1.2x); learnings: Updated 10-Short rolling medians and integrated latest batch diagnostics, focusing hypotheses on immediate beat-2 payoffs, crisis hook framing, and question-",
+      "seconds": 179.5
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep578 ready",
-      "seconds": 9.4
+      "detail": "nothing in the cloud",
+      "seconds": 5.2
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
-    },
-    {
-      "name": "requeue ep553",
-      "ok": true,
-      "detail": "back to waiting after Buffer failed it (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
-      "seconds": 0.7
-    },
-    {
-      "name": "preflight ep417",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.5
-    },
-    {
-      "name": "preflight ep422",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "name": "preflight ep423",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.5
+      "seconds": 1.1
     },
     {
       "name": "preflight ep519",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.4
+      "seconds": 0.8
     },
     {
       "name": "preflight ep568",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.7
+      "seconds": 0.9
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 3.1
+      "seconds": 9.2
+    },
+    {
+      "name": "schedule ep553",
+      "ok": true,
+      "detail": "2026-12-07T12:30:00-05:00",
+      "seconds": 0.8
+    },
+    {
+      "name": "schedule ep578",
+      "ok": true,
+      "detail": "2026-12-08T12:30:00-05:00",
+      "seconds": 0.8
     }
   ],
   "errors": [],
   "owner_action": [],
-  "notes": [
-    "Buffer is full (10 queued); 40 waiting"
-  ],
+  "notes": [],
   "inventory": {
-    "total": 50,
+    "total": 48,
     "in_buffer": 10,
-    "waiting": 40,
+    "waiting": 38,
     "target": 14,
     "making": [],
     "remote": []
   },
   "queue": [
-    {
-      "id": "ep417",
-      "title": "The Hidden Flaw That Doomed Shuttle Columbia",
-      "due_at": "2026-12-05T19:00:00-05:00"
-    },
-    {
-      "id": "ep422",
-      "title": "Saturn Glows With Its Own Internal Rain",
-      "due_at": "2026-12-05T21:30:00-05:00"
-    },
     {
       "id": "ep568",
       "title": "The Dead Star Priming for a Naked-Eye Explosion",
@@ -143,6 +125,11 @@
       "due_at": "2026-12-06T21:30:00-05:00"
     },
     {
+      "id": "ep553",
+      "title": "The Secret Moon Statue That Sparked a Scandal",
+      "due_at": "2026-12-07T12:30:00-05:00"
+    },
+    {
       "id": "ep530",
       "title": "The Mystery of Apollo 17's Morning Moonquakes",
       "due_at": "2026-12-07T19:00:00-05:00"
@@ -151,6 +138,11 @@
       "id": "ep529",
       "title": "The Only Scientist on the Moon",
       "due_at": "2026-12-07T21:30:00-05:00"
+    },
+    {
+      "id": "ep578",
+      "title": "NASA's 5-Billion-Mile Journey to Mercury's Hidden Ice",
+      "due_at": "2026-12-08T12:30:00-05:00"
     },
     {
       "id": "ep440",
@@ -350,12 +342,6 @@
       "score": 20
     },
     {
-      "id": "ep553",
-      "title": "The Secret Moon Statue That Sparked a Scandal",
-      "series": "Space Got Weird",
-      "score": 23
-    },
-    {
       "id": "ep557",
       "title": "Jupiter's Hidden Polar Cyclones",
       "series": "Mission Files",
@@ -402,47 +388,35 @@
       "title": "The Hollow Secret Inside Orion's Sword",
       "series": "Scale Breaker",
       "score": 20
+    }
+  ],
+  "made": [],
+  "spawned": [],
+  "in_cloud": [],
+  "published": [
+    {
+      "id": "ep553",
+      "title": "The Secret Moon Statue That Sparked a Scandal",
+      "due_at": "2026-12-07T12:30:00-05:00"
     },
     {
       "id": "ep578",
       "title": "NASA's 5-Billion-Mile Journey to Mercury's Hidden Ice",
-      "series": "Mission Files",
-      "score": 20
+      "due_at": "2026-12-08T12:30:00-05:00"
     }
   ],
-  "made": [
-    {
-      "id": "ep578",
-      "outcome": "ready",
-      "topic": "MESSENGER (2004): survived 800-degree solar heat behind a ceramic cloth shield to discover billions of tons of water ice on scorching Mercury",
-      "title": "NASA's 5-Billion-Mile Journey to Mercury's Hidden Ice",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796494703/universereceipts/ep578-58bc5951.mp4"
-    }
-  ],
-  "spawned": [],
-  "in_cloud": [],
-  "published": [],
-  "live": 141,
+  "live": 143,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 14,
+    "calls": 5,
     "by_model": {
-      "gemini-3.5-flash-lite": 4,
-      "gemini-3.8-flash": 4,
-      "gemini-3.6-flash": 6
+      "gemini-3.8-flash": 5
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 3,
+    "modal": 0,
     "runner": 0
   },
   "daily_done": "2026-12-05",
