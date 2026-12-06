@@ -1,106 +1,58 @@
 {
-  "updated_at": "2026-12-06T17:22:52+05:30",
+  "updated_at": "2026-12-06T23:06:34+05:30",
   "day": 66,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M95J5K5JAXSG1EPMTSHDE8ZR",
+    "id": "ta-01M966RS0MTQEQDNHP7P8K528R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-06T17:05:19+05:30",
-    "started_at_utc": "2026-12-06T11:35:19+00:00",
-    "seconds": 1053
+    "started_at": "2026-12-06T23:05:17+05:30",
+    "started_at_utc": "2026-12-06T17:35:17+00:00",
+    "seconds": 77
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.9
+      "seconds": 3.9
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "153 posts",
-      "seconds": 1.0
+      "seconds": 2.4
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.6
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep568 to 'The Universe Is Terrifying'",
+      "seconds": 5.9
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.6
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep417 at 6 h: ahead of the channel's earlier Shorts at this age: 1136 views against a median of 668 (1.7x); ep422 at 6 h: ahead of the channel's earlier Shorts at this age: 954 views against a median of 675 (1.4x)",
-      "seconds": 3.5
+      "detail": "no checkpoint due",
+      "seconds": 3.3
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 5.4
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "143 subscribers",
-      "seconds": 7.7
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Diagnosed ep466 through ep491, finding that early resolution reveals and filler digressions harm retention while crisis hooks sustain strong early reach.",
-      "seconds": 249.5
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 2.7
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "0 added",
-      "seconds": 172.8
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 186.6
-    },
-    {
-      "name": "weekly review",
-      "ok": true,
-      "detail": "week-10.md",
-      "seconds": 375.8
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-066.md",
-      "seconds": 3.4
+      "seconds": 6.8
     },
     {
       "name": "buffer channel",
@@ -112,7 +64,7 @@
       "name": "preflight ep423",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "name": "preflight ep519",
@@ -121,13 +73,19 @@
       "seconds": 0.5
     },
     {
-      "name": "preflight ep553",
+      "name": "preflight ep529",
       "ok": true,
-      "detail": "video downloads whole (13 MB in 1 s)",
-      "seconds": 1.1
+      "detail": "video downloads whole (19 MB in 1 s)",
+      "seconds": 0.9
     },
     {
-      "name": "preflight ep568",
+      "name": "preflight ep530",
+      "ok": true,
+      "detail": "video downloads whole (16 MB in 0 s)",
+      "seconds": 0.9
+    },
+    {
+      "name": "preflight ep553",
       "ok": true,
       "detail": "video still hosted",
       "seconds": 0.5
@@ -136,28 +94,27 @@
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 2.7
+      "seconds": 11.9
+    },
+    {
+      "name": "schedule ep463",
+      "ok": true,
+      "detail": "2026-12-09T19:00:00-05:00",
+      "seconds": 0.8
     }
   ],
   "errors": [],
   "owner_action": [],
-  "notes": [
-    "Buffer is full (10 queued); 38 waiting"
-  ],
+  "notes": [],
   "inventory": {
-    "total": 48,
+    "total": 47,
     "in_buffer": 10,
-    "waiting": 38,
+    "waiting": 37,
     "target": 14,
     "making": [],
     "remote": []
   },
   "queue": [
-    {
-      "id": "ep568",
-      "title": "The Dead Star Priming for a Naked-Eye Explosion",
-      "due_at": "2026-12-06T12:30:00-05:00"
-    },
     {
       "id": "ep519",
       "title": "The Spacecraft That Bombed an Asteroid",
@@ -197,6 +154,11 @@
       "id": "ep434",
       "title": "The Planet That Orbits Completely Sideways",
       "due_at": "2026-12-08T21:30:00-05:00"
+    },
+    {
+      "id": "ep463",
+      "title": "Why You Wouldn't Feel a Black Hole's Edge",
+      "due_at": "2026-12-09T19:00:00-05:00"
     },
     {
       "id": "ep565",
@@ -288,12 +250,6 @@
       "title": "How a Hammer Failed to Save NASA's First Color Moon TV",
       "series": "Mission Files",
       "score": 20
-    },
-    {
-      "id": "ep463",
-      "title": "Why You Wouldn't Feel a Black Hole's Edge",
-      "series": "Space Myths, Busted",
-      "score": 24
     },
     {
       "id": "ep467",
@@ -437,17 +393,19 @@
   "made": [],
   "spawned": [],
   "in_cloud": [],
-  "published": [],
-  "live": 143,
+  "published": [
+    {
+      "id": "ep463",
+      "title": "Why You Wouldn't Feel a Black Hole's Edge",
+      "due_at": "2026-12-09T19:00:00-05:00"
+    }
+  ],
+  "live": 144,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 4,
-    "by_model": {
-      "gemini-3.8-flash": 2,
-      "gemini-3.7-flash": 1,
-      "gemini-3.6-flash": 1
-    },
+    "calls": 0,
+    "by_model": {},
     "out_of_quota": []
   },
   "renders": {
