@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-06T11:09:26+05:30",
+  "updated_at": "2026-12-06T17:22:52+05:30",
   "day": 66,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M94XJD4VRV6H5KQ57QR15VRR",
+    "id": "ta-01M95J5K5JAXSG1EPMTSHDE8ZR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-06T11:05:25+05:30",
-    "started_at_utc": "2026-12-06T05:35:25+00:00",
-    "seconds": 241
+    "started_at": "2026-12-06T17:05:19+05:30",
+    "started_at_utc": "2026-12-06T11:35:19+00:00",
+    "seconds": 1053
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 3.5
+      "seconds": 1.9
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "151 posts",
-      "seconds": 4.6
+      "detail": "153 posts",
+      "seconds": 1.0
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep417 to 'The Universe Is Terrifying'; added ep422 to 'Space Got Weird'",
-      "seconds": 8.1
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 4.6
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep482 language en/None -> en",
-      "seconds": 2.0
+      "detail": "every live Short is in English",
+      "seconds": 0.6
     },
     {
       "name": "on youtube",
@@ -45,61 +45,105 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep475 at 72 h: behind the channel's earlier Shorts at this age: 156 views against a median of 1012 (0.2x); ep491 at 24 h: behind the channel's earlier Shorts at this age: 661 views against a median of 863 (0.8x); ep510 at 72 h: ahead of the channel's earlier Shorts at this age: 1320 views against a median of 1011 (1.3x); ep516 at 24 h: ahead of the channel's earlier Shorts at this age: 1038 views against a median of 860 (1.2x); learnings: Updated 10-Short rolling medians and integrated latest batch diagnostics, focusing hypotheses on immediate beat-2 payoffs, crisis hook framing, and question-",
-      "seconds": 179.5
+      "detail": "ep417 at 6 h: ahead of the channel's earlier Shorts at this age: 1136 views against a median of 668 (1.7x); ep422 at 6 h: ahead of the channel's earlier Shorts at this age: 954 views against a median of 675 (1.4x)",
+      "seconds": 3.5
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 5.2
+      "seconds": 5.4
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "143 subscribers",
+      "seconds": 7.7
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Diagnosed ep466 through ep491, finding that early resolution reveals and filler digressions harm retention while crisis hooks sustain strong early reach.",
+      "seconds": 249.5
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 2.7
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "0 added",
+      "seconds": 172.8
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "2 added",
+      "seconds": 186.6
+    },
+    {
+      "name": "weekly review",
+      "ok": true,
+      "detail": "week-10.md",
+      "seconds": 375.8
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-066.md",
+      "seconds": 3.4
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.4
+      "seconds": 0.2
     },
     {
       "name": "preflight ep423",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 1.1
+      "seconds": 0.5
     },
     {
       "name": "preflight ep519",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.8
+      "seconds": 0.5
+    },
+    {
+      "name": "preflight ep553",
+      "ok": true,
+      "detail": "video downloads whole (13 MB in 1 s)",
+      "seconds": 1.1
     },
     {
       "name": "preflight ep568",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.9
+      "seconds": 0.5
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 9.2
-    },
-    {
-      "name": "schedule ep553",
-      "ok": true,
-      "detail": "2026-12-07T12:30:00-05:00",
-      "seconds": 0.8
-    },
-    {
-      "name": "schedule ep578",
-      "ok": true,
-      "detail": "2026-12-08T12:30:00-05:00",
-      "seconds": 0.8
+      "seconds": 2.7
     }
   ],
   "errors": [],
   "owner_action": [],
-  "notes": [],
+  "notes": [
+    "Buffer is full (10 queued); 38 waiting"
+  ],
   "inventory": {
     "total": 48,
     "in_buffer": 10,
@@ -393,25 +437,16 @@
   "made": [],
   "spawned": [],
   "in_cloud": [],
-  "published": [
-    {
-      "id": "ep553",
-      "title": "The Secret Moon Statue That Sparked a Scandal",
-      "due_at": "2026-12-07T12:30:00-05:00"
-    },
-    {
-      "id": "ep578",
-      "title": "NASA's 5-Billion-Mile Journey to Mercury's Hidden Ice",
-      "due_at": "2026-12-08T12:30:00-05:00"
-    }
-  ],
+  "published": [],
   "live": 143,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 5,
+    "calls": 4,
     "by_model": {
-      "gemini-3.8-flash": 5
+      "gemini-3.8-flash": 2,
+      "gemini-3.7-flash": 1,
+      "gemini-3.6-flash": 1
     },
     "out_of_quota": []
   },
@@ -419,17 +454,17 @@
     "modal": 0,
     "runner": 0
   },
-  "daily_done": "2026-12-05",
+  "daily_done": "2026-12-06",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 4.37,
+    "metered": 4.41,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": null,
   "starved": 0,
   "made_here": 0,
-  "open_topics": 30,
+  "open_topics": 32,
   "parked_topics": 45
 }

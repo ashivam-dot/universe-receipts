@@ -90,16 +90,16 @@ contradiction.
 | ep451 | The Universe Is Terrifying | statement, mystery | 1012 | 42% | 73.3% | 116% | 0 | – |
 | ep495 | Space Got Weird | statement, story | 1130 | 45% | 66.9% | 112% | 0 | – |
 | ep457 | Space Got Weird | contradiction, myth_vs_fact | 1464 | 49% | 92.2% | 126% | 0 | – |
-| ep466 | The Universe Is Terrifying | statement, mystery | 844 | 44% | 88.9% | 136% | 2 | Strong mystery hook drove high feed share, but drawn-out explanation across beats 7-10 dragged retention down without a loop. |
-| ep468 | Space Myths, Busted | statement, mystery | 1251 | 46% | 87.5% | 133% | 0 | Counterintuitive North Star hook secured solid reach and likes, but mid-script retention dropped and a flat summary capped rewatches. |
-| ep544 | Scale Breaker | statement, story | 146 | 53% | 66.7% | 112% | 0 | Compelling indoor rain hook held early swipe zone, but mid-script architectural digressions and a verbatim loop repeat killed completion. |
-| ep510 | Mission Files | statement, mystery | 1309 | 54% | 60.6% | 118% | 1 | High-velocity solar panel hook drove 1,320 views, but spoiling the outcome in beat 1 caused severe mid-roll retention collapse. |
-| ep475 | Mission Files | statement, story | 43 | 28% | 92.7% | 144% | 0 | Excellent retention and 3.8 likes/100 among viewers who stayed, but passive reporting hook crushed engaged share to 27.4%. |
-| ep515 | Mission Files | statement, record | 1175 | 50% | 63.1% | 121% | 1 | Active crisis hook drove 40 views/hr and 1,175 early views, though absence of an emotional debate prompt limited comment volume. |
-| ep482 | Scale Breaker | statement, story | 958 | 42% | 106.8% | 156% | 1 | Escalating scale narrative from local galaxy to Shapley Supercluster maintained solid top-tier velocity near 1,000 views. |
-| ep562 | Space Got Weird | statement, record | 1078 | – | – | – | – | Punchy repo hook drove 44.8 views/hr and 1,078 views, but concluding with a flat chronological summary generated zero comments. |
-| ep516 | Mission Files | statement, scale_ladder | 1038 | – | – | – | – | Kinetic beach ball landing hook secured 1,038 views and 1.8 likes/100, but a generic recap ending suppressed viewer discussion. |
-| ep491 | Scale Breaker | statement, scale_ladder | 661 | – | – | – | – | Strong like conversion at 2.4/100, but off-topic station size comparisons in beats 2 and 3 slowed view velocity below peer benchmarks. |
+| ep466 | The Universe Is Terrifying | statement, mystery | 844 | 44% | 88.9% | 136% | 2 | Mysterious void hook and authority topic drove above-median likes and solid early reach, but repetitive late-beat pacing without a loop hurt completion. |
+| ep468 | Space Myths, Busted | statement, mystery | 1251 | 46% | 87.5% | 133% | 0 | Counter-intuitive North Star hook beat median reach with strong like conversion, but mid-script retention sagged without an open-ended loop bridge. |
+| ep544 | Scale Breaker | statement, story | 146 | 53% | 66.7% | 112% | 0 | Massive building hook secured high engaged share, but procedural filler facts and a verbatim recap ending collapsed retention and reach. |
+| ep510 | Mission Files | statement, mystery | 1309 | 54% | 60.6% | 118% | 1 | Dramatic solar panel hook generated top-tier reach velocity, but spoiling the jettison resolution early triggered severe mid-roll retention collapse. |
+| ep475 | Mission Files | statement, story | 43 | 28% | 92.7% | 144% | 0 | Passive reporting hook tanked feed engaged share to 28% and stalled reach, despite high completion and likes from viewers who stayed. |
+| ep515 | Mission Files | statement, record | 1175 | 50% | 63.1% | 121% | 1 | High-stakes Mars landing crisis drove reach to 1,175 views in 29h, but lacking an emotional debate prompt capped viewer engagement. |
+| ep482 | Scale Breaker | statement, story | 958 | 42% | 106.8% | 156% | 1 | Dramatic scale escalation topic sustained strong view velocity and high 106% AVP, matching upper-tier channel baselines. |
+| ep562 | Space Got Weird | statement, record | 1078 | – | – | – | – | Punchy repo heist premise drove excellent 24h reach velocity, but a flat flight-home summary generated zero viewer discussion. |
+| ep516 | Mission Files | statement, scale_ladder | 1038 | – | – | – | – | Kinetic airbag bounce hook beat median reach and secured strong likes, but passive naming trivia and a closed ending prevented comment interaction. |
+| ep491 | Scale Breaker | statement, scale_ladder | 661 | – | – | – | – | Relatable astronaut sunrise topic earned good likes, but unrelated ISS size comparisons in beats 2 and 3 slowed early view velocity below median. |
 
 ## Log
 
@@ -297,3 +297,4 @@ contradiction.
 - 2026-12-05: Logged evaluations for ep451 through ep482, reinforcing middle-beat tightening and crisis hooks while maintaining existing proven rules.
 - 2026-12-05: Updated review diagnoses for ep495 through ep562, noting retention drops from mid-script digressions and flat summary endings while maintaining core rule set.
 - 2026-12-06: Updated 10-Short rolling medians and integrated latest batch diagnostics, focusing hypotheses on immediate beat-2 payoffs, crisis hook framing, and question-driven endings.
+- 2026-12-06: Diagnosed ep466 through ep491, finding that early resolution reveals and filler digressions harm retention while crisis hooks sustain strong early reach.
