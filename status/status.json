@@ -1,64 +1,64 @@
 {
-  "updated_at": "2026-12-06T23:06:34+05:30",
-  "day": 66,
+  "updated_at": "2026-12-07T05:06:08+05:30",
+  "day": 67,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M966RS0MTQEQDNHP7P8K528R",
+    "id": "ta-01M96VBY9Y2KW0ZFGCE46HK1XR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-06T23:05:17+05:30",
-    "started_at_utc": "2026-12-06T17:35:17+00:00",
-    "seconds": 77
+    "started_at": "2026-12-07T05:05:12+05:30",
+    "started_at_utc": "2026-12-06T23:35:12+00:00",
+    "seconds": 56
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 3.9
+      "seconds": 1.4
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "153 posts",
-      "seconds": 2.4
+      "detail": "154 posts",
+      "seconds": 0.7
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep568 to 'The Universe Is Terrifying'",
-      "seconds": 5.9
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 4.5
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.7
+      "seconds": 0.6
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.3
+      "detail": "ep568 at 6 h: level with the channel's earlier Shorts at this age: 769 views against a median of 682 (1.1x)",
+      "seconds": 3.5
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 6.8
+      "seconds": 5.8
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "preflight ep423",
@@ -75,37 +75,33 @@
     {
       "name": "preflight ep529",
       "ok": true,
-      "detail": "video downloads whole (19 MB in 1 s)",
-      "seconds": 0.9
+      "detail": "video still hosted",
+      "seconds": 0.4
     },
     {
       "name": "preflight ep530",
       "ok": true,
-      "detail": "video downloads whole (16 MB in 0 s)",
-      "seconds": 0.9
+      "detail": "video still hosted",
+      "seconds": 0.4
     },
     {
       "name": "preflight ep553",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.5
+      "seconds": 0.2
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 11.9
-    },
-    {
-      "name": "schedule ep463",
-      "ok": true,
-      "detail": "2026-12-09T19:00:00-05:00",
-      "seconds": 0.8
+      "seconds": 2.8
     }
   ],
   "errors": [],
   "owner_action": [],
-  "notes": [],
+  "notes": [
+    "Buffer is full (10 queued); 37 waiting"
+  ],
   "inventory": {
     "total": 47,
     "in_buffer": 10,
@@ -393,13 +389,7 @@
   "made": [],
   "spawned": [],
   "in_cloud": [],
-  "published": [
-    {
-      "id": "ep463",
-      "title": "Why You Wouldn't Feel a Black Hole's Edge",
-      "due_at": "2026-12-09T19:00:00-05:00"
-    }
-  ],
+  "published": [],
   "live": 144,
   "failed_posts": [],
   "not_live": [],
