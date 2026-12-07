@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-07T17:13:58+05:30",
+  "updated_at": "2026-12-07T23:08:16+05:30",
   "day": 67,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M984JAY092KWFEZQDT597GFR",
+    "id": "ta-01M98S5FM2MA7M82M7N32VR05R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-07T17:05:19+05:30",
-    "started_at_utc": "2026-12-07T11:35:19+00:00",
-    "seconds": 520
+    "started_at": "2026-12-07T23:05:16+05:30",
+    "started_at_utc": "2026-12-07T17:35:16+00:00",
+    "seconds": 180
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.9
+      "seconds": 2.0
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "156 posts",
-      "seconds": 1.2
+      "seconds": 1.1
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.7
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep553 to 'Space Got Weird'",
+      "seconds": 6.0
     },
     {
       "name": "languages",
@@ -45,62 +45,32 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep423 at 6 h: ahead of the channel's earlier Shorts at this age: 1120 views against a median of 695 (1.6x); ep519 at 6 h: ahead of the channel's earlier Shorts at this age: 980 views against a median of 708 (1.4x)",
-      "seconds": 3.5
+      "detail": "ep562 at 72 h: level with the channel's earlier Shorts at this age: 1083 views against a median of 1012 (1.1x); ep568 at 24 h: level with the channel's earlier Shorts at this age: 911 views against a median of 868 (1.0x); learnings: Reviewed 10 recent Shorts (ep417, ep422, ep475, ep482, ep491, ep510, ep515, ep516, ep562, ep568) to analyze hook crisis framing, mid-script detours, and comment prompt conclusions.",
+      "seconds": 118.8
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 5.5
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "147 subscribers",
-      "seconds": 9.0
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Reviewed 10 Shorts (ep544, ep510, ep475, ep515, ep482, ep562, ep516, ep491, ep417, ep422); updated hypotheses to focus on immediate beat-2 payoffs, ending questions to stimulate comments, and cutting ",
-      "seconds": 240.6
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 2.6
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "0 added",
-      "seconds": 141.4
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "5 added",
-      "seconds": 69.6
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-067.md",
-      "seconds": 3.3
+      "seconds": 5.7
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.3
+      "seconds": 0.2
+    },
+    {
+      "name": "preflight ep434",
+      "ok": true,
+      "detail": "video downloads whole (8 MB in 0 s)",
+      "seconds": 0.7
+    },
+    {
+      "name": "preflight ep440",
+      "ok": true,
+      "detail": "video downloads whole (17 MB in 1 s)",
+      "seconds": 0.8
     },
     {
       "name": "preflight ep529",
@@ -112,46 +82,39 @@
       "name": "preflight ep530",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.2
-    },
-    {
-      "name": "preflight ep553",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "name": "preflight ep578",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 2.6
+      "seconds": 11.0
+    },
+    {
+      "name": "schedule ep480",
+      "ok": true,
+      "detail": "2026-12-11T19:00:00-05:00",
+      "seconds": 1.6
     }
   ],
   "errors": [],
   "owner_action": [],
-  "notes": [
-    "Buffer is full (10 queued); 35 waiting"
-  ],
+  "notes": [],
   "inventory": {
-    "total": 45,
+    "total": 44,
     "in_buffer": 10,
-    "waiting": 35,
+    "waiting": 34,
     "target": 14,
     "making": [],
     "remote": []
   },
   "queue": [
-    {
-      "id": "ep553",
-      "title": "The Secret Moon Statue That Sparked a Scandal",
-      "due_at": "2026-12-07T12:30:00-05:00"
-    },
     {
       "id": "ep530",
       "title": "The Mystery of Apollo 17's Morning Moonquakes",
@@ -196,6 +159,11 @@
       "id": "ep483",
       "title": "What Happens When Betelgeuse Explodes?",
       "due_at": "2026-12-10T21:30:00-05:00"
+    },
+    {
+      "id": "ep480",
+      "title": "Why the Sun Is Hiding in a Million-Degree Bubble",
+      "due_at": "2026-12-11T19:00:00-05:00"
     }
   ],
   "waiting": [
@@ -288,12 +256,6 @@
       "title": "The Giant Asteroid That Sneaked Past Earth",
       "series": "Near Misses",
       "score": 20
-    },
-    {
-      "id": "ep480",
-      "title": "Why the Sun Is Hiding in a Million-Degree Bubble",
-      "series": "Scale Breaker",
-      "score": 24
     },
     {
       "id": "ep484",
@@ -413,8 +375,14 @@
   "made": [],
   "spawned": [],
   "in_cloud": [],
-  "published": [],
-  "live": 146,
+  "published": [
+    {
+      "id": "ep480",
+      "title": "Why the Sun Is Hiding in a Million-Degree Bubble",
+      "due_at": "2026-12-11T19:00:00-05:00"
+    }
+  ],
+  "live": 147,
   "failed_posts": [],
   "not_live": [],
   "llm": {
