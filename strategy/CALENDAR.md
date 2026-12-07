@@ -120,6 +120,7 @@ unexplained, not alien.
 |---|---|---|
 | Jan 1 | Ceres (dwarf planet) (1801): on Jan 1, an astronomer spotted a moving point of light between Mars and Jupiter, discovering the first asteroid and the king of the asteroid belt | Scale Breaker |
 | Jan 3 | Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world | Mission Files |
+| Jan 16 | NASA Astronaut Group 8 (1978): on Jan 16, NASA announced its landmark ' Thirty-Five New Guys' astronaut class, selecting its first female and minority space travelers | Mission Files |
 | Jan 24 | Voyager 2 (1986): on Jan 24, humanity made its first and only close encounter with Uranus, discovering that its magnetic field was knocked completely lopsided | Mission Files |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
 | Dec 3 | Mars Polar Lander (1999): NASA lost contact with the probe during descent after a sensor mistakenly triggered engine shutdown early — done (ep515) | Mission Files |
@@ -248,6 +249,7 @@ unexplained, not alien.
 - Sagittarius A* (2020): violent magnetic flaring around our central black hole accelerates subatomic particles to nearly the speed of light — done (ep425)
 - Supermassive black hole (2024): the supermassive black hole at the center of the Milky Way is spinning so fast it warps space into a cosmic funnel — done (ep573)
 - Voyager 1 (2012): as the probe entered interstellar space, it detected an eerie, low-frequency hum vibrating through deep space plasma — done (ep466)
+- Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph
 
 ### Scale Breaker
 
@@ -318,6 +320,7 @@ unexplained, not alien.
 - Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth — done (ep548)
 - Saturn V (1967): burning 20 tons of propellant every single second at liftoff, this Moon rocket unleashed more raw power than 85 Hoover Dams combined — done (ep572)
 - Orion Nebula (1610): a stellar nursery 24 light-years across that packs enough dense gas and cosmic dust to build over 2,000 stars like our Sun — done (ep577)
+- Heliosphere (1977): our Sun inflates a colossal magnetic shield around the entire solar system that blocks deadly deep-space cosmic rays
 
 ### Mission Files
 
@@ -362,6 +365,7 @@ unexplained, not alien.
 - Apollo 12 (1969): lightning struck the rocket twice seconds after liftoff, knocking out all power before crew action saved it — dropped (ep538)
 - International Space Station (2018): astronauts discovered a mysterious, man-made drill hole in a docked capsule that was slowly leaking the station's air into the vacuum of space — done (ep567)
 - Apollo 12 (1969): astronauts pinpoint-landed next to a robotic probe that had sat on the Moon for years, retrieving parts to find Earth bacteria had seemingly survived — done (ep574)
+- Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera
 
 ### Space Got Weird
 
@@ -501,3 +505,4 @@ unexplained, not alien.
 - Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull — parked (ep522)
 - Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat — parked (ep526)
 - Moon (1969): despite glowing bright white in the night sky, the Moon's surface is actually as dark and reflective as worn asphalt
+- Galileo Galilei (1609): Galileo did not invent the telescope, but was simply among the first to turn an existing Dutch spyglass toward the night sky
