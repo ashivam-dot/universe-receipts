@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-08T17:14:19+05:30",
+  "updated_at": "2026-12-08T23:10:11+05:30",
   "day": 68,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M9APZ0JNG5MW7GW6PC30MM9R",
+    "id": "ta-01M9BBJ60DK8W7S5KQCREA8GER",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-08T17:05:11+05:30",
-    "started_at_utc": "2026-12-08T11:35:11+00:00",
-    "seconds": 547
+    "started_at": "2026-12-08T23:05:11+05:30",
+    "started_at_utc": "2026-12-08T17:35:11+00:00",
+    "seconds": 300
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.2
+      "seconds": 1.1
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "159 posts",
-      "seconds": 1.2
+      "seconds": 1.9
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 3.8
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep578 to 'Mission Files'",
+      "seconds": 5.0
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.5
+      "seconds": 0.6
     },
     {
       "name": "on youtube",
@@ -45,56 +45,14 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep529 at 6 h: ahead of the channel's earlier Shorts at this age: 1100 views against a median of 711 (1.5x); ep530 at 6 h: ahead of the channel's earlier Shorts at this age: 861 views against a median of 712 (1.2x)",
-      "seconds": 2.6
+      "detail": "ep553 at 24 h: ahead of the channel's earlier Shorts at this age: 1223 views against a median of 911 (1.3x); learnings: Reviewed 10 Shorts (ep482-ep553), logging reasons and refining hypotheses around open comment prompts and eliminating late-script trivia detours.",
+      "seconds": 207.8
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "nothing in the cloud",
-      "seconds": 4.0
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "150 subscribers",
-      "seconds": 9.1
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Reviewed 10 recent Shorts (ep515, ep482, ep562, ep516, ep491, ep417, ep422, ep568, ep519, ep423), identifying that mid-script procedural detours hurt retention while open ending prompts are required f",
-      "seconds": 395.2
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 2.1
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 17.5
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "1 added",
-      "seconds": 66.8
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-068.md",
-      "seconds": 2.7
+      "detail": "ep579 ready; ep580 ready",
+      "seconds": 10.7
     },
     {
       "name": "buffer channel",
@@ -106,68 +64,74 @@
       "name": "preflight ep434",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.3
+      "seconds": 0.4
     },
     {
       "name": "preflight ep440",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.2
+      "seconds": 0.4
     },
     {
-      "name": "preflight ep578",
+      "name": "preflight ep463",
       "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.2
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
-      "seconds": 2.0
-    },
-    {
-      "name": "start ep579",
-      "ok": true,
-      "detail": "Apollo 17 (1972): Gene Cernan left his daughter's initials traced in the lunar dust before stepping off the Moon on humanity's last Apollo spacewalk",
+      "detail": "video downloads whole (9 MB in 1 s)",
       "seconds": 0.7
     },
     {
-      "name": "start ep580",
+      "name": "preflight ep467",
       "ok": true,
-      "detail": "Mariner 2 (1962): on Dec 14, Mariner 2 flew past Venus, completing humanity's first successful planetary encounter",
-      "seconds": 0.5
+      "detail": "video downloads whole (9 MB in 0 s)",
+      "seconds": 0.2
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 1.9
+      "seconds": 11.8
+    },
+    {
+      "name": "schedule ep579",
+      "ok": true,
+      "detail": "2026-12-14T19:00:00-05:00",
+      "seconds": 0.6
+    },
+    {
+      "name": "start ep581",
+      "ok": true,
+      "detail": "Mariner 2 (1962): the first successful mission to another planet proved Venus was a 900-degree hellscape, shattering myths of it being a tropical paradise",
+      "seconds": 0.7
+    },
+    {
+      "name": "start ep582",
+      "ok": true,
+      "detail": "Gemini 6A (1965): on Dec 15, NASA pulled off the first crewed spacecraft rendezvous, maneuvering within one foot of another capsule at 17,000 mph",
+      "seconds": 0.6
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 3.7
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "Buffer is full (10 queued); 32 waiting",
-    "Buffer is full (10 queued); 32 waiting"
+    "Buffer is full (10 queued); 33 waiting"
   ],
   "inventory": {
-    "total": 42,
+    "total": 43,
     "in_buffer": 10,
-    "waiting": 32,
+    "waiting": 33,
     "target": 14,
     "making": [],
     "remote": [
-      "ep579",
-      "ep580"
+      "ep581",
+      "ep582"
     ]
   },
   "queue": [
-    {
-      "id": "ep578",
-      "title": "NASA's 5-Billion-Mile Journey to Mercury's Hidden Ice",
-      "due_at": "2026-12-08T12:30:00-05:00"
-    },
     {
       "id": "ep440",
       "title": "The Missing Letter in Neil Armstrong's Moon Speech",
@@ -212,6 +176,11 @@
       "id": "ep542",
       "title": "The Truth About the Face on Mars",
       "due_at": "2026-12-12T19:00:00-05:00"
+    },
+    {
+      "id": "ep579",
+      "title": "NASA's Only Scientist on the Moon",
+      "due_at": "2026-12-14T19:00:00-05:00"
     }
   ],
   "waiting": [
@@ -406,64 +375,110 @@
       "title": "The Hollow Secret Inside Orion's Sword",
       "series": "Scale Breaker",
       "score": 20
-    }
-  ],
-  "made": [],
-  "spawned": [
-    {
-      "id": "ep579",
-      "topic": "Apollo 17 (1972): Gene Cernan left his daughter's initials traced in the lunar dust before stepping off the Moon on humanity's last Apollo spacewalk",
-      "call_id": "fc-01M9AQFVDSY8GFJT0A3Q966RJH"
     },
     {
       "id": "ep580",
+      "title": "How a Crippled Probe Saved Humanity's First Venus Mission",
+      "series": "Mission Files",
+      "score": 20
+    }
+  ],
+  "made": [
+    {
+      "id": "ep579",
+      "outcome": "ready",
+      "topic": "Apollo 17 (1972): Gene Cernan left his daughter's initials traced in the lunar dust before stepping off the Moon on humanity's last Apollo spacewalk",
+      "title": "NASA's Only Scientist on the Moon",
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796732428/universereceipts/ep579-d696a520.mp4"
+    },
+    {
+      "id": "ep580",
+      "outcome": "ready",
       "topic": "Mariner 2 (1962): on Dec 14, Mariner 2 flew past Venus, completing humanity's first successful planetary encounter",
-      "call_id": "fc-01M9AQFVW1PAFE11JPNR3722MK"
+      "title": "How a Crippled Probe Saved Humanity's First Venus Mission",
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796732291/universereceipts/ep580-db556153.mp4"
+    }
+  ],
+  "spawned": [
+    {
+      "id": "ep581",
+      "topic": "Mariner 2 (1962): the first successful mission to another planet proved Venus was a 900-degree hellscape, shattering myths of it being a tropical paradise",
+      "call_id": "fc-01M9BBVA8QV8PHXT3T7SCV6D7Y"
+    },
+    {
+      "id": "ep582",
+      "topic": "Gemini 6A (1965): on Dec 15, NASA pulled off the first crewed spacecraft rendezvous, maneuvering within one foot of another capsule at 17,000 mph",
+      "call_id": "fc-01M9BBVAWB6R6WWTTQS3GCWM8A"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep579",
-      "topic": "Apollo 17 (1972): Gene Cernan left his daughter's initials traced in the lunar dust before stepping off the Moon on humanity's last Apollo spacewalk",
-      "spawned_at": "2026-12-08T17:14:12+05:30"
+      "id": "ep581",
+      "topic": "Mariner 2 (1962): the first successful mission to another planet proved Venus was a 900-degree hellscape, shattering myths of it being a tropical paradise",
+      "spawned_at": "2026-12-08T23:09:59+05:30"
     },
     {
-      "id": "ep580",
-      "topic": "Mariner 2 (1962): on Dec 14, Mariner 2 flew past Venus, completing humanity's first successful planetary encounter",
-      "spawned_at": "2026-12-08T17:14:13+05:30"
+      "id": "ep582",
+      "topic": "Gemini 6A (1965): on Dec 15, NASA pulled off the first crewed spacecraft rendezvous, maneuvering within one foot of another capsule at 17,000 mph",
+      "spawned_at": "2026-12-08T23:10:00+05:30"
     }
   ],
-  "published": [],
-  "live": 149,
+  "published": [
+    {
+      "id": "ep579",
+      "title": "NASA's Only Scientist on the Moon",
+      "due_at": "2026-12-14T19:00:00-05:00"
+    }
+  ],
+  "live": 150,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 3,
+    "calls": 20,
     "by_model": {
-      "gemini-3.6-flash": 3
+      "gemini-3.8-flash": 2,
+      "gemini-3.5-flash-lite": 4,
+      "gemini-3.6-flash": 9,
+      "gemini-3-flash-preview": 2,
+      "gemini-3.1-flash-lite": 1,
+      "gemini-3.5-flash": 2
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 0,
+    "modal": 5,
     "runner": 0
   },
   "daily_done": "2026-12-08",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 4.51,
+    "metered": 4.74,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 195,
+    "cloud": 193,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 23.49
+    "modal_credit_left": 23.26
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 38,
+  "open_topics": 36,
   "parked_topics": 45
 }

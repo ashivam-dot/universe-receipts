@@ -1,0 +1,111 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-08T17:40:18+05:30",
+      "check": {
+        "duration": 31.47,
+        "words": 88,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -3.0,
+        "warnings": [],
+        "speech_differences": [
+          "'engle' heard as 'ingle' after 'apollo astronaut joe'",
+          "'schmitt' heard as 'schmidt' after 'out geologist harrison'",
+          "'schmitt' heard as 'schmidt' after 'taurus littrow valley'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The opening fact is inherently intriguing and well-delivered.",
+        "clarity": "The transition from expectation to the specific historical swap is clear.",
+        "payoff": "Successfully explains why the exception to the pilot rule exists.",
+        "visuals": "Most frames are historically accurate, though one is anachronistic.",
+        "loop": "The repetition of the core fact creates a smooth, continuous cycle."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "Subject is wearing a 1980s-era Space Shuttle suit instead of Apollo gear."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 3,
+          "word": "Engle",
+          "respelling": "angle"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "This script features a more compelling human-centric conflict than the recent Mercury or Moon lander episodes.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-08T17:50:27+05:30",
+      "check": {
+        "duration": 30.43,
+        "words": 88,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.5,
+        "warnings": [],
+        "speech_differences": [
+          "'engle' heard as 'angle' after 'apollo astronaut joe'",
+          "'schmitt' heard as 'schmidt' after 'out geologist harrison'",
+          "'littrow' heard as 'litro' after 'in the taurus'",
+          "'schmitt' heard as 'schmidt' after 'taurus littrow valley'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong opening premise that grabs immediate interest.",
+        "clarity": "Clear chronological narrative that is easy to follow.",
+        "payoff": "Good historical twist regarding the last-minute crew swap.",
+        "visuals": "Relevant historical imagery aligned well with each beat.",
+        "loop": "Ending phrasing flows back into the opening line cleanly."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Provides a tighter human-drama narrative arc than recent technical overviews.",
+      "judge": "gemini-3.6-flash",
+      "passed": true
+    }
+  ],
+  "best_round": 2
+}
