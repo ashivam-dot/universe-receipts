@@ -1,58 +1,58 @@
 {
-  "updated_at": "2026-12-08T23:10:11+05:30",
-  "day": 68,
+  "updated_at": "2026-12-09T05:06:42+05:30",
+  "day": 69,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M9BBJ60DK8W7S5KQCREA8GER",
+    "id": "ta-01M9C05BVFGXRCM4GMNQ9PRB7R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-08T23:05:11+05:30",
-    "started_at_utc": "2026-12-08T17:35:11+00:00",
-    "seconds": 300
+    "started_at": "2026-12-09T05:05:12+05:30",
+    "started_at_utc": "2026-12-08T23:35:12+00:00",
+    "seconds": 90
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.1
+      "seconds": 1.7
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "159 posts",
-      "seconds": 1.9
+      "detail": "160 posts",
+      "seconds": 1.0
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep578 to 'Mission Files'",
-      "seconds": 5.0
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 4.3
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.6
+      "seconds": 0.5
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep553 at 24 h: ahead of the channel's earlier Shorts at this age: 1223 views against a median of 911 (1.3x); learnings: Reviewed 10 Shorts (ep482-ep553), logging reasons and refining hypotheses around open comment prompts and eliminating late-script trivia detours.",
-      "seconds": 207.8
+      "detail": "ep578 at 6 h: not shown yet: 1 view in 6 hours (no source data yet). YouTube hasn't tested it in the Shorts feed, so this says nothing about the script",
+      "seconds": 3.5
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep579 ready; ep580 ready",
-      "seconds": 10.7
+      "detail": "ep581 ready; ep582 rejected (research: only 0 claims have two different sites)",
+      "seconds": 11.4
     },
     {
       "name": "buffer channel",
@@ -75,60 +75,55 @@
     {
       "name": "preflight ep463",
       "ok": true,
-      "detail": "video downloads whole (9 MB in 1 s)",
-      "seconds": 0.7
+      "detail": "video still hosted",
+      "seconds": 0.5
     },
     {
       "name": "preflight ep467",
       "ok": true,
-      "detail": "video downloads whole (9 MB in 0 s)",
-      "seconds": 0.2
+      "detail": "video still hosted",
+      "seconds": 0.4
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 11.8
+      "seconds": 3.2
     },
     {
-      "name": "schedule ep579",
+      "name": "start ep583",
       "ok": true,
-      "detail": "2026-12-14T19:00:00-05:00",
-      "seconds": 0.6
+      "detail": "Venera 7 (1970): on Dec 15, the Soviet probe made the first successful soft landing on another planet, surviving Venus's intense heat to beam back data",
+      "seconds": 0.9
     },
     {
-      "name": "start ep581",
+      "name": "start ep584",
       "ok": true,
-      "detail": "Mariner 2 (1962): the first successful mission to another planet proved Venus was a 900-degree hellscape, shattering myths of it being a tropical paradise",
-      "seconds": 0.7
-    },
-    {
-      "name": "start ep582",
-      "ok": true,
-      "detail": "Gemini 6A (1965): on Dec 15, NASA pulled off the first crewed spacecraft rendezvous, maneuvering within one foot of another capsule at 17,000 mph",
-      "seconds": 0.6
+      "detail": "Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph",
+      "seconds": 0.8
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 3.7
+      "seconds": 3.2
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "Buffer is full (10 queued); 33 waiting"
+    "Buffer is full (10 queued); 34 waiting",
+    "Buffer is full (10 queued); 34 waiting"
   ],
   "inventory": {
-    "total": 43,
+    "total": 44,
     "in_buffer": 10,
-    "waiting": 33,
+    "waiting": 34,
     "target": 14,
     "making": [],
     "remote": [
-      "ep581",
-      "ep582"
+      "ep583",
+      "ep584"
     ]
   },
   "queue": [
@@ -381,93 +376,85 @@
       "title": "How a Crippled Probe Saved Humanity's First Venus Mission",
       "series": "Mission Files",
       "score": 20
+    },
+    {
+      "id": "ep581",
+      "title": "How Mariner 2 Shattered the Myth of Venus",
+      "series": "Mission Files",
+      "score": 23
     }
   ],
   "made": [
     {
-      "id": "ep579",
+      "id": "ep581",
       "outcome": "ready",
-      "topic": "Apollo 17 (1972): Gene Cernan left his daughter's initials traced in the lunar dust before stepping off the Moon on humanity's last Apollo spacewalk",
-      "title": "NASA's Only Scientist on the Moon",
+      "topic": "Mariner 2 (1962): the first successful mission to another planet proved Venus was a 900-degree hellscape, shattering myths of it being a tropical paradise",
+      "title": "How Mariner 2 Shattered the Myth of Venus",
       "scores": {
         "hook": 4,
-        "clarity": 4,
+        "clarity": 5,
         "payoff": 4,
-        "visuals": 4,
-        "loop": 4
+        "visuals": 5,
+        "loop": 5
       },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796732428/universereceipts/ep579-d696a520.mp4"
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796752484/universereceipts/ep581-c52bcac4.mp4"
     },
     {
-      "id": "ep580",
-      "outcome": "ready",
-      "topic": "Mariner 2 (1962): on Dec 14, Mariner 2 flew past Venus, completing humanity's first successful planetary encounter",
-      "title": "How a Crippled Probe Saved Humanity's First Venus Mission",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796732291/universereceipts/ep580-db556153.mp4"
+      "id": "ep582",
+      "outcome": "rejected",
+      "topic": "Gemini 6A (1965): on Dec 15, NASA pulled off the first crewed spacecraft rendezvous, maneuvering within one foot of another capsule at 17,000 mph",
+      "reason": "research: only 0 claims have two different sites"
     }
   ],
   "spawned": [
     {
-      "id": "ep581",
-      "topic": "Mariner 2 (1962): the first successful mission to another planet proved Venus was a 900-degree hellscape, shattering myths of it being a tropical paradise",
-      "call_id": "fc-01M9BBVA8QV8PHXT3T7SCV6D7Y"
+      "id": "ep583",
+      "topic": "Venera 7 (1970): on Dec 15, the Soviet probe made the first successful soft landing on another planet, surviving Venus's intense heat to beam back data",
+      "call_id": "fc-01M9C084RXQJWYG09BBJ3C521V"
     },
     {
-      "id": "ep582",
-      "topic": "Gemini 6A (1965): on Dec 15, NASA pulled off the first crewed spacecraft rendezvous, maneuvering within one foot of another capsule at 17,000 mph",
-      "call_id": "fc-01M9BBVAWB6R6WWTTQS3GCWM8A"
+      "id": "ep584",
+      "topic": "Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph",
+      "call_id": "fc-01M9C085K8PY8WXR9ZFWGKF6CJ"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep581",
-      "topic": "Mariner 2 (1962): the first successful mission to another planet proved Venus was a 900-degree hellscape, shattering myths of it being a tropical paradise",
-      "spawned_at": "2026-12-08T23:09:59+05:30"
+      "id": "ep583",
+      "topic": "Venera 7 (1970): on Dec 15, the Soviet probe made the first successful soft landing on another planet, surviving Venus's intense heat to beam back data",
+      "spawned_at": "2026-12-09T05:06:31+05:30"
     },
     {
-      "id": "ep582",
-      "topic": "Gemini 6A (1965): on Dec 15, NASA pulled off the first crewed spacecraft rendezvous, maneuvering within one foot of another capsule at 17,000 mph",
-      "spawned_at": "2026-12-08T23:10:00+05:30"
+      "id": "ep584",
+      "topic": "Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph",
+      "spawned_at": "2026-12-09T05:06:32+05:30"
     }
   ],
-  "published": [
-    {
-      "id": "ep579",
-      "title": "NASA's Only Scientist on the Moon",
-      "due_at": "2026-12-14T19:00:00-05:00"
-    }
-  ],
+  "published": [],
   "live": 150,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 20,
+    "calls": 7,
     "by_model": {
       "gemini-3.8-flash": 2,
-      "gemini-3.5-flash-lite": 4,
-      "gemini-3.6-flash": 9,
-      "gemini-3-flash-preview": 2,
+      "gemini-3.5-flash": 1,
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3-flash-preview": 1,
       "gemini-3.1-flash-lite": 1,
-      "gemini-3.5-flash": 2
+      "gemini-3.6-flash": 1
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 5,
+    "modal": 1,
     "runner": 0
   },
   "daily_done": "2026-12-08",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 4.74,
+    "metered": 4.79,
     "billed": 0.0
   },
   "modal_credit": 30.0,
@@ -475,10 +462,10 @@
     "cloud": 193,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 23.26
+    "modal_credit_left": 23.21
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 36,
+  "open_topics": 34,
   "parked_topics": 45
 }
