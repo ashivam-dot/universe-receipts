@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-08T11:09:34+05:30",
+  "updated_at": "2026-12-08T17:14:19+05:30",
   "day": 68,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M9A2BV3HE0HBH0E7GW4KY4GR",
+    "id": "ta-01M9APZ0JNG5MW7GW6PC30MM9R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-08T11:05:13+05:30",
-    "started_at_utc": "2026-12-08T05:35:13+00:00",
-    "seconds": 262
+    "started_at": "2026-12-08T17:05:11+05:30",
+    "started_at_utc": "2026-12-08T11:35:11+00:00",
+    "seconds": 547
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.3
+      "seconds": 1.2
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "157 posts",
-      "seconds": 1.5
+      "detail": "159 posts",
+      "seconds": 1.2
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep529 to 'Mission Files'; added ep530 to 'Mission Files'",
-      "seconds": 5.5
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 3.8
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep417 language en/None -> en; ep422 language en/None -> en; ep568 language en/None -> en",
-      "seconds": 1.7
+      "detail": "every live Short is in English",
+      "seconds": 0.5
     },
     {
       "name": "on youtube",
@@ -45,14 +45,56 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep423 at 24 h: ahead of the channel's earlier Shorts at this age: 1137 views against a median of 870 (1.3x); ep491 at 72 h: level with the channel's earlier Shorts at this age: 946 views against a median of 1012 (0.9x); ep516 at 72 h: level with the channel's earlier Shorts at this age: 1045 views against a median of 1012 (1.0x); ep519 at 24 h: level with the channel's earlier Shorts at this age: 993 views against a median of 890 (1.1x); learnings: Analyzed reviews for ep515, ep482, ep562, ep516, ep491, ep417, ep422, ep568, ep519, and ep423; high-stakes hooks drove reach while mid-script techn",
-      "seconds": 196.3
+      "detail": "ep529 at 6 h: ahead of the channel's earlier Shorts at this age: 1100 views against a median of 711 (1.5x); ep530 at 6 h: ahead of the channel's earlier Shorts at this age: 861 views against a median of 712 (1.2x)",
+      "seconds": 2.6
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 6.2
+      "seconds": 4.0
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "150 subscribers",
+      "seconds": 9.1
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Reviewed 10 recent Shorts (ep515, ep482, ep562, ep516, ep491, ep417, ep422, ep568, ep519, ep423), identifying that mid-script procedural detours hurt retention while open ending prompts are required f",
+      "seconds": 395.2
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 2.1
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "2 added",
+      "seconds": 17.5
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "1 added",
+      "seconds": 66.8
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-068.md",
+      "seconds": 2.7
     },
     {
       "name": "buffer channel",
@@ -64,7 +106,7 @@
       "name": "preflight ep434",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.1
+      "seconds": 0.3
     },
     {
       "name": "preflight ep440",
@@ -82,31 +124,43 @@
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 11.7
+      "seconds": 2.0
     },
     {
-      "name": "schedule ep535",
+      "name": "start ep579",
       "ok": true,
-      "detail": "2026-12-11T21:30:00-05:00",
-      "seconds": 0.6
+      "detail": "Apollo 17 (1972): Gene Cernan left his daughter's initials traced in the lunar dust before stepping off the Moon on humanity's last Apollo spacewalk",
+      "seconds": 0.7
     },
     {
-      "name": "schedule ep542",
+      "name": "start ep580",
       "ok": true,
-      "detail": "2026-12-12T19:00:00-05:00",
-      "seconds": 0.6
+      "detail": "Mariner 2 (1962): on Dec 14, Mariner 2 flew past Venus, completing humanity's first successful planetary encounter",
+      "seconds": 0.5
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 1.9
     }
   ],
   "errors": [],
   "owner_action": [],
-  "notes": [],
+  "notes": [
+    "Buffer is full (10 queued); 32 waiting",
+    "Buffer is full (10 queued); 32 waiting"
+  ],
   "inventory": {
     "total": 42,
     "in_buffer": 10,
     "waiting": 32,
     "target": 14,
     "making": [],
-    "remote": []
+    "remote": [
+      "ep579",
+      "ep580"
+    ]
   },
   "queue": [
     {
@@ -355,27 +409,38 @@
     }
   ],
   "made": [],
-  "spawned": [],
-  "in_cloud": [],
-  "published": [
+  "spawned": [
     {
-      "id": "ep535",
-      "title": "The Spacecraft Brain Transplant",
-      "due_at": "2026-12-11T21:30:00-05:00"
+      "id": "ep579",
+      "topic": "Apollo 17 (1972): Gene Cernan left his daughter's initials traced in the lunar dust before stepping off the Moon on humanity's last Apollo spacewalk",
+      "call_id": "fc-01M9AQFVDSY8GFJT0A3Q966RJH"
     },
     {
-      "id": "ep542",
-      "title": "The Truth About the Face on Mars",
-      "due_at": "2026-12-12T19:00:00-05:00"
+      "id": "ep580",
+      "topic": "Mariner 2 (1962): on Dec 14, Mariner 2 flew past Venus, completing humanity's first successful planetary encounter",
+      "call_id": "fc-01M9AQFVW1PAFE11JPNR3722MK"
     }
   ],
+  "in_cloud": [
+    {
+      "id": "ep579",
+      "topic": "Apollo 17 (1972): Gene Cernan left his daughter's initials traced in the lunar dust before stepping off the Moon on humanity's last Apollo spacewalk",
+      "spawned_at": "2026-12-08T17:14:12+05:30"
+    },
+    {
+      "id": "ep580",
+      "topic": "Mariner 2 (1962): on Dec 14, Mariner 2 flew past Venus, completing humanity's first successful planetary encounter",
+      "spawned_at": "2026-12-08T17:14:13+05:30"
+    }
+  ],
+  "published": [],
   "live": 149,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 5,
+    "calls": 3,
     "by_model": {
-      "gemini-3.6-flash": 5
+      "gemini-3.6-flash": 3
     },
     "out_of_quota": []
   },
@@ -383,17 +448,22 @@
     "modal": 0,
     "runner": 0
   },
-  "daily_done": "2026-12-07",
+  "daily_done": "2026-12-08",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 4.48,
+    "metered": 4.51,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": null,
+  "capacity": {
+    "cloud": 195,
+    "runner": 0,
+    "runner_minutes": 0,
+    "modal_credit_left": 23.49
+  },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 37,
+  "open_topics": 38,
   "parked_topics": 45
 }

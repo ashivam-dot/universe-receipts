@@ -89,16 +89,16 @@ contradiction.
 | ep544 | Scale Breaker | statement, story | 146 | 54% | 65.8% | 111% | 0 | – |
 | ep510 | Mission Files | statement, mystery | 1309 | 54% | 60.6% | 118% | 1 | – |
 | ep475 | Mission Files | statement, story | 43 | 39% | 86.6% | 129% | 0 | – |
-| ep515 | Mission Files | statement, record | 1175 | 50% | 62.6% | 121% | 2 | Hook statement drove high feed share, but technical telemetry detours in middle pacing dropped 50% retention to 0.312. |
-| ep482 | Scale Breaker | statement, story | 958 | 43% | 105.0% | 154% | 1 | Strong initial hook held early retention, but low feed share and Great Attractor mid-script detour reduced end retention. |
-| ep562 | Space Got Weird | statement, record | 1078 | 50% | 59.6% | 119% | 0 | High feed share and strong 5% watching reach reached 1083 views, but redundant summary beat 8 hurt final loop retention. |
-| ep516 | Mission Files | statement, scale_ladder | 1038 | 54% | 50.5% | 111% | 1 | Bouncing lander visual and action pacing secured strong engaged share, but naming history trivia at beat 7 lowered end retention. |
-| ep491 | Scale Breaker | statement, scale_ladder | 661 | 57% | 105.1% | 164% | 0 | Flat opening statement suffered early swiping, though engaged scale ladder held middle before weak loop line dropped end retention. |
-| ep417 | The Universe Is Terrifying | number, record | 1344 | 41% | 68.7% | 116% | 0 | High-stakes Columbia crisis hook drove top reach velocity (1344 early reach), but abrupt roundworm trivia ending tanked likes per 100 to 0.7. |
-| ep422 | Space Got Weird | statement, myth_vs_fact | 987 | 45% | 61.5% | 118% | 1 | Dry metric hook achieved steady reach, but verbatim loop repetition and lack of open question muted viewer like conversion. |
-| ep568 | The Universe Is Terrifying | statement, mystery | 911 | – | – | – | – | Seamless loop and naked-eye explosion hook sustained solid reach velocity and 2.2 likes/100, but declarative closing led to zero comments. |
-| ep519 | Mission Files | statement, story | 993 | – | – | – | – | Dramatic asteroid cannonball story structure generated steady view velocity and 1.8 likes/100, but closed conclusion missed comment engagement. |
-| ep423 | Scale Breaker | statement, story | 1137 | – | – | – | – | Mind-bending scale hook (black hole in Mercury orbit) drove strong reach (1137 early views), but passive ending statement yielded zero comments. |
+| ep515 | Mission Files | statement, record | 1175 | 50% | 62.6% | 121% | 2 | At 29.4h, early reach of 1175 views beat the 1015.5 median, but mid-script technical telemetry setup bogged down pacing, dropping average percentage viewed to 62.62% despite strong 2.5 likes per 100 views. |
+| ep482 | Scale Breaker | statement, story | 958 | 43% | 105.0% | 154% | 1 | Achieved 958 views at 27.1h early reach; solid scale hook sustained early interest, but a mid-script procedural detour hurt retention before the seamless loop recovered average percentage viewed to 104.95%. |
+| ep562 | Space Got Weird | statement, record | 1078 | 50% | 59.6% | 119% | 0 | Strong 24.1h early reach of 1078 views outperformed the baseline, driven by a high-action hook, but a redundant summary beat at the end pulled average percentage viewed down to 59.64%. |
+| ep516 | Mission Files | statement, scale_ladder | 1038 | 54% | 50.7% | 111% | 1 | Reached 1038 views at 28.8h early reach; strong action visual hook achieved 53.8% engaged share, but side trivia regarding rover naming slowed the climax and lowered average percentage viewed to 50.73%. |
+| ep491 | Scale Breaker | statement, scale_ladder | 661 | 57% | 105.3% | 165% | 0 | Underperformed on 27.1h early reach at 661 views due to a flat statement hook, though engaged share reached 56.7%; average percentage viewed reached 105.35% but end retention suffered from a weak loop transition. |
+| ep417 | The Universe Is Terrifying | number, record | 1344 | 41% | 68.7% | 116% | 0 | Strong 29.5h early reach of 1344 views driven by a high-stakes crisis hook, but an off-topic trivia ending about roundworms reduced likes per 100 views to a low 0.7. |
+| ep422 | Space Got Weird | statement, myth_vs_fact | 987 | 45% | 61.5% | 118% | 1 | 27.1h early reach of 987 views was near median velocity; a dry metric hook and closed statement conclusion limited engagement to 1.3 likes per 100 views and zero comments. |
+| ep568 | The Universe Is Terrifying | statement, mystery | 911 | – | – | – | – | Generated 911 views at 24.1h early reach with a solid 2.2 likes per 100 views on an intriguing dead-star premise, but a declarative closing beat yielded zero comment interaction. |
+| ep519 | Mission Files | statement, story | 993 | – | – | – | – | Achieved 993 views at 29.5h early reach using a high-action bombing hook, securing 1.9 likes per 100 views, though a closed ending resulted in zero comments. |
+| ep423 | Scale Breaker | statement, story | 1137 | – | – | – | – | Strong 27.1h early reach of 1137 views behind a mind-bending black hole scale hook yielded 1.8 likes per 100 views, but a passive concluding statement led to zero comments. |
 
 ## Log
 
@@ -301,3 +301,4 @@ contradiction.
 - 2026-12-07: Reviewed 10 Shorts (ep544, ep510, ep475, ep515, ep482, ep562, ep516, ep491, ep417, ep422); updated hypotheses to focus on immediate beat-2 payoffs, ending questions to stimulate comments, and cutting mid-script filler.
 - 2026-12-07: Reviewed 10 recent Shorts (ep417, ep422, ep475, ep482, ep491, ep510, ep515, ep516, ep562, ep568) to analyze hook crisis framing, mid-script detours, and comment prompt conclusions.
 - 2026-12-08: Analyzed reviews for ep515, ep482, ep562, ep516, ep491, ep417, ep422, ep568, ep519, and ep423; high-stakes hooks drove reach while mid-script technical detours and off-topic ending trivia reduced retention and likes.
+- 2026-12-08: Reviewed 10 recent Shorts (ep515, ep482, ep562, ep516, ep491, ep417, ep422, ep568, ep519, ep423), identifying that mid-script procedural detours hurt retention while open ending prompts are required for comment conversion.
