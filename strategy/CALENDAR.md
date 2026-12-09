@@ -115,8 +115,8 @@ unexplained, not alien.
 | 2026-12-05 | MESSENGER (2004): survived 800-degree solar heat behind a ceramic cloth shield to discover billions of tons of water ice on scorching Mercury — done (ep578) | Mission Files | Featured on NASA's Astronomy Picture of the Day highlighting the spacecraft's historic orbital mission at Mercury. |
 | 2026-12-08 | Carina Nebula (1751): a massive stellar nursery four times larger than Orion where supergiant stars carve out light-years-tall dust pillars | Scale Breaker | NASA's Roman Space Telescope just released its first images, including a massive billion-pixel mosaic of the Carina Nebula Complex. |
 | 2026-12-08 | Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy | The Universe Is Terrifying | NASA's Roman Space Telescope released new calibration images capturing blinking variable stars across the Large Magellanic Cloud. |
-| 2026-12-09 | Gaia (spacecraft) (2013): a billion-star surveyor with optics so absurdly sharp it can measure the width of a human hair from 600 miles away — making (ep587) | Scale Breaker | Featured on NASA's Astronomy Picture of the Day after detecting thousands of candidate exoplanets. |
-| 2026-12-09 | Nancy Grace Roman (1959): NASA's first female executive was told women had no future in astronomy before she pioneered the Hubble Space Telescope — making (ep588) | Mission Files | Trending on Wikipedia with nearly 30,000 pageviews in a single day. |
+| 2026-12-09 | Gaia (spacecraft) (2013): a billion-star surveyor with optics so absurdly sharp it can measure the width of a human hair from 600 miles away — dropped (ep587) | Scale Breaker | Featured on NASA's Astronomy Picture of the Day after detecting thousands of candidate exoplanets. |
+| 2026-12-09 | Nancy Grace Roman (1959): NASA's first female executive was told women had no future in astronomy before she pioneered the Hubble Space Telescope — done (ep588) | Mission Files | Trending on Wikipedia with nearly 30,000 pageviews in a single day. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -255,7 +255,7 @@ unexplained, not alien.
 - Sagittarius A* (2020): violent magnetic flaring around our central black hole accelerates subatomic particles to nearly the speed of light — done (ep425)
 - Supermassive black hole (2024): the supermassive black hole at the center of the Milky Way is spinning so fast it warps space into a cosmic funnel — done (ep573)
 - Voyager 1 (2012): as the probe entered interstellar space, it detected an eerie, low-frequency hum vibrating through deep space plasma — done (ep466)
-- Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph — making (ep584)
+- Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph — done (ep584)
 
 ### Scale Breaker
 
@@ -318,7 +318,7 @@ unexplained, not alien.
 - Great Red Spot (2019): Jupiter's iconic planetary storm is not just wide, but plunges over 200 miles deep into the gas giant's atmosphere — dropped (ep575)
 - Rings of Saturn (2004): Cassini revealed Saturn's iconic rings contain mountain-sized ice chunks that constantly smash and reform — done (ep467)
 - Atmosphere of Earth (1946): if Earth were a standard desktop globe, the entire layer of air that supports all life would be thinner than a single coat of spray-on varnish — dropped (ep477)
-- Solar System (2006): the Sun contains 99.86 percent of all mass in our solar system, leaving all eight planets and millions of asteroids to share what tiny fraction remains — making (ep590)
+- Solar System (2006): the Sun contains 99.86 percent of all mass in our solar system, leaving all eight planets and millions of asteroids to share what tiny fraction remains — dropped (ep590)
 - International Space Station (1998): orbiting Earth at 17,500 miles per hour, astronauts aboard the space station experience 16 sunrises and 16 sunsets every 24 hours — done (ep491)
 - Voyager 1 (1998): became the most distant human-made object in history, overtaking Pioneer 10 while traveling over 38,000 miles per hour relative to the Sun — done (ep586)
 - Solar eclipse: the Sun is roughly 400 times wider than the Moon and 400 times farther away, creating a near-perfect cosmic matching size in our sky — done (ep504)
@@ -326,7 +326,7 @@ unexplained, not alien.
 - Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth — done (ep548)
 - Saturn V (1967): burning 20 tons of propellant every single second at liftoff, this Moon rocket unleashed more raw power than 85 Hoover Dams combined — done (ep572)
 - Orion Nebula (1610): a stellar nursery 24 light-years across that packs enough dense gas and cosmic dust to build over 2,000 stars like our Sun — done (ep577)
-- Heliosphere (1977): our Sun inflates a colossal magnetic shield around the entire solar system that blocks deadly deep-space cosmic rays
+- Heliosphere (1977): our Sun inflates a colossal magnetic shield around the entire solar system that blocks deadly deep-space cosmic rays — making (ep591)
 
 ### Mission Files
 
@@ -510,5 +510,5 @@ unexplained, not alien.
 - Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools — parked (ep520)
 - Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull — parked (ep522)
 - Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat — parked (ep526)
-- Moon (1969): despite glowing bright white in the night sky, the Moon's surface is actually as dark and reflective as worn asphalt — making (ep589)
-- Galileo Galilei (1609): Galileo did not invent the telescope, but was simply among the first to turn an existing Dutch spyglass toward the night sky
+- Moon (1969): despite glowing bright white in the night sky, the Moon's surface is actually as dark and reflective as worn asphalt — done (ep589)
+- Galileo Galilei (1609): Galileo did not invent the telescope, but was simply among the first to turn an existing Dutch spyglass toward the night sky — making (ep592)

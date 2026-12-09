@@ -1,0 +1,107 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-09T17:32:35+05:30",
+      "check": {
+        "duration": 33.67,
+        "words": 88,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 3,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The comparison to worn asphalt is a strong, tactile way to grab attention.",
+        "clarity": "Terms like 'low-albedo' and 'opposition effect' feel like jargon without simpler context.",
+        "payoff": "Successfully explains why the 'dark' moon appears so bright to the naked eye.",
+        "visuals": "Several frames contradict the narration or are too text-heavy for mobile.",
+        "loop": "The final line leads perfectly back into the start of the sentence."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "The diagram contains too much small text to be legible at phone size."
+        },
+        {
+          "beat": 7,
+          "problem": "Shows large, distinct shadows while the narration says shadows are covered completely."
+        },
+        {
+          "beat": 8,
+          "problem": "Shows a crescent moon, which is the wrong phase for the 'brightness surge' described."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 3: Normally, dark objects like this would stay dim in deep space.",
+        "Beat 6: Instead, the Moon uses an optical trick called the opposition effect."
+      ],
+      "better_than_last": "The 'worn asphalt' comparison is a more visceral and relatable hook than the atmospheric pressure or spacecraft distance stats used in recent episodes.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-09T17:37:10+05:30",
+      "check": {
+        "duration": 32.17,
+        "words": 91,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.6,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The comparison to asphalt is a powerful, counter-intuitive hook that immediately grabs attention.",
+        "clarity": "The script does an excellent job of explaining the complex opposition effect in simple, logical steps.",
+        "payoff": "The explanation of the brightness surge provides a satisfying answer to the mystery of the moon's reflectivity.",
+        "visuals": "The lunar photography is high quality and relevant, though the rock thin section in beat 5 is a bit abstract.",
+        "loop": "The transition from 'easy to forget' back to the 'bright moon' hook is perfectly executed."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This episode features a stronger and more relatable hook than the recent entries, immediately grounding the science in an everyday tactile comparison.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
+    }
+  ],
+  "best_round": 2
+}

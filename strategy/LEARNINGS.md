@@ -10,10 +10,10 @@ Recompute daily and after each Short's 24- and 72-hour reviews, over Shorts with
 
 | Measure | Where it comes from | Channel median | Target |
 |---|---|---|---|
-| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 50% | 70%+; under 60% rarely takes off |
-| Average percentage viewed | `analytics.averageViewPercentage` | 65.8% | 80%+ (loops can push it past 100%) |
-| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 118% | rising week over week |
-| Subscribers per 1,000 views | `subscribersGained` / `views` | 1.0 | 2+ |
+| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 48% | 70%+; under 60% rarely takes off |
+| Average percentage viewed | `analytics.averageViewPercentage` | 68.2% | 80%+ (loops can push it past 100%) |
+| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 120% | rising week over week |
+| Subscribers per 1,000 views | `subscribersGained` / `views` | 0.5 | 2+ |
 | Likes per 100 views | `likes` / `views` | 1.9 | 4+ |
 
 ## Rules we've proven
@@ -89,16 +89,17 @@ contradiction.
 | ep515 | Mission Files | statement, record | 1175 | 50% | 62.7% | 121% | 2 | – |
 | ep482 | Scale Breaker | statement, story | 958 | 43% | 104.3% | 154% | 1 | – |
 | ep562 | Space Got Weird | statement, record | 1078 | 50% | 59.6% | 119% | 0 | – |
-| ep516 | Mission Files | statement, scale_ladder | 1038 | 54% | 50.7% | 111% | 1 | Bouncing Mars probe hook and visual airbag action maintained above-median engaged share (53.8%) and steady 28.8h reach (1,038), but beat 7 naming trivia disrupted climax pacing, pulling AVP down to 50.73%. |
-| ep491 | Scale Breaker | statement, scale_ladder | 661 | 56% | 101.3% | 160% | 0 | Scale ladder concept supported above-median engaged share (56.2%) and 101.31% AVP, but the flat statement hook suppressed early retention and a weak loop reduced end completion. |
-| ep417 | The Universe Is Terrifying | number, record | 1344 | 40% | 70.6% | 116% | 0 | Strong catastrophe tension drove high 29.5h reach (1,344) and 70.63% AVP, though opening with mission numbers hurt engaged share (40.5%) and the roundworm ending was associated with low likes (0.71/100). |
-| ep422 | Space Got Weird | statement, myth_vs_fact | 987 | 45% | 61.3% | 118% | 1 | Abstract ratio hook was accompanied by below-median engaged share (44.9%), but sensory rain visuals and circular loop pacing sustained end retention. |
-| ep568 | The Universe Is Terrifying | statement, mystery | 911 | 50% | 65.8% | 115% | 1 | Naked-eye nova mystery and seamless loop yielded solid 24.1h reach (911) and 2.26 likes/100, but a closed declarative conclusion resulted in 0 comments. |
-| ep519 | Mission Files | statement, story | 993 | 47% | 72.2% | 131% | 0 | Kinetic cannonball hook and steady mission pacing produced 993 views at 29.5h and 1.77 likes/100, though a factual recap ending sparked 0 comments. |
-| ep423 | Scale Breaker | statement, story | 1137 | 50% | 63.2% | 123% | 4 | Sun-to-orbit black hole scale comparison drove strong 27.1h reach (1,137) and 1.85 likes/100, while a passive closing statement saw 0 comments. |
-| ep553 | Space Got Weird | statement, mystery | 1223 | – | – | – | – | Secret Moon art mystery hook achieved top-tier 24.1h reach (1,223) and 1.98 likes/100, but the retrospective closed resolution drew 0 comments. |
-| ep530 | Mission Files | statement, story | 1027 | – | – | – | – | Moonquake mystery hook and Apollo framing generated solid 29.5h reach (1,027) and 2.04 likes/100, but complete narrative resolution left comments at 0. |
-| ep529 | Mission Files | statement, story | 1167 | – | – | – | – | Interpersonal conflict hook ('NASA kicked a pilot off') and tight circular loop achieved 1,167 views at 27.1h, 2.40 likes/100, and 2 comments. |
+| ep516 | Mission Files | statement, scale_ladder | 1038 | 54% | 50.7% | 111% | 1 | Action hook of bouncing across Mars associated with strong 28.8h early reach (1038 views vs 1010 median) and 0.538 engaged share; mid-script pacing sustained mid retention, but beat 7 naming trivia detour dropped end retention to 0.40. |
+| ep491 | Scale Breaker | statement, scale_ladder | 661 | 56% | 101.3% | 160% | 0 | Scale ladder visuals of 16 sunrises associated with high engaged share (0.562) and 101.31% average percentage viewed; flat statement hook limited early replay velocity while weak final loop dropped end retention to 0.218. |
+| ep417 | The Universe Is Terrifying | number, record | 1344 | 40% | 70.6% | 116% | 0 | High-stakes tragedy narrative drove 1344 views at 29.5h early reach and 82.56% AVP; however, opening with launch numbers rather than direct visual catastrophe associated with lower engaged share (0.405) and low likes/100 (0.71). |
+| ep422 | Space Got Weird | statement, myth_vs_fact | 987 | 45% | 61.3% | 118% | 1 | Abstract ratio opening hook associated with below-median engaged share (0.449) and low at10 (1.179); storm payoff visuals and circular loop structure preserved end retention at 0.381. |
+| ep568 | The Universe Is Terrifying | statement, mystery | 911 | 50% | 65.8% | 115% | 1 | Mystery star explosion topic generated 911 early reach at 24.1h and strong likes/100 (2.26); solid mid-script pacing held retention at 0.59 at midpoint, but historical trivia detour lost 22% of viewers before the climax. |
+| ep519 | Mission Files | statement, story | 993 | 47% | 72.2% | 131% | 0 | High-action asteroid bomb hook associated with steady 29.5h reach of 993 views and 1.81 likes/100; declarative final beat offered no debate prompt, yielding 0 comments. |
+| ep423 | Scale Breaker | statement, story | 1137 | 50% | 63.2% | 123% | 4 | Black hole scale comparison associated with top-tier early reach (1137 views at 27.1h) and solid likes/100 (1.90); passive closing line failed to prompt discussion, resulting in 0 comments. |
+| ep553 | Space Got Weird | statement, mystery | 1223 | – | – | – | – | Intrigue-driven statement hook on Moon art drove 1223 views at 24.1h early reach (above 1010 median); full lifetime analytics missing, while closed retrospective structure led to 0 comments. |
+| ep530 | Mission Files | statement, story | 1027 | – | – | – | – | Apollo 17 moonquake mystery achieved 1027 views at 29.5h early reach with 2.04 likes/100; informative factual resolution lacked an open prompt, resulting in 0 comments. |
+| ep529 | Mission Files | statement, story | 1167 | – | – | – | – | Interpersonal conflict hook ('NASA kicked a pilot off') associated with strong 27.1h early reach (1167 views) and high likes/100 (2.40); clear narrative arc and seamless loop maintained high viewer satisfaction. |
+| ep578 | Mission Files | statement, record | 5 | – | – | – | – | – |
 
 ## Log
 
@@ -305,3 +306,4 @@ contradiction.
 - 2026-12-08: Reviewed 10 Shorts (ep482-ep553), logging reasons and refining hypotheses around open comment prompts and eliminating late-script trivia detours.
 - 2026-12-09: Reviewed 10 recent Shorts: validated high-stakes action hooks for early reach and identified closed final beats as the primary cause of zero comment conversion across multiple episodes.
 - 2026-12-09: Refined hypotheses to emphasize sensory action hooks and debate prompt endings based on low engaged share on numeric openings and zero comments across factual conclusions in ep516-ep530.
+- 2026-12-09: Reviewed ep516, ep491, ep417, ep422, ep568, ep519, ep423, ep553, ep530, and ep529; refined hypotheses on conflict hooks, trimming mid-script trivia, and using open debate prompts to drive comments.

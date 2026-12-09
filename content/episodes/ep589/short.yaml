@@ -1,0 +1,220 @@
+id: ep589
+title: The Moon Is Only as Bright as Asphalt
+series: Space Myths, Busted
+format: v3
+description: Despite glowing in our night sky, NASA scientists compare the lunar surface reflectivity to dark asphalt.
+sources:
+- https://en.wikipedia.org/wiki/Albedo
+- https://web.archive.org/web/20090122074028/http://www.space.com/scienceastronomy/solarsystem/borrelly_dark_011129.html
+- https://web.archive.org/web/20080523151225/http://jeff.medkeff.com/astro/lunar/obs_tech/albedo.htm
+hashtags:
+- '#space'
+- '#moon'
+- '#nasa'
+tags:
+- moon
+- astronomy
+- albedo
+- apollo
+- space myths
+- nasa
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: The bright Moon is actually as dark as worn asphalt.
+  emphasis:
+  - bright Moon
+  - worn asphalt
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2019-01-20_21-58MEZ_Vollmond_LRGB.jpg/3840px-2019-01-20_21-58MEZ_Vollmond_LRGB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: 2019-01-20 21-58MEZ Vollmond LRGB.jpg
+      credit: Rolf-Hempel
+      license: CC BY 3.0
+      url: https://commons.wikimedia.org/wiki/File:2019-01-20_21-58MEZ_Vollmond_LRGB.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: ASPHALT DARK
+      small: lunar reflectivity
+- text: According to NASA scientists, its surface absorbs almost all sunlight.
+  emphasis:
+  - NASA scientists
+  - absorbs
+  visual:
+    source: url
+    url: https://live.staticflickr.com/3664/3412287781_8c7c048d6b_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: texture317
+      credit: designshard
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/28920179@N03/3412287781
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Normally, dark objects like this would stay dim in deep space.
+  emphasis:
+  - dark objects
+  - deep space
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/AS11-40-5912_%2821648742422%29.jpg/3840px-AS11-40-5912_%2821648742422%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: AS11-40-5912 (21648742422).jpg
+      credit: Project Apollo Archive
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:AS11-40-5912_(21648742422).jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: LOW ALBEDO
+      small: absorbs sunlight
+- text: Yet the lunar surface is covered in fine, porous regolith.
+  emphasis:
+  - lunar surface
+  - porous regolith
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/AS11-40-5934_%2821660100085%29.jpg/3840px-AS11-40-5934_%2821660100085%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: AS11-40-5934 (21660100085).jpg
+      credit: Project Apollo Archive
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:AS11-40-5934_(21660100085).jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.6
+- text: This dusty layer does not scatter light equally in all directions.
+  emphasis:
+  - dusty layer
+  - equally
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/PHOTO_MICROGRAPH_-_LUNAR_SAMPE_10022_%28S69-47900%29.jpg/1920px-PHOTO_MICROGRAPH_-_LUNAR_SAMPE_10022_%28S69-47900%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: PHOTO MICROGRAPH - LUNAR SAMPE 10022 (S69-47900).jpg
+      credit: NASA Johnson Space Center
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:PHOTO_MICROGRAPH_-_LUNAR_SAMPE_10022_(S69-47900).jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Instead, the Moon uses an optical trick called the opposition effect.
+  emphasis:
+  - Moon uses
+  - opposition effect
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Full_Moon_%2813870988625%29.jpg/1920px-Full_Moon_%2813870988625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Full Moon (13870988625).jpg
+      credit: Yoshikazu TAKADA from Tokyo, Japan
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:Full_Moon_(13870988625).jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.35
+    focus_y: 0.5
+    box:
+    - 0.15
+    - 0.28
+    - 0.5
+    - 0.73
+    card:
+      kind: fact
+      big: OPPOSITION EFFECT
+      small: brightness surge
+- text: At full phase, porous grains cover their own shadows completely.
+  emphasis:
+  - full phase
+  - cover their own shadows
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/AS12-46-6824_%2821077301504%29.jpg/3840px-AS12-46-6824_%2821077301504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: AS12-46-6824 (21077301504).jpg
+      credit: Project Apollo Archive
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:AS12-46-6824_(21077301504).jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Sunlight scatters straight back toward Earth, creating a dramatic brightness surge.
+  emphasis:
+  - scatters straight back
+  - brightness surge
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Full_moon_in_Sagittarius.jpg/3840px-Full_moon_in_Sagittarius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Full moon in Sagittarius.jpg
+      credit: Joselodos
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Full_moon_in_Sagittarius.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: BRIGHTNESS SURGE
+      small: scattered sunlight
+- text: Against deep space, it's easy to forget.
+  emphasis:
+  - deep space
+  - easy to forget
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150

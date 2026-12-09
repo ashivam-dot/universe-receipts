@@ -1,0 +1,196 @@
+{
+  "viable": true,
+  "reason": "The sources provide 12 cross-verified claims detailing lunar surface albedo, regolith scattering properties, and comparisons to terrestrial surfaces.",
+  "story": "Although the Moon shines brilliantly against the pitch-black night sky, its surface is surprisingly dark. NASA scientists have compared the Moon's reflectivity to worn asphalt. The measure of sunlight reflected by a body is called albedo. Fresh snow reflects up to ninety percent of solar radiation, whereas the Moon reflects only around seven to twelve percent. The Moon appears bright primarily due to contrast against deep space and a unique optical effect. The lunar surface is covered in a porous dust layer called regolith. Unlike typical terrestrial surfaces, regolith exhibits a strong opposition effect. At full moon, surface grains hide their own shadows and scatter sunlight directly back toward Earth, producing a dramatic surge in brightness.",
+  "angle": "Despite glowing white in our night sky, the Moon's surface is actually as dark as a worn asphalt parking lot.",
+  "claims": [
+    {
+      "claim": "Albedo is defined as the fraction or ratio of incident sunlight reflected by a surface or astronomical body.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Low-albedo surfaces absorb most light and appear dark, whereas high-albedo surfaces reflect light and appear bright.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Scientists and observers have compared the Moon's surface reflectivity to worn asphalt or blacktop.",
+      "sources": [
+        "S2",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Earth's albedo can be measured using earthshine, which is sunlight reflected from Earth onto the Moon.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Clouds reflect incoming sunlight back into space, helping to keep the Earth cool.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Moon's outer surface is covered in a layer of fine, porous material called regolith.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Moon is a non-Lambertian reflector, meaning it does not scatter light equally in all directions.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Moon exhibits a sharp surge in visual brightness around full moon known as the opposition effect.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "At full phase, porous surface grains in the lunar regolith cover their own shadows, making the surface appear brighter.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Bond albedo measures the total proportion of incident solar or electromagnetic radiation scattered by an astronomical body.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Geometric albedo measures visual reflectance when illumination originates from directly behind the observer at zero phase angle.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Analyzing how an object's albedo changes with phase angle provides key details about regolith properties.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "disputed": [
+    "Accuracy of the asphalt comparison: NASA JPL scientists describe the Moon's reflectivity as equivalent to an asphalt parking lot, but astronomical writer Jeff Medkeff argues this comparison is misleading because asphalt lacks the unique porous regolith structure and phase angle properties of the Moon (script should attribute: 'according to NASA scientists').",
+    "Subsolar point brightness: Measurements indicate the true subsolar point is 30 percent brighter than the full moon seen from Earth due to impact glass beads, but this point cannot be seen directly from Earth without a lunar eclipse (script should attribute: 'according to Apollo mission analysis')."
+  ],
+  "visuals": [
+    {
+      "subject": "Full Moon seen from Earth",
+      "queries": [
+        "Full Moon photographed from Earth",
+        "Full moon view clear sky"
+      ]
+    },
+    {
+      "subject": "Apollo 11 lunar regolith surface",
+      "queries": [
+        "Apollo 11 lunar surface regolith",
+        "Apollo 11 footprint regolith"
+      ]
+    },
+    {
+      "subject": "Earthshine on crescent Moon",
+      "queries": [
+        "Earthshine crescent moon",
+        "Earthshine crescent moon telephoto"
+      ]
+    },
+    {
+      "subject": "Worn asphalt road surface texture",
+      "queries": [
+        "Asphalt pavement surface texture",
+        "Worn asphalt road detail"
+      ]
+    },
+    {
+      "subject": "Diagram of surface albedo reflection",
+      "queries": [
+        "Albedo diagram diffuse reflection",
+        "Surface albedo solar radiation diagram"
+      ]
+    },
+    {
+      "subject": "Earth cloud cover seen from space",
+      "queries": [
+        "Earth from space cloud cover MODIS",
+        "Earth atmosphere cloud reflection ISS"
+      ]
+    },
+    {
+      "subject": "Comet Borrelly nucleus imaged by Deep Space 1",
+      "queries": [
+        "Comet Borrelly Deep Space 1 flyby",
+        "Comet Borrelly nucleus image"
+      ]
+    },
+    {
+      "subject": "Microscopic glass beads in lunar soil",
+      "queries": [
+        "Lunar regolith glass spherules microscopic",
+        "Apollo lunar sample glass beads microscopic"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1",
+      "url": "https://en.wikipedia.org/wiki/Albedo",
+      "title": "Albedo",
+      "site": "wikipedia.org"
+    },
+    {
+      "label": "S2",
+      "url": "https://web.archive.org/web/20090122074028/http://www.space.com/scienceastronomy/solarsystem/borrelly_dark_011129.html",
+      "title": "Become a Space.com Member",
+      "site": "space.com"
+    },
+    {
+      "label": "S3",
+      "url": "http://www.livescience.com/environment/060124_earth_albedo.html",
+      "title": "Baffled Scientists Say Less Sunlight Reaching Earth",
+      "site": "livescience.com"
+    },
+    {
+      "label": "S4",
+      "url": "https://web.archive.org/web/20080523151225/http://jeff.medkeff.com/astro/lunar/obs_tech/albedo.htm",
+      "title": "Lunar Albedo",
+      "site": "medkeff.com"
+    }
+  ],
+  "topic": "Moon (1969): despite glowing bright white in the night sky, the Moon's surface is actually as dark and reflective as worn asphalt",
+  "series": "Space Myths, Busted"
+}

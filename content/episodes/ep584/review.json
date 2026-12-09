@@ -98,8 +98,71 @@
       "rewrite": [],
       "better_than_last": "It breaks down a complex theoretical concept like gravitational wave recoil far more clearly and intuitively than recent episodes.",
       "judge": "gemini-3.5-flash",
+      "passed": true
+    },
+    {
+      "at": "2026-12-09T17:18:16+05:30",
+      "check": {
+        "duration": 30.33,
+        "words": 92,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.3,
+        "warnings": [],
+        "speech_differences": [
+          "'could' heard as 'can' after 'that speed you'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong concept immediately grabs attention.",
+        "clarity": "Simple and logical narrative flow.",
+        "payoff": "Needs a more impactful concluding thought.",
+        "visuals": "Uses incorrect objects for representative shots.",
+        "loop": "Seamlessly transitions back to the hook."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "wrong object (M87 black hole instead of 3C 186)"
+        },
+        {
+          "beat": 6,
+          "problem": "wrong object (Antennae galaxies instead of host system)"
+        }
+      ],
+      "speech": [
+        {
+          "beat": 4,
+          "word": "could",
+          "respelling": "kood"
+        }
+      ],
+      "rewrite": [
+        "Beat 9: This billion-sun monster is the most massive black hole ever kicked from its core."
+      ],
+      "better_than_last": "",
+      "judge": "gemini-3-flash-preview",
       "passed": false
     }
   ],
-  "best_round": 2
+  "best_round": 2,
+  "kept_round": 2
 }
