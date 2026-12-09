@@ -136,7 +136,7 @@ unexplained, not alien.
 | Dec 14 | Apollo 17 (1972): Gene Cernan left his daughter's initials traced in the lunar dust before stepping off the Moon on humanity's last Apollo spacewalk — done (ep579) | Mission Files |
 | Dec 14 | Mariner 2 (1962): on Dec 14, Mariner 2 flew past Venus, completing humanity's first successful planetary encounter — done (ep580) | Mission Files |
 | Dec 15 | Gemini 6A (1965): on Dec 15, NASA pulled off the first crewed spacecraft rendezvous, maneuvering within one foot of another capsule at 17,000 mph — dropped (ep582) | Near Misses |
-| Dec 15 | Venera 7 (1970): on Dec 15, the Soviet probe made the first successful soft landing on another planet, surviving Venus's intense heat to beam back data — making (ep583) | Mission Files |
+| Dec 15 | Venera 7 (1970): on Dec 15, the Soviet probe made the first successful soft landing on another planet, surviving Venus's intense heat to beam back data — parked (ep583) | Mission Files |
 | Dec 19 | Apollo 17 (1972): on Dec 19, humanity's final lunar crew splashed down safely in the Pacific Ocean, officially bringing the Apollo moon program to an end | Mission Files |
 | Dec 21 | Apollo 8 (1968): on this day, the first humans to ever leave Earth orbit entered lunar gravity and broadcast Christmas Eve from space | Mission Files |
 | Dec 21 | Apollo 8 (1968): on Dec 21, NASA launched Apollo 8, sending the first human crew beyond Earth orbit toward the Moon | Mission Files |
@@ -317,7 +317,7 @@ unexplained, not alien.
 - Atmosphere of Earth (1946): if Earth were a standard desktop globe, the entire layer of air that supports all life would be thinner than a single coat of spray-on varnish — dropped (ep477)
 - Solar System (2006): the Sun contains 99.86 percent of all mass in our solar system, leaving all eight planets and millions of asteroids to share what tiny fraction remains — parked (ep490)
 - International Space Station (1998): orbiting Earth at 17,500 miles per hour, astronauts aboard the space station experience 16 sunrises and 16 sunsets every 24 hours — done (ep491)
-- Voyager 1 (1998): became the most distant human-made object in history, overtaking Pioneer 10 while traveling over 38,000 miles per hour relative to the Sun — parked (ep498)
+- Voyager 1 (1998): became the most distant human-made object in history, overtaking Pioneer 10 while traveling over 38,000 miles per hour relative to the Sun — making (ep586)
 - Solar eclipse: the Sun is roughly 400 times wider than the Moon and 400 times farther away, creating a near-perfect cosmic matching size in our sky — done (ep504)
 - Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop — parked (ep536)
 - Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth — done (ep548)
@@ -416,7 +416,7 @@ unexplained, not alien.
 - Triton (moon) (1989): Neptune's largest moon orbits backward and spews giant icy nitrogen geysers eight kilometers into space — dropped (ep426)
 - Hubble Space Telescope (1990): every iconic photo released by Hubble starts as pure black and white, with colors reconstructed later from separate filtered exposures — dropped (ep432)
 - Uranus (2018): scientists confirmed the planet’s upper atmosphere is composed of hydrogen sulfide, making the entire world smell like rotten eggs — done (ep441)
-- Pluto (2015): as the dwarf planet moves farther from the Sun, its entire atmosphere cools down and freezes onto its surface — parked (ep511)
+- Pluto (2015): as the dwarf planet moves farther from the Sun, its entire atmosphere cools down and freezes onto its surface — making (ep585)
 - Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun — parked (ep521)
 - Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds — parked (ep523)
 

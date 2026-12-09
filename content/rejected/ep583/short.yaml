@@ -1,0 +1,192 @@
+id: ep583
+title: Humanity's First Soft Landing on Another Planet
+series: Mission Files
+format: v3
+description: In 1970, the Soviet Venera 7 probe braved the crushing heat of Venus to become the first spacecraft to land and
+  talk back from another world.
+sources:
+- https://en.wikipedia.org/wiki/Venera_7
+- https://web.archive.org/web/20081221214000/http://www.time.com/time/magazine/article/0,9171,909834,00.html
+hashtags:
+- '#space'
+- '#venera7'
+- '#venus'
+tags:
+- Venera 7
+- Venus landing
+- Soviet space program
+- planetary exploration
+- astronomy
+- space history
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: A faint radio signal drifted from a 900-degree hellscape.
+  emphasis:
+  - radio signal
+  - 900-degree
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/2/2c/The_Soviet_Union_1988_CPA_6018_stamp_%2814th_standard_issue_of_Soviet_Union._1st_issue._Setting_up_long-range_space_communications._Radio_telescope%29_1200dpi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: The Soviet Union 1988 CPA 6018 stamp (14th standard issue of Soviet Union. 1st issue. Setting up long-range space
+        communications. Radio telescope) 1200dpi.jpg
+      credit: USSR Post (рисунок В. Э. Коваля, гравюра на металле Г. Ф. Зотова).
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1988_CPA_6018_stamp_(14th_standard_issue_of_Soviet_Union._1st_issue._Setting_up_long-range_space_communications._Radio_telescope)_1200dpi.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.4
+    box:
+    - 0.1
+    - 0.1
+    - 0.9
+    - 0.75
+    card:
+      kind: fact
+      big: 900 degrees
+      small: Surface temperature
+- text: The broadcast came from a crushing world.
+  emphasis:
+  - crushing world
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/PIA00271_-_Venus_-_Computer_Simulated_Global_View_of_the_Northern_Hemisphere.tif/lossy-page1-3840px-PIA00271_-_Venus_-_Computer_Simulated_Global_View_of_the_Northern_Hemisphere.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: PIA00271 - Venus - Computer Simulated Global View of the Northern Hemisphere.tif
+      credit: NASA/JPL
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:PIA00271_-_Venus_-_Computer_Simulated_Global_View_of_the_Northern_Hemisphere.tif
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Soviet engineers had built a craft like a deep-sea submarine.
+  emphasis:
+  - Soviet engineers
+  - submarine
+  visual:
+    reuse: 2
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: They armored the hull against one thousand degrees of heat.
+  emphasis:
+  - armored
+  - one thousand degrees
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 1,000 degrees
+      small: Heat armor
+    motion: zoom_in
+- text: The probe plunged into the atmosphere of Venus in 1970.
+  emphasis:
+  - plunged
+  - Venus
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Venus_clouds_seen_by_Pioneer_Venus_Orbiter.jpg/1920px-Venus_clouds_seen_by_Pioneer_Venus_Orbiter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Venus clouds seen by Pioneer Venus Orbiter.jpg
+      credit: Pioneer Venus Orbiter (NASA)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Venus_clouds_seen_by_Pioneer_Venus_Orbiter.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: '1970'
+      small: Mission to Venus
+- text: It deployed a parachute while falling through thick, acidic clouds.
+  emphasis:
+  - parachute
+  - acidic clouds
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/1972_CPA_4166.jpg/960px-1972_CPA_4166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: 1972 CPA 4166.jpg
+      credit: USSR Post
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:1972_CPA_4166.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.35
+    focus_y: 0.4
+    box:
+    - 0.05
+    - 0.05
+    - 0.65
+    - 0.95
+- text: Then it made the first successful soft landing on another planet.
+  emphasis:
+  - first successful
+  - soft landing
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/a/af/Art_By_Don_Davis_Artist%27s_concept_of_one_of_the_probes_on_the_hot_surface_of_Venus_%28ARC-1977-AC77-0475-9%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Art By Don Davis Artist's concept of one of the probes on the hot surface of Venus (ARC-1977-AC77-0475-9).jpg
+      credit: NASA Ames Research Center
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Art_By_Don_Davis_Artist%27s_concept_of_one_of_the_probes_on_the_hot_surface_of_Venus_(ARC-1977-AC77-0475-9).jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.75
+- text: The lander kept talking from the surface for twenty-three minutes.
+  emphasis:
+  - talking
+  - twenty-three minutes
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 23 minutes
+      small: Surface data
+    motion: zoom_in
+- text: It was the first signal ever heard from a 900-degree hellscape.
+  emphasis:
+  - first signal
+  - 900-degree
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.4
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: SIGNAL FROM HELL

@@ -1,58 +1,58 @@
 {
-  "updated_at": "2026-12-09T05:06:42+05:30",
+  "updated_at": "2026-12-09T11:13:18+05:30",
   "day": 69,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M9C05BVFGXRCM4GMNQ9PRB7R",
+    "id": "ta-01M9CMRHB5RHMYYWT138K0NM8R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-09T05:05:12+05:30",
-    "started_at_utc": "2026-12-08T23:35:12+00:00",
-    "seconds": 90
+    "started_at": "2026-12-09T11:05:12+05:30",
+    "started_at_utc": "2026-12-09T05:35:12+00:00",
+    "seconds": 486
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.7
+      "seconds": 1.1
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "160 posts",
-      "seconds": 1.0
+      "seconds": 2.9
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.3
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep434 to 'Space Got Weird'; added ep440 to 'Space Myths, Busted'",
+      "seconds": 5.5
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.5
+      "detail": "ep423 language en/None -> en; ep519 language en/None -> en",
+      "seconds": 1.7
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep578 at 6 h: not shown yet: 1 view in 6 hours (no source data yet). YouTube hasn't tested it in the Shorts feed, so this says nothing about the script",
-      "seconds": 3.5
+      "detail": "ep417 at 72 h: ahead of the channel's earlier Shorts at this age: 1396 views against a median of 1012 (1.4x); ep422 at 72 h: level with the channel's earlier Shorts at this age: 1004 views against a median of 1014 (1.0x); ep529 at 24 h: ahead of the channel's earlier Shorts at this age: 1167 views against a median of 914 (1.3x); ep530 at 24 h: level with the channel's earlier Shorts at this age: 1027 views against a median of 917 (1.1x); learnings: Reviewed 10 recent Shorts: validated high-stakes action hooks for early reach and identified closed final beats as the primary cause of zero commen",
+      "seconds": 384.1
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep581 ready; ep582 rejected (research: only 0 claims have two different sites)",
-      "seconds": 11.4
+      "detail": "ep583 rejected (low scores: visuals); ep584 unfinished (RuntimeError: ep584: every take said things that aren't in the script)",
+      "seconds": 11.0
     },
     {
       "name": "buffer channel",
@@ -61,82 +61,78 @@
       "seconds": 0.2
     },
     {
-      "name": "preflight ep434",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.4
-    },
-    {
-      "name": "preflight ep440",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.4
-    },
-    {
       "name": "preflight ep463",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "name": "preflight ep467",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.4
+      "seconds": 2.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 3.2
+      "seconds": 13.0
     },
     {
-      "name": "start ep583",
+      "name": "schedule ep581",
       "ok": true,
-      "detail": "Venera 7 (1970): on Dec 15, the Soviet probe made the first successful soft landing on another planet, surviving Venus's intense heat to beam back data",
-      "seconds": 0.9
+      "detail": "2026-12-14T21:30:00-05:00",
+      "seconds": 0.7
+    },
+    {
+      "name": "schedule ep580",
+      "ok": true,
+      "detail": "2026-12-14T12:30:00-05:00",
+      "seconds": 0.5
     },
     {
       "name": "start ep584",
       "ok": true,
       "detail": "Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph",
-      "seconds": 0.8
+      "seconds": 0.7
+    },
+    {
+      "name": "start ep585",
+      "ok": true,
+      "detail": "Pluto (2015): as the dwarf planet moves farther from the Sun, its entire atmosphere cools down and freezes onto its surface",
+      "seconds": 0.6
+    },
+    {
+      "name": "start ep586",
+      "ok": true,
+      "detail": "Voyager 1 (1998): became the most distant human-made object in history, overtaking Pioneer 10 while traveling over 38,000 miles per hour relative to the Sun",
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 3.2
+      "seconds": 3.5
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "Buffer is full (10 queued); 34 waiting",
-    "Buffer is full (10 queued); 34 waiting"
+    "Buffer is full (10 queued); 32 waiting"
   ],
   "inventory": {
-    "total": 44,
+    "total": 42,
     "in_buffer": 10,
-    "waiting": 34,
+    "waiting": 32,
     "target": 14,
     "making": [],
     "remote": [
-      "ep583",
-      "ep584"
+      "ep584",
+      "ep585",
+      "ep586"
     ]
   },
   "queue": [
-    {
-      "id": "ep440",
-      "title": "The Missing Letter in Neil Armstrong's Moon Speech",
-      "due_at": "2026-12-08T19:00:00-05:00"
-    },
-    {
-      "id": "ep434",
-      "title": "The Planet That Orbits Completely Sideways",
-      "due_at": "2026-12-08T21:30:00-05:00"
-    },
     {
       "id": "ep463",
       "title": "Why You Wouldn't Feel a Black Hole's Edge",
@@ -173,9 +169,19 @@
       "due_at": "2026-12-12T19:00:00-05:00"
     },
     {
+      "id": "ep580",
+      "title": "How a Crippled Probe Saved Humanity's First Venus Mission",
+      "due_at": "2026-12-14T12:30:00-05:00"
+    },
+    {
       "id": "ep579",
       "title": "NASA's Only Scientist on the Moon",
       "due_at": "2026-12-14T19:00:00-05:00"
+    },
+    {
+      "id": "ep581",
+      "title": "How Mariner 2 Shattered the Myth of Venus",
+      "due_at": "2026-12-14T21:30:00-05:00"
     }
   ],
   "waiting": [
@@ -370,102 +376,108 @@
       "title": "The Hollow Secret Inside Orion's Sword",
       "series": "Scale Breaker",
       "score": 20
-    },
-    {
-      "id": "ep580",
-      "title": "How a Crippled Probe Saved Humanity's First Venus Mission",
-      "series": "Mission Files",
-      "score": 20
-    },
-    {
-      "id": "ep581",
-      "title": "How Mariner 2 Shattered the Myth of Venus",
-      "series": "Mission Files",
-      "score": 23
     }
   ],
   "made": [
     {
-      "id": "ep581",
-      "outcome": "ready",
-      "topic": "Mariner 2 (1962): the first successful mission to another planet proved Venus was a 900-degree hellscape, shattering myths of it being a tropical paradise",
-      "title": "How Mariner 2 Shattered the Myth of Venus",
-      "scores": {
-        "hook": 4,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 5,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796752484/universereceipts/ep581-c52bcac4.mp4"
+      "id": "ep583",
+      "outcome": "rejected",
+      "topic": "Venera 7 (1970): on Dec 15, the Soviet probe made the first successful soft landing on another planet, surviving Venus's intense heat to beam back data",
+      "reason": "low scores: visuals"
     },
     {
-      "id": "ep582",
-      "outcome": "rejected",
-      "topic": "Gemini 6A (1965): on Dec 15, NASA pulled off the first crewed spacecraft rendezvous, maneuvering within one foot of another capsule at 17,000 mph",
-      "reason": "research: only 0 claims have two different sites"
+      "id": "ep584",
+      "outcome": "unfinished",
+      "topic": "Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph",
+      "reason": "RuntimeError: ep584: every take said things that aren't in the script",
+      "quota": false,
+      "overloaded": false
     }
   ],
   "spawned": [
     {
-      "id": "ep583",
-      "topic": "Venera 7 (1970): on Dec 15, the Soviet probe made the first successful soft landing on another planet, surviving Venus's intense heat to beam back data",
-      "call_id": "fc-01M9C084RXQJWYG09BBJ3C521V"
-    },
-    {
       "id": "ep584",
       "topic": "Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph",
-      "call_id": "fc-01M9C085K8PY8WXR9ZFWGKF6CJ"
+      "call_id": "fc-01M9CN7C9DW0AJ35FY6YH5BHE2"
+    },
+    {
+      "id": "ep585",
+      "topic": "Pluto (2015): as the dwarf planet moves farther from the Sun, its entire atmosphere cools down and freezes onto its surface",
+      "call_id": "fc-01M9CN7CWNF1JCETG5C5EDY65X"
+    },
+    {
+      "id": "ep586",
+      "topic": "Voyager 1 (1998): became the most distant human-made object in history, overtaking Pioneer 10 while traveling over 38,000 miles per hour relative to the Sun",
+      "call_id": "fc-01M9CN7DEWHCAMFRMTK3CYN86K"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep583",
-      "topic": "Venera 7 (1970): on Dec 15, the Soviet probe made the first successful soft landing on another planet, surviving Venus's intense heat to beam back data",
-      "spawned_at": "2026-12-09T05:06:31+05:30"
-    },
-    {
       "id": "ep584",
       "topic": "Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph",
-      "spawned_at": "2026-12-09T05:06:32+05:30"
+      "spawned_at": "2026-12-09T11:13:06+05:30"
+    },
+    {
+      "id": "ep585",
+      "topic": "Pluto (2015): as the dwarf planet moves farther from the Sun, its entire atmosphere cools down and freezes onto its surface",
+      "spawned_at": "2026-12-09T11:13:07+05:30"
+    },
+    {
+      "id": "ep586",
+      "topic": "Voyager 1 (1998): became the most distant human-made object in history, overtaking Pioneer 10 while traveling over 38,000 miles per hour relative to the Sun",
+      "spawned_at": "2026-12-09T11:13:08+05:30"
     }
   ],
-  "published": [],
-  "live": 150,
+  "published": [
+    {
+      "id": "ep581",
+      "title": "How Mariner 2 Shattered the Myth of Venus",
+      "due_at": "2026-12-14T21:30:00-05:00"
+    },
+    {
+      "id": "ep580",
+      "title": "How a Crippled Probe Saved Humanity's First Venus Mission",
+      "due_at": "2026-12-14T12:30:00-05:00"
+    }
+  ],
+  "live": 152,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 7,
+    "calls": 18,
     "by_model": {
-      "gemini-3.8-flash": 2,
-      "gemini-3.5-flash": 1,
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3-flash-preview": 1,
-      "gemini-3.1-flash-lite": 1,
+      "gemini-3.8-flash": 5,
+      "gemini-3.5-flash": 3,
+      "gemini-3.5-flash-lite": 4,
+      "gemini-3-flash-preview": 5,
       "gemini-3.6-flash": 1
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash"
+    ]
   },
   "renders": {
-    "modal": 1,
+    "modal": 3,
     "runner": 0
   },
   "daily_done": "2026-12-08",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 4.79,
+    "metered": 4.91,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 193,
+    "cloud": 192,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 23.21
+    "modal_credit_left": 23.09
   },
   "starved": 0,
   "made_here": 0,
   "open_topics": 34,
-  "parked_topics": 45
+  "parked_topics": 44
 }
