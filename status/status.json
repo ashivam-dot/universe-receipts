@@ -1,64 +1,64 @@
 {
-  "updated_at": "2026-12-09T23:09:20+05:30",
-  "day": 69,
+  "updated_at": "2026-12-10T05:06:40+05:30",
+  "day": 70,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M9DXYX6800XYDHFZFPPBJEPR",
+    "id": "ta-01M9EJJ2XH2VZ2GHXBA9553ARR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-09T23:05:11+05:30",
-    "started_at_utc": "2026-12-09T17:35:11+00:00",
-    "seconds": 249
+    "started_at": "2026-12-10T05:05:11+05:30",
+    "started_at_utc": "2026-12-09T23:35:11+00:00",
+    "seconds": 89
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.4
+      "seconds": 1.2
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "162 posts",
-      "seconds": 2.2
+      "seconds": 0.8
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.8
+      "seconds": 4.9
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.8
+      "detail": "ep530 language en/None -> en; ep553 language en/None -> en",
+      "seconds": 2.1
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep568 at 72 h: level with the channel's earlier Shorts at this age: 1016 views against a median of 1012 (1.0x); ep578 at 24 h: not shown yet: 5 views in 24 hours (no source data yet). YouTube hasn't tested it in the Shorts feed, so this says nothing about the script; learnings: Reviewed ep516, ep491, ep417, ep422, ep568, ep519, ep423, ep553, ep530, and ep529; refined hypotheses on conflict hooks, trimming mid-script trivia, and using open debate prompts to drive comments.",
-      "seconds": 147.0
+      "detail": "no checkpoint due",
+      "seconds": 3.3
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep584 ready; ep587 rejected (research: only 0 claims have two different sites); ep588 ready; ep589 ready; ep590 rejected (research: The central premise that the Sun contains 99.86% of the Solar System's mass is only stated by Wikipedia, failing the requirement of at least two independent sites for key claims.)",
-      "seconds": 18.5
+      "detail": "ep591 rejected (research: only 0 claims have two different sites); ep592 ready",
+      "seconds": 10.9
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "preflight ep463",
@@ -70,60 +70,60 @@
       "name": "preflight ep467",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.2
+      "seconds": 0.5
     },
     {
       "name": "preflight ep483",
       "ok": true,
-      "detail": "video downloads whole (14 MB in 1 s)",
-      "seconds": 0.9
+      "detail": "video still hosted",
+      "seconds": 0.3
     },
     {
       "name": "preflight ep565",
       "ok": true,
-      "detail": "video downloads whole (13 MB in 1 s)",
-      "seconds": 1.2
+      "detail": "video still hosted",
+      "seconds": 0.2
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 3.2
+    },
+    {
+      "name": "start ep593",
+      "ok": true,
+      "detail": "Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera",
+      "seconds": 0.7
+    },
+    {
+      "name": "start ep594",
+      "ok": true,
+      "detail": "Europa Clipper (2024): NASA's largest planetary spacecraft ever built carries a vault plate engraved with a poem and the word water spoken in 103 languages to Jupiter's ocean moon",
+      "seconds": 0.5
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
       "seconds": 3.3
-    },
-    {
-      "name": "start ep591",
-      "ok": true,
-      "detail": "Heliosphere (1977): our Sun inflates a colossal magnetic shield around the entire solar system that blocks deadly deep-space cosmic rays",
-      "seconds": 0.7
-    },
-    {
-      "name": "start ep592",
-      "ok": true,
-      "detail": "Galileo Galilei (1609): Galileo did not invent the telescope, but was simply among the first to turn an existing Dutch spyglass toward the night sky",
-      "seconds": 1.0
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
-      "seconds": 3.4
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "Buffer is full (10 queued); 37 waiting",
-    "Buffer is full (10 queued); 37 waiting"
+    "Buffer is full (10 queued); 38 waiting",
+    "Buffer is full (10 queued); 38 waiting"
   ],
   "inventory": {
-    "total": 47,
+    "total": 48,
     "in_buffer": 10,
-    "waiting": 37,
+    "waiting": 38,
     "target": 14,
     "making": [],
     "remote": [
-      "ep591",
-      "ep592"
+      "ep593",
+      "ep594"
     ]
   },
   "queue": [
@@ -400,34 +400,26 @@
       "title": "The Moon Is Only as Bright as Asphalt",
       "series": "Space Myths, Busted",
       "score": 23
+    },
+    {
+      "id": "ep592",
+      "title": "The Galileo Telescope Myth Busted",
+      "series": "Space Myths, Busted",
+      "score": 25
     }
   ],
   "made": [
     {
-      "id": "ep584",
-      "outcome": "ready",
-      "topic": "Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph",
-      "title": "The Black Hole Fleeing Its Own Galaxy",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796816896/universereceipts/ep584-75e8425d.mp4"
-    },
-    {
-      "id": "ep587",
+      "id": "ep591",
       "outcome": "rejected",
-      "topic": "Gaia (spacecraft) (2013): a billion-star surveyor with optics so absurdly sharp it can measure the width of a human hair from 600 miles away",
+      "topic": "Heliosphere (1977): our Sun inflates a colossal magnetic shield around the entire solar system that blocks deadly deep-space cosmic rays",
       "reason": "research: only 0 claims have two different sites"
     },
     {
-      "id": "ep588",
+      "id": "ep592",
       "outcome": "ready",
-      "topic": "Nancy Grace Roman (1959): NASA's first female executive was told women had no future in astronomy before she pioneered the Hubble Space Telescope",
-      "title": "How NASA's First Female Leader Built Hubble",
+      "topic": "Galileo Galilei (1609): Galileo did not invent the telescope, but was simply among the first to turn an existing Dutch spyglass toward the night sky",
+      "title": "The Galileo Telescope Myth Busted",
       "scores": {
         "hook": 5,
         "clarity": 5,
@@ -435,51 +427,31 @@
         "visuals": 5,
         "loop": 5
       },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796817410/universereceipts/ep588-5473c7e5.mp4"
-    },
-    {
-      "id": "ep589",
-      "outcome": "ready",
-      "topic": "Moon (1969): despite glowing bright white in the night sky, the Moon's surface is actually as dark and reflective as worn asphalt",
-      "title": "The Moon Is Only as Bright as Asphalt",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796818030/universereceipts/ep589-e378aaea.mp4"
-    },
-    {
-      "id": "ep590",
-      "outcome": "rejected",
-      "topic": "Solar System (2006): the Sun contains 99.86 percent of all mass in our solar system, leaving all eight planets and millions of asteroids to share what tiny fraction remains",
-      "reason": "research: The central premise that the Sun contains 99.86% of the Solar System's mass is only stated by Wikipedia, failing the requirement of at least two independent sites for key claims."
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796838381/universereceipts/ep592-d2c2a46a.mp4"
     }
   ],
   "spawned": [
     {
-      "id": "ep591",
-      "topic": "Heliosphere (1977): our Sun inflates a colossal magnetic shield around the entire solar system that blocks deadly deep-space cosmic rays",
-      "call_id": "fc-01M9DY6G62DW7MBR9VZHDCHHFY"
+      "id": "ep593",
+      "topic": "Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera",
+      "call_id": "fc-01M9EJMTEB7RZ9AZH580R1F5DZ"
     },
     {
-      "id": "ep592",
-      "topic": "Galileo Galilei (1609): Galileo did not invent the telescope, but was simply among the first to turn an existing Dutch spyglass toward the night sky",
-      "call_id": "fc-01M9DY6GTW3Q03HNHVZNJBY5FX"
+      "id": "ep594",
+      "topic": "Europa Clipper (2024): NASA's largest planetary spacecraft ever built carries a vault plate engraved with a poem and the word water spoken in 103 languages to Jupiter's ocean moon",
+      "call_id": "fc-01M9EJMTZ8A26BZHNBTZS9KM6N"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep591",
-      "topic": "Heliosphere (1977): our Sun inflates a colossal magnetic shield around the entire solar system that blocks deadly deep-space cosmic rays",
-      "spawned_at": "2026-12-09T23:09:09+05:30"
+      "id": "ep593",
+      "topic": "Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera",
+      "spawned_at": "2026-12-10T05:06:30+05:30"
     },
     {
-      "id": "ep592",
-      "topic": "Galileo Galilei (1609): Galileo did not invent the telescope, but was simply among the first to turn an existing Dutch spyglass toward the night sky",
-      "spawned_at": "2026-12-09T23:09:10+05:30"
+      "id": "ep594",
+      "topic": "Europa Clipper (2024): NASA's largest planetary spacecraft ever built carries a vault plate engraved with a poem and the word water spoken in 103 languages to Jupiter's ocean moon",
+      "spawned_at": "2026-12-10T05:06:30+05:30"
     }
   ],
   "published": [],
@@ -487,27 +459,22 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 23,
+    "calls": 8,
     "by_model": {
-      "gemini-3.8-flash": 5,
-      "gemini-3.6-flash": 7,
-      "gemini-3-flash-preview": 5,
-      "gemini-3.5-flash-lite": 6
+      "gemini-3.5-flash-lite": 3,
+      "gemini-3.6-flash": 5
     },
-    "out_of_quota": [
-      "gemini-3.7-flash",
-      "gemini-3.8-flash"
-    ]
+    "out_of_quota": []
   },
   "renders": {
-    "modal": 4,
+    "modal": 1,
     "runner": 0
   },
   "daily_done": "2026-12-09",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 5.33,
+    "metered": 5.37,
     "billed": 0.0
   },
   "modal_credit": 30.0,
@@ -515,10 +482,10 @@
     "cloud": 188,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 22.67
+    "modal_credit_left": 22.63
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 32,
-  "parked_topics": 43
+  "open_topics": 31,
+  "parked_topics": 42
 }

@@ -1,0 +1,229 @@
+id: ep592
+title: The Galileo Telescope Myth Busted
+series: Space Myths, Busted
+format: v3
+description: Galileo Galilei is famous for turning telescopes toward the sky, but he never actually invented the device.
+sources:
+- https://en.wikipedia.org/wiki/Galileo_Galilei
+- https://www.space.com/21950-who-invented-the-telescope.html
+- https://web.archive.org/web/20090321071339/http://www2.jpl.nasa.gov/saturn/back.html
+- https://web.archive.org/web/20120126005747/http://www.universetoday.com/15390/history-of-saturn/
+hashtags:
+- '#space'
+- '#astronomy'
+- '#galileo'
+tags:
+- galileo
+- telescope
+- astronomy
+- space myths
+- history
+- stargazing
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Galileo did not invent the telescope.
+  emphasis:
+  - Galileo
+  - telescope
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Large_1923_0668_0003_.jpg/1280px-Large_1923_0668_0003_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Large 1923 0668 0003 .jpg
+      credit: Unknown author
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Large_1923_0668_0003_.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: '1609'
+      small: Galileo's Telescope
+- text: Dutch eyeglass maker Hans Lippershey applied for the patent first.
+  emphasis:
+  - Hans Lippershey
+  - patent first
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/9/9c/Hans_Lipperhey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Hans Lipperhey.jpg
+      credit: Jacob van Meurs
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Hans_Lipperhey.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.4
+    box:
+    - 0.28
+    - 0.22
+    - 0.65
+    - 0.57
+    card:
+      kind: fact
+      big: '1608'
+      small: First Patent Application
+- text: Hearing reports of it, Galileo quickly built his own version.
+  emphasis:
+  - Galileo
+  - his own version
+  visual:
+    source: url
+    url: https://iiif.wellcomecollection.org/image/V0002117ER/full/!1920,1920/0/default.jpg
+    credit:
+      source: Wellcome Collection
+      title: Galileo Galilei. Line engraving.
+      credit: Wellcome Collection
+      license: Public domain
+      url: https://wellcomecollection.org/works/acuasj7u
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.38
+    box:
+    - 0.28
+    - 0.18
+    - 0.72
+    - 0.58
+- text: He boosted its magnification and pointed it at the night sky.
+  emphasis:
+  - magnification
+  - night sky
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Galileo%27s_sketches_of_the_moon.png/1920px-Galileo%27s_sketches_of_the_moon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Galileo's sketches of the moon.png
+      credit: Galileo Galilei
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Galileo%27s_sketches_of_the_moon.png
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Yet English mathematician Thomas Harriot mapped the Moon before him.
+  emphasis:
+  - Thomas Harriot
+  - mapped the Moon
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Harriot_Lunar_Map.jpg/960px-Harriot_Lunar_Map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Harriot Lunar Map.jpg
+      credit: Thomas Harriot
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Harriot_Lunar_Map.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: August 1609
+      small: Harriot's Moon Sketch
+- text: Harriot drew lunar craters through a spyglass in August 1609.
+  emphasis:
+  - lunar craters
+  - August 1609
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/5/5c/Harriot_moon_drawing_1609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Harriot moon drawing 1609.jpg
+      credit: Thomas Harriot
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Harriot_moon_drawing_1609.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: When Galileo looked at Saturn, he mistook its rings for moons.
+  emphasis:
+  - Saturn
+  - mistook its rings
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Saturn%2C_Four_Years_On%2C_by_ISS.tif/lossy-page1-3840px-Saturn%2C_Four_Years_On%2C_by_ISS.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Saturn, Four Years On, by ISS.tif
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Saturn,_Four_Years_On,_by_ISS.tif
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: '1610'
+      small: Saturn Rings Mistaken
+- text: Still, his published observations transformed astronomy forever.
+  emphasis:
+  - published observations
+  - transformed astronomy
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/c/ca/Galileos_Dialogue_Title_Page.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Galileos Dialogue Title Page.png
+      credit: Giovanni Battista Landini
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Galileos_Dialogue_Title_Page.png
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Yet the famous astronomer never built the very first one.
+  emphasis:
+  - famous astronomer
+  - never built
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: THE TELESCOPE MYTH BUSTED
