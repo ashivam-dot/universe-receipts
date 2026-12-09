@@ -1,0 +1,201 @@
+id: ep585
+title: Why Pluto's Atmosphere Grew Away From the Sun
+series: Space Got Weird
+format: v3
+description: When Pluto began receding from the Sun, astronomers expected its atmosphere to freeze solid. Instead, atmospheric
+  pressure doubled and tripled for decades before finally collapsing.
+sources:
+- https://en.wikipedia.org/wiki/Atmosphere_of_Pluto
+- https://astronomy.com/news/2020/05/plutos-strange-atmosphere-just-collapsed
+- https://news.mit.edu/2002/pluto
+- https://web.archive.org/web/20030725071045/http://space.com/scienceastronomy/pluto_seasons_030709.html
+- http://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html
+- http://www.universetoday.com/131492/latest-results-new-horizons-clouds-pluto-landslides-charon/
+- http://www.planetary.org/blogs/emily-lakdawalla/2009/1860.html
+hashtags:
+- '#space'
+- '#pluto'
+- '#nasa'
+tags:
+- pluto
+- astronomy
+- new horizons
+- space
+- dwarf planet
+- atmosphere
+- solar system
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Pluto's atmospheric pressure tripled after moving away from the Sun.
+  emphasis:
+  - atmospheric pressure
+  - tripled
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Pluto_in_True_Color_-_High-Res.jpg/3840px-Pluto_in_True_Color_-_High-Res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Pluto in True Color - High-Res.jpg
+      credit: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The dwarf planet made its closest solar approach in 1989.
+  emphasis:
+  - closest solar approach
+  - '1989'
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/The_orbit_of_2001_KX76_compared_to_the_orbit_of_the_planets_%28heic0110c%29.tiff/lossy-page1-1920px-The_orbit_of_2001_KX76_compared_to_the_orbit_of_the_planets_%28heic0110c%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: The orbit of 2001 KX76 compared to the orbit of the planets (heic0110c).tiff
+      credit: ESA, ESO, Astrovirtel & Gerhard Hahn (German Aerospace Center, DLR)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:The_orbit_of_2001_KX76_compared_to_the_orbit_of_the_planets_(heic0110c).tiff
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.35
+    focus_y: 0.65
+    card:
+      kind: dateline
+      big: '1989'
+      small: Closest solar approach
+- text: Astronomers expected its thin nitrogen sky to quickly freeze solid.
+  emphasis:
+  - nitrogen sky
+  - freeze solid
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: Nitrogen Gas
+      small: Primary atmospheric component
+    motion: zoom_in
+- text: Instead, vast nitrogen glaciers like Sputnik Planitia kept releasing gas for decades.
+  emphasis:
+  - Sputnik Planitia
+  - releasing gas
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Flowing_nitrogen_ice_on_Pluto.jpg/960px-Flowing_nitrogen_ice_on_Pluto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Flowing nitrogen ice on Pluto.jpg
+      credit: NASA / Johns Hopkins University Applied Physics Laboratory / Southwest Research Institute
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Flowing_nitrogen_ice_on_Pluto.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: Sputnik Planitia
+      small: Massive nitrogen ice basin
+- text: Atmospheric methane trapped heat, creating a warm greenhouse layer above the ground.
+  emphasis:
+  - methane
+  - greenhouse layer
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/NH-Pluto-Atmosphere-HazeLayers-20150714.png/1280px-NH-Pluto-Atmosphere-HazeLayers-20150714.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: NH-Pluto-Atmosphere-HazeLayers-20150714.png
+      credit: NASA / JHUAPL / SwRI / modified to metric by Emily Lakdawalla
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:NH-Pluto-Atmosphere-HazeLayers-20150714.png
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.4
+    focus_y: 0.6
+    card:
+      kind: fact
+      big: Methane Gas
+      small: Greenhouse warming layer
+- text: NASA's New Horizons probe photographed haze layers over 200 kilometers high.
+  emphasis:
+  - New Horizons
+  - 200 kilometers
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/PIA19948-NH-Pluto-Norgay-Hillary-Mountains-2050714.jpg/3840px-PIA19948-NH-Pluto-Norgay-Hillary-Mountains-2050714.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: PIA19948-NH-Pluto-Norgay-Hillary-Mountains-2050714.jpg
+      credit: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:PIA19948-NH-Pluto-Norgay-Hillary-Mountains-2050714.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: July 2015
+      small: New Horizons flyby
+- text: Starlight measurements in 2019 revealed the sky was finally collapsing.
+  emphasis:
+  - '2019'
+  - collapsing
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a3/PIA19716_Alice_Solar_Occultation_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: PIA19716 Alice Solar Occultation (cropped).jpg
+      credit: National Aeronautics and Space Administration (NASA)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:PIA19716_Alice_Solar_Occultation_(cropped).jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: July 2019
+      small: Atmospheric collapse detected
+- text: Pressure dropped over 20 percent, reversing decades of unexpected atmospheric growth.
+  emphasis:
+  - 20 percent
+  - unexpected atmospheric growth
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: PLUTO'S GROWING ATMOSPHERE

@@ -1,0 +1,199 @@
+id: ep584
+title: The Black Hole Fleeing Its Own Galaxy
+series: The Universe Is Terrifying
+format: v3
+description: Astronomers found a monster black hole weighing one billion Suns kicked out of its host galaxy at nearly five
+  million miles per hour. Gravitational waves from a cosmic merger launched the giant into deep space.
+sources:
+- https://science.nasa.gov/missions/hubble/gravitational-wave-kicks-monster-black-hole-out-of-galactic-core/
+- https://sci.esa.int/web/hubble/-/58933-hubble-detects-supermassive-black-hole-kicked-out-of-galactic-core-heic1706
+- https://esahubble.org/news/heic1706/
+hashtags:
+- '#space'
+- '#blackhole'
+- '#astronomy'
+tags:
+- black hole
+- supermassive black hole
+- hubble space telescope
+- gravitational waves
+- galaxy collision
+- astronomy
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: A giant black hole is fleeing its own galaxy.
+  emphasis:
+  - giant black hole
+  - fleeing
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Gravitational_Wave_Kicks_Monster_Black_Hole_Out_of_Galactic_Core_%2833568284956%29.png/1280px-Gravitational_Wave_Kicks_Monster_Black_Hole_Out_of_Galactic_Core_%2833568284956%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Gravitational Wave Kicks Monster Black Hole Out of Galactic Core (33568284956).png
+      credit: NASA Hubble Space Telescope
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Gravitational_Wave_Kicks_Monster_Black_Hole_Out_of_Galactic_Core_(33568284956).png
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.3
+    - 0.3
+    - 0.7
+    - 0.7
+- text: Hubble spotted a bright quasar thirty-five thousand light-years off-center.
+  emphasis:
+  - Hubble
+  - off-center
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/f/f5/The-bright-source-in-this-image-Quasar-3C-186.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: The-bright-source-in-this-image-Quasar-3C-186.png
+      credit: HUBBLE
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:The-bright-source-in-this-image-Quasar-3C-186.png
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.25
+    - 0.25
+    - 0.75
+    - 0.75
+    card:
+      kind: fact
+      big: 35,000 light-years
+      small: offset from galaxy core
+- text: Gas locked to it was hurtling away at 4.7 million miles per hour.
+  emphasis:
+  - Gas locked to it
+  - 4.7 million miles per hour
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 4.7 million mph
+      small: speed of trapped gas
+    motion: zoom_in
+- text: At that speed, you could reach the Moon in three minutes.
+  emphasis:
+  - the Moon
+  - three minutes
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/3/3d/Released_to_Public_Earth_by_NASA_%28NASA%2C_GPN-2000-001437%29_%28241635550%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Released to Public Earth by NASA (NASA, GPN-2000-001437) (241635550).jpg
+      credit: pingnews.com
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Released_to_Public_Earth_by_NASA_(NASA,_GPN-2000-001437)_(241635550).jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Yet this runaway object weighs about one billion Suns.
+  emphasis:
+  - runaway object
+  - one billion Suns
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Apjlab0ec7f3_EHT-image-of-M87-black-hole.jpg/960px-Apjlab0ec7f3_EHT-image-of-M87-black-hole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Apjlab0ec7f3 EHT-image-of-M87-black-hole.jpg
+      credit: The Event Horizon Telescope Collaboration
+      license: CC BY 3.0
+      url: https://commons.wikimedia.org/wiki/File:Apjlab0ec7f3_EHT-image-of-M87-black-hole.jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Faint tidal tails showed two giant galaxies had collided.
+  emphasis:
+  - tidal tails
+  - collided
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Antennae_galaxies_xl.jpg/3840px-Antennae_galaxies_xl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Antennae galaxies xl.jpg
+      credit: NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Antennae_galaxies_xl.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Ejecting it required the energy of one hundred million supernovae.
+  emphasis:
+  - energy
+  - one hundred million supernovae
+  sfx: riser
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 100 million
+      small: supernovae equivalent
+    motion: zoom_in
+- text: Unequal merging black holes blasted gravitational waves in one direction.
+  emphasis:
+  - merging black holes
+  - gravitational waves
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/c/c4/MergingBlackHoles_V2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: MergingBlackHoles V2.jpg
+      credit: NASA/Ames Research Center/C. Henze
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:MergingBlackHoles_V2.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It became the most massive black hole ever kicked from its core.
+  emphasis:
+  - most massive
+  - kicked from its core
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:mystery
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: 1 BILLION SUNS ON THE RUN

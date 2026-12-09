@@ -1,0 +1,105 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-09T11:16:51+05:30",
+      "check": {
+        "duration": 31.46,
+        "words": 92,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.1,
+        "warnings": [],
+        "speech_differences": [
+          "'showed' heard as 'show' after 'faint tidal tails'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong, intriguing premise immediately captures viewer curiosity.",
+        "clarity": "Concepts and scale comparisons progress logically throughout.",
+        "payoff": "Gravitational wave recoil effectively explains the runaway mechanism.",
+        "visuals": "Beat 5 relies on the unrelated M87 telescope image.",
+        "loop": "Final statement flows cleanly back into the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "shows the M87 black hole instead of the featured subject"
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Explains a striking astrophysical event with clearer kinetic scale comparisons than recent mission retrospectives.",
+      "judge": "gemini-3.8-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-09T11:19:00+05:30",
+      "check": {
+        "duration": 31.46,
+        "words": 92,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.1,
+        "warnings": [],
+        "speech_differences": [
+          "'showed' heard as 'show' after 'faint tidal tails'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "An intriguing high-stakes premise paired with bold title text grabs attention right away.",
+        "clarity": "Explains complex gravitational recoil clearly step-by-step with intuitive analogies.",
+        "payoff": "The asymmetric gravitational wave kick mechanism provides a mind-bending and satisfying answer.",
+        "visuals": "Imagery is dynamic and on-topic, though beat 5 uses labeled EHT data of M87* instead of 3C 186.",
+        "loop": "The final line about being kicked from its core flows smoothly back into the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Shows the EHT photograph of black hole M87* complete with paper labels rather than the target object or generic art."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "It breaks down a complex theoretical concept like gravitational wave recoil far more clearly and intuitively than recent episodes.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 2
+}

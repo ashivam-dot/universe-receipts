@@ -1,0 +1,165 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-09T11:21:13+05:30",
+      "check": {
+        "duration": 31.53,
+        "words": 94,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'day' heard as 'daily' after 'takes a full'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Premise is solid but lacks immediate drama.",
+        "clarity": "The timeline and chase logic are clear.",
+        "payoff": "The record mention is a strong ending.",
+        "visuals": "Technical diagrams are too dense for mobile.",
+        "loop": "The loop is grammatically and logically seamless."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "Caption incorrectly associates Pioneer with the 1977 date."
+        },
+        {
+          "beat": 5,
+          "problem": "Diagram is too text-heavy for small screens."
+        },
+        {
+          "beat": 6,
+          "problem": "The orbital map is cluttered and illegible."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 7,
+          "word": "day",
+          "respelling": "day"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "The race narrative provides a more engaging structure than the factual summary of Ep 581.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-09T11:23:34+05:30",
+      "check": {
+        "duration": 32.92,
+        "words": 94,
+        "integrated_lufs": -13.8,
+        "true_peak_dbfs": -2.1,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The concept of a 'chase' in deep space is a strong, active hook.",
+        "clarity": "The timeline and the specific reason for Voyager's speed (skipping planets) are very clear.",
+        "payoff": "The reveal that the record itself is now the most distant object is a nice poetic touch.",
+        "visuals": "There is a major labeling error in beat 2 where the wrong probe is identified.",
+        "loop": "The transition from the final line back to the start is perfectly seamless."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "The image shows Pioneer 10, but has the text 'VOYAGER 1' overlaid on it, which is factually incorrect and confusing."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This script uses a much more cohesive narrative 'chase' structure compared to the more straightforward biographical or mission-summary styles of recent episodes.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-09T11:25:20+05:30",
+      "check": {
+        "duration": 32.92,
+        "words": 94,
+        "integrated_lufs": -13.8,
+        "true_peak_dbfs": -2.1,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The framing of a 'space chase' is an effective way to make a distance record feel active.",
+        "clarity": "The script does an excellent job of explaining the five-year launch gap and the trajectory trade-offs.",
+        "payoff": "The concrete details about the radio signal delay and Chuck Berry provide a strong sense of scale.",
+        "visuals": "The imagery is high-quality and technically accurate, though one diagram contains non-English labels.",
+        "loop": "The repetition of the 'farthest human object' phrase creates a perfectly seamless transition."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "The diagram labels are in a foreign language (Neptun and Uran)."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This episode provides a clearer chronological narrative and a more seamless loop than episode 580.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
+    }
+  ],
+  "best_round": 3
+}

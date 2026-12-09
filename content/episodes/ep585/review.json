@@ -1,0 +1,165 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-09T11:19:38+05:30",
+      "check": {
+        "duration": 34.4,
+        "words": 86,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.2,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The contradiction of a growing atmosphere while cooling is very engaging.",
+        "clarity": "Logical progression from solar approach to gas release to eventual collapse.",
+        "payoff": "The 2019 update provides a satisfying resolution to the mystery.",
+        "visuals": "Uses appropriate NASA imagery and clear technical diagrams for context.",
+        "loop": "Seamlessly transitions from 'unexpected atmospheric growth' back to the tripling pressure hook."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "The image label reads Sputnik Planum while the script uses Planitia."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This short incorporates more specific scientific data and observation charts than the Venus episodes.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
+    },
+    {
+      "at": "2026-12-09T11:22:13+05:30",
+      "check": {
+        "duration": 34.4,
+        "words": 86,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.2,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 3,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Strong counter-intuitive premise but lacks a punchy delivery.",
+        "clarity": "Logical progression of facts from anomaly to explanation.",
+        "payoff": "The ending feels like a status update rather than a twist.",
+        "visuals": "Uses high-quality images but some diagrams are too technical.",
+        "loop": "Phrasing transitions smoothly back to the opening statement."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "The image has large black missing sections in the mosaic."
+        },
+        {
+          "beat": 7,
+          "problem": "Graph is too technical and text-heavy for phone screens."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 4,
+          "word": "Planitia",
+          "respelling": "pla nish ee uh"
+        }
+      ],
+      "rewrite": [
+        "Beat 8: Now, the trend has reversed, and Pluto's sky is finally falling."
+      ],
+      "better_than_last": "This script utilizes much more recent data points than the historical Venus episodes.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-09T11:25:36+05:30",
+      "check": {
+        "duration": 31.0,
+        "words": 80,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [
+          "'has' heard as 'is' after 'now the trend'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong, counter-intuitive premise.",
+        "clarity": "Simple, logical explanation.",
+        "payoff": "Clear resolution to initial mystery.",
+        "visuals": "Visuals are too abstract or unrelated.",
+        "loop": "Seamless transition back to start."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "shows an off-topic aircraft."
+        },
+        {
+          "beat": 4,
+          "problem": "contains outdated text labels."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "The hook is more arresting than ep581.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1,
+  "kept_round": 1
+}
