@@ -1,0 +1,172 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-10T11:16:46+05:30",
+      "check": {
+        "duration": 29.33,
+        "words": 90,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [
+          "'look south' heard as 'looks out' after 'stars at us'",
+          "'neighbor' heard as 'name' after 'cosmic backyard this'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong opening imagery that creates immediate curiosity.",
+        "clarity": "Logical progression from location to the specific phenomenon.",
+        "payoff": "The count of ejected stars provides a solid resolution.",
+        "visuals": "Graphic in beat 5 contains factually incorrect text.",
+        "loop": "Phrasing transitions smoothly back to the start."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Frame text refers to an ultracompact galaxy while the script discusses the Large Magellanic Cloud."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 5,
+          "word": "neighbor",
+          "respelling": "nay bur"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "The hook is more punchy and active than the narrative in ep 594.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-10T11:19:26+05:30",
+      "check": {
+        "duration": 31.65,
+        "words": 90,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'look south' heard as 'looks out' after 'stars at us'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The concept of a neighbor shooting stars is immediately engaging.",
+        "clarity": "Narrative moves logically from the galaxy's location to its behavior.",
+        "payoff": "Revealing the specific count of 21 stars provides a strong conclusion.",
+        "visuals": "Images are high quality but the middle section lacks variety.",
+        "loop": "The phrasing creates a perfect circular transition for rewatching."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Visual is identical to beat 4 and fails to illustrate mass comparison."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "It creates a more immediate sense of cosmic motion than the Voyager episodes.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-10T11:22:23+05:30",
+      "check": {
+        "duration": 31.65,
+        "words": 90,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'look south' heard as 'looks out' after 'stars at us'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Active imagery creates immediate interest.",
+        "clarity": "Sequences the location and mechanism effectively.",
+        "payoff": "Concrete data adds impactful scale to the ending.",
+        "visuals": "Beats 4 and 5 display the wrong galaxy.",
+        "loop": "The concluding phrase flows into the start."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Displays the Milky Way instead of the Large Magellanic Cloud."
+        },
+        {
+          "beat": 5,
+          "problem": "Displays the Milky Way instead of the Large Magellanic Cloud."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Stronger sense of immediate celestial action than the Voyager volcano story.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "verdict": "rejected",
+  "reason": "low scores: visuals; 2 frame problems",
+  "rejected_at": "2026-12-10T11:22:23+05:30"
+}

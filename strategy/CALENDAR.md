@@ -86,7 +86,7 @@ unexplained, not alien.
 | 2026-11-17 | Voyager 2 (1986): for forty years we believed Uranus had a bizarre, lopsided magnetic field, only to realize the probe caught the planet during a rare solar wind fluke — dropped (ep435) | Space Got Weird | A new study in Nature Astronomy this week re-evaluating the 1986 flyby data is trending. |
 | 2026-11-17 | Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data — parked (ep560) | Mission Files | November 16 was the 59th anniversary of the launch of this pioneer mission. |
 | 2026-11-19 | Stellar merger (2026): a sun-like star spiraled into and was consumed by a supergiant star in Andromeda to form a single giant body — done (ep488) | Space Got Weird | NASA announced data confirming a first-of-its-kind stellar merger in the Andromeda galaxy. |
-| 2026-11-19 | Horsehead Nebula (1888): an iconic 3-light-year-tall cosmic dust cloud that is slowly being eroded and will be erased within 5 million years — making (ep596) | Scale Breaker | Featured on NASA's Astronomy Picture of the Day. |
+| 2026-11-19 | Horsehead Nebula (1888): an iconic 3-light-year-tall cosmic dust cloud that is slowly being eroded and will be erased within 5 million years — dropped (ep596) | Scale Breaker | Featured on NASA's Astronomy Picture of the Day. |
 | 2026-11-20 | Fermi Gamma-ray Space Telescope (2008): open data from this space observatory enabled a computational technique to discover hidden pulsars a million times faster than standard methods — done (ep494) | Mission Files | Featured in recent NASA news after researchers used its open data to accelerate pulsar discovery by a factor of one million. |
 | 2026-11-21 | Voyager 2 (1977): the mission almost ended minutes after lift-off when the probe's computer mistook rocket vibrations for a catastrophic system failure — dropped (ep476) | Near Misses | Voyager 1 is currently trending on Wikipedia and today's NASA APOD features Voyager 2's Neptune images. |
 | 2026-11-21 | Curiosity (rover) (2012): when a critical motor failed, NASA saved the mission by teaching the rover to use its seven-foot robotic arm like a human drill press — done (ep487) | Mission Files | NASA just released a new milestone collage featuring all 49 drill holes from the rover's 5,061-sol mission. |
@@ -114,9 +114,10 @@ unexplained, not alien.
 | 2026-12-04 | NGC 6164 (2024): a glowing nebula dubbed the 'Dragon's Egg' that was blasted into space when a massive star swallowed its sibling — dropped (ep576) | Space Got Weird | Featured on NASA's Astronomy Picture of the Day as 'The Dragon's Egg' |
 | 2026-12-05 | MESSENGER (2004): survived 800-degree solar heat behind a ceramic cloth shield to discover billions of tons of water ice on scorching Mercury — done (ep578) | Mission Files | Featured on NASA's Astronomy Picture of the Day highlighting the spacecraft's historic orbital mission at Mercury. |
 | 2026-12-08 | Carina Nebula (1751): a massive stellar nursery four times larger than Orion where supergiant stars carve out light-years-tall dust pillars | Scale Breaker | NASA's Roman Space Telescope just released its first images, including a massive billion-pixel mosaic of the Carina Nebula Complex. |
-| 2026-12-08 | Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy — making (ep595) | The Universe Is Terrifying | NASA's Roman Space Telescope released new calibration images capturing blinking variable stars across the Large Magellanic Cloud. |
+| 2026-12-08 | Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy — parked (ep595) | The Universe Is Terrifying | NASA's Roman Space Telescope released new calibration images capturing blinking variable stars across the Large Magellanic Cloud. |
 | 2026-12-09 | Gaia (spacecraft) (2013): a billion-star surveyor with optics so absurdly sharp it can measure the width of a human hair from 600 miles away — dropped (ep587) | Scale Breaker | Featured on NASA's Astronomy Picture of the Day after detecting thousands of candidate exoplanets. |
 | 2026-12-09 | Nancy Grace Roman (1959): NASA's first female executive was told women had no future in astronomy before she pioneered the Hubble Space Telescope — done (ep588) | Mission Files | Trending on Wikipedia with nearly 30,000 pageviews in a single day. |
+| 2026-12-10 | Chandra X-ray Observatory (1999): its mirrors are polished so extraordinarily smooth that if scaled to the size of Earth, the tallest bump would be under six feet high | Scale Breaker | NASA's Chandra observatory is in the news after confirming the tightest-orbiting supermassive black hole pair ever discovered in the early universe. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -125,6 +126,7 @@ unexplained, not alien.
 | Jan 1 | Ceres (dwarf planet) (1801): on Jan 1, an astronomer spotted a moving point of light between Mars and Jupiter, discovering the first asteroid and the king of the asteroid belt | Scale Breaker |
 | Jan 3 | Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world | Mission Files |
 | Jan 16 | NASA Astronaut Group 8 (1978): on Jan 16, NASA announced its landmark ' Thirty-Five New Guys' astronaut class, selecting its first female and minority space travelers | Mission Files |
+| Jan 18 | Soyuz 5 (1969): on Jan 18, a cosmonaut survived a terrifying nose-first reentry when his service module failed to separate before atmospheric braking | Near Misses |
 | Jan 24 | Voyager 2 (1986): on Jan 24, humanity made its first and only close encounter with Uranus, discovering that its magnetic field was knocked completely lopsided | Mission Files |
 | Jan 27 | Apollo 1 (1967): on Jan 27, a flash fire swept through the command module during a launchpad test, taking the lives of three astronauts and forcing NASA to rebuild the spacecraft | Near Misses |
 | Jan 31 | Explorer 1 (1958): on Jan 31, America launched its first satellite, which accidentally discovered the Van Allen radiation belts when intense cosmic radiation overloaded its Geiger counter to zero | Mission Files |
@@ -422,6 +424,7 @@ unexplained, not alien.
 - Pluto (2015): as the dwarf planet moves farther from the Sun, its entire atmosphere cools down and freezes onto its surface — done (ep585)
 - Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun — parked (ep521)
 - Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds — parked (ep523)
+- Lagrange point (1772): invisible gravitational balance pockets where spacecraft can hover permanently without burning any fuel — making (ep597)
 
 ### Near Misses
 
@@ -512,3 +515,4 @@ unexplained, not alien.
 - Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat — parked (ep526)
 - Moon (1969): despite glowing bright white in the night sky, the Moon's surface is actually as dark and reflective as worn asphalt — done (ep589)
 - Galileo Galilei (1609): Galileo did not invent the telescope, but was simply among the first to turn an existing Dutch spyglass toward the night sky — done (ep592)
+- Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth — making (ep598)

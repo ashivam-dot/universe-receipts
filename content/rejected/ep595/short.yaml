@@ -1,0 +1,214 @@
+id: ep595
+title: The Galaxy Firing Stars at Us
+series: The Universe Is Terrifying
+format: v3
+description: A stealthy black hole in our closest neighbor galaxy is shooting stars at us so fast they will escape the Milky
+  Way.
+sources:
+- https://en.wikipedia.org/wiki/Large_Magellanic_Cloud
+- https://www.cfa.harvard.edu/news/runaway-stars-reveal-hidden-black-hole-milky-ways-nearest-neighbor
+- https://en.wikipedia.org/wiki/Satellite_galaxies_of_the_Milky_Way
+- http://www.eso.org/public/news/eso1335/
+- https://noirlab.edu/public/news/noirlab2030/
+- https://esahubble.org/images/potw2248a/
+hashtags:
+- '#space'
+- '#galaxy'
+- '#blackhole'
+tags:
+- Large Magellanic Cloud
+- black hole
+- hypervelocity stars
+- Milky Way
+- astronomy
+- space facts
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+  say:
+    neighbor: nay bur
+beats:
+- text: A black hole next door is shooting stars at us.
+  emphasis:
+  - black hole
+  - shooting stars
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/c/c5/Surprising_Black-Hole_Discovery_Changes_Picture_of_Globular_Star_Clusters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Surprising Black-Hole Discovery Changes Picture of Globular Star Clusters.jpg
+      credit: Benjamin de Bivort; Strader, et al.; NRAO/AUI/NSF
+      license: CC BY 3.0
+      url: https://commons.wikimedia.org/wiki/File:Surprising_Black-Hole_Discovery_Changes_Picture_of_Globular_Star_Clusters.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.45
+    focus_y: 0.5
+    box:
+    - 0.3
+    - 0.3
+    - 0.6
+    - 0.7
+- text: Look south to see a faint, blurry cloud.
+  emphasis:
+  - blurry cloud
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Under_the_Large_Magellanic_Cloud_%28at3-lmc-cc%29.jpg/1920px-Under_the_Large_Magellanic_Cloud_%28at3-lmc-cc%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Under the Large Magellanic Cloud (at3-lmc-cc).jpg
+      credit: ESO/F. Char
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Under_the_Large_Magellanic_Cloud_(at3-lmc-cc).jpg
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.42
+    focus_y: 0.19
+- text: It's the Large Magellanic Cloud, our closest satellite.
+  emphasis:
+  - Large Magellanic Cloud
+  - satellite
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Cloudy_with_a_Chance_of_Star_Formation_%28iotw2547a%29.jpg/3840px-Cloudy_with_a_Chance_of_Star_Formation_%28iotw2547a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Cloudy with a Chance of Star Formation (iotw2547a).jpg
+      credit: NOIRLab/NSF/AURA/P. Horálek (Institute of Physics in Opava)
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Cloudy_with_a_Chance_of_Star_Formation_(iotw2547a).jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It hangs 163,000 light-years away in our cosmic backyard.
+  emphasis:
+  - 163,000 light-years
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/ESO_-_Milky_Way.jpg/3840px-ESO_-_Milky_Way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: ESO - Milky Way.jpg
+      credit: ESO/S. Brunier
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:ESO_-_Milky_Way.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.72
+    focus_y: 0.72
+    card:
+      kind: fact
+      big: 163,000
+      small: light-years away
+- text: This neighbor is one-tenth the mass of our galaxy.
+  emphasis:
+  - one-tenth
+  - mass
+  visual:
+    reuse: 4
+    motion: zoom_in
+    focus_x: 0.72
+    focus_y: 0.72
+- text: It hides a black hole 600,000 times heavier than the Sun.
+  emphasis:
+  - 600,000 times
+  sfx: riser
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 600,000
+      small: times heavier than the Sun
+    motion: zoom_in
+- text: This gravity well acts like a cosmic slingshot.
+  emphasis:
+  - cosmic slingshot
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/0/0b/Black_Hole_Boldly_Goes_Where_No_Black_Hole_Has_Gone_Before_%282007-n4472_-_n4472_ill%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Black Hole Boldly Goes Where No Black Hole Has Gone Before (2007-n4472 - n4472 ill).jpg
+      credit: NASA/SAO
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Black_Hole_Boldly_Goes_Where_No_Black_Hole_Has_Gone_Before_(2007-n4472_-_n4472_ill).jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.8
+    focus_y: 0.65
+    box:
+    - 0.6
+    - 0.4
+    - 0.98
+    - 0.9
+- text: It's already fired 21 hypervelocity stars at us.
+  emphasis:
+  - 21 hypervelocity stars
+  sfx: whoosh
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 21 stars
+      small: shot across the void
+    motion: zoom_in
+- text: They're moving fast enough to escape our galaxy forever.
+  emphasis:
+  - escape
+  - forever
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Black_Hole_Desktop_%26_Phone_Wallpapers_%28SVS14146_-_runaway_black_hole_desktop%29.png/1280px-Black_Hole_Desktop_%26_Phone_Wallpapers_%28SVS14146_-_runaway_black_hole_desktop%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Black Hole Desktop & Phone Wallpapers (SVS14146 - runaway black hole desktop).png
+      credit: NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Scott Wiessinger, University of Maryland College
+        Park/Barb Mattson, University of Maryland College Park/Francis Reddy, University of Mar
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Black_Hole_Desktop_%26_Phone_Wallpapers_(SVS14146_-_runaway_black_hole_desktop).png
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.35
+    focus_y: 0.8
+    box:
+    - 0.1
+    - 0.65
+    - 0.6
+    - 0.95
+- text: We're next to a black hole shooting stars at us.
+  emphasis:
+  - shooting stars
+  - next to
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.45
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:mystery
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
