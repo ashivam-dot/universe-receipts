@@ -1,0 +1,308 @@
+{
+  "viable": true,
+  "reason": "The sources support 20 cross-verified claims about the nebula's scale, massive star clusters, and recent James Webb Space Telescope discoveries.",
+  "story": "8,000 light-years away in the southern constellation Carina lies a colossal stellar nursery that dwarfs almost everything in our sky. This cosmic factory, the Carina Nebula, is the birthplace of the galaxy's most extreme titans. At its heart lies Trumpler 14, a cluster so densely packed it contains 2,000 stars in a region only six light-years wide. These massive stars, including the supergiant HD 93129A, unleash fierce ultraviolet radiation and stellar winds. This onslaught carves the surrounding gas into towering structures like the 'Cosmic Cliffs' and the 'Cat's Head' pillar. While thick dust once shielded these newborn stars from view, the James Webb Space Telescope recently pierced the veil, revealing energetic jets of gas blasting from infant suns light-years into space. It is a violent, high-speed factory where the universe’s largest stars live fast and die spectacularly, paving the way for new worlds.",
+  "angle": "The Trumpler 14 cluster is so densely packed that it crams 2,000 stars into a space just six light-years across—less than twice the distance from our Sun to its nearest neighbor.",
+  "claims": [
+    {
+      "claim": "The Carina Nebula is a massive star-forming region or stellar nursery.",
+      "sources": [
+        "S1",
+        "S3",
+        "S5",
+        "S6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The nebula is located in the southern constellation Carina.",
+      "sources": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The nebula is located approximately 7,500 to 8,500 light-years from Earth.",
+      "sources": [
+        "S1",
+        "S3",
+        "S4",
+        "S6"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "claim": "The region is home to many massive stars significantly larger than the Sun.",
+      "sources": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The star Eta Carinae is located within this nebula.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Trumpler 14 is a major star cluster located within the Carina Nebula.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Trumpler 14 cluster is approximately 500,000 years old.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Trumpler 14 contains approximately 2,000 identified stars.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Trumpler 14 cluster spans about six light-years in diameter.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "HD 93129A is an O-type supergiant and one of the most luminous stars in the galaxy.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "HD 93129A has an estimated mass of approximately 80 times that of the Sun.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "claim": "HD 93129A is a binary star system.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Ultraviolet radiation and stellar winds from massive stars carve the nebula's gas into pillars and globules.",
+      "sources": [
+        "S1",
+        "S4",
+        "S6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The James Webb Space Telescope selected the Carina Nebula as one of its first five cosmic targets.",
+      "sources": [
+        "S1",
+        "S3",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The 'Cosmic Cliffs' is a star-forming region located at the edge of the gaseous cavity in NGC 3324.",
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "JWST’s infrared sensors discovered dozens of energetic jets from young stars previously hidden by dust.",
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Cat's Head Nebula is a dust pillar or globule located within the Carina Nebula.",
+      "sources": [
+        "S1",
+        "S6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "A bright young star hidden inside the Cat's Head Nebula resembles a glowing eye.",
+      "sources": [
+        "S1",
+        "S6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The massive stars in the nebula will eventually explode as supernovae.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The nebula has been imaged by both the Hubble and James Webb space telescopes.",
+      "sources": [
+        "S1",
+        "S5",
+        "S6"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "disputed": [
+    "Distance estimates vary between 7,500 (S6), 7,600 (S3), 8,000 (S4), and 8,500 (S1) light-years; the script should use a range or 'about 8,000'.",
+    "The 1751 discovery date in the topic conflicts with S1's 1752 date; handle by omitting the specific year.",
+    "The 'four times larger than Orion' comparison only appears in S1; script should describe it as 'one of the largest' without specific multipliers.",
+    "NGC 3324 is described as an associated cluster in S1 but the site notes it is often confused with the Keyhole; handle by specifying it as the 'Cosmic Cliffs' region."
+  ],
+  "visuals": [
+    {
+      "subject": "Carina Nebula Wide Field Mosaic",
+      "queries": [
+        "Carina Nebula Hubble mosaic",
+        "NGC 3324 Carina Nebula ESO"
+      ]
+    },
+    {
+      "subject": "Trumpler 14 Star Cluster",
+      "queries": [
+        "Trumpler 14 ESO MAD",
+        "Trumpler 14 cluster Hubble"
+      ]
+    },
+    {
+      "subject": "Eta Carinae Hypergiant Star",
+      "queries": [
+        "Eta Carinae star system Hubble",
+        "Eta Carinae Chandra X-ray"
+      ]
+    },
+    {
+      "subject": "Homunculus Nebula Bipolar Lobe",
+      "queries": [
+        "Homunculus Nebula Eta Carinae Hubble",
+        "Eta Carinae Homunculus Nebula VLT"
+      ]
+    },
+    {
+      "subject": "Mystic Mountain Pillar",
+      "queries": [
+        "Mystic Mountain Carina Nebula Hubble",
+        "Mystic Mountain pillar Wide Field Camera 3"
+      ]
+    },
+    {
+      "subject": "Cosmic Cliffs in NGC 3324",
+      "queries": [
+        "Cosmic Cliffs Carina Nebula JWST",
+        "NGC 3324 James Webb Space Telescope"
+      ]
+    },
+    {
+      "subject": "Cat's Head Nebula Dust Pillar",
+      "queries": [
+        "Cat's Head Nebula Carina Hubble JWST",
+        "HH 903 Carina Nebula"
+      ]
+    },
+    {
+      "subject": "Keyhole Nebula Dark Cloud",
+      "queries": [
+        "Keyhole Nebula Carina Hubble",
+        "Keyhole Nebula Carina Herschel"
+      ]
+    },
+    {
+      "subject": "HD 93129A Supergiant Binary",
+      "queries": [
+        "HD 93129A binary star illustration",
+        "O-type supergiant star artist concept"
+      ]
+    },
+    {
+      "subject": "Infrared Gas Jets from Newborn Stars",
+      "queries": [
+        "Carina Nebula jets JWST NIRCam",
+        "Cosmic Cliffs molecular hydrogen outflows"
+      ]
+    },
+    {
+      "subject": "Defiant Finger Bok Globule",
+      "queries": [
+        "Defiant Finger Carina Nebula Hubble",
+        "Bok globule Carina Nebula"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1",
+      "url": "https://en.wikipedia.org/wiki/Carina_Nebula",
+      "title": "Carina Nebula",
+      "site": "wikipedia.org"
+    },
+    {
+      "label": "S2",
+      "url": "https://en.wikipedia.org/wiki/Pillars_of_Creation",
+      "title": "Pillars of Creation",
+      "site": "wikipedia.org"
+    },
+    {
+      "label": "S3",
+      "url": "http://www.nasa.gov/feature/goddard/2022/nasa-shares-list-of-cosmic-targets-for-webb-telescope-s-first-images",
+      "title": "NASA Shares List of Cosmic Targets for Webb Telescope’s First Images - NASA",
+      "site": "nasa.gov"
+    },
+    {
+      "label": "S4",
+      "url": "http://www.eso.org/public/news/eso0947/",
+      "title": "Stellar Family Portrait Takes Imaging Technique to New Extremes",
+      "site": "eso.org"
+    },
+    {
+      "label": "S5",
+      "url": "https://esawebb.org/images/carinanebula1/",
+      "title": "Carina Nebula Jets (NIRCam Narrowband Filters - Annotated)",
+      "site": "esawebb.org"
+    },
+    {
+      "label": "S6",
+      "url": "https://www.space.com/astronomy/ghostly-cats-head-nebula-haunts-the-cosmos-space-photo-of-the-day-for-oct-30-2026",
+      "title": "Ghostly Cat's Head Nebula haunts the cosmos | Space photo of the day for Oct. 30, 2026",
+      "site": "space.com"
+    },
+    {
+      "label": "S7",
+      "url": "https://web.archive.org/web/20200804113855/https://www.nationalgeographic.com/science/phenomena/2015/01/05/hubble-revisits-an-icon-the-pillars-of-creation/",
+      "title": "Hubble Revisits an Icon, the Pillars of Creation",
+      "site": "nationalgeographic.com"
+    }
+  ],
+  "topic": "Carina Nebula (1751): a massive stellar nursery four times larger than Orion where supergiant stars carve out light-years-tall dust pillars",
+  "series": "Scale Breaker"
+}

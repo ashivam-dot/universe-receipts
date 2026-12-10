@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-10T23:27:08+05:30",
-  "day": 70,
+  "updated_at": "2026-12-11T05:06:18+05:30",
+  "day": 71,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M9GGBMX53XV39FQW648317CR",
+    "id": "ta-01M9H4YV2ZCBAXYAB2WV18SSZR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-10T23:05:12+05:30",
-    "started_at_utc": "2026-12-10T17:35:12+00:00",
-    "seconds": 1316
+    "started_at": "2026-12-11T05:05:14+05:30",
+    "started_at_utc": "2026-12-10T23:35:14+00:00",
+    "seconds": 64
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.3
+      "seconds": 1.6
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "164 posts",
-      "seconds": 1.6
+      "detail": "165 posts",
+      "seconds": 1.0
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep588 to 'Mission Files'",
-      "seconds": 5.0
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 4.3
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.8
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
@@ -45,26 +45,26 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep553 at 72 h: ahead of the channel's earlier Shorts at this age: 1266 views against a median of 1016 (1.2x); learnings: Analyzed performance diagnostics for 10 recent Shorts (ep417–ep434) to evaluate hook alignment, late flashback retention drops, and incomplete loop structures.",
-      "seconds": 1225.0
+      "detail": "ep588 at 6 h: level with the channel's earlier Shorts at this age: 743 views against a median of 716 (1.0x)",
+      "seconds": 3.7
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep597 ready; ep598 rejected (low scores: visuals)",
-      "seconds": 11.3
+      "detail": "ep599 ready; ep600 ready",
+      "seconds": 11.7
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "preflight ep480",
       "ok": true,
-      "detail": "video downloads whole (14 MB in 0 s)",
-      "seconds": 0.5
+      "detail": "video still hosted",
+      "seconds": 0.2
     },
     {
       "name": "preflight ep483",
@@ -75,38 +75,14 @@
     {
       "name": "preflight ep535",
       "ok": true,
-      "detail": "video downloads whole (12 MB in 0 s)",
-      "seconds": 0.7
+      "detail": "video still hosted",
+      "seconds": 0.2
     },
     {
       "name": "preflight ep565",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.2
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
-      "seconds": 11.0
-    },
-    {
-      "name": "schedule ep584",
-      "ok": true,
-      "detail": "2026-12-13T19:00:00-05:00",
-      "seconds": 0.7
-    },
-    {
-      "name": "start ep599",
-      "ok": true,
-      "detail": "Carina Nebula (1751): a massive stellar nursery four times larger than Orion where supergiant stars carve out light-years-tall dust pillars",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep600",
-      "ok": true,
-      "detail": "Chandra X-ray Observatory (1999): its mirrors are polished so extraordinarily smooth that if scaled to the size of Earth, the tallest bump would be under six feet high",
-      "seconds": 0.7
+      "seconds": 0.5
     },
     {
       "name": "publish",
@@ -118,18 +94,15 @@
   "errors": [],
   "owner_action": [],
   "notes": [
-    "Buffer is full (10 queued); 38 waiting"
+    "Buffer is full (10 queued); 40 waiting"
   ],
   "inventory": {
-    "total": 48,
+    "total": 50,
     "in_buffer": 10,
-    "waiting": 38,
+    "waiting": 40,
     "target": 14,
     "making": [],
-    "remote": [
-      "ep599",
-      "ep600"
-    ]
+    "remote": []
   },
   "queue": [
     {
@@ -411,14 +384,40 @@
       "title": "The Invisible Gravity Pockets Hiding in Space",
       "series": "Space Got Weird",
       "score": 20
+    },
+    {
+      "id": "ep599",
+      "title": "The Most Crowded Neighborhood in Space",
+      "series": "Scale Breaker",
+      "score": 23
+    },
+    {
+      "id": "ep600",
+      "title": "The Telescope Mirrors Flatter Than Earth",
+      "series": "Scale Breaker",
+      "score": 20
     }
   ],
   "made": [
     {
-      "id": "ep597",
+      "id": "ep599",
       "outcome": "ready",
-      "topic": "Lagrange point (1772): invisible gravitational balance pockets where spacecraft can hover permanently without burning any fuel",
-      "title": "The Invisible Gravity Pockets Hiding in Space",
+      "topic": "Carina Nebula (1751): a massive stellar nursery four times larger than Orion where supergiant stars carve out light-years-tall dust pillars",
+      "title": "The Most Crowded Neighborhood in Space",
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 5,
+        "loop": 5
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796926233/universereceipts/ep599-32288912.mp4"
+    },
+    {
+      "id": "ep600",
+      "outcome": "ready",
+      "topic": "Chandra X-ray Observatory (1999): its mirrors are polished so extraordinarily smooth that if scaled to the size of Earth, the tallest bump would be under six feet high",
+      "title": "The Telescope Mirrors Flatter Than Earth",
       "scores": {
         "hook": 4,
         "clarity": 4,
@@ -426,80 +425,37 @@
         "visuals": 4,
         "loop": 4
       },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796903624/universereceipts/ep597-63c162af.mp4"
-    },
-    {
-      "id": "ep598",
-      "outcome": "rejected",
-      "topic": "Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth",
-      "reason": "low scores: visuals"
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796926729/universereceipts/ep600-d7c6f0f2.mp4"
     }
   ],
-  "spawned": [
-    {
-      "id": "ep599",
-      "topic": "Carina Nebula (1751): a massive stellar nursery four times larger than Orion where supergiant stars carve out light-years-tall dust pillars",
-      "call_id": "fc-01M9GHKV3D6JEHTPEG65E526FH"
-    },
-    {
-      "id": "ep600",
-      "topic": "Chandra X-ray Observatory (1999): its mirrors are polished so extraordinarily smooth that if scaled to the size of Earth, the tallest bump would be under six feet high",
-      "call_id": "fc-01M9GHKVS2AT85E0B136ZSZP3B"
-    }
-  ],
-  "in_cloud": [
-    {
-      "id": "ep599",
-      "topic": "Carina Nebula (1751): a massive stellar nursery four times larger than Orion where supergiant stars carve out light-years-tall dust pillars",
-      "spawned_at": "2026-12-10T23:26:58+05:30"
-    },
-    {
-      "id": "ep600",
-      "topic": "Chandra X-ray Observatory (1999): its mirrors are polished so extraordinarily smooth that if scaled to the size of Earth, the tallest bump would be under six feet high",
-      "spawned_at": "2026-12-10T23:26:59+05:30"
-    }
-  ],
-  "published": [
-    {
-      "id": "ep584",
-      "title": "The Black Hole Fleeing Its Own Galaxy",
-      "due_at": "2026-12-13T19:00:00-05:00"
-    }
-  ],
+  "spawned": [],
+  "in_cloud": [],
+  "published": [],
   "live": 155,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 20,
+    "calls": 21,
     "by_model": {
-      "gemini-3.5-flash": 2,
       "gemini-3.5-flash-lite": 5,
-      "gemini-3.8-flash": 4,
-      "gemini-3.7-flash": 2,
-      "gemini-3.6-flash": 7
+      "gemini-3-flash-preview": 15,
+      "gemini-3.5-flash": 1
     },
-    "out_of_quota": [
-      "gemini-3.8-flash"
-    ]
+    "out_of_quota": []
   },
   "renders": {
-    "modal": 4,
+    "modal": 5,
     "runner": 0
   },
   "daily_done": "2026-12-10",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 5.75,
+    "metered": 5.94,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": {
-    "cloud": 185,
-    "runner": 0,
-    "runner_minutes": 0,
-    "modal_credit_left": 22.25
-  },
+  "capacity": null,
   "starved": 0,
   "made_here": 0,
   "open_topics": 30,

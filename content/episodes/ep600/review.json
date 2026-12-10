@@ -1,0 +1,173 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-10T23:42:08+05:30",
+      "check": {
+        "duration": 30.55,
+        "words": 88,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.9,
+        "warnings": [],
+        "speech_differences": [
+          "'subrahmanyan' heard as 'subramanian' after 'rays named for'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Opening audio fact is less compelling than the mirror smoothness premise.",
+        "clarity": "Easy to follow linear sequence focusing on mirror precision.",
+        "payoff": "The Earth scale comparison and extragalactic planet link deliver a solid payoff.",
+        "visuals": "Several frames rely on complex diagrams with tiny text unreadable on mobile.",
+        "loop": "Final phrase transitions cleanly back into the opening line."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Diagram contains tiny text labels unreadable on mobile screens."
+        },
+        {
+          "beat": 3,
+          "problem": "Technical schematic relies mostly on unreadable text annotations."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Change to 'If scaled to the size of Earth, a space telescope's mirrors would have no bump higher than six feet.'"
+      ],
+      "better_than_last": "It provides a more intuitive physical scale comparison than episode 597.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-10T23:47:21+05:30",
+      "check": {
+        "duration": 29.53,
+        "words": 82,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'subrahmanyan chandrasekhar' heard as 'subramanian chandra sakar' after 'feet named for'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Scale comparison in the hook effectively captures audience interest.",
+        "clarity": "Technical logic flows well from engineering to science results.",
+        "payoff": "Claiming the first extragalactic planet provides high value.",
+        "visuals": "Technical diagrams contain text too small for mobile viewing.",
+        "loop": "Grammatical structure allows for a perfectly repeating video cycle."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "contains small illegible text within technical diagram"
+        },
+        {
+          "beat": 4,
+          "problem": "orbital chart labels are too small for mobile"
+        },
+        {
+          "beat": 5,
+          "problem": "overcrowded graphic with unreadable data labels"
+        }
+      ],
+      "speech": [
+        {
+          "beat": 2,
+          "word": "Subrahmanyan",
+          "respelling": "sub rah mon yun"
+        },
+        {
+          "beat": 2,
+          "word": "Chandrasekhar",
+          "respelling": "chun drah shay kar"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "The use of a relatable scale-based analogy provides a more immediate and compelling hook than the recent episodes.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-10T23:48:49+05:30",
+      "check": {
+        "duration": 29.26,
+        "words": 82,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'subrahmanyan chandrasekhar' heard as 'subramanyan chandra shekhar' after 'feet named for'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Scaling mirror bumps to Earth-sized obstacles is an engaging opening.",
+        "clarity": "The narrative flows logically from construction to mission objectives.",
+        "payoff": "The mention of an extragalactic planet provides a high-stakes conclusion.",
+        "visuals": "Technical diagrams and launch footage accurately represent the mission.",
+        "loop": "The concluding phrase bridges naturally back to the opening hook."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This entry uses a more visceral physical comparison than the gravity pocket episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
+    }
+  ],
+  "best_round": 3
+}

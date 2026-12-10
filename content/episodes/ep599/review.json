@@ -1,0 +1,105 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-10T23:35:35+05:30",
+      "check": {
+        "duration": 24.47,
+        "words": 74,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'of' heard as '(nothing)' after 'into pillars 1000000000000s'",
+          "'revealed' heard as 'reveal' after 'is infrared sensors'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 5,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The opening is informative but lacks a dramatic or high-stakes comparison to stop a scroll in the first two seconds.",
+        "clarity": "The progression from our local neighborhood to the nebula and then to the cluster core is very easy to follow.",
+        "payoff": "The ending feels like a summary of the hook rather than a surprising final 'receipt' or mind-bending twist.",
+        "visuals": "While the nebula imagery is striking, the infographic in beat 5 lists a mass that contradicts the script.",
+        "loop": "The final word 'crowd' leads perfectly back into the first beat's description of stars being 'squeezed' together."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "The infographic displays 150 solar masses for the supergiant, but the script says it is eighty times heavier."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Two thousand stars are packed into the same space where our Sun sits all alone.",
+        "Beat 8: This factory creates a crowd where neighbors are trillions of miles closer than our own."
+      ],
+      "better_than_last": "This Short provides a much clearer sense of physical scale by directly comparing the density of the cluster to the emptiness of our solar neighborhood.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-10T23:40:33+05:30",
+      "check": {
+        "duration": 31.77,
+        "words": 93,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'carina' heard as 'karina' after 'but in the'",
+          "'s' heard as 'is' after 'years tall webb'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 5,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The numerical contrast between 2,000 stars and our lone Sun is a strong mental hook.",
+        "clarity": "The script builds logical layers from our neighborhood to the cluster to the specific stars within it.",
+        "payoff": "Connecting the density to the 'factory' of baby stars provides a meaningful conclusion to the setup.",
+        "visuals": "Exceptional use of high-resolution Webb and Hubble imagery that matches every specific beat.",
+        "loop": "Ending on the proximity of neighbors creates a perfect semantic bridge back to the opening hook."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "The direct visual comparison of the blue supergiant's mass in beat 6 makes the scale more tangible than the invisible pockets in episode 597.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
+    }
+  ],
+  "best_round": 2
+}
