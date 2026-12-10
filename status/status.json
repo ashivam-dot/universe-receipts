@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-10T05:06:40+05:30",
+  "updated_at": "2026-12-10T11:09:30+05:30",
   "day": 70,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M9EJJ2XH2VZ2GHXBA9553ARR",
+    "id": "ta-01M9F758K3GJHEDTRSQ6RWEZ4R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-10T05:05:11+05:30",
-    "started_at_utc": "2026-12-09T23:35:11+00:00",
-    "seconds": 89
+    "started_at": "2026-12-10T11:05:11+05:30",
+    "started_at_utc": "2026-12-10T05:35:11+00:00",
+    "seconds": 258
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.2
+      "seconds": 1.4
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "162 posts",
-      "seconds": 0.8
+      "seconds": 1.7
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.9
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep463 to 'Space Myths, Busted'; added ep467 to 'Scale Breaker'",
+      "seconds": 5.5
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep530 language en/None -> en; ep553 language en/None -> en",
-      "seconds": 2.1
+      "detail": "ep529 language en/None -> en; ep578 language en/None -> en",
+      "seconds": 1.2
     },
     {
       "name": "on youtube",
@@ -45,32 +45,20 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.3
+      "detail": "ep423 at 72 h: level with the channel's earlier Shorts at this age: 1158 views against a median of 1014 (1.1x); ep434 at 24 h: behind the channel's earlier Shorts at this age: 565 views against a median of 917 (0.6x); ep440 at 24 h: ahead of the channel's earlier Shorts at this age: 1170 views against a median of 914 (1.3x); ep519 at 72 h: level with the channel's earlier Shorts at this age: 1022 views against a median of 1016 (1.0x); learnings: Promoted 'Immediate Action Hooks' to a rule after abstract numeric and mission-based openings (ep417, ep422) failed to stop scrollers compared to sens",
+      "seconds": 166.7
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep591 rejected (research: only 0 claims have two different sites); ep592 ready",
+      "detail": "ep593 ready; ep594 ready",
       "seconds": 10.9
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.1
-    },
-    {
-      "name": "preflight ep463",
-      "ok": true,
-      "detail": "video still hosted",
       "seconds": 0.2
-    },
-    {
-      "name": "preflight ep467",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.5
     },
     {
       "name": "preflight ep483",
@@ -82,37 +70,48 @@
       "name": "preflight ep565",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 3.2
+      "seconds": 11.8
     },
     {
-      "name": "start ep593",
+      "name": "schedule ep588",
       "ok": true,
-      "detail": "Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera",
+      "detail": "2026-12-10T12:30:00-05:00",
       "seconds": 0.7
     },
     {
-      "name": "start ep594",
+      "name": "schedule ep592",
       "ok": true,
-      "detail": "Europa Clipper (2024): NASA's largest planetary spacecraft ever built carries a vault plate engraved with a poem and the word water spoken in 103 languages to Jupiter's ocean moon",
+      "detail": "2026-12-12T21:30:00-05:00",
       "seconds": 0.5
+    },
+    {
+      "name": "start ep595",
+      "ok": true,
+      "detail": "Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy",
+      "seconds": 0.7
+    },
+    {
+      "name": "start ep596",
+      "ok": true,
+      "detail": "Horsehead Nebula (1888): an iconic 3-light-year-tall cosmic dust cloud that is slowly being eroded and will be erased within 5 million years",
+      "seconds": 0.7
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 3.3
+      "seconds": 3.1
     }
   ],
   "errors": [],
   "owner_action": [],
   "notes": [
-    "Buffer is full (10 queued); 38 waiting",
     "Buffer is full (10 queued); 38 waiting"
   ],
   "inventory": {
@@ -122,20 +121,15 @@
     "target": 14,
     "making": [],
     "remote": [
-      "ep593",
-      "ep594"
+      "ep595",
+      "ep596"
     ]
   },
   "queue": [
     {
-      "id": "ep463",
-      "title": "Why You Wouldn't Feel a Black Hole's Edge",
-      "due_at": "2026-12-09T19:00:00-05:00"
-    },
-    {
-      "id": "ep467",
-      "title": "The Hidden Two-Mile Mountains inside Saturn's Rings",
-      "due_at": "2026-12-09T21:30:00-05:00"
+      "id": "ep588",
+      "title": "How NASA's First Female Leader Built Hubble",
+      "due_at": "2026-12-10T12:30:00-05:00"
     },
     {
       "id": "ep565",
@@ -161,6 +155,11 @@
       "id": "ep542",
       "title": "The Truth About the Face on Mars",
       "due_at": "2026-12-12T19:00:00-05:00"
+    },
+    {
+      "id": "ep592",
+      "title": "The Galileo Telescope Myth Busted",
+      "due_at": "2026-12-12T21:30:00-05:00"
     },
     {
       "id": "ep580",
@@ -390,36 +389,30 @@
       "score": 22
     },
     {
-      "id": "ep588",
-      "title": "How NASA's First Female Leader Built Hubble",
-      "series": "Mission Files",
-      "score": 25
-    },
-    {
       "id": "ep589",
       "title": "The Moon Is Only as Bright as Asphalt",
       "series": "Space Myths, Busted",
       "score": 23
     },
     {
-      "id": "ep592",
-      "title": "The Galileo Telescope Myth Busted",
-      "series": "Space Myths, Busted",
+      "id": "ep593",
+      "title": "How Voyager 1 Discovered Io's Hidden Volcanoes",
+      "series": "Mission Files",
       "score": 25
+    },
+    {
+      "id": "ep594",
+      "title": "NASA's Secret Message to an Ocean World",
+      "series": "Mission Files",
+      "score": 20
     }
   ],
   "made": [
     {
-      "id": "ep591",
-      "outcome": "rejected",
-      "topic": "Heliosphere (1977): our Sun inflates a colossal magnetic shield around the entire solar system that blocks deadly deep-space cosmic rays",
-      "reason": "research: only 0 claims have two different sites"
-    },
-    {
-      "id": "ep592",
+      "id": "ep593",
       "outcome": "ready",
-      "topic": "Galileo Galilei (1609): Galileo did not invent the telescope, but was simply among the first to turn an existing Dutch spyglass toward the night sky",
-      "title": "The Galileo Telescope Myth Busted",
+      "topic": "Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera",
+      "title": "How Voyager 1 Discovered Io's Hidden Volcanoes",
       "scores": {
         "hook": 5,
         "clarity": 5,
@@ -427,65 +420,99 @@
         "visuals": 5,
         "loop": 5
       },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796838381/universereceipts/ep592-d2c2a46a.mp4"
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796859955/universereceipts/ep593-466f8744.mp4"
+    },
+    {
+      "id": "ep594",
+      "outcome": "ready",
+      "topic": "Europa Clipper (2024): NASA's largest planetary spacecraft ever built carries a vault plate engraved with a poem and the word water spoken in 103 languages to Jupiter's ocean moon",
+      "title": "NASA's Secret Message to an Ocean World",
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1796859966/universereceipts/ep594-718e15ab.mp4"
     }
   ],
   "spawned": [
     {
-      "id": "ep593",
-      "topic": "Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera",
-      "call_id": "fc-01M9EJMTEB7RZ9AZH580R1F5DZ"
+      "id": "ep595",
+      "topic": "Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy",
+      "call_id": "fc-01M9F7D5WR2RCNXTVS0QSGPCVJ"
     },
     {
-      "id": "ep594",
-      "topic": "Europa Clipper (2024): NASA's largest planetary spacecraft ever built carries a vault plate engraved with a poem and the word water spoken in 103 languages to Jupiter's ocean moon",
-      "call_id": "fc-01M9EJMTZ8A26BZHNBTZS9KM6N"
+      "id": "ep596",
+      "topic": "Horsehead Nebula (1888): an iconic 3-light-year-tall cosmic dust cloud that is slowly being eroded and will be erased within 5 million years",
+      "call_id": "fc-01M9F7D6HFM6T8PDSE21D415EC"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep593",
-      "topic": "Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera",
-      "spawned_at": "2026-12-10T05:06:30+05:30"
+      "id": "ep595",
+      "topic": "Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy",
+      "spawned_at": "2026-12-10T11:09:20+05:30"
     },
     {
-      "id": "ep594",
-      "topic": "Europa Clipper (2024): NASA's largest planetary spacecraft ever built carries a vault plate engraved with a poem and the word water spoken in 103 languages to Jupiter's ocean moon",
-      "spawned_at": "2026-12-10T05:06:30+05:30"
+      "id": "ep596",
+      "topic": "Horsehead Nebula (1888): an iconic 3-light-year-tall cosmic dust cloud that is slowly being eroded and will be erased within 5 million years",
+      "spawned_at": "2026-12-10T11:09:20+05:30"
     }
   ],
-  "published": [],
-  "live": 152,
+  "published": [
+    {
+      "id": "ep588",
+      "title": "How NASA's First Female Leader Built Hubble",
+      "due_at": "2026-12-10T12:30:00-05:00"
+    },
+    {
+      "id": "ep592",
+      "title": "The Galileo Telescope Myth Busted",
+      "due_at": "2026-12-12T21:30:00-05:00"
+    }
+  ],
+  "live": 154,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 8,
+    "calls": 16,
     "by_model": {
+      "gemini-3.8-flash": 3,
+      "gemini-3.7-flash": 2,
+      "gemini-3.5-flash": 4,
+      "gemini-3-flash-preview": 1,
       "gemini-3.5-flash-lite": 3,
-      "gemini-3.6-flash": 5
+      "gemini-3.6-flash": 3
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3.5-flash",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash"
+    ]
   },
   "renders": {
-    "modal": 1,
+    "modal": 2,
     "runner": 0
   },
   "daily_done": "2026-12-09",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 5.37,
+    "metered": 5.48,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 188,
+    "cloud": 187,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 22.63
+    "modal_credit_left": 22.52
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 31,
-  "parked_topics": 42
+  "open_topics": 30,
+  "parked_topics": 41
 }
