@@ -50,7 +50,6 @@ contradiction.
 
 | Short | Series | Hook style | Observed 24-30h views | Engaged share | Avg % viewed | Watching at 10% | Subs gained | Likely reason |
 |---|---|---|---|---|---|---|---|---|
-| ep405 | Scale Breaker | statement, myth_vs_fact | – | 47% | 85.5% | 133% | 0 | published while YouTube held the whole channel back; not evidence |
 | ep386 | Scale Breaker | statement, scale_ladder | – | 44% | 85.7% | 135% | 1 | published while YouTube held the whole channel back; not evidence |
 | ep381 | Space Myths, Busted | statement, story | – | 56% | 97.8% | 149% | 0 | published while YouTube held the whole channel back; not evidence |
 | ep379 | Space Got Weird | contradiction, record | – | 53% | 82.8% | 136% | 0 | published while YouTube held the whole channel back; not evidence |
@@ -87,17 +86,17 @@ contradiction.
 | ep562 | Space Got Weird | statement, record | 1078 | 50% | 59.5% | 119% | 0 | – |
 | ep516 | Mission Files | statement, scale_ladder | 1038 | 54% | 50.7% | 111% | 1 | – |
 | ep491 | Scale Breaker | statement, scale_ladder | 661 | 56% | 101.3% | 160% | 0 | – |
-| ep417 | The Universe Is Terrifying | number, record | 1344 | 41% | 70.6% | 116% | 0 | Abstract mission counter hook depressed engaged share (40.6% vs 49.8% median) and likes (0.71/100), but escalating technical disaster tension held early reach to 1,344 views at 29.5h. |
-| ep422 | Space Got Weird | statement, myth_vs_fact | 987 | 45% | 61.2% | 118% | 1 | Numeric ratio opening and generic beat 2 slowed initial engagement (ES 45.3%, at10 1.179), but storm payoff and circular loop preserved 987 views at 27.1h despite below-median AVP (61.23%). |
-| ep568 | The Universe Is Terrifying | statement, mystery | 911 | 50% | 76.7% | 126% | 2 | Cannibal star mystery hook and active stakes drove strong reach (911 views at 24.1h) and above-median likes (2.26/100), though a pre-climax historical trivia detour created a steep late retention drop. |
-| ep519 | Mission Files | statement, story | 993 | 47% | 71.8% | 130% | 0 | Cannonball asteroid impact topic sustained steady retention (71.78% AVP, 1.300 at10) and 993 views at 29.5h, though a static observational hook held engaged share below median at 47.2%. |
-| ep423 | Scale Breaker | statement, story | 1137 | 50% | 63.5% | 123% | 5 | Sharp scale contrast hook drove 1,137 views at 27.1h and 50.5% engaged share, but restating the premise in the finale caused late drop-off (AVP 63.53%) with zero comments. |
-| ep553 | Space Got Weird | statement, mystery | 1223 | 50% | 74.6% | 118% | 0 | Intrigue-driven scandal statement hook propelled high early velocity (1,223 views at 24.1h) and 74.57% AVP, but a closed retrospective conclusion generated zero comments. |
-| ep530 | Mission Files | statement, story | 1027 | 43% | 61.6% | 112% | 0 | Apollo moonquake mystery achieved steady reach (1,027 views at 29.5h) and solid likes (2.08/100), but a slow setup and purely factual resolution lowered engaged share (42.6%) and stalled comments. |
-| ep529 | Mission Files | statement, story | 1167 | 50% | 74.4% | 120% | 1 | Interpersonal conflict hook ('NASA kicked a pilot off') combined with seamless loop pacing drove top-tier reach (1,167 views at 27.1h), 50.5% engaged share, and 2.38 likes/100. |
-| ep578 | Mission Files | statement, record | 5 | – | – | – | – | Blistering Mercury travel stat hook stalled in feed distribution with only 5 views at 24.0h; full retention analytics are unknown. |
-| ep440 | Space Myths, Busted | statement, myth_vs_fact | 1170 | – | – | – | – | Myth-busting speech hook achieved 1,170 views at 29.5h, though repeating earlier statistics before the finale softened like conversion (1.62/100); full retention analytics are unknown. |
-| ep434 | Space Got Weird | statement, scale_ladder | 565 | – | – | – | – | Spoken hook decoupled from on-screen text delayed narrative payoff, cutting early reach to 565 views at 26.8h compared to 1,000+ peer benchmarks; retention analytics are unknown. |
+| ep417 | The Universe Is Terrifying | number, record | 1344 | 41% | 70.6% | 116% | 0 | Strong mid-script retention was dragged down by low engaged share from an abstract number-based hook and an anticlimactic ending. |
+| ep422 | Space Got Weird | statement, myth_vs_fact | 987 | 45% | 61.2% | 118% | 1 | Good end-retention loop, but opening with an abstract ratio delayed visual intrigue and lowered initial engaged share. |
+| ep568 | The Universe Is Terrifying | statement, mystery | 911 | 50% | 76.7% | 126% | 2 | Strong middle retention and high likes per 100 were undercut by a late historical flashback detour before the climax. |
+| ep519 | Mission Files | statement, story | 993 | 47% | 71.8% | 130% | 0 | High engaged share, but a static opening statement led to weak early retention in the first 5 seconds. |
+| ep423 | Scale Breaker | statement, story | 1137 | 50% | 63.5% | 123% | 5 | Excellent mid-script pacing and hook contrast, but restating the conclusion at the end hurt rewatch retention. |
+| ep553 | Space Got Weird | statement, mystery | 1223 | 50% | 74.6% | 118% | 0 | Strong initial hook and mid-video hold drove high reach, but repeating the final line failed to generate rewatches. |
+| ep530 | Mission Files | statement, story | 1027 | 43% | 61.6% | 112% | 0 | Solid view velocity and likes, but full narrative resolution with no open question resulted in zero viewer comments. |
+| ep529 | Mission Files | statement, story | 1167 | 50% | 74.4% | 120% | 1 | Conflict-driven hook and smooth loop drove high views per hour and strong likes per 100. |
+| ep578 | Mission Files | statement, record | 5 | – | – | – | – | – |
+| ep440 | Space Myths, Busted | statement, myth_vs_fact | 1170 | – | – | – | – | Strong initial hook velocity, but trailing likes and lower engagement due to a redundant final summary beat. |
+| ep434 | Space Got Weird | statement, scale_ladder | 565 | – | – | – | – | Decoupled audio line and text hook delayed topic payoff, dropping early retention and views per hour. |
 
 ## Log
 
@@ -307,3 +306,4 @@ contradiction.
 - 2026-12-09: Reviewed ep516, ep491, ep417, ep422, ep568, ep519, ep423, ep553, ep530, and ep529; refined hypotheses on conflict hooks, trimming mid-script trivia, and using open debate prompts to drive comments.
 - 2026-12-10: Promoted 'Immediate Action Hooks' to a rule after abstract numeric and mission-based openings (ep417, ep422) failed to stop scrollers compared to sensory hooks (ep544, ep491).
 - 2026-12-10: Logged diagnoses for ep417–ep434, confirming that interpersonal conflict drives high reach while decoupled on-screen hooks and pre-climax trivia detours trigger severe drops.
+- 2026-12-10: Analyzed performance diagnostics for 10 recent Shorts (ep417–ep434) to evaluate hook alignment, late flashback retention drops, and incomplete loop structures.

@@ -1,0 +1,221 @@
+id: ep597
+title: The Invisible Gravity Pockets Hiding in Space
+series: Space Got Weird
+format: v3
+description: Every orbiting planet creates five gravitational balance pockets where objects hover in stability. From tiny
+  trojan asteroids to companion moons, these cosmic perches hide across our solar system.
+sources:
+- https://en.wikipedia.org/wiki/Lagrange_point
+- http://math.ucr.edu/home/baez/lagrange.html
+- https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/home-on-lagrange/
+- https://arxiv.org/abs/1910.07466
+hashtags:
+- '#space'
+- '#astronomy'
+- '#jupiter'
+tags:
+- lagrange points
+- gravity
+- trojan asteroids
+- jupiter
+- earth
+- orbital mechanics
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Five invisible gravity pockets follow Earth around the Sun.
+  emphasis:
+  - invisible gravity pockets
+  - follow Earth
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lagrange_points2.png/1920px-Lagrange_points2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Lagrange points2.png
+      credit: User:Xander89
+      license: CC BY 3.0
+      url: https://commons.wikimedia.org/wiki/File:Lagrange_points2.png
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Gravity and centrifugal force balance, creating cosmic parking spots.
+  emphasis:
+  - centrifugal force
+  - parking spots
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/RochePotential.jpg/960px-RochePotential.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: RochePotential.jpg
+      credit: Marc van der Sluys
+      license: CC BY 2.5
+      url: https://commons.wikimedia.org/wiki/File:RochePotential.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Earth guides an asteroid named 2020 XL5 sixty degrees ahead.
+  emphasis:
+  - 2020 XL5
+  - sixty degrees ahead
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Illustration_of_Trojan_Asteroid_2020_XL5.jpg/3840px-Illustration_of_Trojan_Asteroid_2020_XL5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Illustration of Trojan Asteroid 2020 XL5.jpg
+      credit: 'NOIRLab/NSF/AURA/J. da Silva/Spaceengine
+
+
+        Acknowledgment: M. Zamani (NSF’s NOIRLab)'
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Illustration_of_Trojan_Asteroid_2020_XL5.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.25
+    focus_y: 0.75
+    box:
+    - 0.0
+    - 0.45
+    - 0.55
+    - 1.0
+    card:
+      kind: fact
+      big: 2020 XL5
+      small: Earth trojan asteroid
+- text: Mars traps its own asteroid, Eureka, at a trailing point.
+  emphasis:
+  - Mars
+  - Eureka
+  sfx: whoosh
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 5261 Eureka
+      small: Mars trojan asteroid
+    motion: zoom_in
+- text: At Saturn, the moon Tethys shares its orbit with two companion moons.
+  emphasis:
+  - Tethys
+  - two companion moons
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Saturn_%26_Tethys_-_May_27_2015_%2835431723865%29.jpg/960px-Saturn_%26_Tethys_-_May_27_2015_%2835431723865%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Saturn & Tethys - May 27 2015 (35431723865).jpg
+      credit: Kevin Gill from Los Angeles, CA, United States
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:Saturn_%26_Tethys_-_May_27_2015_(35431723865).jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.69
+    focus_y: 0.72
+    card:
+      kind: fact
+      big: Tethys
+      small: Saturnian moon system
+- text: Telesto balances sixty degrees ahead, and Calypso trails sixty degrees behind.
+  emphasis:
+  - Telesto
+  - Calypso
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/9/97/Telesto_N1507754980_2_crop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Telesto N1507754980 2 crop.png
+      credit: NASA/JPL-Caltech/SSI
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Telesto_N1507754980_2_crop.png
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.55
+    focus_y: 0.5
+    box:
+    - 0.18
+    - 0.1
+    - 0.95
+    - 0.9
+- text: Then comes Jupiter, taking this phenomenon to a massive scale.
+  emphasis:
+  - Jupiter
+  - massive scale
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jupiter%2C_image_taken_by_NASA%27s_Hubble_Space_Telescope%2C_June_2019_-_Edited.jpg/1280px-Jupiter%2C_image_taken_by_NASA%27s_Hubble_Space_Telescope%2C_June_2019_-_Edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Jupiter, image taken by NASA's Hubble Space Telescope, June 2019 - Edited.jpg
+      credit: NASA, ESA, and A. Simon (NASA Goddard), edited by PlanetUser
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Jupiter,_image_taken_by_NASA%27s_Hubble_Space_Telescope,_June_2019_-_Edited.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It locks swarms of trojan asteroids into these stable zones.
+  emphasis:
+  - swarms
+  - trojan asteroids
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/PIA16211_Trojan_Colors_Revealed_%28Artist%27s_Concept%29.tif/lossy-page1-1920px-PIA16211_Trojan_Colors_Revealed_%28Artist%27s_Concept%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: PIA16211 Trojan Colors Revealed (Artist's Concept).tif
+      credit: NASA/JPL-Caltech
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:PIA16211_Trojan_Colors_Revealed_(Artist%27s_Concept).tif
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: Trojans
+      small: Lagrange asteroid swarms
+- text: Every orbiting world in space creates these invisible gravity pockets.
+  emphasis:
+  - Every orbiting world
+  - gravity pockets
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: PERFECT GRAVITATIONAL BALANCE

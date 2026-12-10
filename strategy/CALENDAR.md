@@ -113,11 +113,11 @@ unexplained, not alien.
 | 2026-12-03 | T Coronae Borealis (1946): a 'Blaze Star' that is currently priming for a massive, naked-eye explosion — done (ep568) | The Universe Is Terrifying | Highly trending as astronomers track a pre-eruption dip signaling an imminent nova event. |
 | 2026-12-04 | NGC 6164 (2024): a glowing nebula dubbed the 'Dragon's Egg' that was blasted into space when a massive star swallowed its sibling — dropped (ep576) | Space Got Weird | Featured on NASA's Astronomy Picture of the Day as 'The Dragon's Egg' |
 | 2026-12-05 | MESSENGER (2004): survived 800-degree solar heat behind a ceramic cloth shield to discover billions of tons of water ice on scorching Mercury — done (ep578) | Mission Files | Featured on NASA's Astronomy Picture of the Day highlighting the spacecraft's historic orbital mission at Mercury. |
-| 2026-12-08 | Carina Nebula (1751): a massive stellar nursery four times larger than Orion where supergiant stars carve out light-years-tall dust pillars | Scale Breaker | NASA's Roman Space Telescope just released its first images, including a massive billion-pixel mosaic of the Carina Nebula Complex. |
+| 2026-12-08 | Carina Nebula (1751): a massive stellar nursery four times larger than Orion where supergiant stars carve out light-years-tall dust pillars — making (ep599) | Scale Breaker | NASA's Roman Space Telescope just released its first images, including a massive billion-pixel mosaic of the Carina Nebula Complex. |
 | 2026-12-08 | Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy — parked (ep595) | The Universe Is Terrifying | NASA's Roman Space Telescope released new calibration images capturing blinking variable stars across the Large Magellanic Cloud. |
 | 2026-12-09 | Gaia (spacecraft) (2013): a billion-star surveyor with optics so absurdly sharp it can measure the width of a human hair from 600 miles away — dropped (ep587) | Scale Breaker | Featured on NASA's Astronomy Picture of the Day after detecting thousands of candidate exoplanets. |
 | 2026-12-09 | Nancy Grace Roman (1959): NASA's first female executive was told women had no future in astronomy before she pioneered the Hubble Space Telescope — done (ep588) | Mission Files | Trending on Wikipedia with nearly 30,000 pageviews in a single day. |
-| 2026-12-10 | Chandra X-ray Observatory (1999): its mirrors are polished so extraordinarily smooth that if scaled to the size of Earth, the tallest bump would be under six feet high | Scale Breaker | NASA's Chandra observatory is in the news after confirming the tightest-orbiting supermassive black hole pair ever discovered in the early universe. |
+| 2026-12-10 | Chandra X-ray Observatory (1999): its mirrors are polished so extraordinarily smooth that if scaled to the size of Earth, the tallest bump would be under six feet high — making (ep600) | Scale Breaker | NASA's Chandra observatory is in the news after confirming the tightest-orbiting supermassive black hole pair ever discovered in the early universe. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -424,7 +424,7 @@ unexplained, not alien.
 - Pluto (2015): as the dwarf planet moves farther from the Sun, its entire atmosphere cools down and freezes onto its surface — done (ep585)
 - Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun — parked (ep521)
 - Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds — parked (ep523)
-- Lagrange point (1772): invisible gravitational balance pockets where spacecraft can hover permanently without burning any fuel — making (ep597)
+- Lagrange point (1772): invisible gravitational balance pockets where spacecraft can hover permanently without burning any fuel — done (ep597)
 
 ### Near Misses
 
@@ -515,4 +515,4 @@ unexplained, not alien.
 - Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat — parked (ep526)
 - Moon (1969): despite glowing bright white in the night sky, the Moon's surface is actually as dark and reflective as worn asphalt — done (ep589)
 - Galileo Galilei (1609): Galileo did not invent the telescope, but was simply among the first to turn an existing Dutch spyglass toward the night sky — done (ep592)
-- Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth — making (ep598)
+- Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth — parked (ep598)

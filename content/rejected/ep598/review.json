@@ -1,0 +1,165 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-10T17:22:00+05:30",
+      "check": {
+        "duration": 30.77,
+        "words": 89,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -3.0,
+        "warnings": [],
+        "speech_differences": [
+          "'brake' heard as 'break' after 'like a cosmic'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Clear premise and text overlay grab attention quickly.",
+        "clarity": "Explains differential gravity simply across steps.",
+        "payoff": "Connects tidal physics well to planetary dynamics.",
+        "visuals": "Some diagrams contain dense text that is hard to read.",
+        "loop": "Seamless transition back to the opening statement."
+      },
+      "frames": [
+        {
+          "beat": 7,
+          "problem": "Dense vintage chart is mostly illegible text on mobile screens."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Provides a clearer step-by-step physical explanation of a common phenomenon than recent episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-10T17:23:43+05:30",
+      "check": {
+        "duration": 30.77,
+        "words": 89,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -3.0,
+        "warnings": [],
+        "speech_differences": [
+          "'brake' heard as 'break' after 'like a cosmic'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 3,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "presents an intriguing physical paradox right away",
+        "clarity": "differential gravity explanation becomes slightly convoluted mid-script",
+        "payoff": "concludes with secondary facts rather than a single satisfying reveal",
+        "visuals": "includes technical diagrams with text that is hard to read on phones",
+        "loop": "connects the final line cleanly back to the opening statement"
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "shows a dense technical map with illegible text"
+        },
+        {
+          "beat": 7,
+          "problem": "displays a complex mathematical diagram unsuited for mobile"
+        },
+        {
+          "beat": 8,
+          "problem": "contains visible frame catalog text in the lower corner"
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 4: It pulls Earth's solid center harder than the far ocean.",
+        "Beat 5: Earth shifts forward, creating a second ocean bulge behind."
+      ],
+      "better_than_last": "Explains a complex mechanical process step-by-step better than recent episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-10T17:27:53+05:30",
+      "check": {
+        "duration": 29.43,
+        "words": 88,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.3,
+        "warnings": [],
+        "speech_differences": [
+          "'brake' heard as 'break' after 'like a cosmic'",
+          "'gravitational' heard as '(nothing)' after 'farther into space'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wellcome Collection",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Presents an engaging, counterintuitive puzzle in the opening seconds.",
+        "clarity": "Explains the differential gravity mechanism in simple, clear steps.",
+        "payoff": "Connecting the bulges to day length and lunar drift delivers a solid conclusion.",
+        "visuals": "Several diagrams appear small and boxed against dark backgrounds.",
+        "loop": "Last sentence smoothly bridges back to the premise in beat one."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Explains the physics behind a familiar everyday phenomenon more directly than recent history-focused episodes.",
+      "judge": "gemini-3.8-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: visuals",
+  "rejected_at": "2026-12-10T17:27:53+05:30"
+}
