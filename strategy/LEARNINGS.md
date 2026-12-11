@@ -10,11 +10,11 @@ Recompute daily and after each Short's 24- and 72-hour reviews, over Shorts with
 
 | Measure | Where it comes from | Channel median | Target |
 |---|---|---|---|
-| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 49% | 70%+; under 60% rarely takes off |
-| Average percentage viewed | `analytics.averageViewPercentage` | 72.3% | 80%+ (loops can push it past 100%) |
+| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 50% | 70%+; under 60% rarely takes off |
+| Average percentage viewed | `analytics.averageViewPercentage` | 73.7% | 80%+ (loops can push it past 100%) |
 | Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 120% | rising week over week |
 | Subscribers per 1,000 views | `subscribersGained` / `views` | 0.0 | 2+ |
-| Likes per 100 views | `likes` / `views` | 1.9 | 4+ |
+| Likes per 100 views | `likes` / `views` | 2.0 | 4+ |
 
 ## Rules we've proven
 
@@ -37,11 +37,12 @@ each promoted on two Shorts; their evidence is kept below.)
 
 At most 8. Each is tested against the current rules on comparable Shorts before it becomes a rule.
 
-- Match the first spoken line directly to the on-screen text hook word-for-word to prevent cognitive friction and early bounce (tested in ep434).
-- Cut historical flashback beats and paper citations placed right before the climax to prevent 20%+ retention drops between midpoint and end (supported by ep568, ep463).
+- Conclude scripts with an explicit debate prompt or unresolved question rather than a closed factual recap to convert high resonance into comments (supported by ep423, ep463, ep467, ep588).
+- Match the first spoken line directly to the on-screen text hook word-for-word to prevent cognitive friction and delayed payoff (supported by ep434).
+- End seamless loops on an open setup phrase rather than verbatim repeating the opening hook sentence to prevent viewer swipe-out at the finish (supported by ep423, ep553).
+- Cut historical flashback beats and paper citations placed right before the climax to prevent steep retention drops between midpoint and end (supported by ep463, ep568).
 - Frame opening hooks around an active interpersonal or mission conflict (e.g., 'NASA kicked a pilot off') to maximize early distribution velocity (supported by ep529).
-- Conclude scripts with an explicit debate prompt or unresolved question rather than a closed factual recap to convert high resonance into comments (supported by ep463, ep467).
-- Immediately deliver on the hook's specific promise in beat 2 instead of inserting generic setup sentences to prevent early drop-off.
+- Immediately deliver on the hook's specific promise in beat 2 instead of inserting generic setup sentences to prevent early drop-off (supported by ep434, ep519).
 
 ## Scoreboard
 
@@ -86,17 +87,18 @@ contradiction.
 | ep491 | Scale Breaker | statement, scale_ladder | 661 | 56% | 101.4% | 160% | 0 | – |
 | ep417 | The Universe Is Terrifying | number, record | 1344 | 41% | 70.3% | 116% | 0 | – |
 | ep422 | Space Got Weird | statement, myth_vs_fact | 987 | 45% | 61.0% | 118% | 1 | – |
-| ep568 | The Universe Is Terrifying | statement, mystery | 911 | 50% | 76.5% | 126% | 2 | Strong mid-script escalation sustained retention (0.59 at 50%), but a late historical trivia detour in beat 5 dropped retention by 22 points before the climax. |
-| ep519 | Mission Files | statement, story | 993 | 48% | 70.9% | 129% | 0 | Static opening statement caused early swipe-away at 5% (1.091), though mid-pacing recovered to reach 993 early views at 29.5h. |
-| ep423 | Scale Breaker | statement, story | 1137 | 51% | 63.4% | 123% | 5 | Contrast scale hook and mid-pacing peaked well above median (0.765 at 50%), but a redundant wrap-up beat dropped final retention and generated 0 comments. |
-| ep553 | Space Got Weird | statement, mystery | 1223 | 50% | 77.6% | 120% | 0 | Scandal mystery hook drove strong early distribution (1,223 views at 24.1h), but a verbatim repeated final line failed to stimulate seamless loops. |
-| ep530 | Mission Files | statement, story | 1027 | 43% | 64.0% | 113% | 0 | Lunar tremor hook captured high early hold (1.355 at 5%), but an over-resolved reveal capped feed share at 0.74 with limited rewatches. |
-| ep529 | Mission Files | statement, story | 1167 | 51% | 73.7% | 119% | 1 | Conflict hook delivered high early reach (1,167 views at 27.1h) and 2.4 likes/100, but an explanatory closing summary collapsed end retention to 0.261. |
+| ep568 | The Universe Is Terrifying | statement, mystery | 911 | 50% | 76.5% | 126% | 2 | – |
+| ep519 | Mission Files | statement, story | 993 | 48% | 70.9% | 129% | 0 | Weak static opening hook depressed 5% retention, but strong narrative pacing lifted engaged share well above median. |
+| ep423 | Scale Breaker | statement, story | 1137 | 51% | 63.4% | 123% | 5 | Strong contrast hook and mid-script pacing held attention, but a redundant recap ending caused a steep drop in final retention. |
+| ep553 | Space Got Weird | statement, mystery | 1223 | 50% | 77.6% | 120% | 0 | Intriguing lunar scandal hook drove strong feed share and reach, but verbatim hook repetition at the end prevented rewatches. |
+| ep530 | Mission Files | statement, story | 1027 | 43% | 64.0% | 113% | 0 | Mystery moonquake hook sustained strong mid-point retention, but an abrupt closure without an unfinished loop transition limited reach. |
+| ep529 | Mission Files | statement, story | 1167 | 51% | 73.7% | 119% | 1 | Interpersonal conflict hook drove above-median likes, but an explanatory closing summary gave too much closure and slashed end retention. |
 | ep578 | Mission Files | statement, record | 5 | 20% | 186.5% | – | 0 | – |
-| ep440 | Space Myths, Busted | statement, myth_vs_fact | 1170 | 54% | 87.1% | 136% | 2 | Neil Armstrong myth hook beat view velocity medians (1,170 views at 29.5h), but repeating beat 2's stat in the final beat diluted engagement. |
-| ep434 | Space Got Weird | statement, scale_ladder | 565 | 46% | 61.1% | 115% | 0 | Mismatch between text hook ('42-YEAR LONG NIGHTS') and spoken setup delayed payoff to beat 7, cutting early reach to 565 views at 26.8h. |
-| ep463 | Space Myths, Busted | statement, scale_ladder | 1082 | – | – | – | – | Scale ladder achieved 1,082 early views and 2.3 likes/100, but pausing for a 1916 academic citation killed comment debate. |
-| ep467 | Scale Breaker | statement, mystery | 927 | – | – | – | – | Visual awe produced an exceptional 3.5 likes/100, but a passive observational closing beat left comments at zero. |
+| ep440 | Space Myths, Busted | statement, myth_vs_fact | 1170 | 54% | 87.1% | 136% | 2 | Historical myth-busting hook drove solid view velocity, but a repetitive final stat beat diluted engagement and rewatches. |
+| ep434 | Space Got Weird | statement, scale_ladder | 565 | 46% | 61.1% | 115% | 0 | Decoupling the on-screen hook from the opening spoken line delayed payoff, dropping view velocity far below channel medians. |
+| ep463 | Space Myths, Busted | statement, scale_ladder | 1082 | – | – | – | – | Scale-ladder progression drove solid reach and likes, but textbook paper citations and a reassuring finish prevented comments. |
+| ep467 | Scale Breaker | statement, mystery | 927 | – | – | – | – | Striking visual mystery yielded exceptional likes (3.5 per 100), but a passive observational ending resulted in zero comments. |
+| ep588 | Mission Files | contradiction, mystery | 1064 | – | – | – | – | Narrative arc drove top-tier early velocity and likes (2.8 per 100), but a tidy resolution left no friction to provoke viewer comments. |
 
 ## Log
 
@@ -309,3 +311,4 @@ contradiction.
 - 2026-12-10: Analyzed performance diagnostics for 10 recent Shorts (ep417–ep434) to evaluate hook alignment, late flashback retention drops, and incomplete loop structures.
 - 2026-12-11: Updated learning playbook with recent short reviews, emphasizing strict adherence to seamless loops and removal of mid-script historical trivia.
 - 2026-12-11: Updated performance reviews for ep568-ep467, recomputed 10-Short medians, and refined hypotheses regarding hook-text synchronicity and pre-climax historical detours.
+- 2026-12-11: Updated hypothesis evidence across 10 newly reviewed Shorts, noting how closed resolutions suppress comment interaction and verbatim hook repetition hurts rewatch retention.
