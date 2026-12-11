@@ -1,106 +1,165 @@
 {
-  "updated_at": "2026-12-11T11:08:03+05:30",
+  "updated_at": "2026-12-11T17:11:06+05:30",
   "day": 71,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M9HSJ049XKK0B0TPD5TSXE0R",
+    "id": "ta-01M9JE552R927JTKX29TT877WR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-11T11:05:13+05:30",
-    "started_at_utc": "2026-12-11T05:35:13+00:00",
-    "seconds": 170
+    "started_at": "2026-12-11T17:05:17+05:30",
+    "started_at_utc": "2026-12-11T11:35:17+00:00",
+    "seconds": 350
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.4
+      "seconds": 2.2
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "165 posts",
-      "seconds": 2.6
+      "detail": "167 posts",
+      "seconds": 1.5
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep483 to 'The Universe Is Terrifying'; added ep565 to 'Mission Files'",
-      "seconds": 5.5
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 4.9
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep434 language en/None -> en; ep440 language en/None -> en",
-      "seconds": 1.5
+      "detail": "every live Short is in English",
+      "seconds": 0.5
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep463 at 24 h: level with the channel's earlier Shorts at this age: 1082 views against a median of 917 (1.2x); ep467 at 24 h: level with the channel's earlier Shorts at this age: 927 views against a median of 922 (1.0x); ep529 at 72 h: level with the channel's earlier Shorts at this age: 1187 views against a median of 1016 (1.2x); ep530 at 72 h: level with the channel's earlier Shorts at this age: 1073 views against a median of 1018 (1.1x); learnings: Updated learning playbook with recent short reviews, emphasizing strict adherence to seamless loops and removal of mid-script historical trivia.",
-      "seconds": 106.8
+      "detail": "ep483 at 6 h: ahead of the channel's earlier Shorts at this age: 984 views against a median of 719 (1.4x); ep565 at 6 h: level with the channel's earlier Shorts at this age: 682 views against a median of 729 (0.9x)",
+      "seconds": 3.8
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 6.8
+      "seconds": 5.1
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "158 subscribers",
+      "seconds": 11.5
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Updated performance reviews for ep568-ep467, recomputed 10-Short medians, and refined hypotheses regarding hook-text synchronicity and pre-climax historical detours.",
+      "seconds": 71.0
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 2.6
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "1 added",
+      "seconds": 66.7
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "3 added",
+      "seconds": 124.4
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-071.md",
+      "seconds": 3.2
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "name": "preflight ep480",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.2
+      "seconds": 0.6
     },
     {
       "name": "preflight ep535",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.2
+      "seconds": 0.6
+    },
+    {
+      "name": "preflight ep599",
+      "ok": true,
+      "detail": "video downloads whole (16 MB in 1 s)",
+      "seconds": 0.9
+    },
+    {
+      "name": "preflight ep600",
+      "ok": true,
+      "detail": "video downloads whole (10 MB in 1 s)",
+      "seconds": 1.2
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 8.3
+      "seconds": 2.5
     },
     {
-      "name": "schedule ep599",
+      "name": "start ep601",
       "ok": true,
-      "detail": "2026-12-11T12:30:00-05:00",
-      "seconds": 0.5
+      "detail": "Jupiter (2007): for decades we called Jupiter our 'cosmic vacuum cleaner', but supercomputers revealed it hurls just as many lethal comets toward Earth as it blocks",
+      "seconds": 2.2
     },
     {
-      "name": "schedule ep600",
+      "name": "publish",
       "ok": true,
-      "detail": "2026-12-12T12:30:00-05:00",
-      "seconds": 0.4
+      "detail": "",
+      "seconds": 2.4
     }
   ],
   "errors": [],
   "owner_action": [],
-  "notes": [],
+  "notes": [
+    "Buffer is full (10 queued); 38 waiting",
+    "Buffer is full (10 queued); 38 waiting"
+  ],
   "inventory": {
     "total": 48,
     "in_buffer": 10,
     "waiting": 38,
     "target": 14,
     "making": [],
-    "remote": []
+    "remote": [
+      "ep601"
+    ]
   },
   "queue": [
     {
@@ -385,54 +444,51 @@
     }
   ],
   "made": [],
-  "spawned": [],
-  "in_cloud": [],
-  "published": [
+  "spawned": [
     {
-      "id": "ep599",
-      "title": "The Most Crowded Neighborhood in Space",
-      "due_at": "2026-12-11T12:30:00-05:00"
-    },
-    {
-      "id": "ep600",
-      "title": "The Telescope Mirrors Flatter Than Earth",
-      "due_at": "2026-12-12T12:30:00-05:00"
+      "id": "ep601",
+      "topic": "Jupiter (2007): for decades we called Jupiter our 'cosmic vacuum cleaner', but supercomputers revealed it hurls just as many lethal comets toward Earth as it blocks",
+      "call_id": "fc-01M9JEG3WRYZSQ960J8MS8S4CZ"
     }
   ],
+  "in_cloud": [
+    {
+      "id": "ep601",
+      "topic": "Jupiter (2007): for decades we called Jupiter our 'cosmic vacuum cleaner', but supercomputers revealed it hurls just as many lethal comets toward Earth as it blocks",
+      "spawned_at": "2026-12-11T17:10:59+05:30"
+    }
+  ],
+  "published": [],
   "live": 157,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 5,
+    "calls": 3,
     "by_model": {
-      "gemini-3.8-flash": 2,
-      "gemini-3-flash-preview": 2,
-      "gemini-3.5-flash-lite": 1
+      "gemini-3.7-flash": 3
     },
-    "out_of_quota": [
-      "gemini-3-flash-preview",
-      "gemini-3.5-flash",
-      "gemini-3.6-flash",
-      "gemini-3.7-flash",
-      "gemini-3.8-flash",
-      "gemini-flash-latest"
-    ]
+    "out_of_quota": []
   },
   "renders": {
     "modal": 0,
     "runner": 0
   },
-  "daily_done": "2026-12-10",
+  "daily_done": "2026-12-11",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 5.94,
+    "metered": 5.97,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": null,
+  "capacity": {
+    "cloud": 183,
+    "runner": 0,
+    "runner_minutes": 0,
+    "modal_credit_left": 22.03
+  },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 30,
+  "open_topics": 33,
   "parked_topics": 43
 }

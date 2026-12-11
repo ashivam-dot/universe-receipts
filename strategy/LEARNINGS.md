@@ -37,10 +37,10 @@ each promoted on two Shorts; their evidence is kept below.)
 
 At most 8. Each is tested against the current rules on comparable Shorts before it becomes a rule.
 
-- Match the first spoken line exactly to the on-screen text hook word-for-word to prevent cognitive friction and early bounce.
-- Frame opening hooks around an active interpersonal or mission conflict (e.g., 'NASA kicked a pilot off') to maximize early distribution velocity.
-- Cut mid-script procedural detours or historical trivia (flashbacks) before the final beat to prevent 20%+ retention drops just before the finish.
-- Conclude scripts with an explicit debate prompt (e.g., 'vandalism or tribute?') rather than a closed factual recap to convert viewers into comments.
+- Match the first spoken line directly to the on-screen text hook word-for-word to prevent cognitive friction and early bounce (tested in ep434).
+- Cut historical flashback beats and paper citations placed right before the climax to prevent 20%+ retention drops between midpoint and end (supported by ep568, ep463).
+- Frame opening hooks around an active interpersonal or mission conflict (e.g., 'NASA kicked a pilot off') to maximize early distribution velocity (supported by ep529).
+- Conclude scripts with an explicit debate prompt or unresolved question rather than a closed factual recap to convert high resonance into comments (supported by ep463, ep467).
 - Immediately deliver on the hook's specific promise in beat 2 instead of inserting generic setup sentences to prevent early drop-off.
 
 ## Scoreboard
@@ -57,46 +57,46 @@ contradiction.
 | ep391 | Space Got Weird | statement, mystery | – | 49% | 114.9% | 164% | 2 | published while YouTube held the whole channel back; not evidence |
 | ep395 | Space Got Weird | statement, record | – | 43% | 120.4% | 163% | 0 | published while YouTube held the whole channel back; not evidence |
 | ep396 | Space Got Weird | statement, story | – | 54% | 64.9% | 115% | 0 | published while YouTube held the whole channel back; not evidence |
-| ep487 | Mission Files | statement, myth_vs_fact | 161 | 44% | 87.4% | 136% | 0 | Good topic selection but suboptimal mid-script escalation limits feed distribution. |
-| ep412 | Space Got Weird | statement, mystery | 292 | 50% | 77.0% | 126% | 0 | Solid mystery hook and pacing maintain stable view accumulation. |
-| ep413 | Mission Files | statement, mystery | 144 | 49% | 78.0% | 125% | 0 | Clear narrative arc holds baseline audience retention. |
-| ep494 | Mission Files | statement, record | 239 | 44% | 63.2% | 113% | 0 | Strong physics premise drives solid early reach. |
-| ep414 | Mission Files | statement, record | 160 | 44% | 87.8% | 139% | 0 | Effective scale hook ensures steady performance. |
-| ep409 | Scale Breaker | statement, scale_ladder | 135 | 49% | 57.6% | 112% | 0 | Interesting triangle geometry hook holds baseline viewership. |
-| ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 94.3% | 144% | 4 | High-stakes NASA disaster hook accelerates discovery and engagement. |
-| ep429 | Mission Files | statement, mystery | 995 | 49% | 75.4% | 124% | 0 | Strong tension narrative keeps view velocity high. |
-| ep460 | Mission Files | statement, story | 90 | 34% | 62.2% | 113% | 0 | Weaker statement hook and pacing lead to lower engaged share. |
-| ep442 | Scale Breaker | statement, story | 870 | 48% | 69.6% | 126% | 1 | Sensory curiosity hook drives strong audience retention and likes. |
-| ep513 | Space Got Weird | statement, mystery | 860 | 48% | 113.6% | 170% | 0 | Unique visual discovery hook pushes average view percentage past 100%. |
-| ep472 | Mission Files | statement, myth_vs_fact | 108 | 49% | 58.8% | 118% | 1 | Art pastels angle sustains steady baseline viewership. |
-| ep512 | Mission Files | statement, mystery | 110 | 49% | 75.0% | 120% | 0 | Policy mystery hook maintains consistent daily views. |
-| ep450 | Scale Breaker | statement, mystery | 10 | 50% | 59.2% | – | 0 | Delayed release or low distribution leaves early views stranded. |
-| ep451 | The Universe Is Terrifying | statement, mystery | 1012 | 42% | 73.4% | 116% | 0 | High-stakes star dimming hook captures exceptional like volume. |
-| ep495 | Space Got Weird | statement, story | 1130 | 45% | 66.8% | 112% | 0 | Quirky legal meteorite premise secures strong discovery views. |
-| ep457 | Space Got Weird | contradiction, myth_vs_fact | 1464 | 49% | 92.2% | 126% | 0 | Myth-busting Apollo hook drives high view velocity and retention. |
-| ep466 | The Universe Is Terrifying | statement, mystery | 844 | 44% | 89.0% | 135% | 2 | Eerie audio premise hooks listeners for strong late retention. |
-| ep468 | Space Myths, Busted | statement, mystery | 1251 | 46% | 87.2% | 133% | 0 | North star mystery hook delivers solid distribution and high likes. |
-| ep544 | Scale Breaker | statement, story | 146 | 54% | 65.8% | 111% | 0 | Massive scale hook captures curiosity despite slower early reach. |
-| ep510 | Mission Files | statement, mystery | 1309 | 54% | 60.6% | 118% | 1 | Absurd astronaut action hook ensures high distribution and engagement. |
-| ep475 | Mission Files | statement, story | 43 | 39% | 86.6% | 129% | 0 | Delayed reach buildup keeps total view count modest. |
-| ep515 | Mission Files | statement, record | 1175 | 50% | 62.7% | 121% | 1 | Dramatic Mars landing hook drives strong view velocity. |
-| ep482 | Scale Breaker | statement, story | 958 | 43% | 104.3% | 154% | 1 | Cosmic pull hook generates exceptional average view percentage. |
-| ep562 | Space Got Weird | statement, record | 1078 | 50% | 59.5% | 119% | 0 | Heist-style satellite retrieval hook maintains strong view velocity. |
-| ep516 | Mission Files | statement, scale_ladder | 1038 | 54% | 50.7% | 111% | 1 | Bouncing Mars spacecraft hook achieves robust distribution. |
-| ep491 | Scale Breaker | statement, scale_ladder | 661 | 56% | 101.4% | 160% | 0 | Multiple sunrise hook drives high engaged share and rewatches. |
-| ep417 | The Universe Is Terrifying | number, record | 1344 | 41% | 70.3% | 116% | 0 | Tragic shuttle flaw hook yields strong overall viewership. |
-| ep422 | Space Got Weird | statement, myth_vs_fact | 987 | 45% | 61.0% | 118% | 1 | Saturn energy radiation hook holds steady baseline metrics. |
-| ep568 | The Universe Is Terrifying | statement, mystery | 911 | 50% | 76.5% | 126% | 2 | Naked-eye explosion hook sustains strong mid-script escalation. |
-| ep519 | Mission Files | statement, story | 993 | 47% | 70.9% | 129% | 0 | Asteroid bombing hook achieves solid view velocity and high engaged share. |
-| ep423 | Scale Breaker | statement, story | 1137 | 50% | 63.4% | 123% | 5 | Compact black hole scale hook delivers exceptional mid-point retention. |
-| ep553 | Space Got Weird | statement, mystery | 1223 | 50% | 77.6% | 120% | 0 | Moon statue mystery hook successfully drives high feed share. |
-| ep530 | Mission Files | statement, story | 1027 | 43% | 64.0% | 113% | 0 | Lunar tremor mystery hook outperforms peer early reach. |
-| ep529 | Mission Files | statement, story | 1167 | 51% | 73.7% | 119% | 1 | Pilot firing hook captures immediate attention and high likes. |
-| ep578 | Mission Files | statement, record | 5 | 20% | 186.5% | – | 0 | Brand new upload shows very low early views. |
-| ep440 | Space Myths, Busted | statement, myth_vs_fact | 1170 | 54% | 87.1% | 136% | 2 | Armstrong speech hook drives strong view velocity. |
-| ep434 | Space Got Weird | statement, scale_ladder | 565 | 46% | 61.1% | 115% | 0 | Sideways orbit hook suffers from delayed payoff and lower reach. |
-| ep463 | Space Myths, Busted | statement, scale_ladder | 1082 | – | – | – | – | Black hole edge hook delivers strong like ratios. |
-| ep467 | Scale Breaker | statement, mystery | 927 | – | – | – | – | Ring mountain visual awe drives top-tier like rates. |
+| ep487 | Mission Files | statement, myth_vs_fact | 161 | 44% | 87.4% | 136% | 0 | – |
+| ep412 | Space Got Weird | statement, mystery | 292 | 50% | 77.0% | 126% | 0 | – |
+| ep413 | Mission Files | statement, mystery | 144 | 49% | 78.0% | 125% | 0 | – |
+| ep494 | Mission Files | statement, record | 239 | 44% | 63.2% | 113% | 0 | – |
+| ep414 | Mission Files | statement, record | 160 | 44% | 87.8% | 139% | 0 | – |
+| ep409 | Scale Breaker | statement, scale_ladder | 135 | 49% | 57.6% | 112% | 0 | – |
+| ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 94.3% | 144% | 4 | – |
+| ep429 | Mission Files | statement, mystery | 995 | 49% | 75.4% | 124% | 0 | – |
+| ep460 | Mission Files | statement, story | 90 | 34% | 62.2% | 113% | 0 | – |
+| ep442 | Scale Breaker | statement, story | 870 | 48% | 69.6% | 126% | 1 | – |
+| ep513 | Space Got Weird | statement, mystery | 860 | 48% | 113.6% | 170% | 0 | – |
+| ep472 | Mission Files | statement, myth_vs_fact | 108 | 49% | 58.8% | 118% | 1 | – |
+| ep512 | Mission Files | statement, mystery | 110 | 49% | 75.0% | 120% | 0 | – |
+| ep450 | Scale Breaker | statement, mystery | 10 | 50% | 59.2% | – | 0 | – |
+| ep451 | The Universe Is Terrifying | statement, mystery | 1012 | 42% | 73.4% | 116% | 0 | – |
+| ep495 | Space Got Weird | statement, story | 1130 | 45% | 66.8% | 112% | 0 | – |
+| ep457 | Space Got Weird | contradiction, myth_vs_fact | 1464 | 49% | 92.2% | 126% | 0 | – |
+| ep466 | The Universe Is Terrifying | statement, mystery | 844 | 44% | 89.0% | 135% | 2 | – |
+| ep468 | Space Myths, Busted | statement, mystery | 1251 | 46% | 87.2% | 133% | 0 | – |
+| ep544 | Scale Breaker | statement, story | 146 | 54% | 65.8% | 111% | 0 | – |
+| ep510 | Mission Files | statement, mystery | 1309 | 54% | 60.6% | 118% | 1 | – |
+| ep475 | Mission Files | statement, story | 43 | 39% | 86.6% | 129% | 0 | – |
+| ep515 | Mission Files | statement, record | 1175 | 50% | 62.7% | 121% | 1 | – |
+| ep482 | Scale Breaker | statement, story | 958 | 43% | 104.3% | 154% | 1 | – |
+| ep562 | Space Got Weird | statement, record | 1078 | 50% | 59.5% | 119% | 0 | – |
+| ep516 | Mission Files | statement, scale_ladder | 1038 | 54% | 50.7% | 111% | 1 | – |
+| ep491 | Scale Breaker | statement, scale_ladder | 661 | 56% | 101.4% | 160% | 0 | – |
+| ep417 | The Universe Is Terrifying | number, record | 1344 | 41% | 70.3% | 116% | 0 | – |
+| ep422 | Space Got Weird | statement, myth_vs_fact | 987 | 45% | 61.0% | 118% | 1 | – |
+| ep568 | The Universe Is Terrifying | statement, mystery | 911 | 50% | 76.5% | 126% | 2 | Strong mid-script escalation sustained retention (0.59 at 50%), but a late historical trivia detour in beat 5 dropped retention by 22 points before the climax. |
+| ep519 | Mission Files | statement, story | 993 | 48% | 70.9% | 129% | 0 | Static opening statement caused early swipe-away at 5% (1.091), though mid-pacing recovered to reach 993 early views at 29.5h. |
+| ep423 | Scale Breaker | statement, story | 1137 | 51% | 63.4% | 123% | 5 | Contrast scale hook and mid-pacing peaked well above median (0.765 at 50%), but a redundant wrap-up beat dropped final retention and generated 0 comments. |
+| ep553 | Space Got Weird | statement, mystery | 1223 | 50% | 77.6% | 120% | 0 | Scandal mystery hook drove strong early distribution (1,223 views at 24.1h), but a verbatim repeated final line failed to stimulate seamless loops. |
+| ep530 | Mission Files | statement, story | 1027 | 43% | 64.0% | 113% | 0 | Lunar tremor hook captured high early hold (1.355 at 5%), but an over-resolved reveal capped feed share at 0.74 with limited rewatches. |
+| ep529 | Mission Files | statement, story | 1167 | 51% | 73.7% | 119% | 1 | Conflict hook delivered high early reach (1,167 views at 27.1h) and 2.4 likes/100, but an explanatory closing summary collapsed end retention to 0.261. |
+| ep578 | Mission Files | statement, record | 5 | 20% | 186.5% | – | 0 | – |
+| ep440 | Space Myths, Busted | statement, myth_vs_fact | 1170 | 54% | 87.1% | 136% | 2 | Neil Armstrong myth hook beat view velocity medians (1,170 views at 29.5h), but repeating beat 2's stat in the final beat diluted engagement. |
+| ep434 | Space Got Weird | statement, scale_ladder | 565 | 46% | 61.1% | 115% | 0 | Mismatch between text hook ('42-YEAR LONG NIGHTS') and spoken setup delayed payoff to beat 7, cutting early reach to 565 views at 26.8h. |
+| ep463 | Space Myths, Busted | statement, scale_ladder | 1082 | – | – | – | – | Scale ladder achieved 1,082 early views and 2.3 likes/100, but pausing for a 1916 academic citation killed comment debate. |
+| ep467 | Scale Breaker | statement, mystery | 927 | – | – | – | – | Visual awe produced an exceptional 3.5 likes/100, but a passive observational closing beat left comments at zero. |
 
 ## Log
 
@@ -308,3 +308,4 @@ contradiction.
 - 2026-12-10: Logged diagnoses for ep417–ep434, confirming that interpersonal conflict drives high reach while decoupled on-screen hooks and pre-climax trivia detours trigger severe drops.
 - 2026-12-10: Analyzed performance diagnostics for 10 recent Shorts (ep417–ep434) to evaluate hook alignment, late flashback retention drops, and incomplete loop structures.
 - 2026-12-11: Updated learning playbook with recent short reviews, emphasizing strict adherence to seamless loops and removal of mid-script historical trivia.
+- 2026-12-11: Updated performance reviews for ep568-ep467, recomputed 10-Short medians, and refined hypotheses regarding hook-text synchronicity and pre-climax historical detours.
