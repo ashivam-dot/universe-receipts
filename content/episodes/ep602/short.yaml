@@ -1,0 +1,209 @@
+id: ep602
+title: Pluto Was Discovered by Complete Accident
+series: Space Myths, Busted
+format: v3
+description: Astronomers discovered Pluto while searching for a hypothetical giant named Planet X. Scientific evidence later
+  proved Planet X never existed, making Pluto's discovery an astronomical coincidence.
+sources:
+- https://en.wikipedia.org/wiki/Pluto
+- https://www.astronomy.com/science/percival-lowells-three-early-searches-for-planet-x/
+- http://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html
+- https://en.wikipedia.org/wiki/Planets_beyond_Neptune
+hashtags:
+- '#space'
+- '#pluto'
+- '#astronomy'
+tags:
+- pluto
+- planet x
+- astronomy
+- percival lowell
+- clyde tombaugh
+- space history
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Pluto was discovered hunting for a planet that didn't exist.
+  emphasis:
+  - didn't exist
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Pluto_in_True_Color_-_High-Res.jpg/3840px-Pluto_in_True_Color_-_High-Res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Pluto in True Color - High-Res.jpg
+      credit: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Mathematical calculations predicted exact coordinates for a hypothetical world named Planet X.
+  emphasis:
+  - Planet X
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: PLANET X
+      small: Hypothetical outer giant
+    motion: zoom_in
+- text: Astronomer Percival Lowell initiated an extensive search to track it down.
+  emphasis:
+  - Percival Lowell
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Percival_Lowell%2C_No._6_-_Purdy%2C_Boston._LCCN2001695445.tif/lossy-page1-1920px-Percival_Lowell%2C_No._6_-_Purdy%2C_Boston._LCCN2001695445.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Percival Lowell, No. 6 - Purdy, Boston. LCCN2001695445.tif
+      credit: Miscellaneous Items in High Demand, PPOC, Library of Congress
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Percival_Lowell,_No._6_-_Purdy,_Boston._LCCN2001695445.tif
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.45
+    box:
+    - 0.08
+    - 0.13
+    - 0.9
+    - 0.88
+- text: A 13-inch telescope was built specifically to continue that search.
+  emphasis:
+  - 13-inch telescope
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Telescope_that_Discovered_Pluto.jpg/1280px-The_Telescope_that_Discovered_Pluto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: The Telescope that Discovered Pluto.jpg
+      credit: James Jones
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:The_Telescope_that_Discovered_Pluto.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_up
+    focus_x: 0.55
+    focus_y: 0.5
+    box:
+    - 0.18
+    - 0.08
+    - 0.93
+    - 0.86
+    card:
+      kind: fact
+      big: 13 INCHES
+      small: Lawrence Lowell astrograph
+- text: Lowell Observatory hired Clyde Tombaugh to scour those target coordinates.
+  emphasis:
+  - Clyde Tombaugh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/0/01/Clyde_W._Tombaugh.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Clyde W. Tombaugh.jpeg
+      credit: Unknown authorUnknown author
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Clyde_W._Tombaugh.jpeg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.72
+    focus_y: 0.55
+    box:
+    - 0.54
+    - 0.23
+    - 0.92
+    - 1.0
+- text: Tombaugh discovered Pluto on February 18, 1930.
+  emphasis:
+  - discovered Pluto
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Pluto_discovery_plates.png/1280px-Pluto_discovery_plates.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Pluto discovery plates.png
+      credit: Clyde Tombaugh
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Pluto_discovery_plates.png
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: February 18, 1930
+      small: Lowell Observatory
+- text: The world celebrated, believing Planet X was finally found.
+  emphasis:
+  - finally found
+  sfx: riser
+  visual:
+    reuse: 6
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Yet later scientific evidence proved Pluto was not Lowell's theoretical planet.
+  emphasis:
+  - not Lowell's theoretical planet
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Pluto%27s_Surface_Composition_%28SVS30618_-_pluto_false_color_20150714%29.png/1280px-Pluto%27s_Surface_Composition_%28SVS30618_-_pluto_false_color_20150714%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Pluto's Surface Composition (SVS30618 - pluto false color 20150714).png
+      credit: NASA's Scientific Visualization Studio - Marit Jentoft-Nilsen, Global Science and Technology, Inc./Amy Moran,
+        Global Science and Technology, Inc./Heather Hanson
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Pluto%27s_Surface_Composition_(SVS30618_-_pluto_false_color_20150714).png
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.27
+    - 0.11
+    - 0.72
+    - 0.88
+    card:
+      kind: fact
+      big: NOT PLANET X
+      small: Proven by scientific evidence
+- text: Spotting a real world at those predicted coordinates was pure coincidence.
+  emphasis:
+  - pure coincidence
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150

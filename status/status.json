@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-11T23:13:22+05:30",
-  "day": 71,
+  "updated_at": "2026-12-12T05:07:12+05:30",
+  "day": 72,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01M9K2REK3KJ818JX2DVQAC9NR",
+    "id": "ta-01M9KQBH0XY9T6ACA5FB7PMN2R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-11T23:05:27+05:30",
-    "started_at_utc": "2026-12-11T17:35:27+00:00",
-    "seconds": 475
+    "started_at": "2026-12-12T05:05:28+05:30",
+    "started_at_utc": "2026-12-11T23:35:28+00:00",
+    "seconds": 104
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 3.4
+      "seconds": 3.3
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "167 posts",
-      "seconds": 2.1
+      "seconds": 3.1
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 7.1
+      "seconds": 6.4
     },
     {
       "name": "languages",
@@ -40,19 +40,19 @@
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep578 at 72 h: not shown yet: 5 views in 72 hours (no link other 0, yt channel 2, shorts 3). YouTube hasn't tested it in the Shorts feed, so this says nothing about the script; ep588 at 24 h: level with the channel's earlier Shorts at this age: 1064 views against a median of 927 (1.1x); learnings: Updated hypothesis evidence across 10 newly reviewed Shorts, noting how closed resolutions suppress comment interaction and verbatim hook repetition hurts rewatch retention.",
-      "seconds": 350.5
+      "detail": "no checkpoint due",
+      "seconds": 3.2
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep601 rejected (research: fewer than two readable sources)",
-      "seconds": 10.4
+      "detail": "ep602 ready",
+      "seconds": 12.0
     },
     {
       "name": "buffer channel",
@@ -61,82 +61,88 @@
       "seconds": 0.5
     },
     {
+      "name": "requeue ep599",
+      "ok": true,
+      "detail": "back to waiting after Buffer failed it (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
+      "seconds": 1.3
+    },
+    {
       "name": "preflight ep480",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 1.0
+      "seconds": 1.1
     },
     {
       "name": "preflight ep535",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 1.0
+      "seconds": 0.7
     },
     {
       "name": "preflight ep542",
       "ok": true,
-      "detail": "video downloads whole (15 MB in 2 s)",
-      "seconds": 1.9
+      "detail": "video still hosted",
+      "seconds": 0.8
     },
     {
       "name": "preflight ep592",
       "ok": true,
-      "detail": "video downloads whole (17 MB in 27 s)",
-      "seconds": 27.1
+      "detail": "video still hosted",
+      "seconds": 0.8
     },
     {
       "name": "preflight ep600",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 1.0
+      "seconds": 1.2
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 7.6
+      "seconds": 10.1
     },
     {
-      "name": "schedule ep589",
+      "name": "schedule ep599",
       "ok": false,
       "detail": "",
-      "error": "RuntimeError: Buffer rejected ep589: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep602",
-      "ok": true,
-      "detail": "Pluto (1930): Pluto was found hunting for a giant planet that didn't exist; its discovery was an astronomical coincidence based on faulty math",
+      "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
       "seconds": 2.4
     },
     {
+      "name": "start ep603",
+      "ok": true,
+      "detail": "Apollo 17 (1972): on Dec 19, humanity's final lunar crew splashed down safely in the Pacific Ocean, officially bringing the Apollo moon program to an end",
+      "seconds": 3.8
+    },
+    {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 7.4
+      "seconds": 7.5
     },
     {
-      "name": "schedule ep589",
+      "name": "schedule ep599",
       "ok": false,
       "detail": "",
-      "error": "RuntimeError: Buffer rejected ep589: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
-      "seconds": 0.7
+      "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
+      "seconds": 0.6
     }
   ],
   "errors": [
-    "schedule ep589: RuntimeError: Buffer rejected ep589: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
-    "schedule ep589: RuntimeError: Buffer rejected ep589: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
+    "schedule ep599: RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
+    "schedule ep599: RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
   ],
   "owner_action": [],
   "notes": [],
   "inventory": {
-    "total": 47,
+    "total": 49,
     "in_buffer": 9,
-    "waiting": 38,
+    "waiting": 40,
     "target": 14,
     "making": [],
     "remote": [
-      "ep602"
+      "ep603"
     ]
   },
   "queue": [
@@ -414,28 +420,48 @@
       "title": "The Invisible Gravity Pockets Hiding in Space",
       "series": "Space Got Weird",
       "score": 20
+    },
+    {
+      "id": "ep599",
+      "title": "The Most Crowded Neighborhood in Space",
+      "series": "Scale Breaker",
+      "score": 23
+    },
+    {
+      "id": "ep602",
+      "title": "Pluto Was Discovered by Complete Accident",
+      "series": "Space Myths, Busted",
+      "score": 21
     }
   ],
   "made": [
     {
-      "id": "ep601",
-      "outcome": "rejected",
-      "topic": "Jupiter (2007): for decades we called Jupiter our 'cosmic vacuum cleaner', but supercomputers revealed it hurls just as many lethal comets toward Earth as it blocks",
-      "reason": "research: fewer than two readable sources"
+      "id": "ep602",
+      "outcome": "ready",
+      "topic": "Pluto (1930): Pluto was found hunting for a giant planet that didn't exist; its discovery was an astronomical coincidence based on faulty math",
+      "title": "Pluto Was Discovered by Complete Accident",
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797011816/universereceipts/ep602-2313fa7a.mp4"
     }
   ],
   "spawned": [
     {
-      "id": "ep602",
-      "topic": "Pluto (1930): Pluto was found hunting for a giant planet that didn't exist; its discovery was an astronomical coincidence based on faulty math",
-      "call_id": "fc-01M9K377RT24AMB691QNFFY0C0"
+      "id": "ep603",
+      "topic": "Apollo 17 (1972): on Dec 19, humanity's final lunar crew splashed down safely in the Pacific Ocean, officially bringing the Apollo moon program to an end",
+      "call_id": "fc-01M9KQF49Q66B2EEVB49FCE46Q"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep602",
-      "topic": "Pluto (1930): Pluto was found hunting for a giant planet that didn't exist; its discovery was an astronomical coincidence based on faulty math",
-      "spawned_at": "2026-12-11T23:13:08+05:30"
+      "id": "ep603",
+      "topic": "Apollo 17 (1972): on Dec 19, humanity's final lunar crew splashed down safely in the Pacific Ocean, officially bringing the Apollo moon program to an end",
+      "spawned_at": "2026-12-12T05:06:59+05:30"
     }
   ],
   "published": [],
@@ -443,23 +469,22 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 3,
+    "calls": 6,
     "by_model": {
-      "gemini-3.8-flash": 1,
-      "gemini-3.7-flash": 1,
-      "gemini-3.5-flash-lite": 1
+      "gemini-3.5-flash-lite": 2,
+      "gemini-3.8-flash": 4
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 0,
+    "modal": 1,
     "runner": 0
   },
   "daily_done": "2026-12-11",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 5.98,
+    "metered": 6.03,
     "billed": 0.0
   },
   "modal_credit": 30.0,
@@ -467,10 +492,10 @@
     "cloud": 183,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 22.02
+    "modal_credit_left": 21.97
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 32,
+  "open_topics": 31,
   "parked_topics": 43
 }
