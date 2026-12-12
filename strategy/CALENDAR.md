@@ -93,7 +93,7 @@ unexplained, not alien.
 | 2026-11-22 | Juno (spacecraft) (2016): a solar-powered probe braving Jupiter's lethal radiation belts to discover Earth-sized polar cyclones locked in a stable geometric dance — done (ep557) | Mission Files | Featured on NASA APOD with newly processed images of Jupiter's vibrant, swirling atmospheric clouds. |
 | 2026-11-22 | Noctilucent cloud (2006): high-altitude clouds on Mars formed of frozen carbon dioxide that glow brightly in the twilight long after sunset — dropped (ep492) | Space Got Weird | NASA's Curiosity rover recently captured new footage of drifting twilight clouds in the Martian atmosphere. |
 | 2026-11-24 | Europa Clipper (2024): NASA's largest planetary spacecraft ever built carries a vault plate engraved with a poem and the word water spoken in 103 languages to Jupiter's ocean moon — done (ep594) | Mission Files | NASA just released a dedicated documentary capturing Europa Clipper's journey into deep space. |
-| 2026-11-25 | BepiColombo (2018): a dual-probe mission executing nine planetary flybys over seven years just to brake against the Sun's immense gravity — making (ep604) | Mission Files | Trending on Wikipedia following recent flyby milestones and orbital insertion preparations. |
+| 2026-11-25 | BepiColombo (2018): a dual-probe mission executing nine planetary flybys over seven years just to brake against the Sun's immense gravity — done (ep604) | Mission Files | Trending on Wikipedia following recent flyby milestones and orbital insertion preparations. |
 | 2026-11-27 | Tiangong space station (2021): a fully modular space station built in orbit after US law barred Chinese astronauts from the International Space Station — done (ep512) | Mission Files | Trending on English Wikipedia today with over 18,000 page views. |
 | 2026-11-27 | Richat Structure (1965): a 25-mile-wide geological dome in the Sahara so distinct from orbit that early astronauts used it as a visual landmark — done (ep513) | Space Got Weird | Featured in recent NASA Earth observation imagery taken from the International Space Station. |
 | 2026-11-28 | Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind — parked (ep554) | Mission Files | Follow-up to ep429, which broke out (1,020 views in 36 h, 5.9x the median) |
@@ -118,7 +118,7 @@ unexplained, not alien.
 | 2026-12-09 | Gaia (spacecraft) (2013): a billion-star surveyor with optics so absurdly sharp it can measure the width of a human hair from 600 miles away — dropped (ep587) | Scale Breaker | Featured on NASA's Astronomy Picture of the Day after detecting thousands of candidate exoplanets. |
 | 2026-12-09 | Nancy Grace Roman (1959): NASA's first female executive was told women had no future in astronomy before she pioneered the Hubble Space Telescope — done (ep588) | Mission Files | Trending on Wikipedia with nearly 30,000 pageviews in a single day. |
 | 2026-12-10 | Chandra X-ray Observatory (1999): its mirrors are polished so extraordinarily smooth that if scaled to the size of Earth, the tallest bump would be under six feet high — done (ep600) | Scale Breaker | NASA's Chandra observatory is in the news after confirming the tightest-orbiting supermassive black hole pair ever discovered in the early universe. |
-| 2026-12-11 | Fornax Cluster (1999): astronomers discovered a bizarre class of ultra-compact dwarf galaxies stripped down to their naked cores by cluster gravity | Space Got Weird | Featured as NASA's Astronomy Picture of the Day on December 11, 2026. |
+| 2026-12-11 | Fornax Cluster (1999): astronomers discovered a bizarre class of ultra-compact dwarf galaxies stripped down to their naked cores by cluster gravity — making (ep605) | Space Got Weird | Featured as NASA's Astronomy Picture of the Day on December 11, 2026. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -126,6 +126,7 @@ unexplained, not alien.
 |---|---|---|
 | Jan 1 | Ceres (dwarf planet) (1801): on Jan 1, an astronomer spotted a moving point of light between Mars and Jupiter, discovering the first asteroid and the king of the asteroid belt | Scale Breaker |
 | Jan 3 | Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world | Mission Files |
+| Jan 15 | Hubble Deep Field (1996): on Jan 15, astronomers revealed a photo of a dark, empty speck of sky that contained over 3,000 ancient galaxies | Scale Breaker |
 | Jan 16 | NASA Astronaut Group 8 (1978): on Jan 16, NASA announced its landmark ' Thirty-Five New Guys' astronaut class, selecting its first female and minority space travelers | Mission Files |
 | Jan 18 | Soyuz 5 (1969): on Jan 18, a cosmonaut survived a terrifying nose-first reentry when his service module failed to separate before atmospheric braking | Near Misses |
 | Jan 24 | Voyager 2 (1986): on Jan 24, humanity made its first and only close encounter with Uranus, discovering that its magnetic field was knocked completely lopsided | Mission Files |

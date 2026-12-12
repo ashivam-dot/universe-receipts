@@ -1,0 +1,188 @@
+id: ep604
+title: The Spacecraft That Flew Past Three Planets to Brake
+series: Mission Files
+format: v3
+description: BepiColombo executed nine planetary flybys over seven years to slow down against the Sun's powerful gravitational
+  pull.
+sources:
+- https://en.wikipedia.org/wiki/BepiColombo
+- https://science.nasa.gov/mission/bepicolombo/
+- https://web.archive.org/web/20261124165225/https://www.space.com/space-exploration/missions/esa-jaxa-bepicolomobo-mission-mercury-orbit-arrival
+- https://www.esa.int/missions/about-us/directorates/science/bepicolombo
+- http://news.bbc.co.uk/2/hi/science/nature/7195374.stm
+hashtags:
+- '#space'
+- '#bepicolombo'
+- '#mercury'
+tags:
+- BepiColombo
+- Mercury
+- ESA
+- JAXA
+- spacecraft
+- gravity assist
+- solar system
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: A probe circled three planets nine times just to brake.
+  emphasis:
+  - nine times
+  - brake
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/BepiColombo_spacecraft_model.png/1280px-BepiColombo_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: BepiColombo spacecraft model.png
+      credit: National Aeronautics and Space Administration (NASA)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_model.png
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.55
+- text: The Sun's intense gravity accelerates everything falling toward Mercury.
+  emphasis:
+  - intense gravity
+  - accelerates
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Inner_Solar_System.jpg/960px-Inner_Solar_System.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Inner Solar System.jpg
+      credit: Wikideas1
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Inner_Solar_System.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.55
+    box:
+    - 0.33
+    - 0.43
+    - 0.65
+    - 0.71
+- text: Flying straight there meant overshooting into the Sun.
+  emphasis:
+  - overshooting
+  - Sun
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/MESSENGER_first_photo_of_unseen_side_of_Mercury_%28super_high_resolution%29.jpg/1920px-MESSENGER_first_photo_of_unseen_side_of_Mercury_%28super_high_resolution%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: MESSENGER first photo of unseen side of Mercury (super high resolution).jpg
+      credit: NASA/JHUAPL/CIW/Jason Perry
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:MESSENGER_first_photo_of_unseen_side_of_Mercury_(super_high_resolution).jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: ESA and JAXA launched BepiColombo together in 2018.
+  emphasis:
+  - ESA and JAXA
+  - '2018'
+  sfx: whoosh
+  visual:
+    source: card
+    card:
+      kind: dateline
+      big: OCTOBER 2018
+      small: Ariane 5 Launch
+    motion: zoom_in
+- text: The craft executed one Earth, two Venus, and six Mercury flybys.
+  emphasis:
+  - one Earth
+  - six Mercury flybys
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg/1920px-Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Mercury Globe-MESSENGER mosaic centered at 0degN-0degE.jpg
+      credit: NASA/JHUAPL
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Solar panel issues reduced thruster power, delaying arrival.
+  emphasis:
+  - reduced thruster power
+  - delaying arrival
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/0/07/BepiColombo_cruise_configuration.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: BepiColombo cruise configuration.webp
+      credit: 'J. Benkhoff, G. Murakami, W. Baumjohann, S. Besse, E. Bunce, M. Casale, G. Cremosese, K.-H. Glassmeier, H.
+        Hayakawa, D. Heyner, H. Hiesinger, J. Huovelin, H. Hussmann, V. Iafolla, L. Iess, Y. Kasaba, '
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:BepiColombo_cruise_configuration.webp
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.46
+    focus_y: 0.48
+    box:
+    - 0.0
+    - 0.14
+    - 0.92
+    - 0.82
+- text: A software glitch cut its orbital burn short in 2026.
+  emphasis:
+  - software glitch
+  - orbital burn
+  sfx: riser
+  visual:
+    source: card
+    card:
+      kind: dateline
+      big: NOVEMBER 2026
+      small: Orbital Capture
+    motion: zoom_in
+- text: Yet it made history placing two orbiters around Mercury.
+  emphasis:
+  - made history
+  - two orbiters
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    reuse: 6
+    motion: zoom_out
+    focus_x: 0.46
+    focus_y: 0.48
+- text: It took seven long years of slamming on the brakes.
+  emphasis:
+  - seven long years
+  - brakes
+  sfx: whoosh
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.55
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: 9 FLYBYS TO SLOW DOWN

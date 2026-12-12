@@ -38,10 +38,11 @@ each promoted on two Shorts; their evidence is kept below.)
 At most 8. Each is tested against the current rules on comparable Shorts before it becomes a rule.
 
 - Conclude scripts with an explicit debate prompt or unresolved question rather than a closed factual recap to convert high resonance into comments (supported by ep423, ep463, ep467, ep588, ep483).
-- End seamless loops on an open setup phrase rather than verbatim repeating the opening hook sentence to prevent viewer swipe-out at the finish (supported by ep423, ep553).
+- End seamless loops on an open setup phrase rather than verbatim repeating the opening hook sentence to prevent viewer swipe-out at the finish (supported by ep423, ep553, ep530).
 - Cut historical flashback beats and paper citations placed right before the climax to prevent steep retention drops between midpoint and end (supported by ep463, ep568, ep565).
-- Match the first spoken line directly to the on-screen text hook word-for-word to prevent cognitive friction and delayed payoff (supported by ep434).
+- Cut restated facts and redundant summary lines in the final beat before the loop to prevent late retention drop-offs (supported by ep440, ep529).
 - Frame opening hooks around an active interpersonal or mission conflict (e.g., 'NASA kicked a pilot off') to maximize early distribution velocity (supported by ep529).
+- Match the first spoken line directly to the on-screen text hook word-for-word to prevent cognitive friction and delayed payoff (supported by ep434).
 - Immediately deliver on the hook's specific promise in beat 2 instead of inserting generic setup sentences to prevent early drop-off (supported by ep434, ep519).
 
 ## Scoreboard
@@ -89,17 +90,17 @@ contradiction.
 | ep568 | The Universe Is Terrifying | statement, mystery | 911 | 50% | 76.3% | 126% | 2 | – |
 | ep519 | Mission Files | statement, story | 993 | 48% | 71.1% | 129% | 0 | – |
 | ep423 | Scale Breaker | statement, story | 1137 | 51% | 63.5% | 123% | 5 | – |
-| ep553 | Space Got Weird | statement, mystery | 1223 | 50% | 77.8% | 120% | 0 | Strong intrigue hook and scandal topic drove high early reach (1,223 at 24.1h) and engaged share (49.6%), but verbatim loop repetition stalled late retention. |
-| ep530 | Mission Files | statement, story | 1027 | 42% | 63.9% | 113% | 0 | Atmospheric lunar mystery hook sustained solid early reach (1,027 at 29.5h), but low engaged share (42.2%) and lack of loop drive reduced average percentage viewed. |
-| ep529 | Mission Files | statement, story | 1167 | 51% | 73.7% | 119% | 1 | Interpersonal mission conflict hook lifted early reach (1,167 at 27.1h) and engaged share (50.8%), though an over-concluded ending created late drop-off. |
+| ep553 | Space Got Weird | statement, mystery | 1223 | 50% | 77.8% | 120% | 0 | 17:30 slot mystery hook achieved 1,223 views at 24.1h and above-median 49.6% engaged share, but verbatim hook repeat at the loop capped AVP at 77.77%. |
+| ep530 | Mission Files | statement, story | 1027 | 42% | 63.9% | 113% | 0 | 00:00 slot moonquake mystery held solid mid retention but reached 1,027 views at 29.5h with below-median 42.2% engaged share and 63.87% AVP due to an unresolved loop. |
+| ep529 | Mission Files | statement, story | 1167 | 51% | 73.7% | 119% | 1 | 02:30 slot pilot conflict hook drove 1,167 views at 27.1h and 50.8% engaged share, though a redundant resolution line dropped end retention. |
 | ep578 | Mission Files | statement, record | 5 | 20% | 186.5% | – | 0 | – |
-| ep440 | Space Myths, Busted | statement, myth_vs_fact | 1170 | 54% | 84.6% | 133% | 2 | Apollo myth-busting hook beat early reach (1,170 at 29.5h) and engaged share (53.8%), but redundant ending facts hurt rewatches and like conversion. |
-| ep434 | Space Got Weird | statement, scale_ladder | 565 | 49% | 71.8% | 125% | 0 | Sideways planet visual hook generated early replays, but historical detour pacing and missing interaction prompts dragged early reach (565 at 26.8h) below median. |
-| ep463 | Space Myths, Busted | statement, scale_ladder | 1082 | 46% | 80.0% | 128% | 4 | Black hole sensory scale ladder achieved on-median early reach (1,082 at 29.5h), but pre-climax paper citations and a reassuring finish suppressed comments. |
-| ep467 | Scale Breaker | statement, mystery | 927 | 45% | 175.3% | 222% | 0 | Ring mountain visual awe and seamless looping drove massive retention (175.28%) and likes (3.27 per 100), despite slightly trailing early reach median at 27.1h. |
-| ep588 | Mission Files | contradiction, mystery | 1064 | – | – | – | – | Emotionally resonant defiance hook beat early reach (1,064 at 24.1h) with high like conversion (2.80 per 100), but closed factual resolution yielded zero comments. |
-| ep565 | Mission Files | statement, mystery | 848 | – | – | – | – | Interstellar sensor mystery delivered above-median likes (2.71 per 100), but mid-script technical jargon and distance units slowed early reach velocity (848 at 29.5h). |
-| ep483 | The Universe Is Terrifying | statement, mystery | 1053 | – | – | – | – | Vivid nighttime shadow hook supported above-median early reach (1,053 at 26.8h) and likes (2.47 per 100), but a closed factual recap suppressed comment activity. |
+| ep440 | Space Myths, Busted | statement, myth_vs_fact | 1170 | 54% | 84.6% | 133% | 2 | 00:00 slot Armstrong myth hook delivered 1,170 views at 29.5h, 53.8% engaged share, and 84.59% AVP, but restating earlier stats bled end retention and held likes to 1.59/100. |
+| ep434 | Space Got Weird | statement, scale_ladder | 565 | 49% | 71.8% | 125% | 0 | 02:30 slot scale hook drove strong early replay (at10 1.251), but passive historical exposition and weak interaction signals stalled reach at 565 views at 26.8h. |
+| ep463 | Space Myths, Busted | statement, scale_ladder | 1082 | 46% | 80.0% | 128% | 4 | 00:00 slot black hole scale ladder maintained 1,082 views at 29.5h, but a 1916 historical detour before the climax stalled momentum and yielded zero comments. |
+| ep467 | Scale Breaker | statement, mystery | 927 | 45% | 175.3% | 222% | 0 | 02:30 slot Saturn ring mountains drove massive visual awe with 175.28% AVP and 3.26 likes/100, though reach lagged at 927 views at 27.1h and zero comments followed the closed ending. |
+| ep588 | Mission Files | contradiction, mystery | 1064 | – | – | – | – | 17:30 slot biographical contradiction hook secured 1,064 views at 24.1h and 2.80 likes/100, though a tidy conclusion generated zero comments (analytics pending). |
+| ep565 | Mission Files | statement, mystery | 848 | – | – | – | – | 00:00 slot Voyager detector hook earned 2.70 likes/100, but mid-script technical detours coincided with below-median early reach of 848 views at 29.5h (analytics pending). |
+| ep483 | The Universe Is Terrifying | statement, mystery | 1053 | – | – | – | – | 02:30 slot Betelgeuse shadow hook sustained 1,053 views at 26.8h and 2.46 likes/100, though the lack of an open question yielded zero comments (analytics pending). |
 
 ## Log
 
@@ -314,3 +315,4 @@ contradiction.
 - 2026-12-11: Updated performance reviews for ep568-ep467, recomputed 10-Short medians, and refined hypotheses regarding hook-text synchronicity and pre-climax historical detours.
 - 2026-12-11: Updated hypothesis evidence across 10 newly reviewed Shorts, noting how closed resolutions suppress comment interaction and verbatim hook repetition hurts rewatch retention.
 - 2026-12-12: Updated evidence citations for debate prompts, technical detour pacing, and loop endings across ep483, ep565, and ep588 diagnoses.
+- 2026-12-12: Logged 10 diagnostic reviews (ep553 through ep483), recomputed 10-Short medians, and expanded loop-phrasing and ending-retention hypotheses.
