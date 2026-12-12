@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-12T23:06:46+05:30",
-  "day": 72,
+  "updated_at": "2026-12-13T05:06:30+05:30",
+  "day": 73,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01M9NN52MV0GPTYHC36R1XBCMR",
+    "id": "ta-01M9P9R86ZRDW9NFG2WNW2WCHR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-12T23:05:25+05:30",
-    "started_at_utc": "2026-12-12T17:35:25+00:00",
-    "seconds": 81
+    "started_at": "2026-12-13T05:05:14+05:30",
+    "started_at_utc": "2026-12-12T23:35:14+00:00",
+    "seconds": 77
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 3.6
+      "seconds": 1.7
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "166 posts",
-      "seconds": 3.8
+      "seconds": 1.6
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep600 to 'Scale Breaker'",
-      "seconds": 7.3
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 5.2
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.9
+      "detail": "ep483 language en/None -> en",
+      "seconds": 1.2
     },
     {
       "name": "on youtube",
@@ -45,51 +45,51 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.2
+      "detail": "ep600 at 6 h: behind the channel's earlier Shorts at this age: 213 views against a median of 729 (0.3x)",
+      "seconds": 5.0
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep605 rejected (low scores: loop)",
-      "seconds": 12.2
+      "detail": "nothing in the cloud",
+      "seconds": 7.4
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "name": "preflight ep542",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 1.1
+      "seconds": 0.4
     },
     {
       "name": "preflight ep584",
       "ok": true,
-      "detail": "video downloads whole (10 MB in 1 s)",
-      "seconds": 1.5
+      "detail": "video still hosted",
+      "seconds": 0.4
     },
     {
       "name": "preflight ep592",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.8
+      "seconds": 0.5
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 11.0
+      "seconds": 12.0
     },
     {
       "name": "schedule ep599",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
-      "seconds": 0.6
+      "seconds": 0.5
     }
   ],
   "errors": [
@@ -396,14 +396,7 @@
       "score": 22
     }
   ],
-  "made": [
-    {
-      "id": "ep605",
-      "outcome": "rejected",
-      "topic": "Fornax Cluster (1999): astronomers discovered a bizarre class of ultra-compact dwarf galaxies stripped down to their naked cores by cluster gravity",
-      "reason": "low scores: loop"
-    }
-  ],
+  "made": [],
   "spawned": [],
   "in_cloud": [],
   "published": [],
@@ -411,16 +404,12 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 8,
-    "by_model": {
-      "gemini-3.5-flash-lite": 2,
-      "gemini-3.8-flash": 2,
-      "gemini-3.7-flash": 4
-    },
+    "calls": 0,
+    "by_model": {},
     "out_of_quota": []
   },
   "renders": {
-    "modal": 3,
+    "modal": 0,
     "runner": 0
   },
   "daily_done": "2026-12-12",
