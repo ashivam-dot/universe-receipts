@@ -1,0 +1,155 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-12T17:22:40+05:30",
+      "check": {
+        "duration": 36.03,
+        "words": 86,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'(nothing)' heard as 'is' after 'at the cluster'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Shrinking a full-sized galaxy down to just 120 light-years immediately creates an intriguing scale paradox.",
+        "clarity": "The narrative steps logically from discovery to cluster environment, stripping mechanisms, and the final remnant state.",
+        "payoff": "Explaining that ultra-compact dwarfs are actually the shredded, leftover cores of larger galaxies provides a satisfying explanation.",
+        "visuals": "Most galaxy visuals fit the script well, but beat 8 cuts to an Earth-based observatory dome instead of the subject.",
+        "loop": "The final sentence about stripped dense centers leads naturally back to shrinking a full galaxy in beat 1."
+      },
+      "frames": [
+        {
+          "beat": 8,
+          "problem": "shows an Earth-based telescope dome under the night sky rather than a dwarf galaxy core"
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "It explains a complex astrophysical transformation—ram pressure stripping and tidal disruption—in simple, vivid, step-by-step terms.",
+      "judge": "gemini-3.7-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-12T17:25:07+05:30",
+      "check": {
+        "duration": 36.03,
+        "words": 86,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'(nothing)' heard as 'is' after 'at the cluster'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "A striking scale comparison immediately stops viewers to wonder how a galaxy can be so tiny.",
+        "clarity": "The mechanism of tidal stripping by a central cannibal galaxy is explained with clean logical flow.",
+        "payoff": "Revealing that these dwarf galaxies are actually stripped galactic corpses delivers a satisfying explanation.",
+        "visuals": "Beat 8 cuts to an observatory telescope building instead of showing dwarf galaxies or galactic cores.",
+        "loop": "The closing line on stripped dense centers leads smoothly back into shrinking to 120 light-years across."
+      },
+      "frames": [
+        {
+          "beat": 8,
+          "problem": "shows ground-based observatory telescope enclosures instead of dwarf galaxies or galactic cores"
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "",
+      "judge": "gemini-3.7-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-12T17:28:25+05:30",
+      "check": {
+        "duration": 36.03,
+        "words": 86,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'(nothing)' heard as 'is' after 'at the cluster'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Strong scale contrast hooks the viewer immediately.",
+        "clarity": "The mechanism of galactic tidal stripping is clearly explained.",
+        "payoff": "The reveal of naked cores pays off the opening premise well.",
+        "visuals": "Imagery accurately represents galactic disruption and cluster environments.",
+        "loop": "The final sentence ends abruptly and does not seamlessly lead back into beat 1."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [
+        "Beat 9: That is why, inside this cluster,"
+      ],
+      "better_than_last": "It explains an intricate astrophysical process of galactic stripping with cleaner mechanical clarity than recent episodes.",
+      "judge": "gemini-3.7-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 1,
+  "verdict": "rejected",
+  "reason": "low scores: loop",
+  "rejected_at": "2026-12-12T17:28:25+05:30"
+}

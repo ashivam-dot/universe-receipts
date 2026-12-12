@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-12T17:12:01+05:30",
+  "updated_at": "2026-12-12T23:06:46+05:30",
   "day": 72,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01M9N0HW90KJ62WW8Z0YJRGP5R",
+    "id": "ta-01M9NN52MV0GPTYHC36R1XBCMR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-12T17:05:10+05:30",
-    "started_at_utc": "2026-12-12T11:35:10+00:00",
-    "seconds": 411
+    "started_at": "2026-12-12T23:05:25+05:30",
+    "started_at_utc": "2026-12-12T17:35:25+00:00",
+    "seconds": 81
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.2
+      "seconds": 3.6
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "166 posts",
-      "seconds": 1.1
+      "seconds": 3.8
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.5
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep600 to 'Scale Breaker'",
+      "seconds": 7.3
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.6
+      "seconds": 0.9
     },
     {
       "name": "on youtube",
@@ -45,136 +45,67 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep535 at 6 h: ahead of the channel's earlier Shorts at this age: 1062 views against a median of 719 (1.5x)",
-      "seconds": 3.7
+      "detail": "no checkpoint due",
+      "seconds": 3.2
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep604 ready",
-      "seconds": 8.5
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "159 subscribers",
-      "seconds": 11.8
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Logged 10 diagnostic reviews (ep553 through ep483), recomputed 10-Short medians, and expanded loop-phrasing and ending-retention hypotheses.",
-      "seconds": 86.5
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 3.2
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "0 added",
-      "seconds": 37.2
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "1 added",
-      "seconds": 167.9
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-072.md",
-      "seconds": 4.0
+      "detail": "ep605 rejected (low scores: loop)",
+      "seconds": 12.2
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "name": "preflight ep542",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.4
+      "seconds": 1.1
+    },
+    {
+      "name": "preflight ep584",
+      "ok": true,
+      "detail": "video downloads whole (10 MB in 1 s)",
+      "seconds": 1.5
     },
     {
       "name": "preflight ep592",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.3
-    },
-    {
-      "name": "preflight ep600",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.3
+      "seconds": 0.8
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 12.9
+      "seconds": 11.0
     },
     {
       "name": "schedule ep599",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
-      "seconds": 0.5
-    },
-    {
-      "name": "start ep605",
-      "ok": true,
-      "detail": "Fornax Cluster (1999): astronomers discovered a bizarre class of ultra-compact dwarf galaxies stripped down to their naked cores by cluster gravity",
-      "seconds": 0.9
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
-      "seconds": 11.1
-    },
-    {
-      "name": "schedule ep599",
-      "ok": false,
-      "detail": "",
-      "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
-      "seconds": 0.3
+      "seconds": 0.6
     }
   ],
   "errors": [
-    "schedule ep599: RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
     "schedule ep599: RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
   ],
   "owner_action": [],
   "notes": [],
   "inventory": {
-    "total": 50,
-    "in_buffer": 8,
+    "total": 49,
+    "in_buffer": 7,
     "waiting": 42,
     "target": 14,
     "making": [],
-    "remote": [
-      "ep605"
-    ]
+    "remote": []
   },
   "queue": [
-    {
-      "id": "ep600",
-      "title": "The Telescope Mirrors Flatter Than Earth",
-      "due_at": "2026-12-12T12:30:00-05:00"
-    },
     {
       "id": "ep542",
       "title": "The Truth About the Face on Mars",
@@ -467,67 +398,42 @@
   ],
   "made": [
     {
-      "id": "ep604",
-      "outcome": "ready",
-      "topic": "BepiColombo (2018): a dual-probe mission executing nine planetary flybys over seven years just to brake against the Sun's immense gravity",
-      "title": "The Spacecraft That Flew Past Three Planets to Brake",
-      "scores": {
-        "hook": 4,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797054301/universereceipts/ep604-c9128163.mp4"
-    }
-  ],
-  "spawned": [
-    {
       "id": "ep605",
+      "outcome": "rejected",
       "topic": "Fornax Cluster (1999): astronomers discovered a bizarre class of ultra-compact dwarf galaxies stripped down to their naked cores by cluster gravity",
-      "call_id": "fc-01M9N0Y6G8EY5ZRPASADVJBM9W"
+      "reason": "low scores: loop"
     }
   ],
-  "in_cloud": [
-    {
-      "id": "ep605",
-      "topic": "Fornax Cluster (1999): astronomers discovered a bizarre class of ultra-compact dwarf galaxies stripped down to their naked cores by cluster gravity",
-      "spawned_at": "2026-12-12T17:11:44+05:30"
-    }
-  ],
+  "spawned": [],
+  "in_cloud": [],
   "published": [],
-  "live": 158,
+  "live": 159,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 9,
+    "calls": 8,
     "by_model": {
-      "gemini-3.8-flash": 4,
-      "gemini-3.6-flash": 4,
-      "gemini-3.5-flash-lite": 1
+      "gemini-3.5-flash-lite": 2,
+      "gemini-3.8-flash": 2,
+      "gemini-3.7-flash": 4
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 1,
+    "modal": 3,
     "runner": 0
   },
   "daily_done": "2026-12-12",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 6.17,
+    "metered": 6.26,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": {
-    "cloud": 181,
-    "runner": 0,
-    "runner_minutes": 0,
-    "modal_credit_left": 21.83
-  },
+  "capacity": null,
   "starved": 0,
   "made_here": 0,
   "open_topics": 31,
-  "parked_topics": 42
+  "parked_topics": 43
 }
