@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-13T17:11:42+05:30",
+  "updated_at": "2026-12-13T23:09:39+05:30",
   "day": 73,
-  "result": "ok",
+  "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01M9QJYK33XMBPW36ASHWBXNWR",
+    "id": "ta-01M9R7HSSGQ678AWP6RT6WNZ8R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-13T17:05:12+05:30",
-    "started_at_utc": "2026-12-13T11:35:12+00:00",
-    "seconds": 390
+    "started_at": "2026-12-13T23:05:18+05:30",
+    "started_at_utc": "2026-12-13T17:35:18+00:00",
+    "seconds": 261
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.6
+      "seconds": 1.9
     },
     {
       "name": "sync",
@@ -28,13 +28,13 @@
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.0
+      "seconds": 5.9
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.6
+      "seconds": 0.9
     },
     {
       "name": "on youtube",
@@ -45,62 +45,14 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep592 at 6 h: ahead of the channel's earlier Shorts at this age: 1127 views against a median of 719 (1.6x)",
-      "seconds": 4.4
+      "detail": "ep588 at 72 h: level with the channel's earlier Shorts at this age: 1076 views against a median of 1018 (1.1x); ep600 at 24 h: behind the channel's earlier Shorts at this age: 364 views against a median of 927 (0.4x); learnings: Updated diagnostic reasons for ep529-ep600, pruned debate ending hypothesis covered by Rule 8, and added early archival specification hypothesis from ep600.",
+      "seconds": 190.4
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 7.6
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "159 subscribers",
-      "seconds": 13.9
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Logged 10 diagnoses from ep530 through ep535, confirming loop recap penalties and expanding evidence for open setup endings and debate prompts.",
-      "seconds": 37.6
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 3.6
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "0 added",
-      "seconds": 29.7
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "1 added",
-      "seconds": 142.1
-    },
-    {
-      "name": "weekly review",
-      "ok": true,
-      "detail": "week-11.md",
-      "seconds": 87.8
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-073.md",
-      "seconds": 7.8
+      "seconds": 8.8
     },
     {
       "name": "buffer channel",
@@ -109,49 +61,57 @@
       "seconds": 0.2
     },
     {
-      "name": "preflight ep580",
+      "name": "preflight ep579",
       "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.5
+      "detail": "video downloads whole (20 MB in 1 s)",
+      "seconds": 0.8
     },
     {
-      "name": "preflight ep584",
+      "name": "preflight ep580",
       "ok": true,
       "detail": "video still hosted",
       "seconds": 0.4
     },
     {
-      "name": "preflight ep599",
+      "name": "preflight ep581",
       "ok": true,
       "detail": "video downloads whole (16 MB in 1 s)",
-      "seconds": 1.0
+      "seconds": 0.9
+    },
+    {
+      "name": "preflight ep584",
+      "ok": true,
+      "detail": "video still hosted",
+      "seconds": 0.5
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 3.8
+      "seconds": 8.9
+    },
+    {
+      "name": "schedule ep505",
+      "ok": false,
+      "detail": "",
+      "error": "RuntimeError: Buffer rejected ep505: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
+      "seconds": 0.6
     }
   ],
-  "errors": [],
-  "owner_action": [],
-  "notes": [
-    "Buffer is full (10 queued); 38 waiting"
+  "errors": [
+    "schedule ep505: RuntimeError: Buffer rejected ep505: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
   ],
+  "owner_action": [],
+  "notes": [],
   "inventory": {
-    "total": 48,
-    "in_buffer": 10,
+    "total": 47,
+    "in_buffer": 9,
     "waiting": 38,
     "target": 14,
     "making": [],
     "remote": []
   },
   "queue": [
-    {
-      "id": "ep599",
-      "title": "The Most Crowded Neighborhood in Space",
-      "due_at": "2026-12-13T12:30:00-05:00"
-    },
     {
       "id": "ep584",
       "title": "The Black Hole Fleeing Its Own Galaxy",
@@ -436,9 +396,9 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 4,
+    "calls": 3,
     "by_model": {
-      "gemini-3.8-flash": 4
+      "gemini-3.8-flash": 3
     },
     "out_of_quota": []
   },
@@ -450,7 +410,7 @@
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 6.29,
+    "metered": 6.3,
     "billed": 0.0
   },
   "modal_credit": 30.0,
