@@ -1,58 +1,106 @@
 {
-  "updated_at": "2026-12-13T11:09:34+05:30",
+  "updated_at": "2026-12-13T17:11:42+05:30",
   "day": 73,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01M9PYBDW5EFNH9M25F6A0W7TR",
+    "id": "ta-01M9QJYK33XMBPW36ASHWBXNWR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-13T11:05:12+05:30",
-    "started_at_utc": "2026-12-13T05:35:12+00:00",
-    "seconds": 262
+    "started_at": "2026-12-13T17:05:12+05:30",
+    "started_at_utc": "2026-12-13T11:35:12+00:00",
+    "seconds": 390
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.4
+      "seconds": 1.6
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "166 posts",
-      "seconds": 2.9
+      "detail": "170 posts",
+      "seconds": 1.1
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep592 to 'Space Myths, Busted'",
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
       "seconds": 5.0
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep565 language en/None -> en",
-      "seconds": 1.1
+      "detail": "every live Short is in English",
+      "seconds": 0.6
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep463 at 72 h: level with the channel's earlier Shorts at this age: 1100 views against a median of 1018 (1.1x); ep467 at 72 h: level with the channel's earlier Shorts at this age: 1013 views against a median of 1019 (1.0x); ep535 at 24 h: ahead of the channel's earlier Shorts at this age: 1206 views against a median of 927 (1.3x); learnings: Evaluated 10 reviewed Shorts (ep530 to ep535), retaining 8 core rules while integrating loop setup and comment-prompt findings into the hypotheses.",
-      "seconds": 197.9
+      "detail": "ep592 at 6 h: ahead of the channel's earlier Shorts at this age: 1127 views against a median of 719 (1.6x)",
+      "seconds": 4.4
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 6.6
+      "seconds": 7.6
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "159 subscribers",
+      "seconds": 13.9
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Logged 10 diagnoses from ep530 through ep535, confirming loop recap penalties and expanding evidence for open setup endings and debate prompts.",
+      "seconds": 37.6
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 3.6
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "0 added",
+      "seconds": 29.7
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "1 added",
+      "seconds": 142.1
+    },
+    {
+      "name": "weekly review",
+      "ok": true,
+      "detail": "week-11.md",
+      "seconds": 87.8
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-073.md",
+      "seconds": 7.8
     },
     {
       "name": "buffer channel",
@@ -61,63 +109,35 @@
       "seconds": 0.2
     },
     {
-      "name": "requeue ep542",
-      "ok": true,
-      "detail": "back to waiting after Buffer failed it (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
-      "seconds": 0.8
-    },
-    {
       "name": "preflight ep580",
-      "ok": true,
-      "detail": "video downloads whole (13 MB in 1 s)",
-      "seconds": 1.0
-    },
-    {
-      "name": "preflight ep584",
       "ok": true,
       "detail": "video still hosted",
       "seconds": 0.5
     },
     {
-      "name": "publish",
+      "name": "preflight ep584",
       "ok": true,
-      "detail": "",
-      "seconds": 10.1
-    },
-    {
-      "name": "schedule ep599",
-      "ok": true,
-      "detail": "2026-12-13T12:30:00-05:00",
-      "seconds": 0.9
-    },
-    {
-      "name": "schedule ep542",
-      "ok": true,
-      "detail": "2026-12-15T19:00:00-05:00",
-      "seconds": 0.5
-    },
-    {
-      "name": "schedule ep480",
-      "ok": true,
-      "detail": "2026-12-15T21:30:00-05:00",
+      "detail": "video still hosted",
       "seconds": 0.4
     },
     {
-      "name": "schedule ep593",
+      "name": "preflight ep599",
       "ok": true,
-      "detail": "2026-12-16T19:00:00-05:00",
-      "seconds": 0.5
+      "detail": "video downloads whole (16 MB in 1 s)",
+      "seconds": 1.0
     },
     {
-      "name": "schedule ep589",
+      "name": "publish",
       "ok": true,
-      "detail": "2026-12-16T21:30:00-05:00",
-      "seconds": 0.6
+      "detail": "",
+      "seconds": 3.8
     }
   ],
   "errors": [],
   "owner_action": [],
-  "notes": [],
+  "notes": [
+    "Buffer is full (10 queued); 38 waiting"
+  ],
   "inventory": {
     "total": 48,
     "in_buffer": 10,
@@ -411,33 +431,7 @@
   "made": [],
   "spawned": [],
   "in_cloud": [],
-  "published": [
-    {
-      "id": "ep599",
-      "title": "The Most Crowded Neighborhood in Space",
-      "due_at": "2026-12-13T12:30:00-05:00"
-    },
-    {
-      "id": "ep542",
-      "title": "The Truth About the Face on Mars",
-      "due_at": "2026-12-15T19:00:00-05:00"
-    },
-    {
-      "id": "ep480",
-      "title": "Why the Sun Is Hiding in a Million-Degree Bubble",
-      "due_at": "2026-12-15T21:30:00-05:00"
-    },
-    {
-      "id": "ep593",
-      "title": "How Voyager 1 Discovered Io's Hidden Volcanoes",
-      "due_at": "2026-12-16T19:00:00-05:00"
-    },
-    {
-      "id": "ep589",
-      "title": "The Moon Is Only as Bright as Asphalt",
-      "due_at": "2026-12-16T21:30:00-05:00"
-    }
-  ],
+  "published": [],
   "live": 160,
   "failed_posts": [],
   "not_live": [],
@@ -452,17 +446,17 @@
     "modal": 0,
     "runner": 0
   },
-  "daily_done": "2026-12-12",
+  "daily_done": "2026-12-13",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 6.27,
+    "metered": 6.29,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": null,
   "starved": 0,
   "made_here": 0,
-  "open_topics": 31,
+  "open_topics": 32,
   "parked_topics": 43
 }

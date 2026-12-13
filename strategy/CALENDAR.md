@@ -132,6 +132,7 @@ unexplained, not alien.
 | Jan 24 | Voyager 2 (1986): on Jan 24, humanity made its first and only close encounter with Uranus, discovering that its magnetic field was knocked completely lopsided | Mission Files |
 | Jan 27 | Apollo 1 (1967): on Jan 27, a flash fire swept through the command module during a launchpad test, taking the lives of three astronauts and forcing NASA to rebuild the spacecraft | Near Misses |
 | Jan 31 | Explorer 1 (1958): on Jan 31, America launched its first satellite, which accidentally discovered the Van Allen radiation belts when intense cosmic radiation overloaded its Geiger counter to zero | Mission Files |
+| Jan 31 | Ham (chimpanzee) (1961): on Jan 31, the first hominid in space survived a runaway rocket boost and flooded capsule landing to prove humans could fly | Near Misses |
 | Feb 3 | Luna 9 (1966): on Feb 3, humanity achieved the first soft landing on the Moon, disproving fears that spacecraft would sink into deep lunar dust | Mission Files |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
 | Dec 3 | Mars Polar Lander (1999): NASA lost contact with the probe during descent after a sensor mistakenly triggered engine shutdown early — done (ep515) | Mission Files |
