@@ -1,101 +1,101 @@
 {
-  "updated_at": "2026-12-14T23:06:22+05:30",
-  "day": 74,
+  "updated_at": "2026-12-15T05:06:41+05:30",
+  "day": 75,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01M9TSYGNQ3Y273K6HAWZC85HR",
+    "id": "ta-01M9VEHPJKS1DTRAEHKMV3NMVR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-14T23:05:12+05:30",
-    "started_at_utc": "2026-12-14T17:35:12+00:00",
-    "seconds": 71
+    "started_at": "2026-12-15T05:05:19+05:30",
+    "started_at_utc": "2026-12-14T23:35:19+00:00",
+    "seconds": 82
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.9
+      "seconds": 2.0
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "169 posts",
-      "seconds": 1.6
+      "seconds": 1.8
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep580 to 'Mission Files'",
-      "seconds": 5.1
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 5.3
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.8
+      "seconds": 0.6
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.2
+      "detail": "ep580 at 6 h: behind the channel's earlier Shorts at this age: 416 views against a median of 739 (0.6x)",
+      "seconds": 4.9
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 6.3
+      "seconds": 7.8
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.4
     },
     {
       "name": "preflight ep480",
       "ok": true,
-      "detail": "video downloads whole (14 MB in 0 s)",
-      "seconds": 0.4
+      "detail": "video still hosted",
+      "seconds": 0.7
     },
     {
       "name": "preflight ep542",
       "ok": true,
-      "detail": "video downloads whole (15 MB in 0 s)",
-      "seconds": 0.5
+      "detail": "video still hosted",
+      "seconds": 0.6
     },
     {
       "name": "preflight ep579",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "name": "preflight ep581",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.3
+      "seconds": 0.5
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 11.2
+      "seconds": 13.2
     },
     {
       "name": "schedule ep599",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
-      "seconds": 0.4
+      "seconds": 0.5
     }
   ],
   "errors": [
@@ -404,7 +404,7 @@
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 6.33,
+    "metered": 6.34,
     "billed": 0.0
   },
   "modal_credit": 30.0,
