@@ -1,107 +1,95 @@
 {
-  "updated_at": "2026-12-14T05:06:14+05:30",
+  "updated_at": "2026-12-14T11:10:43+05:30",
   "day": 74,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01M9RW4ZDWJQ1ZNA95PZWSXPAR",
+    "id": "ta-01M9SGR5A97PDFKYGXQKX2827R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-14T05:05:12+05:30",
-    "started_at_utc": "2026-12-13T23:35:12+00:00",
-    "seconds": 62
+    "started_at": "2026-12-14T11:05:12+05:30",
+    "started_at_utc": "2026-12-14T05:35:12+00:00",
+    "seconds": 331
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.7
+      "seconds": 1.2
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "170 posts",
-      "seconds": 1.0
+      "detail": "169 posts",
+      "seconds": 2.2
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.4
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep584 to 'The Universe Is Terrifying'",
+      "seconds": 4.8
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.6
+      "detail": "ep535 language en/None -> en; ep600 language en/None -> en",
+      "seconds": 1.6
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.3
+      "detail": "ep483 at 72 h: level with the channel's earlier Shorts at this age: 1065 views against a median of 1019 (1.0x); ep565 at 72 h: level with the channel's earlier Shorts at this age: 1002 views against a median of 1020 (1.0x); ep592 at 24 h: ahead of the channel's earlier Shorts at this age: 1208 views against a median of 927 (1.3x); learnings: Logged reviews for ep440 through ep592, updated hypotheses with evidence on avoiding archival spec detours and ending on debate prompts rather than recaps, and updated trailing medians.",
+      "seconds": 262.8
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 6.4
+      "seconds": 6.5
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
-    },
-    {
-      "name": "requeue ep599",
-      "ok": true,
-      "detail": "back to waiting after Buffer failed it (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
-      "seconds": 0.5
+      "seconds": 0.1
     },
     {
       "name": "preflight ep579",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.6
+      "seconds": 0.2
     },
     {
       "name": "preflight ep580",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "name": "preflight ep581",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.6
-    },
-    {
-      "name": "preflight ep584",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 8.3
+      "seconds": 11.7
     },
     {
       "name": "schedule ep599",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.",
-      "seconds": 1.0
+      "seconds": 0.4
     }
   ],
   "errors": [
@@ -110,19 +98,14 @@
   "owner_action": [],
   "notes": [],
   "inventory": {
-    "total": 48,
-    "in_buffer": 9,
+    "total": 47,
+    "in_buffer": 8,
     "waiting": 39,
     "target": 14,
     "making": [],
     "remote": []
   },
   "queue": [
-    {
-      "id": "ep584",
-      "title": "The Black Hole Fleeing Its Own Galaxy",
-      "due_at": "2026-12-13T19:00:00-05:00"
-    },
     {
       "id": "ep580",
       "title": "How a Crippled Probe Saved Humanity's First Venus Mission",
@@ -404,12 +387,14 @@
   "spawned": [],
   "in_cloud": [],
   "published": [],
-  "live": 160,
+  "live": 161,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 0,
-    "by_model": {},
+    "calls": 4,
+    "by_model": {
+      "gemini-3.8-flash": 4
+    },
     "out_of_quota": []
   },
   "renders": {
@@ -420,7 +405,7 @@
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 6.3,
+    "metered": 6.31,
     "billed": 0.0
   },
   "modal_credit": 30.0,
