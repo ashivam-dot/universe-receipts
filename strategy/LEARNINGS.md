@@ -14,7 +14,7 @@ Recompute daily and after each Short's 24- and 72-hour reviews, over Shorts with
 | Average percentage viewed | `analytics.averageViewPercentage` | 86.1% | 80%+ (loops can push it past 100%) |
 | Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 134% | rising week over week |
 | Subscribers per 1,000 views | `subscribersGained` / `views` | 1.0 | 2+ |
-| Likes per 100 views | `likes` / `views` | 2.4 | 4+ |
+| Likes per 100 views | `likes` / `views` | 2.2 | 4+ |
 
 ## Rules we've proven
 
@@ -91,16 +91,16 @@ contradiction.
 | ep530 | Mission Files | statement, story | 1027 | 42% | 63.3% | 113% | 0 | – |
 | ep529 | Mission Files | statement, story | 1167 | 51% | 73.7% | 119% | 1 | – |
 | ep578 | Mission Files | statement, record | 5 | 20% | 186.5% | – | 0 | – |
-| ep440 | Space Myths, Busted | statement, myth_vs_fact | 1170 | 54% | 84.7% | 133% | 2 | Strong myth premise held mid-script interest, but a low-friction hook and late factual repetition hurt end completion. |
-| ep434 | Space Got Weird | statement, scale_ladder | 565 | 50% | 70.9% | 125% | 0 | High-contrast hook and circular loop drove top early replays, but passive historical mid-beats coincided with below-median likes. |
-| ep463 | Space Myths, Busted | statement, scale_ladder | 1082 | 46% | 80.2% | 128% | 4 | Scale-ladder progression yielded high completion, but passive exposition hook suffered swipe-aways and dry historical ending yielded zero comments. |
-| ep467 | Scale Breaker | statement, mystery | 927 | 46% | 155.0% | 202% | 0 | Striking visual contrast in hook and equinox pacing drove cohort-best likes, but descriptive resolution caused steep end drop-off. |
-| ep588 | Mission Files | contradiction, mystery | 1064 | 57% | 93.9% | 154% | 1 | Contradiction hook and career escalation delivered cohort-best five-second retention and views, though tidy resolution prevented a rewatch loop. |
-| ep565 | Mission Files | statement, mystery | 848 | 43% | 87.5% | 136% | 1 | Sensor survival payoff sustained late retention and likes, but mid-script distance and radio transit trivia slowed pacing. |
-| ep483 | The Universe Is Terrifying | statement, mystery | 1053 | 50% | 88.4% | 136% | 3 | Supernova premise hooked viewers and held steady mid-script, but anti-climactic reassurance beat collapsed completion at the finish. |
-| ep535 | Mission Files | statement, scale_ladder | 1206 | 50% | 56.9% | 114% | 0 | High-stakes crisis pacing powered top-tier reach velocity, but verbatim opening line restatement at the finish dampened interaction. |
-| ep600 | Scale Breaker | statement, scale_ladder | 364 | – | – | – | – | Core mirror comparison earned steady likes, but dense launch weights and biographical specs in beats 2 and 3 stalled reach. |
-| ep592 | Space Myths, Busted | statement, record | 1208 | – | – | – | – | Contrarian hook fueled peak early reach velocity, but concluding informational recap without a debate prompt limited audience comments. |
+| ep440 | Space Myths, Busted | statement, myth_vs_fact | 1170 | 54% | 84.7% | 133% | 2 | In the 00:04 slot, early reach of 1170 views at 29.5h and engaged share of 53.7% beat channel medians (1058.5 reach, 49.8% ES) behind an engaging myth-busting hook, with average viewed percentage (84.7%) near the 86.1% median; however, a repetitive final recap beat dragged late retention and limited likes to 1.59 per 100. |
+| ep434 | Space Got Weird | statement, scale_ladder | 565 | 50% | 70.9% | 125% | 0 | In the 02:45 slot, early reach of 565 views at 26.8h lagged behind 27h peers (median 1058.5) and average viewed percentage (70.9%) trailed the 86.1% median, as passive mid-script historical trivia slowed pacing despite a strong contrast hook and seamless loop that maintained a 50.1% engaged share. |
+| ep463 | Space Myths, Busted | statement, scale_ladder | 1082 | 46% | 80.2% | 128% | 4 | In the 00:02 slot, early reach reached 1082 views at 29.5h above median, but a passive exposition hook lowered engaged share to 46.1% (below 49.8% median); once retained, strong scale-ladder pacing held average viewed percentage at 80.2% and likes at 2.36 per 100, though a dry historical ending lacked debate prompts. |
+| ep467 | Scale Breaker | statement, mystery | 927 | 46% | 155.0% | 202% | 0 | In the 02:31 slot, early reach hit 927 views at 27.1h while engaged share lagged at 46.1%, but striking visual contrast of Saturn's ring mountains and an effective loop drove an outstanding 154.96% average viewed percentage and 3.26 likes per 100, well above channel medians, despite a resolving ending dampening comments. |
+| ep588 | Mission Files | contradiction, mystery | 1064 | 57% | 93.9% | 154% | 1 | In the 17:31 slot, early reach reached 1064 views at 24.1h and engaged share hit 57.1% (beating the 49.8% median) driven by a high-conflict human contradiction hook; rapid career narrative pacing yielded 93.9% average viewed percentage and 2.78 likes per 100, though a tidy wrap-up lacked a seamless loop. |
+| ep565 | Mission Files | statement, mystery | 848 | 43% | 87.5% | 136% | 1 | In the 00:03 slot, early reach of 848 views at 29.5h fell below 29h cohort levels and engaged share was low at 42.6%, associated with mid-script radio transit exposition, yet compelling sensor payoff sustained average viewed percentage at 87.5% and likes at 2.99 per 100. |
+| ep483 | The Universe Is Terrifying | statement, mystery | 1053 | 50% | 88.4% | 136% | 3 | In the 02:45 slot, early reach matched medians with 1053 views at 26.8h and a 50.5% engaged share; the vivid Betelgeuse explosion visual sustained an 88.4% average viewed percentage and 2.43 likes per 100, though deflating tension before the loop clipped end retention. |
+| ep535 | Mission Files | statement, scale_ladder | 1206 | 50% | 56.9% | 114% | 0 | In the 02:31 slot, early reach of 1206 views at 27.1h outpaced peer medians behind an intriguing brain transplant hook and brisk pacing, but a verbatim recap ending weakened loop retention down to 56.9% average viewed percentage and 1.87 likes per 100. |
+| ep600 | Scale Breaker | statement, scale_ladder | 364 | – | – | – | – | In the 17:32 slot, early reach stalled at 364 views at 24.1h (well below 24h peers), where dense payload and biographical trivia in beats 2-3 bogged down pacing after the Earth-mirror visual hook; analytics are unknown, while lifetime likes sit at 2.13 per 100. |
+| ep592 | Space Myths, Busted | statement, record | 1208 | – | – | – | – | In the 02:31 slot, early reach reached 1208 views at 27.1h (well ahead of the 27h median) driven by a punchy contrarian hook on Galileo's telescope; analytics are unknown, while a purely factual non-interactive conclusion yielded flat likes at 1.97 per 100 and zero comments. |
 
 ## Log
 
@@ -320,3 +320,4 @@ contradiction.
 - 2026-12-13: Logged 10 diagnoses from ep530 through ep535, confirming loop recap penalties and expanding evidence for open setup endings and debate prompts.
 - 2026-12-13: Updated diagnostic reasons for ep529-ep600, pruned debate ending hypothesis covered by Rule 8, and added early archival specification hypothesis from ep600.
 - 2026-12-14: Logged reviews for ep440 through ep592, updated hypotheses with evidence on avoiding archival spec detours and ending on debate prompts rather than recaps, and updated trailing medians.
+- 2026-12-14: Logged evaluations for ep440–ep592, confirming friction hooks boost velocity while reinforcing hypotheses against early technical specs and verbatim recap endings.
