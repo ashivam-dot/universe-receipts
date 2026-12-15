@@ -1,0 +1,184 @@
+id: ep607
+title: The Moon Mission NASA Never Planned
+series: Mission Files
+format: v3
+description: Apollo 8 was never originally slated to fly to the Moon. When production delays threatened NASA's timeline, managers
+  launched an audacious gamble into lunar orbit.
+sources:
+- https://en.wikipedia.org/wiki/Apollo_8
+- https://www.pbs.org/wgbh/americanexperience/features/moon-apollo-8s-firsts/
+- https://www.nasa.gov/mission_pages/apollo/missions/apollo8.html
+- http://www.collectspace.com/resources/reviews/dvd/apollo8_leaving_the_cradle.html
+- https://www.smithsonianmag.com/science-nature/who-took-legendary-earthrise-photo-apollo-8-180967505/
+- https://content.time.com/time/subscriber/article/0,33009,844661-1,00.html
+hashtags:
+- '#space'
+- '#apollo8'
+- '#nasa'
+tags:
+- apollo 8
+- nasa
+- moon
+- saturn v
+- space exploration
+- lunar orbit
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: NASA never planned to send Apollo 8 toward the Moon.
+  emphasis:
+  - never planned
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Apollo_8_liftoff.jpg/1920px-Apollo_8_liftoff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Apollo 8 liftoff.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Apollo_8_liftoff.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.48
+    focus_y: 0.55
+- text: Most people think this historic lunar flight was planned years in advance.
+  emphasis:
+  - years in advance
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/5/55/Apollo_14_Flight_Directors_pose_pre-flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Apollo 14 Flight Directors pose pre-flight.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Apollo_14_Flight_Directors_pose_pre-flight.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.45
+    focus_y: 0.55
+    box:
+    - 0.15
+    - 0.08
+    - 0.75
+    - 0.72
+- text: In reality, the lunar module fell behind schedule and wasn't ready.
+  emphasis:
+  - wasn't ready
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/6/6e/Two_Grumman_Lunar_Module_ascent_fuselages.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Two Grumman Lunar Module ascent fuselages.jpg
+      credit: Jkirschberg
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Two_Grumman_Lunar_Module_ascent_fuselages.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.45
+    focus_y: 0.55
+- text: NASA managers radically redesigned the whole mission in August 1968.
+  emphasis:
+  - radically redesigned
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Apollo-8-patch.png/3840px-Apollo-8-patch.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Apollo-8-patch.png
+      credit: NASA, Jim Lovell
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Apollo-8-patch.png
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: August 1968
+      small: Mission Redesign
+- text: Engineers scrambled to fix severe engine shutdowns from the previous Saturn V.
+  emphasis:
+  - engine shutdowns
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/S68-27366.jpg/1920px-S68-27366.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: S68-27366.jpg
+      credit: NASA/Apolo 8
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:S68-27366.jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.55
+    focus_y: 0.55
+- text: The third stage fired, propelling three astronauts straight toward the Moon.
+  emphasis:
+  - third stage fired
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Saturn_Apollo_Program_%289903170%29.jpg/960px-Saturn_Apollo_Program_%289903170%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Saturn Apollo Program (9903170).jpg
+      credit: NASA Marshall Space Flight Center
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Saturn_Apollo_Program_(9903170).jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: They orbited ten times, becoming the first humans to see the far side.
+  emphasis:
+  - first humans
+  - far side
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/AS08-17-2701_-_Apollo_8_-_Apollo_8_Mission_image%2C_Moon%2C_Farside_-_NARA_-_16671377.jpg/1920px-AS08-17-2701_-_Apollo_8_-_Apollo_8_Mission_image%2C_Moon%2C_Farside_-_NARA_-_16671377.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: AS08-17-2701 - Apollo 8 - Apollo 8 Mission image, Moon, Farside - NARA - 16671377.jpg
+      credit: Unknown authorUnknown author or not provided
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:AS08-17-2701_-_Apollo_8_-_Apollo_8_Mission_image,_Moon,_Farside_-_NARA_-_16671377.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Their improvised gamble became humanity's first flight beyond Earth orbit.
+  emphasis:
+  - beyond Earth orbit
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.48
+    focus_y: 0.55
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: THE UNPLANNED MOON MISSION
