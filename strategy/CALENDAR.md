@@ -119,6 +119,7 @@ unexplained, not alien.
 | 2026-12-09 | Nancy Grace Roman (1959): NASA's first female executive was told women had no future in astronomy before she pioneered the Hubble Space Telescope — done (ep588) | Mission Files | Trending on Wikipedia with nearly 30,000 pageviews in a single day. |
 | 2026-12-10 | Chandra X-ray Observatory (1999): its mirrors are polished so extraordinarily smooth that if scaled to the size of Earth, the tallest bump would be under six feet high — done (ep600) | Scale Breaker | NASA's Chandra observatory is in the news after confirming the tightest-orbiting supermassive black hole pair ever discovered in the early universe. |
 | 2026-12-11 | Fornax Cluster (1999): astronomers discovered a bizarre class of ultra-compact dwarf galaxies stripped down to their naked cores by cluster gravity — parked (ep605) | Space Got Weird | Featured as NASA's Astronomy Picture of the Day on December 11, 2026. |
+| 2026-12-15 | IC 2177 (1785): a 100-light-year bird of cosmic dust carved by a single massive star | Scale Breaker | Featured on NASA's Astronomy Picture of the Day showcasing the detailed wings of the Seagull Nebula. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -126,6 +127,7 @@ unexplained, not alien.
 |---|---|---|
 | Jan 1 | Ceres (dwarf planet) (1801): on Jan 1, an astronomer spotted a moving point of light between Mars and Jupiter, discovering the first asteroid and the king of the asteroid belt | Scale Breaker |
 | Jan 3 | Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world | Mission Files |
+| Jan 10 | Project Diana (1946): on Jan 10, scientists bounced radar signals off the Moon for the first time, opening the era of radar astronomy | Mission Files |
 | Jan 15 | Hubble Deep Field (1996): on Jan 15, astronomers revealed a photo of a dark, empty speck of sky that contained over 3,000 ancient galaxies | Scale Breaker |
 | Jan 16 | NASA Astronaut Group 8 (1978): on Jan 16, NASA announced its landmark ' Thirty-Five New Guys' astronaut class, selecting its first female and minority space travelers | Mission Files |
 | Jan 18 | Soyuz 5 (1969): on Jan 18, a cosmonaut survived a terrifying nose-first reentry when his service module failed to separate before atmospheric braking | Near Misses |
@@ -148,7 +150,7 @@ unexplained, not alien.
 | Dec 15 | Gemini 6A (1965): on Dec 15, NASA pulled off the first crewed spacecraft rendezvous, maneuvering within one foot of another capsule at 17,000 mph — dropped (ep582) | Near Misses |
 | Dec 15 | Venera 7 (1970): on Dec 15, the Soviet probe made the first successful soft landing on another planet, surviving Venus's intense heat to beam back data — parked (ep583) | Mission Files |
 | Dec 19 | Apollo 17 (1972): on Dec 19, humanity's final lunar crew splashed down safely in the Pacific Ocean, officially bringing the Apollo moon program to an end — done (ep603) | Mission Files |
-| Dec 21 | Apollo 8 (1968): on this day, the first humans to ever leave Earth orbit entered lunar gravity and broadcast Christmas Eve from space | Mission Files |
+| Dec 21 | Apollo 8 (1968): on this day, the first humans to ever leave Earth orbit entered lunar gravity and broadcast Christmas Eve from space — making (ep606) | Mission Files |
 | Dec 21 | Apollo 8 (1968): on Dec 21, NASA launched Apollo 8, sending the first human crew beyond Earth orbit toward the Moon | Mission Files |
 | Dec 25 | James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time | Mission Files |
 | Dec 27 | Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils | Space Got Weird |
@@ -524,3 +526,4 @@ unexplained, not alien.
 - Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth — parked (ep598)
 - Jupiter (2007): for decades we called Jupiter our 'cosmic vacuum cleaner', but supercomputers revealed it hurls just as many lethal comets toward Earth as it blocks — dropped (ep601)
 - Pluto (1930): Pluto was found hunting for a giant planet that didn't exist; its discovery was an astronomical coincidence based on faulty math — done (ep602)
+- Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators

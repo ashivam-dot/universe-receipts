@@ -1,58 +1,100 @@
 {
-  "updated_at": "2026-12-15T11:12:33+05:30",
+  "updated_at": "2026-12-15T17:13:06+05:30",
   "day": 75,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01M9W34WESWCH15C6KR6BXY2XR",
+    "id": "ta-01M9WQR28AE3ZDGGME7PSM5VAR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-15T11:05:12+05:30",
-    "started_at_utc": "2026-12-15T05:35:12+00:00",
-    "seconds": 441
+    "started_at": "2026-12-15T17:05:12+05:30",
+    "started_at_utc": "2026-12-15T11:35:12+00:00",
+    "seconds": 474
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.3
+      "seconds": 1.2
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "169 posts",
-      "seconds": 1.4
+      "seconds": 1.7
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep579 to 'Mission Files'",
-      "seconds": 4.7
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 4.5
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.6
+      "detail": "ep592 language en/None -> en",
+      "seconds": 0.9
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep535 at 72 h: ahead of the channel's earlier Shorts at this age: 1232 views against a median of 1019 (1.2x); ep584 at 24 h: level with the channel's earlier Shorts at this age: 929 views against a median of 927 (1.0x); learnings: Analyzed performance reviews across 10 recent Shorts and reinforced core hypotheses on mid-script spec trimming and unresolved loop endings.",
-      "seconds": 374.7
+      "detail": "ep579 at 6 h: ahead of the channel's earlier Shorts at this age: 1284 views against a median of 729 (1.8x)",
+      "seconds": 3.7
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 6.5
+      "seconds": 6.3
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "162 subscribers",
+      "seconds": 17.5
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Processed 10 performance reviews (ep434 through ep584) to refine hypotheses on mid-script pacing, early technical cuts, and looping mechanics.",
+      "seconds": 220.6
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 3.2
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "1 added",
+      "seconds": 64.7
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "2 added",
+      "seconds": 70.7
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-075.md",
+      "seconds": 3.9
     },
     {
       "name": "buffer channel",
@@ -61,34 +103,22 @@
       "seconds": 0.2
     },
     {
-      "name": "requeue ep581",
-      "ok": true,
-      "detail": "back to waiting after Buffer failed it (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
-      "seconds": 0.5
-    },
-    {
       "name": "preflight ep480",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.6
+      "seconds": 0.5
     },
     {
       "name": "preflight ep542",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.6
+      "seconds": 0.2
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 12.3
-    },
-    {
-      "name": "schedule ep581",
-      "ok": true,
-      "detail": "2026-12-17T19:00:00-05:00",
-      "seconds": 0.9
+      "seconds": 11.1
     },
     {
       "name": "schedule ep599",
@@ -96,9 +126,29 @@
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
       "seconds": 0.4
+    },
+    {
+      "name": "start ep606",
+      "ok": true,
+      "detail": "Apollo 8 (1968): on this day, the first humans to ever leave Earth orbit entered lunar gravity and broadcast Christmas Eve from space",
+      "seconds": 0.9
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 11.4
+    },
+    {
+      "name": "schedule ep599",
+      "ok": false,
+      "detail": "",
+      "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+      "seconds": 0.5
     }
   ],
   "errors": [
+    "schedule ep599: RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "schedule ep599: RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
   ],
   "owner_action": [],
@@ -109,7 +159,9 @@
     "waiting": 39,
     "target": 14,
     "making": [],
-    "remote": []
+    "remote": [
+      "ep606"
+    ]
   },
   "queue": [
     {
@@ -380,15 +432,21 @@
     }
   ],
   "made": [],
-  "spawned": [],
-  "in_cloud": [],
-  "published": [
+  "spawned": [
     {
-      "id": "ep581",
-      "title": "How Mariner 2 Shattered the Myth of Venus",
-      "due_at": "2026-12-17T19:00:00-05:00"
+      "id": "ep606",
+      "topic": "Apollo 8 (1968): on this day, the first humans to ever leave Earth orbit entered lunar gravity and broadcast Christmas Eve from space",
+      "call_id": "fc-01M9WR6A4G9ETNAZHKF88GK57T"
     }
   ],
+  "in_cloud": [
+    {
+      "id": "ep606",
+      "topic": "Apollo 8 (1968): on this day, the first humans to ever leave Earth orbit entered lunar gravity and broadcast Christmas Eve from space",
+      "spawned_at": "2026-12-15T17:12:48+05:30"
+    }
+  ],
+  "published": [],
   "live": 163,
   "failed_posts": [],
   "not_live": [],
@@ -403,17 +461,22 @@
     "modal": 0,
     "runner": 0
   },
-  "daily_done": "2026-12-14",
+  "daily_done": "2026-12-15",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 6.35,
+    "metered": 6.38,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": null,
+  "capacity": {
+    "cloud": 180,
+    "runner": 0,
+    "runner_minutes": 0,
+    "modal_credit_left": 21.62
+  },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 34,
+  "open_topics": 36,
   "parked_topics": 43
 }
