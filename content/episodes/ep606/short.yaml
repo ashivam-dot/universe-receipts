@@ -1,0 +1,211 @@
+id: ep606
+title: The Audacious Gamble of Apollo 8
+series: Mission Files
+format: v3
+description: In December 1968, Apollo 8 became the first crewed mission to reach the Moon, flying without a lunar module lifeboat.
+sources:
+- https://en.wikipedia.org/wiki/Apollo_8
+- https://www.nasa.gov/missions/apollo/apollo-8-christmas-at-the-moon/
+- http://www.collectspace.com/resources/reviews/dvd/apollo8_leaving_the_cradle.html
+- https://www.smithsonianmag.com/science-nature/who-took-legendary-earthrise-photo-apollo-8-180967505/
+- https://airandspace.si.edu/explore/stories/apollo-missions/apollo-8
+- https://www.pbs.org/wgbh/americanexperience/features/moon-apollo-8s-firsts/
+- https://content.time.com/time/subscriber/article/0,33009,844661-1,00.html
+hashtags:
+- '#space'
+- '#apollo8'
+- '#nasa'
+tags:
+- apollo 8
+- moon mission
+- nasa history
+- jim lovell
+- earthrise
+- saturn v
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Three astronauts flew to the Moon without a lunar lander.
+  emphasis:
+  - without a lunar lander
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ap8-S68-56310.jpg/3840px-Ap8-S68-56310.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Ap8-S68-56310.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Ap8-S68-56310.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.52
+    focus_y: 0.53
+    card:
+      kind: fact
+      big: NO LANDER
+      small: Apollo 8 lunar flight
+- text: Apollo 8 was humanity's first crewed flight to the Moon.
+  emphasis:
+  - first crewed flight
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Apollo_8_liftoff.jpg/1920px-Apollo_8_liftoff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Apollo 8 liftoff.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Apollo_8_liftoff.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.45
+    box:
+    - 0.38
+    - 0.12
+    - 0.62
+    - 0.78
+- text: NASA launched the gamble because lander production fell behind.
+  emphasis:
+  - launched the gamble
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Guidance_and_Navigation_Indicator_Control_Panel.jpg/3840px-Guidance_and_Navigation_Indicator_Control_Panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Guidance and Navigation Indicator Control Panel.jpg
+      credit: Steve Jurvetson
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:Guidance_and_Navigation_Indicator_Control_Panel.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Instead of a real lander, they carried a dummy test article.
+  emphasis:
+  - dummy test article
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: TEST ARTICLE
+      small: Simulated lander weight
+    motion: zoom_in
+- text: The crew completed ten lunar orbits over twenty hours.
+  emphasis:
+  - twenty hours
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/AS08-13-2225.jpg/960px-AS08-13-2225.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: AS08-13-2225.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:AS08-13-2225.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: On Christmas Eve, they read from Genesis during a live broadcast.
+  emphasis:
+  - Christmas Eve
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/5/55/Earth_seen_during_Apollo_8_TV_live_transmission_on_December_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Earth seen during Apollo 8 TV live transmission on December 23.jpg
+      credit: Crew of Apollo 8
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Earth_seen_during_Apollo_8_TV_live_transmission_on_December_23.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.54
+    focus_y: 0.26
+    box:
+    - 0.22
+    - 0.02
+    - 0.87
+    - 0.51
+    card:
+      kind: quote
+      big: GENESIS
+      small: Christmas Eve broadcast
+- text: William Anders snapped the famous color Earthrise photograph.
+  emphasis:
+  - Earthrise photograph
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/NASA_Earthrise_AS08-14-2383_Apollo_8_1968-12-24.jpg/1920px-NASA_Earthrise_AS08-14-2383_Apollo_8_1968-12-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: NASA Earthrise AS08-14-2383 Apollo 8 1968-12-24.jpg
+      credit: NASA/Bill Anders
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:NASA_Earthrise_AS08-14-2383_Apollo_8_1968-12-24.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.57
+    focus_y: 0.52
+- text: Firing for home, Jim Lovell radioed that Santa Claus was real.
+  emphasis:
+  - Santa Claus was real
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Apollo_8_Crewmembers_%284x5_cropped%29.jpg/1920px-Apollo_8_Crewmembers_%284x5_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Apollo 8 Crewmembers (4x5 cropped).jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Apollo_8_Crewmembers_(4x5_cropped).jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: quote
+      big: SANTA CLAUS
+      small: Jim Lovell radio call
+- text: No human had ever traveled beyond Earth orbit.
+  emphasis:
+  - beyond Earth orbit
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.52
+    focus_y: 0.53
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: NO LUNAR LANDER ATTACHED

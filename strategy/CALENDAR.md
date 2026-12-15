@@ -150,8 +150,8 @@ unexplained, not alien.
 | Dec 15 | Gemini 6A (1965): on Dec 15, NASA pulled off the first crewed spacecraft rendezvous, maneuvering within one foot of another capsule at 17,000 mph — dropped (ep582) | Near Misses |
 | Dec 15 | Venera 7 (1970): on Dec 15, the Soviet probe made the first successful soft landing on another planet, surviving Venus's intense heat to beam back data — parked (ep583) | Mission Files |
 | Dec 19 | Apollo 17 (1972): on Dec 19, humanity's final lunar crew splashed down safely in the Pacific Ocean, officially bringing the Apollo moon program to an end — done (ep603) | Mission Files |
-| Dec 21 | Apollo 8 (1968): on this day, the first humans to ever leave Earth orbit entered lunar gravity and broadcast Christmas Eve from space — making (ep606) | Mission Files |
-| Dec 21 | Apollo 8 (1968): on Dec 21, NASA launched Apollo 8, sending the first human crew beyond Earth orbit toward the Moon | Mission Files |
+| Dec 21 | Apollo 8 (1968): on this day, the first humans to ever leave Earth orbit entered lunar gravity and broadcast Christmas Eve from space — done (ep606) | Mission Files |
+| Dec 21 | Apollo 8 (1968): on Dec 21, NASA launched Apollo 8, sending the first human crew beyond Earth orbit toward the Moon — making (ep607) | Mission Files |
 | Dec 25 | James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time | Mission Files |
 | Dec 27 | Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils | Space Got Weird |
 | Dec 27 | Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses | Space Myths, Busted |
