@@ -1,0 +1,188 @@
+id: ep612
+title: NASA Shoved an Asteroid Off Course
+series: Space Got Weird
+format: v3
+description: NASA slammed the DART spacecraft into asteroid Dimorphos at 14,000 mph. Escaping debris acted like a rocket thruster,
+  drastically shortening its orbit.
+sources:
+- https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test
+- https://www.nasa.gov/press-release/nasa-s-dart-mission-hits-asteroid-in-first-ever-planetary-defense-test
+- https://skyandtelescope.org/astronomy-news/nasas-dart-mission-to-impact-asteroid/
+- https://www.space.com/dart-asteroid-impact-crash-what-time
+- http://dart.jhuapl.edu/Mission/index.php
+- https://web.archive.org/web/20150607004851/http://www.esa.int/Our_Activities/Space_Engineering_Technology/NEO/Asteroid_Impact_Deflection_Assessment_AIDA_study
+- https://esawebb.org/news/weic2215/
+hashtags:
+- '#space'
+- '#nasa'
+- '#asteroid'
+tags:
+- nasa
+- dart
+- dimorphos
+- didymos
+- asteroid
+- planetary defense
+- spacecraft
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: NASA deliberately slammed a spacecraft into an asteroid.
+  emphasis:
+  - deliberately slammed
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a9/Artist%E2%80%99s_impression_of_the_aftermath_of_the_DART_impact_on_Dimorphos_%28eso2303b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Artist’s impression of the aftermath of the DART impact on Dimorphos (eso2303b).jpg
+      credit: ESO/M. Kornmesser
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_aftermath_of_the_DART_impact_on_Dimorphos_(eso2303b).jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Target asteroid Dimorphos orbited seven million miles from Earth.
+  emphasis:
+  - seven million miles
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Both_dart_0401929889_03770_01_iof_imagedisplay-final.png/960px-Both_dart_0401929889_03770_01_iof_imagedisplay-final.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Both dart 0401929889 03770 01 iof imagedisplay-final.png
+      credit: NASA/Johns Hopkins APL
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Both_dart_0401929889_03770_01_iof_imagedisplay-final.png
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Most scientists expected a high-speed crash to cause a minor nudge.
+  emphasis:
+  - minor nudge
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a6/DART_inside_the_payload_fairing_%28KSC-20211116-PH-EGW01_0004%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: DART inside the payload fairing (KSC-20211116-PH-EGW01 0004).jpg
+      credit: NASA/Johns Hopkins APL/Ed Whitman
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:DART_inside_the_payload_fairing_(KSC-20211116-PH-EGW01_0004).jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.55
+    box:
+    - 0.36
+    - 0.35
+    - 0.64
+    - 0.74
+- text: Minutes before impact, DART killed its thrusters for crisp photos.
+  emphasis:
+  - killed its thrusters
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/DART-Separation-from-Second-Stage_01.jpg/960px-DART-Separation-from-Second-Stage_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: DART-Separation-from-Second-Stage 01.jpg
+      credit: Nasa
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:DART-Separation-from-Second-Stage_01.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.2
+    focus_y: 0.55
+    box:
+    - 0.06
+    - 0.5
+    - 0.32
+    - 0.7
+- text: The probe slammed in at fourteen thousand miles per hour.
+  emphasis:
+  - fourteen thousand
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Last_image_showing_all_of_Dimorphos_by_DART.png/960px-Last_image_showing_all_of_Dimorphos_by_DART.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Last image showing all of Dimorphos by DART.png
+      credit: NASA/Johns Hopkins APL
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Last_image_showing_all_of_Dimorphos_by_DART.png
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.15
+    - 0.15
+    - 0.95
+    - 0.95
+    card:
+      kind: fact
+      big: 14,000 mph
+      small: impact speed
+- text: Blasted rock debris sprayed into space like a powerful rocket thruster.
+  emphasis:
+  - rocket thruster
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Hubble_captures_DART_asteroid_impact_debris_%28annotated_2%29_%28heic2302b%29.jpg/1280px-Hubble_captures_DART_asteroid_impact_debris_%28annotated_2%29_%28heic2302b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Hubble captures DART asteroid impact debris (annotated 2) (heic2302b).jpg
+      credit: NASA, ESA, STScI, J. Li (PSI)
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Hubble_captures_DART_asteroid_impact_debris_(annotated_2)_(heic2302b).jpg
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The recoil shortened the moonlet's orbit by thirty-two minutes.
+  emphasis:
+  - thirty-two minutes
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 32 minutes
+      small: orbit shortened
+    motion: zoom_in
+- text: Planetary defense proved we can push space rocks off course.
+  emphasis:
+  - push space rocks
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: 7 MILLION MILES AWAY

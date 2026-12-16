@@ -1,0 +1,165 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-16T23:32:56+05:30",
+      "check": {
+        "duration": 30.32,
+        "words": 85,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'dimorphos' heard as 'dimorphous' after 'rock dart targeted'",
+          "'moonlet' heard as 'moonlit' after 'targeted dimorphos a'",
+          "'didymos' heard as 'didymus' after 'across it orbited'",
+          "'at' heard as 'it' after 'steered autonomously hitting'",
+          "'dimorphos' heard as 'dimorphous' after 'hour before impact'",
+          "'moonlet' heard as 'moonlit' after 'collision shortened the'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong action-driven premise grabs attention right away.",
+        "clarity": "Logical sequence makes the complex orbital mechanics easy to follow.",
+        "payoff": "The result is clear, but lacks a truly unexpected twist.",
+        "visuals": "Several frames rely on complex diagrams with unreadable text on mobile.",
+        "loop": "Ends with a natural conclusion that leads cleanly back into the opening sentence."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Diagram text is too small to read on phone screens."
+        },
+        {
+          "beat": 8,
+          "problem": "Image relies heavily on small annotated text labels."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "It grounds its core scientific claim in direct physical measurements better than recent historical narratives.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-16T23:42:21+05:30",
+      "check": {
+        "duration": 25.9,
+        "words": 78,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.6,
+        "warnings": [],
+        "speech_differences": [
+          "'dimorphos' heard as 'dymorphous' after 'asteroid target asteroid'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Direct action statement engages viewers immediately.",
+        "clarity": "Step-by-step narrative is easy to follow on one listen.",
+        "payoff": "The recoil effect creating a 32-minute orbital shift provides a strong resolution.",
+        "visuals": "Multiple frames rely on tiny text annotations that are unreadable on phones.",
+        "loop": "Closing statement transitions smoothly back to the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Diagram text labels are too small to read on phone screens."
+        },
+        {
+          "beat": 6,
+          "problem": "Split frame uses fine text annotations that are hard to see on mobile."
+        },
+        {
+          "beat": 7,
+          "problem": "Multi-panel visual is dominated by small text captions."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Explains the momentum mechanics of a space mission more clearly than recent entries.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-16T23:46:02+05:30",
+      "check": {
+        "duration": 25.9,
+        "words": 78,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.6,
+        "warnings": [],
+        "speech_differences": [
+          "'dimorphos' heard as 'dymorphous' after 'asteroid target asteroid'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Action-oriented hook immediately captures attention.",
+        "clarity": "Simple step-by-step narrative structure is easy to follow.",
+        "payoff": "Debris recoil effect nicely subverts the expected minor nudge.",
+        "visuals": "Relevant spacecraft and asteroid imagery across all beats.",
+        "loop": "Ending statement seamlessly connects back to the opening hook."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Clearer explanation of the physical recoil mechanism driving the orbital shift than recent mission Shorts.",
+      "judge": "gemini-3.5-flash",
+      "passed": true
+    }
+  ],
+  "best_round": 3
+}

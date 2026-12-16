@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-16T23:07:05+05:30",
-  "day": 76,
+  "updated_at": "2026-12-17T05:06:36+05:30",
+  "day": 77,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01M9ZYQYW3N9HVSA0283XZ7DHR",
+    "id": "ta-01MA0KB422KC3E2WF0E7ATDZGR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-16T23:05:12+05:30",
-    "started_at_utc": "2026-12-16T17:35:12+00:00",
-    "seconds": 114
+    "started_at": "2026-12-17T05:05:11+05:30",
+    "started_at_utc": "2026-12-16T23:35:11+00:00",
+    "seconds": 85
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.8
+      "seconds": 1.6
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "169 posts",
-      "seconds": 3.0
+      "seconds": 0.8
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.9
+      "seconds": 3.9
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
+      "detail": "ep579 language en/None -> en",
       "seconds": 0.8
     },
     {
@@ -46,68 +46,68 @@
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 3.6
+      "seconds": 3.0
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep610 rejected (research: The pitch cannot be supported because diamond rain is mentioned only in Wikipedia [S1] and is absent from all other provided sources, leaving zero two-source receipts for the core claim.); ep611 rejected (research: The provided sources do not mention the 2010 discovery of the Moon shrinking from lunar orbiter imagery, and only one source mentions contraction at all, making it impossible to establish 10 dual-sourced claims.)",
-      "seconds": 11.9
+      "detail": "ep612 ready; ep613 rejected (research: The provided sources do not contain the 2014 study describing the Moon as lemon-shaped, and only one source mentions an ellipsoid shape, making it impossible to support the topic with 10 two-source claims.)",
+      "seconds": 10.0
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "preflight ep581",
       "ok": true,
-      "detail": "video downloads whole (16 MB in 0 s)",
-      "seconds": 0.7
+      "detail": "video still hosted",
+      "seconds": 0.5
     },
     {
       "name": "preflight ep589",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.2
+      "seconds": 0.4
     },
     {
       "name": "preflight ep593",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.3
+      "seconds": 0.5
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 8.1
+      "seconds": 6.9
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
-      "name": "start ep612",
+      "name": "start ep614",
       "ok": true,
-      "detail": "Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles",
-      "seconds": 0.6
+      "detail": "Apollo 8 (1968): on Christmas Eve, the first humans to orbit the Moon captured the \"Earthrise\" photo that forever changed how we see our home",
+      "seconds": 0.8
     },
     {
-      "name": "start ep613",
+      "name": "start ep615",
       "ok": true,
-      "detail": "Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull",
-      "seconds": 14.6
+      "detail": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
+      "seconds": 0.7
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 8.2
+      "seconds": 6.9
     },
     {
       "name": "schedule ep607",
@@ -124,14 +124,14 @@
   "owner_action": [],
   "notes": [],
   "inventory": {
-    "total": 46,
+    "total": 47,
     "in_buffer": 5,
-    "waiting": 41,
+    "waiting": 42,
     "target": 14,
     "making": [],
     "remote": [
-      "ep612",
-      "ep613"
+      "ep614",
+      "ep615"
     ]
   },
   "queue": [
@@ -407,44 +407,58 @@
       "title": "The Moon Mission NASA Never Planned",
       "series": "Mission Files",
       "score": 20
+    },
+    {
+      "id": "ep612",
+      "title": "NASA Shoved an Asteroid Off Course",
+      "series": "Space Got Weird",
+      "score": 20
     }
   ],
   "made": [
     {
-      "id": "ep610",
-      "outcome": "rejected",
-      "topic": "Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds",
-      "reason": "research: The pitch cannot be supported because diamond rain is mentioned only in Wikipedia [S1] and is absent from all other provided sources, leaving zero two-source receipts for the core claim."
+      "id": "ep612",
+      "outcome": "ready",
+      "topic": "Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles",
+      "title": "NASA Shoved an Asteroid Off Course",
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797444963/universereceipts/ep612-8dca1752.mp4"
     },
     {
-      "id": "ep611",
+      "id": "ep613",
       "outcome": "rejected",
-      "topic": "Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools",
-      "reason": "research: The provided sources do not mention the 2010 discovery of the Moon shrinking from lunar orbiter imagery, and only one source mentions contraction at all, making it impossible to establish 10 dual-sourced claims."
+      "topic": "Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull",
+      "reason": "research: The provided sources do not contain the 2014 study describing the Moon as lemon-shaped, and only one source mentions an ellipsoid shape, making it impossible to support the topic with 10 two-source claims."
     }
   ],
   "spawned": [
     {
-      "id": "ep612",
-      "topic": "Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles",
-      "call_id": "fc-01M9ZYTTX6CXTHV527EX2Q8VNK"
+      "id": "ep614",
+      "topic": "Apollo 8 (1968): on Christmas Eve, the first humans to orbit the Moon captured the \"Earthrise\" photo that forever changed how we see our home",
+      "call_id": "fc-01MA0KDKZ58CDZT8ERH304S4CJ"
     },
     {
-      "id": "ep613",
-      "topic": "Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull",
-      "call_id": "fc-01M9ZYV96QJ29Q4E0J23GVHK7E"
+      "id": "ep615",
+      "topic": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
+      "call_id": "fc-01MA0KDMN644QZE7S8N0DD3TXZ"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep612",
-      "topic": "Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles",
-      "spawned_at": "2026-12-16T23:06:35+05:30"
+      "id": "ep614",
+      "topic": "Apollo 8 (1968): on Christmas Eve, the first humans to orbit the Moon captured the \"Earthrise\" photo that forever changed how we see our home",
+      "spawned_at": "2026-12-17T05:06:22+05:30"
     },
     {
-      "id": "ep613",
-      "topic": "Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull",
-      "spawned_at": "2026-12-16T23:06:50+05:30"
+      "id": "ep615",
+      "topic": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
+      "spawned_at": "2026-12-17T05:06:23+05:30"
     }
   ],
   "published": [],
@@ -452,34 +466,36 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 4,
+    "calls": 13,
     "by_model": {
-      "gemini-3.5-flash-lite": 2,
-      "gemini-3.8-flash": 1,
-      "gemini-3.7-flash": 1
+      "gemini-3.5-flash-lite": 4,
+      "gemini-3.7-flash": 2,
+      "gemini-3.6-flash": 5,
+      "gemini-3.5-flash": 1,
+      "gemini-3.8-flash": 1
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 0,
+    "modal": 3,
     "runner": 0
   },
   "daily_done": "2026-12-16",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 6.65,
+    "metered": 6.79,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 177,
+    "cloud": 176,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 21.35
+    "modal_credit_left": 21.21
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 36,
-  "parked_topics": 38
+  "open_topics": 35,
+  "parked_topics": 37
 }
