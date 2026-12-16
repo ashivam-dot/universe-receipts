@@ -1,113 +1,107 @@
 {
-  "updated_at": "2026-12-16T05:06:55+05:30",
+  "updated_at": "2026-12-16T11:12:26+05:30",
   "day": 76,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01M9Y0YCZ3BJTF5HFMK4ECEN6R",
+    "id": "ta-01M9YNHJ98J12QH4ST1YACVY3R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-16T05:05:12+05:30",
-    "started_at_utc": "2026-12-15T23:35:12+00:00",
-    "seconds": 103
+    "started_at": "2026-12-16T11:05:12+05:30",
+    "started_at_utc": "2026-12-16T05:35:12+00:00",
+    "seconds": 434
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.6
+      "seconds": 1.5
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "170 posts",
-      "seconds": 1.1
+      "seconds": 1.9
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.6
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep480 to 'Scale Breaker'",
+      "seconds": 5.1
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.4
+      "detail": "ep584 language en/None -> en",
+      "seconds": 1.1
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.2
+      "detail": "ep579 at 24 h: ahead of the channel's earlier Shorts at this age: 1442 views against a median of 927 (1.6x); ep592 at 72 h: ahead of the channel's earlier Shorts at this age: 1242 views against a median of 1019 (1.2x); learnings: Reviewed 10 recent Shorts, promoted 1 hypothesis on immediate beat 2 hook delivery to a proven rule, and refined remaining hypotheses based on retention and engagement trends.",
+      "seconds": 256.7
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep607 ready",
-      "seconds": 8.7
+      "detail": "ep608 rejected (low scores: visuals)",
+      "seconds": 9.7
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
-    },
-    {
-      "name": "preflight ep480",
-      "ok": true,
-      "detail": "video still hosted",
       "seconds": 0.3
     },
     {
-      "name": "preflight ep542",
+      "name": "requeue ep542",
       "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.3
+      "detail": "back to waiting after Buffer failed it (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
+      "seconds": 0.6
     },
     {
       "name": "preflight ep589",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.5
+      "seconds": 0.6
     },
     {
       "name": "preflight ep593",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.3
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 11.3
+      "seconds": 8.7
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.5
+      "seconds": 1.3
     },
     {
-      "name": "start ep608",
+      "name": "start ep609",
       "ok": true,
-      "detail": "Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun",
-      "seconds": 0.8
+      "detail": "Apollo 11 (1969): upon returning to Earth, Neil Armstrong and Buzz Aldrin had to fill out a signed US Customs declaration form listing 'moon rocks and dust' at Honolulu airport",
+      "seconds": 86.1
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 11.4
+      "seconds": 7.8
     },
     {
       "name": "schedule ep607",
@@ -124,26 +118,16 @@
   "owner_action": [],
   "notes": [],
   "inventory": {
-    "total": 47,
-    "in_buffer": 7,
-    "waiting": 40,
+    "total": 46,
+    "in_buffer": 5,
+    "waiting": 41,
     "target": 14,
     "making": [],
     "remote": [
-      "ep608"
+      "ep609"
     ]
   },
   "queue": [
-    {
-      "id": "ep542",
-      "title": "The Truth About the Face on Mars",
-      "due_at": "2026-12-15T19:00:00-05:00"
-    },
-    {
-      "id": "ep480",
-      "title": "Why the Sun Is Hiding in a Million-Degree Bubble",
-      "due_at": "2026-12-15T21:30:00-05:00"
-    },
     {
       "id": "ep593",
       "title": "How Voyager 1 Discovered Io's Hidden Volcanoes",
@@ -304,6 +288,12 @@
       "score": 20
     },
     {
+      "id": "ep542",
+      "title": "The Truth About the Face on Mars",
+      "series": "Space Myths, Busted",
+      "score": 23
+    },
+    {
       "id": "ep548",
       "title": "How 2 Trillion Galaxies Fit in Empty Space",
       "series": "Scale Breaker",
@@ -414,67 +404,64 @@
   ],
   "made": [
     {
-      "id": "ep607",
-      "outcome": "ready",
-      "topic": "Apollo 8 (1968): on Dec 21, NASA launched Apollo 8, sending the first human crew beyond Earth orbit toward the Moon",
-      "title": "The Moon Mission NASA Never Planned",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797357364/universereceipts/ep607-15692423.mp4"
+      "id": "ep608",
+      "outcome": "rejected",
+      "topic": "Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun",
+      "reason": "low scores: visuals"
     }
   ],
   "spawned": [
     {
-      "id": "ep608",
-      "topic": "Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun",
-      "call_id": "fc-01M9Y11BDJ0TP781EAXRN1BM79"
+      "id": "ep609",
+      "topic": "Apollo 11 (1969): upon returning to Earth, Neil Armstrong and Buzz Aldrin had to fill out a signed US Customs declaration form listing 'moon rocks and dust' at Honolulu airport",
+      "call_id": "fc-01M9YNYQH82Q5FB4Q7X6V7FDRQ"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep608",
-      "topic": "Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun",
-      "spawned_at": "2026-12-16T05:06:37+05:30"
+      "id": "ep609",
+      "topic": "Apollo 11 (1969): upon returning to Earth, Neil Armstrong and Buzz Aldrin had to fill out a signed US Customs declaration form listing 'moon rocks and dust' at Honolulu airport",
+      "spawned_at": "2026-12-16T11:12:11+05:30"
     }
   ],
   "published": [],
-  "live": 163,
+  "live": 164,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 6,
+    "calls": 17,
     "by_model": {
-      "gemini-3.5-flash-lite": 2,
       "gemini-3.8-flash": 2,
-      "gemini-3.6-flash": 2
+      "gemini-3.6-flash": 6,
+      "gemini-3.5-flash-lite": 4,
+      "gemini-3-flash-preview": 4,
+      "gemini-3.7-flash": 1
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3.7-flash",
+      "gemini-3.8-flash"
+    ]
   },
   "renders": {
-    "modal": 1,
+    "modal": 3,
     "runner": 0
   },
   "daily_done": "2026-12-15",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 6.48,
+    "metered": 6.62,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 179,
+    "cloud": 178,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 21.53
+    "modal_credit_left": 21.38
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 35,
+  "open_topics": 34,
   "parked_topics": 42
 }

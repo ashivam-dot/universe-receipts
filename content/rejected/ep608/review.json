@@ -1,0 +1,171 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-16T05:24:56+05:30",
+      "check": {
+        "duration": 33.2,
+        "words": 84,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [
+          "'is' heard as '(nothing)' after 'why on earth'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Immediately grabs attention with a clear astronomical paradox.",
+        "clarity": "Logical flow tracing environmental facts to orbital mechanics.",
+        "payoff": "Delivers core facts clearly but lacks a fresh final twist.",
+        "visuals": "Mostly accurate media, though diagrams feel somewhat dated.",
+        "loop": "Closing phrase links cleanly back to the opening statement."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "abstract stylized diagram rather than accurate space imagery"
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 7: Change to 'This backward spin makes the Sun rise in the west.'",
+        "Beat 10: Change to 'Meaning Venus completes a solar orbit before a single turn.'"
+      ],
+      "better_than_last": "Provides a simpler narrative structure than recent Apollo 8 focus stories.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-16T05:29:59+05:30",
+      "check": {
+        "duration": 32.77,
+        "words": 85,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.9,
+        "warnings": [],
+        "speech_differences": [
+          "'backward' heard as 'backwards' after 'turning clockwise this'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 3,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong initial premise, though fairly familiar astronomy trivia.",
+        "clarity": "Detours into surface heat and pressure break the explanatory chain.",
+        "payoff": "Concludes by simply restating the premise with numbers rather than a twist.",
+        "visuals": "Several frames use mismatched clipart or difficult-to-read archival diagrams.",
+        "loop": "Final clause transitions seamlessly into the opening line."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "cartoon sun illustration clashes with realistic aesthetic"
+        },
+        {
+          "beat": 8,
+          "problem": "busy diagram with text illegible at mobile scale"
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 3: Venus spins in retrograde, turning clockwise.",
+        "Beat 4: This backward spin makes the Sun rise in the west.",
+        "Beat 5: Venus orbits the Sun in 225 Earth days.",
+        "Beat 6: Yet one axial spin takes 243 Earth days."
+      ],
+      "better_than_last": "Explores a mind-bending planetary motion concept rather than standard mission logistics.",
+      "judge": "gemini-3.7-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-16T05:34:35+05:30",
+      "check": {
+        "duration": 33.02,
+        "words": 85,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.1,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong astronomical paradox captures interest immediately.",
+        "clarity": "Concepts are presented in a clear, logical sequence.",
+        "payoff": "Numerical data provides a satisfying resolution to the hook.",
+        "visuals": "Imagery is mostly high-quality but includes an incorrect diagram.",
+        "loop": "Ending phrase leads back to the start with perfect logic."
+      },
+      "frames": [
+        {
+          "beat": 8,
+          "problem": "Orbit diagram shows Earth's months and labels instead of Venusian orbit."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Presents a more compelling scientific anomaly than the mission-centric narrative of ep607.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: visuals",
+  "rejected_at": "2026-12-16T05:34:35+05:30"
+}
