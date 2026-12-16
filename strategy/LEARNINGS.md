@@ -14,7 +14,7 @@ Recompute daily and after each Short's 24- and 72-hour reviews, over Shorts with
 | Average percentage viewed | `analytics.averageViewPercentage` | 87.7% | 80%+ (loops can push it past 100%) |
 | Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 136% | rising week over week |
 | Subscribers per 1,000 views | `subscribersGained` / `views` | 0.9 | 2+ |
-| Likes per 100 views | `likes` / `views` | 2.2 | 4+ |
+| Likes per 100 views | `likes` / `views` | 2.3 | 4+ |
 
 ## Rules we've proven
 
@@ -39,12 +39,13 @@ each promoted on two Shorts; their evidence is kept below.)
 At most 8. Each is tested against the current rules on comparable Shorts before it becomes a rule.
 
 - Replace resolving factual endings with an abrupt unresolved paradox or debate prompt to arrest end-retention drop and provoke comments (supported by ep467, ep483, ep584, ep592).
-- End seamless loops on an open setup phrase rather than verbatim repeating the opening hook sentence to prevent viewer swipe-out at the finish (supported by ep423, ep530, ep535, ep588).
-- In scale ladders and mission scripts, cut archival specifications and technical trivia in early beats to prevent reach stalls (supported by ep463, ep565, ep568, ep600).
+- End seamless loops on an open setup phrase rather than verbatim repeating the opening hook sentence to prevent viewer swipe-out at the finish (supported by ep423, ep530, ep535, ep588, ep592).
+- In scale ladders and mission scripts, cut archival specifications and technical trivia in early beats to prevent reach stalls (supported by ep463, ep565, ep568, ep579, ep600).
+- Cut restated facts and redundant summary lines in the final beat before the loop to prevent late retention drop-offs (supported by ep440, ep483, ep529, ep530, ep535, ep584, ep592).
 - Frame opening hooks around an active interpersonal or mission conflict rather than passive exposition to stop early swipe-away (supported by ep463, ep529, ep588).
-- Cut restated facts and redundant summary lines in the final beat before the loop to prevent late retention drop-offs (supported by ep440, ep483, ep529, ep530, ep535).
-- Replace passive historical beats in mid-script with an active, relatable dilemma to convert retention into engagement (supported by ep434, ep483, ep565).
 - Replace generic setup bridges in beat 2 with an immediate physical comparison or visual consequence to improve swipe-past retention (supported by ep580, ep600).
+- Replace passive historical beats in mid-script with an active, relatable dilemma to convert retention into engagement (supported by ep434, ep483, ep565).
+- In mission scripts, replace navigational and landing logistics with tangible physical and scientific discovery payoffs to sustain audience sentiment (supported by ep579).
 
 ## Scoreboard
 
@@ -92,16 +93,16 @@ contradiction.
 | ep440 | Space Myths, Busted | statement, myth_vs_fact | 1170 | 54% | 84.5% | 133% | 2 | – |
 | ep434 | Space Got Weird | statement, scale_ladder | 565 | 50% | 71.2% | 125% | 0 | – |
 | ep463 | Space Myths, Busted | statement, scale_ladder | 1082 | 46% | 80.0% | 128% | 4 | – |
-| ep467 | Scale Breaker | statement, mystery | 927 | 46% | 155.2% | 202% | 0 | Visual hook stopped initial swipe (at5 1.239) and strong pacing sustained 155.22% avg viewed, but passive resolving ending caused a 30% retention drop to 0.456 at end and 0 comments; level reach at 927 early views. |
-| ep588 | Mission Files | contradiction, mystery | 1064 | 57% | 93.3% | 153% | 1 | Contradiction hook and biographical escalation drove top-tier 93.28% avg viewed and high likes (2.8/100), but neat wrap-up capped looping at 0.676 at end; level reach at 1,064 early views. |
-| ep565 | Mission Files | statement, mystery | 848 | 42% | 87.0% | 136% | 1 | Opening contrast held early loops and sensor payoff kept avg viewed at 87.05%, but mid-script technical trivia slowed pacing, dropping engaged share to 0.420; level reach at 848 early views. |
-| ep483 | The Universe Is Terrifying | statement, mystery | 1053 | 51% | 88.2% | 136% | 4 | Strong opening statement sustained early hold and high likes (2.5/100), but deflating anti-climactic summary beat collapsed end retention to 0.225; level reach at 1,053 early views. |
-| ep535 | Mission Files | statement, scale_ladder | 1206 | 51% | 54.8% | 112% | 0 | High feed share (90.6%) drove 1,206 early views, but generic Wi-Fi setup in beat 2 caused severe mid-video drop-off to 54.77% avg viewed. |
-| ep600 | Scale Breaker | statement, scale_ladder | 364 | 47% | 103.2% | 164% | 0 | Seamless loop generated massive rewatches (103.22% avg viewed), but static hook statement and catalog specs suppressed engaged share to 0.471 and early reach to 364 views. |
-| ep592 | Space Myths, Busted | statement, record | 1208 | 50% | 66.4% | 118% | 1 | Punchy myth-busting hook lifted engaged share to 0.504 and early reach to 1,208 views, but late historical tangents dragged end retention down to 0.279. |
-| ep584 | The Universe Is Terrifying | statement, mystery | 929 | 47% | 76.8% | 134% | 1 | Mystery hook maintained steady reach with 929 early views, but passive summary ending limited audience enthusiasm to 1.51 likes per 100 views. |
-| ep580 | Mission Files | statement, myth_vs_fact | 642 | – | – | – | – | High-stakes survival story sustained solid likes (2.3/100), but abstract 'Most people think' bridge in beat 2 slowed velocity to 642 early views. |
-| ep579 | Mission Files | statement, myth_vs_fact | 1442 | – | – | – | – | Bold human hook exploded early reach to 1,442 views, but mid-script mission logistics slowed pacing and dropped likes to 1.32 per 100 views. |
+| ep467 | Scale Breaker | statement, mystery | 927 | 46% | 155.2% | 202% | 0 | Strong visual contrast in the hook beat drove an exceptional 155.22% avg_viewed and 2.019 at10, but descriptive pacing in later beats dropped watching_at_end to 0.456, while an early reach of 927 views at 27.1h hovered near the channel median. |
+| ep588 | Mission Files | contradiction, mystery | 1064 | 57% | 93.3% | 153% | 1 | A high-friction contradiction hook elevated engaged_share to 57.4% and early reach to 1064 at 24.1h, though a neat biographical wrap-up restricted watching_at_end to 0.676 and prevented re-looping. |
+| ep565 | Mission Files | statement, mystery | 848 | 42% | 87.0% | 136% | 1 | Technical distance trivia in beats 3 and 4 dragged engaged_share down to 42.0% and early reach to 848 at 29.5h, although the final sensor payoff secured an above-median 2.99 likes per 100 views. |
+| ep483 | The Universe Is Terrifying | statement, mystery | 1053 | 51% | 88.2% | 136% | 4 | An arresting cosmic mystery hook drove 1053 early reach at 26.8h and 50.9% engaged_share, but anti-climactic reassurance beats before the finish deflated late tension and cratered completion to 0.225. |
+| ep535 | Mission Files | statement, scale_ladder | 1206 | 51% | 54.8% | 112% | 0 | A high-concept hook pushed early reach to 1206 at 27.1h and engaged_share to 51.3%, but unnecessary setup analogies in beats 2 and 3 dropped avg_viewed to 54.77% and at10 to 1.119. |
+| ep600 | Scale Breaker | statement, scale_ladder | 364 | 47% | 103.2% | 164% | 0 | A seamless loop ending drove massive rewatches with an avg_viewed of 103.22% and at10 of 1.639, but catalog specifications in early beats stalled swipe conversion to 47.1% and suppressed early reach to 364 at 24.1h. |
+| ep592 | Space Myths, Busted | statement, record | 1208 | 50% | 66.4% | 118% | 1 | Blunt myth-busting drove 1208 early reach at 27.1h and 50.4% engaged_share, but historical digressions and a repetitive final beat lowered avg_viewed to 66.44% and likes to 1.93 per 100 views. |
+| ep584 | The Universe Is Terrifying | statement, mystery | 929 | 47% | 76.8% | 134% | 1 | A steady premise delivered 929 early reach at 29.5h, yet closing on a passive summary beat rather than an open dilemma held likes to 1.42 per 100 views, below the channel median. |
+| ep580 | Mission Files | statement, myth_vs_fact | 642 | – | – | – | – | A generic setup bridge in beat 2 slowed velocity to 642 early reach at 24.0h in the 17:33 slot, though the core survival narrative held likes at a baseline 2.36 per 100 views. |
+| ep579 | Mission Files | statement, myth_vs_fact | 1442 | – | – | – | – | A bold authority hook generated 1442 early reach at 29.5h in the 00:03 slot, but focusing on mission logistics instead of tactile scientific discoveries curbed audience likes to 1.30 per 100 views. |
 
 ## Log
 
@@ -326,3 +327,4 @@ contradiction.
 - 2026-12-15: Processed 10 performance reviews (ep434 through ep584) to refine hypotheses on mid-script pacing, early technical cuts, and looping mechanics.
 - 2026-12-15: Processed 72h and 24h reviews for ep463 through ep600, incorporating feedback on hook execution, beat-2 delivery, and ending loops into updated hypotheses.
 - 2026-12-16: Reviewed 10 recent Shorts, promoted 1 hypothesis on immediate beat 2 hook delivery to a proven rule, and refined remaining hypotheses based on retention and engagement trends.
+- 2026-12-16: Evaluated 10 recent reviews (ep467 through ep579), expanding evidence for seamless loop syntax, cutting early technical trivia, and replacing mid-script logistics with physical discovery payoffs.

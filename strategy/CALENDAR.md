@@ -120,6 +120,7 @@ unexplained, not alien.
 | 2026-12-10 | Chandra X-ray Observatory (1999): its mirrors are polished so extraordinarily smooth that if scaled to the size of Earth, the tallest bump would be under six feet high — done (ep600) | Scale Breaker | NASA's Chandra observatory is in the news after confirming the tightest-orbiting supermassive black hole pair ever discovered in the early universe. |
 | 2026-12-11 | Fornax Cluster (1999): astronomers discovered a bizarre class of ultra-compact dwarf galaxies stripped down to their naked cores by cluster gravity — parked (ep605) | Space Got Weird | Featured as NASA's Astronomy Picture of the Day on December 11, 2026. |
 | 2026-12-15 | IC 2177 (1785): a 100-light-year bird of cosmic dust carved by a single massive star | Scale Breaker | Featured on NASA's Astronomy Picture of the Day showcasing the detailed wings of the Seagull Nebula. |
+| 2026-12-16 | Coalsack Nebula (1499): an ink-black cosmic void so dense that ancient cultures mapped constellations out of its darkness | Space Got Weird | Hubble released new imagery revealing active star formation hidden inside the Coalsack Nebula. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -128,6 +129,7 @@ unexplained, not alien.
 | Jan 1 | Ceres (dwarf planet) (1801): on Jan 1, an astronomer spotted a moving point of light between Mars and Jupiter, discovering the first asteroid and the king of the asteroid belt | Scale Breaker |
 | Jan 3 | Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world | Mission Files |
 | Jan 10 | Project Diana (1946): on Jan 10, scientists bounced radar signals off the Moon for the first time, opening the era of radar astronomy | Mission Files |
+| Jan 11 | Titania (moon) (1787): on Jan 11, astronomer William Herschel discovered Titania and Oberon, the first two moons ever found orbiting the ice giant Uranus | Scale Breaker |
 | Jan 15 | Hubble Deep Field (1996): on Jan 15, astronomers revealed a photo of a dark, empty speck of sky that contained over 3,000 ancient galaxies | Scale Breaker |
 | Jan 16 | NASA Astronaut Group 8 (1978): on Jan 16, NASA announced its landmark ' Thirty-Five New Guys' astronaut class, selecting its first female and minority space travelers | Mission Files |
 | Jan 18 | Soyuz 5 (1969): on Jan 18, a cosmonaut survived a terrifying nose-first reentry when his service module failed to separate before atmospheric braking | Near Misses |
@@ -430,9 +432,9 @@ unexplained, not alien.
 - Uranus (2018): scientists confirmed the planet’s upper atmosphere is composed of hydrogen sulfide, making the entire world smell like rotten eggs — done (ep441)
 - Pluto (2015): as the dwarf planet moves farther from the Sun, its entire atmosphere cools down and freezes onto its surface — done (ep585)
 - Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun — dropped (ep608)
-- Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds — parked (ep523)
+- Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds — making (ep610)
 - Lagrange point (1772): invisible gravitational balance pockets where spacecraft can hover permanently without burning any fuel — done (ep597)
-- Apollo 11 (1969): upon returning to Earth, Neil Armstrong and Buzz Aldrin had to fill out a signed US Customs declaration form listing 'moon rocks and dust' at Honolulu airport — making (ep609)
+- Apollo 11 (1969): upon returning to Earth, Neil Armstrong and Buzz Aldrin had to fill out a signed US Customs declaration form listing 'moon rocks and dust' at Honolulu airport — dropped (ep609)
 
 ### Near Misses
 
@@ -518,7 +520,7 @@ unexplained, not alien.
 - Nuclear fusion (1920): the Sun is not actually on fire, as fire is a chemical reaction requiring oxygen, whereas the Sun glows via nuclear fusion of hydrogen into helium — done (ep446)
 - Polaris (2018): the iconic North Star is actually a triple star system dominated by a supergiant four times more massive than the Sun — done (ep468)
 - Outer space: despite popular depictions of instant freezing, the vacuum of space is an insulator where overheating is a bigger danger than losing body heat — done (ep503)
-- Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools — parked (ep520)
+- Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools — making (ep611)
 - Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull — parked (ep522)
 - Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat — parked (ep526)
 - Moon (1969): despite glowing bright white in the night sky, the Moon's surface is actually as dark and reflective as worn asphalt — done (ep589)

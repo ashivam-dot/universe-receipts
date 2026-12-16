@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-16T11:12:26+05:30",
+  "updated_at": "2026-12-16T17:11:21+05:30",
   "day": 76,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01M9YNHJ98J12QH4ST1YACVY3R",
+    "id": "ta-01M9ZA4S90NXFB0BCCTEEBHSBR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-16T11:05:12+05:30",
-    "started_at_utc": "2026-12-16T05:35:12+00:00",
-    "seconds": 434
+    "started_at": "2026-12-16T17:05:12+05:30",
+    "started_at_utc": "2026-12-16T11:35:12+00:00",
+    "seconds": 370
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.5
+      "seconds": 1.3
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "170 posts",
-      "seconds": 1.9
+      "detail": "169 posts",
+      "seconds": 0.8
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep480 to 'Scale Breaker'",
-      "seconds": 5.1
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 4.6
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep584 language en/None -> en",
-      "seconds": 1.1
+      "detail": "every live Short is in English",
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
@@ -45,14 +45,56 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep579 at 24 h: ahead of the channel's earlier Shorts at this age: 1442 views against a median of 927 (1.6x); ep592 at 72 h: ahead of the channel's earlier Shorts at this age: 1242 views against a median of 1019 (1.2x); learnings: Reviewed 10 recent Shorts, promoted 1 hypothesis on immediate beat 2 hook delivery to a proven rule, and refined remaining hypotheses based on retention and engagement trends.",
-      "seconds": 256.7
+      "detail": "ep480 at 6 h: ahead of the channel's earlier Shorts at this age: 935 views against a median of 739 (1.3x)",
+      "seconds": 3.8
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep608 rejected (low scores: visuals)",
-      "seconds": 9.7
+      "detail": "ep609 rejected (research: The core topic regarding the Apollo 11 U.S. Customs declaration form is stated by only one site (S4), making it impossible to build the story using claims verified by two or more independent sites.)",
+      "seconds": 9.8
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "163 subscribers",
+      "seconds": 12.3
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Evaluated 10 recent reviews (ep467 through ep579), expanding evidence for seamless loop syntax, cutting early technical trivia, and replacing mid-script logistics with physical discovery payoffs.",
+      "seconds": 58.3
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 3.2
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "1 added",
+      "seconds": 80.5
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "1 added",
+      "seconds": 122.5
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-076.md",
+      "seconds": 3.9
     },
     {
       "name": "buffer channel",
@@ -61,54 +103,54 @@
       "seconds": 0.3
     },
     {
-      "name": "requeue ep542",
-      "ok": true,
-      "detail": "back to waiting after Buffer failed it (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
-      "seconds": 0.6
-    },
-    {
       "name": "preflight ep589",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.6
+      "seconds": 0.3
     },
     {
       "name": "preflight ep593",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.6
+      "seconds": 0.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 8.7
+      "seconds": 7.5
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 1.3
+      "seconds": 0.5
     },
     {
-      "name": "start ep609",
+      "name": "start ep610",
       "ok": true,
-      "detail": "Apollo 11 (1969): upon returning to Earth, Neil Armstrong and Buzz Aldrin had to fill out a signed US Customs declaration form listing 'moon rocks and dust' at Honolulu airport",
-      "seconds": 86.1
+      "detail": "Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds",
+      "seconds": 0.7
+    },
+    {
+      "name": "start ep611",
+      "ok": true,
+      "detail": "Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools",
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 7.8
+      "seconds": 7.3
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.6
+      "seconds": 0.3
     }
   ],
   "errors": [
@@ -124,7 +166,8 @@
     "target": 14,
     "making": [],
     "remote": [
-      "ep609"
+      "ep610",
+      "ep611"
     ]
   },
   "queue": [
@@ -404,24 +447,34 @@
   ],
   "made": [
     {
-      "id": "ep608",
+      "id": "ep609",
       "outcome": "rejected",
-      "topic": "Venus (1962): a planet that takes longer to rotate once on its axis than it does to complete a full orbit around the Sun",
-      "reason": "low scores: visuals"
+      "topic": "Apollo 11 (1969): upon returning to Earth, Neil Armstrong and Buzz Aldrin had to fill out a signed US Customs declaration form listing 'moon rocks and dust' at Honolulu airport",
+      "reason": "research: The core topic regarding the Apollo 11 U.S. Customs declaration form is stated by only one site (S4), making it impossible to build the story using claims verified by two or more independent sites."
     }
   ],
   "spawned": [
     {
-      "id": "ep609",
-      "topic": "Apollo 11 (1969): upon returning to Earth, Neil Armstrong and Buzz Aldrin had to fill out a signed US Customs declaration form listing 'moon rocks and dust' at Honolulu airport",
-      "call_id": "fc-01M9YNYQH82Q5FB4Q7X6V7FDRQ"
+      "id": "ep610",
+      "topic": "Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds",
+      "call_id": "fc-01M9ZAFYHZVDXYDG89K3NXGDTP"
+    },
+    {
+      "id": "ep611",
+      "topic": "Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools",
+      "call_id": "fc-01M9ZAFZ4YJVN7DMNWH6CY38H7"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep609",
-      "topic": "Apollo 11 (1969): upon returning to Earth, Neil Armstrong and Buzz Aldrin had to fill out a signed US Customs declaration form listing 'moon rocks and dust' at Honolulu airport",
-      "spawned_at": "2026-12-16T11:12:11+05:30"
+      "id": "ep610",
+      "topic": "Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds",
+      "spawned_at": "2026-12-16T17:11:07+05:30"
+    },
+    {
+      "id": "ep611",
+      "topic": "Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools",
+      "spawned_at": "2026-12-16T17:11:08+05:30"
     }
   ],
   "published": [],
@@ -429,39 +482,33 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 17,
+    "calls": 4,
     "by_model": {
-      "gemini-3.8-flash": 2,
-      "gemini-3.6-flash": 6,
-      "gemini-3.5-flash-lite": 4,
-      "gemini-3-flash-preview": 4,
-      "gemini-3.7-flash": 1
+      "gemini-3.8-flash": 3,
+      "gemini-3.6-flash": 1
     },
-    "out_of_quota": [
-      "gemini-3.7-flash",
-      "gemini-3.8-flash"
-    ]
+    "out_of_quota": []
   },
   "renders": {
-    "modal": 3,
+    "modal": 0,
     "runner": 0
   },
-  "daily_done": "2026-12-15",
+  "daily_done": "2026-12-16",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 6.62,
+    "metered": 6.65,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 178,
+    "cloud": 177,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 21.38
+    "modal_credit_left": 21.35
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 34,
-  "parked_topics": 42
+  "open_topics": 36,
+  "parked_topics": 40
 }
