@@ -1,0 +1,110 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-17T23:16:01+05:30",
+      "check": {
+        "duration": 33.53,
+        "words": 88,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'engineers' heard as '(nothing)' after 'slowly drifted away'",
+          "'mopitt' heard as 'mop it' after 'its carbon sensor'",
+          "'sacrificed' heard as 'sacrifice' after 'battery power they'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Nasa via Openverse",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Engaging concept about NASA letting a flagship satellite drift.",
+        "clarity": "Logical sequence explaining Terra's mission and fuel issues.",
+        "payoff": "Conclusion lacks a strong surprising turn or payoff.",
+        "visuals": "Clear images overall, though the rocket bay frame is mismatched.",
+        "loop": "Final sentence connects cleanly back to the initial hook."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Shows rocket ground assembly rather than an operational satellite in space."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 8,
+          "word": "MOPITT",
+          "respelling": "mop it"
+        }
+      ],
+      "rewrite": [
+        "Beat 9: They chose continuous environmental monitoring over controlling its orbit."
+      ],
+      "better_than_last": "Provides a closer look at satellite mission tradeoffs than recent episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-17T23:23:38+05:30",
+      "check": {
+        "duration": 31.66,
+        "words": 87,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -3.1,
+        "warnings": [],
+        "speech_differences": [
+          "'mopitt' heard as 'mopit' after 'its carbon sensor'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Nasa via Openverse",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 5,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Immediately grabs attention by revealing NASA stopped steering a flagship satellite.",
+        "clarity": "The trade-off between keeping orbit stability and keeping instruments alive is explained simply.",
+        "payoff": "Resolves the mystery nicely by showing engineers prioritized extra science over precise positioning.",
+        "visuals": "Excellent use of 3D satellite renders and actual NASA atmospheric/wildfire imagery.",
+        "loop": "Ending on controlling its orbit connects smoothly back into letting the satellite drift."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Integrates actual satellite thermal and atmospheric data maps cleanly to visually showcase the spacecraft's core mission.",
+      "judge": "gemini-3.5-flash",
+      "passed": true
+    }
+  ],
+  "best_round": 2
+}

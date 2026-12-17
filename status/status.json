@@ -1,58 +1,58 @@
 {
-  "updated_at": "2026-12-17T23:08:45+05:30",
-  "day": 77,
+  "updated_at": "2026-12-18T05:06:40+05:30",
+  "day": 78,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MA2H4X86XHYMCGZ4B3CKJ6XR",
+    "id": "ta-01MA35R3DXNVNEYPR87JCNSEYR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-17T23:05:21+05:30",
-    "started_at_utc": "2026-12-17T17:35:21+00:00",
-    "seconds": 205
+    "started_at": "2026-12-18T05:05:22+05:30",
+    "started_at_utc": "2026-12-17T23:35:22+00:00",
+    "seconds": 78
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.4
+      "seconds": 1.7
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 0.9
+      "seconds": 1.1
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.1
+      "seconds": 4.5
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.9
+      "detail": "ep480 language en/None -> en",
+      "seconds": 1.0
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep580 at 72 h: behind the channel's earlier Shorts at this age: 744 views against a median of 1019 (0.7x); learnings: Updated recent channel medians and reinforced 9 core rules while validating setup eliminations, jeopardy hooks, and discovery payoffs across 10 newly reviewed episodes.",
-      "seconds": 92.3
+      "detail": "no checkpoint due",
+      "seconds": 3.7
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep618 rejected (research: fewer than two readable sources); ep619 unfinished (RuntimeError: ep619: every take said things that aren't in the script); ep620 ready; ep621 rejected (research: The sources provide fewer than 10 dual-sourced facts, lacking two-source corroboration for key story elements including the 100-light-year size, 1785 discovery, and stellar mass.)",
-      "seconds": 15.7
+      "detail": "ep619 ready; ep622 ready",
+      "seconds": 12.3
     },
     {
       "name": "buffer channel",
@@ -64,13 +64,13 @@
       "name": "preflight ep581",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.3
+      "seconds": 0.5
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 12.3
+      "seconds": 11.9
     },
     {
       "name": "schedule ep607",
@@ -78,49 +78,20 @@
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
       "seconds": 0.4
-    },
-    {
-      "name": "start ep619",
-      "ok": true,
-      "detail": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
-      "seconds": 0.7
-    },
-    {
-      "name": "start ep622",
-      "ok": true,
-      "detail": "Terra (satellite) (1999): designed to survive only six years, NASA's flagship Earth monitor operated for nearly twenty-seven before sending its final photo",
-      "seconds": 0.6
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
-      "seconds": 12.6
-    },
-    {
-      "name": "schedule ep607",
-      "ok": false,
-      "detail": "",
-      "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.3
     }
   ],
   "errors": [
-    "schedule ep607: RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "schedule ep607: RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
   ],
   "owner_action": [],
   "notes": [],
   "inventory": {
-    "total": 48,
+    "total": 50,
     "in_buffer": 3,
-    "waiting": 45,
+    "waiting": 47,
     "target": 14,
     "making": [],
-    "remote": [
-      "ep619",
-      "ep622"
-    ]
+    "remote": []
   },
   "queue": [
     {
@@ -405,82 +376,67 @@
       "score": 25
     },
     {
+      "id": "ep619",
+      "title": "The North Star Is Only Temporary",
+      "series": "Space Myths, Busted",
+      "score": 24
+    },
+    {
       "id": "ep620",
       "title": "The Sky's Darkest Secret",
       "series": "Space Got Weird",
       "score": 22
+    },
+    {
+      "id": "ep622",
+      "title": "Why NASA Stopped Steering Its Flagship Satellite",
+      "series": "Mission Files",
+      "score": 21
     }
   ],
   "made": [
     {
-      "id": "ep618",
-      "outcome": "rejected",
-      "topic": "Tire Assault Vehicle (1995): NASA modified a toy RC monster truck with a cordless drill to defuse ticking Space Shuttle tires",
-      "reason": "research: fewer than two readable sources"
-    },
-    {
       "id": "ep619",
-      "outcome": "unfinished",
-      "topic": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
-      "reason": "RuntimeError: ep619: every take said things that aren't in the script",
-      "quota": false,
-      "overloaded": false
-    },
-    {
-      "id": "ep620",
       "outcome": "ready",
-      "topic": "Coalsack Nebula (1499): an ink-black cosmic void so dense that ancient cultures mapped constellations out of its darkness",
-      "title": "The Sky's Darkest Secret",
+      "topic": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
+      "title": "The North Star Is Only Temporary",
       "scores": {
-        "hook": 4,
+        "hook": 5,
         "clarity": 5,
         "payoff": 4,
-        "visuals": 4,
+        "visuals": 5,
         "loop": 5
       },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797509633/universereceipts/ep620-3e33afa1.mp4"
-    },
-    {
-      "id": "ep621",
-      "outcome": "rejected",
-      "topic": "IC 2177 (1785): a 100-light-year bird of cosmic dust carved by a single massive star",
-      "reason": "research: The sources provide fewer than 10 dual-sourced facts, lacking two-source corroboration for key story elements including the 100-light-year size, 1785 discovery, and stellar mass."
-    }
-  ],
-  "spawned": [
-    {
-      "id": "ep619",
-      "topic": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
-      "call_id": "fc-01MA2HAWR01GE3B4TCB8Z2SNKT"
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797529395/universereceipts/ep619-4bd0bd44.mp4"
     },
     {
       "id": "ep622",
+      "outcome": "ready",
       "topic": "Terra (satellite) (1999): designed to survive only six years, NASA's flagship Earth monitor operated for nearly twenty-seven before sending its final photo",
-      "call_id": "fc-01MA2HAXACAEYM3NBDRFGVGFS4"
+      "title": "Why NASA Stopped Steering Its Flagship Satellite",
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 5,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797530020/universereceipts/ep622-5a08d8e2.mp4"
     }
   ],
-  "in_cloud": [
-    {
-      "id": "ep619",
-      "topic": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
-      "spawned_at": "2026-12-17T23:08:25+05:30"
-    },
-    {
-      "id": "ep622",
-      "topic": "Terra (satellite) (1999): designed to survive only six years, NASA's flagship Earth monitor operated for nearly twenty-seven before sending its final photo",
-      "spawned_at": "2026-12-17T23:08:25+05:30"
-    }
-  ],
+  "spawned": [],
+  "in_cloud": [],
   "published": [],
   "live": 165,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 16,
+    "calls": 11,
     "by_model": {
-      "gemini-3.8-flash": 11,
-      "gemini-3.5-flash-lite": 4,
-      "gemini-3-flash-preview": 1
+      "gemini-3.6-flash": 5,
+      "gemini-3.5-flash-lite": 3,
+      "gemini-3.7-flash": 1,
+      "gemini-3.5-flash": 2
     },
     "out_of_quota": []
   },
@@ -492,16 +448,11 @@
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 7.25,
+    "metered": 7.36,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": {
-    "cloud": 172,
-    "runner": 0,
-    "runner_minutes": 0,
-    "modal_credit_left": 20.75
-  },
+  "capacity": null,
   "starved": 0,
   "made_here": 0,
   "open_topics": 33,

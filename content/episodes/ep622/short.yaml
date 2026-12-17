@@ -1,0 +1,202 @@
+id: ep622
+title: Why NASA Stopped Steering Its Flagship Satellite
+series: Mission Files
+format: v3
+description: Engineers running low on fuel let NASA's flagship Terra satellite drift off course while shutting down instruments
+  to preserve power.
+sources:
+- https://en.wikipedia.org/wiki/Terra_(satellite)
+- https://science.nasa.gov/science-research/earth-science/terra-the-end-of-an-era/
+- https://www.latimes.com/california/story/2019-11-05/kincade-fire-burn-scar-satellite-image
+hashtags:
+- '#space'
+- '#nasa'
+- '#earth'
+tags:
+- terra satellite
+- nasa
+- earth observing system
+- mopitt
+- aster
+- space mission
+- climate science
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: NASA let its flagship Earth satellite drift off course.
+  emphasis:
+  - drift off course
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/8/82/EOS_-_AM1_Beauty_Shot_%28SVS183_-_EOS_AM1_orbit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: EOS - AM1 Beauty Shot (SVS183 - EOS AM1 orbit).jpg
+      credit: NASA's Scientific Visualization Studio - Edgar Russell, Yoram Kaufman
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:EOS_-_AM1_Beauty_Shot_(SVS183_-_EOS_AM1_orbit).jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.54
+    focus_y: 0.55
+    box:
+    - 0.08
+    - 0.23
+    - 0.83
+    - 0.88
+- text: Engineers ran low on propellant in 2020 and halted steering maneuvers.
+  emphasis:
+  - halted steering maneuvers
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Terra_spacecraft_model.png/1920px-Terra_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Terra spacecraft model.png
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Terra_spacecraft_model.png
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: '2020'
+      small: Steering Halted
+- text: Terra had orbited 438 miles above Earth since 1999.
+  emphasis:
+  - 438 miles
+  sfx: whoosh
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 438 MILES
+      small: Orbit Altitude
+    motion: zoom_in
+- text: The satellite used five specialized instruments to monitor the surface.
+  emphasis:
+  - five specialized instruments
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/NASA_Earth_America_2002.jpg/1920px-NASA_Earth_America_2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: NASA Earth America 2002.jpg
+      credit: NASA Goddard Space Flight Center Image by Reto Stöckl
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:NASA_Earth_America_2002.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Its sensors mapped active wildfires and analyzed their burn scars.
+  emphasis:
+  - active wildfires
+  sfx: pop
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/8/87/Willow_Fire%2C_Arizona_%28ASTER%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Willow Fire, Arizona (ASTER).jpg
+      credit: NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Willow_Fire,_Arizona_(ASTER).jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Another sensor measured atmospheric carbon monoxide across the globe.
+  emphasis:
+  - carbon monoxide
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/c/c6/Global_CO_Concentrations_from_MOPITT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Global CO Concentrations from MOPITT.jpg
+      credit: Jesse Allen and Joshua Stevens
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Global_CO_Concentrations_from_MOPITT.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Without propellant for steering, the observatory slowly drifted away.
+  emphasis:
+  - slowly drifted away
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/EOS_-_AM1_Beauty_Shot_%28SVS183_-_EOS_AM1_scan%29.jpg/1280px-EOS_-_AM1_Beauty_Shot_%28SVS183_-_EOS_AM1_scan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: EOS - AM1 Beauty Shot (SVS183 - EOS AM1 scan).jpg
+      credit: NASA's Scientific Visualization Studio - Edgar Russell, Yoram Kaufman
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:EOS_-_AM1_Beauty_Shot_(SVS183_-_EOS_AM1_scan).jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.55
+    focus_y: 0.45
+    box:
+    - 0.35
+    - 0.08
+    - 0.9
+    - 0.8
+- text: Engineers shut down its carbon sensor MOPITT to conserve battery power.
+  emphasis:
+  - shut down
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://live.staticflickr.com/5198/5817461859_84f4cfcca5_b.jpg
+    credit:
+      source: Nasa via Openverse
+      title: Carbon Monoxide Pollution over the United States and Canada
+      credit: NASA Goddard Photo and Video
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/24662369@N07/5817461859
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: POWER DOWN
+      small: Battery Conservation
+- text: They chose continuous environmental monitoring over controlling its orbit.
+  emphasis:
+  - controlling its orbit
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.54
+    focus_y: 0.55
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: NASA LEFT IT DRIFTING
