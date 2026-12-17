@@ -1,58 +1,58 @@
 {
-  "updated_at": "2026-12-17T05:06:36+05:30",
+  "updated_at": "2026-12-17T11:14:03+05:30",
   "day": 77,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MA0KB422KC3E2WF0E7ATDZGR",
+    "id": "ta-01MA17YDP658SERB6JMYEG5P6R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-17T05:05:11+05:30",
-    "started_at_utc": "2026-12-16T23:35:11+00:00",
-    "seconds": 85
+    "started_at": "2026-12-17T11:05:22+05:30",
+    "started_at_utc": "2026-12-17T05:35:22+00:00",
+    "seconds": 520
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.6
+      "seconds": 2.0
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "169 posts",
-      "seconds": 0.8
+      "seconds": 2.4
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 3.9
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep589 to 'Space Myths, Busted'",
+      "seconds": 5.2
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep579 language en/None -> en",
-      "seconds": 0.8
+      "detail": "ep580 language en/None -> en",
+      "seconds": 1.0
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.0
+      "detail": "ep480 at 24 h: level with the channel's earlier Shorts at this age: 950 views against a median of 928 (1.0x); ep584 at 72 h: level with the channel's earlier Shorts at this age: 989 views against a median of 1020 (1.0x); learnings: Evaluated recent reviews; updated performance analyses across 49 Shorts while keeping proven playbook rules intact.",
+      "seconds": 420.2
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep612 ready; ep613 rejected (research: The provided sources do not contain the 2014 study describing the Moon as lemon-shaped, and only one source mentions an ellipsoid shape, making it impossible to support the topic with 10 two-source claims.)",
-      "seconds": 10.0
+      "detail": "ep614 ready; ep615 rejected (research: only 0 claims have two different sites)",
+      "seconds": 12.1
     },
     {
       "name": "buffer channel",
@@ -61,60 +61,54 @@
       "seconds": 0.2
     },
     {
-      "name": "preflight ep581",
+      "name": "requeue ep593",
       "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.5
-    },
-    {
-      "name": "preflight ep589",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.4
-    },
-    {
-      "name": "preflight ep593",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.5
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
-      "seconds": 6.9
-    },
-    {
-      "name": "schedule ep607",
-      "ok": false,
-      "detail": "",
-      "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.4
-    },
-    {
-      "name": "start ep614",
-      "ok": true,
-      "detail": "Apollo 8 (1968): on Christmas Eve, the first humans to orbit the Moon captured the \"Earthrise\" photo that forever changed how we see our home",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep615",
-      "ok": true,
-      "detail": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
+      "detail": "back to waiting after Buffer failed it (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
       "seconds": 0.7
     },
     {
+      "name": "preflight ep581",
+      "ok": true,
+      "detail": "video still hosted",
+      "seconds": 0.9
+    },
+    {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 6.9
+      "seconds": 11.3
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.5
+      "seconds": 1.1
+    },
+    {
+      "name": "start ep616",
+      "ok": true,
+      "detail": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
+      "seconds": 1.7
+    },
+    {
+      "name": "start ep617",
+      "ok": true,
+      "detail": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
+      "seconds": 1.8
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 10.3
+    },
+    {
+      "name": "schedule ep607",
+      "ok": false,
+      "detail": "",
+      "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+      "seconds": 0.4
     }
   ],
   "errors": [
@@ -125,26 +119,16 @@
   "notes": [],
   "inventory": {
     "total": 47,
-    "in_buffer": 5,
-    "waiting": 42,
+    "in_buffer": 3,
+    "waiting": 44,
     "target": 14,
     "making": [],
     "remote": [
-      "ep614",
-      "ep615"
+      "ep616",
+      "ep617"
     ]
   },
   "queue": [
-    {
-      "id": "ep593",
-      "title": "How Voyager 1 Discovered Io's Hidden Volcanoes",
-      "due_at": "2026-12-16T19:00:00-05:00"
-    },
-    {
-      "id": "ep589",
-      "title": "The Moon Is Only as Bright as Asphalt",
-      "due_at": "2026-12-16T21:30:00-05:00"
-    },
     {
       "id": "ep581",
       "title": "How Mariner 2 Shattered the Myth of Venus",
@@ -373,6 +357,12 @@
       "score": 22
     },
     {
+      "id": "ep593",
+      "title": "How Voyager 1 Discovered Io's Hidden Volcanoes",
+      "series": "Mission Files",
+      "score": 25
+    },
+    {
       "id": "ep594",
       "title": "NASA's Secret Message to an Ocean World",
       "series": "Mission Files",
@@ -413,78 +403,86 @@
       "title": "NASA Shoved an Asteroid Off Course",
       "series": "Space Got Weird",
       "score": 20
+    },
+    {
+      "id": "ep614",
+      "title": "The Accidental Photo That Changed Earth",
+      "series": "Mission Files",
+      "score": 25
     }
   ],
   "made": [
     {
-      "id": "ep612",
+      "id": "ep614",
       "outcome": "ready",
-      "topic": "Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles",
-      "title": "NASA Shoved an Asteroid Off Course",
+      "topic": "Apollo 8 (1968): on Christmas Eve, the first humans to orbit the Moon captured the \"Earthrise\" photo that forever changed how we see our home",
+      "title": "The Accidental Photo That Changed Earth",
       "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 5,
+        "visuals": 5,
+        "loop": 5
       },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797444963/universereceipts/ep612-8dca1752.mp4"
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797464813/universereceipts/ep614-92f03f27.mp4"
     },
     {
-      "id": "ep613",
+      "id": "ep615",
       "outcome": "rejected",
-      "topic": "Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull",
-      "reason": "research: The provided sources do not contain the 2014 study describing the Moon as lemon-shaped, and only one source mentions an ellipsoid shape, making it impossible to support the topic with 10 two-source claims."
+      "topic": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
+      "reason": "research: only 0 claims have two different sites"
     }
   ],
   "spawned": [
     {
-      "id": "ep614",
-      "topic": "Apollo 8 (1968): on Christmas Eve, the first humans to orbit the Moon captured the \"Earthrise\" photo that forever changed how we see our home",
-      "call_id": "fc-01MA0KDKZ58CDZT8ERH304S4CJ"
+      "id": "ep616",
+      "topic": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
+      "call_id": "fc-01MA18EA1GA92P60X96ZP47MNM"
     },
     {
-      "id": "ep615",
-      "topic": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
-      "call_id": "fc-01MA0KDMN644QZE7S8N0DD3TXZ"
+      "id": "ep617",
+      "topic": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
+      "call_id": "fc-01MA18EBR427ZZ0G253SZTDJP8"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep614",
-      "topic": "Apollo 8 (1968): on Christmas Eve, the first humans to orbit the Moon captured the \"Earthrise\" photo that forever changed how we see our home",
-      "spawned_at": "2026-12-17T05:06:22+05:30"
+      "id": "ep616",
+      "topic": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
+      "spawned_at": "2026-12-17T11:13:45+05:30"
     },
     {
-      "id": "ep615",
-      "topic": "Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through",
-      "spawned_at": "2026-12-17T05:06:23+05:30"
+      "id": "ep617",
+      "topic": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
+      "spawned_at": "2026-12-17T11:13:47+05:30"
     }
   ],
   "published": [],
-  "live": 164,
+  "live": 165,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 13,
+    "calls": 11,
     "by_model": {
-      "gemini-3.5-flash-lite": 4,
-      "gemini-3.7-flash": 2,
-      "gemini-3.6-flash": 5,
+      "gemini-3.8-flash": 6,
       "gemini-3.5-flash": 1,
-      "gemini-3.8-flash": 1
+      "gemini-3.6-flash": 2,
+      "gemini-3.5-flash-lite": 2
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3.7-flash",
+      "gemini-3.8-flash"
+    ]
   },
   "renders": {
-    "modal": 3,
+    "modal": 1,
     "runner": 0
   },
   "daily_done": "2026-12-16",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 6.79,
+    "metered": 6.85,
     "billed": 0.0
   },
   "modal_credit": 30.0,
@@ -492,10 +490,10 @@
     "cloud": 176,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 21.21
+    "modal_credit_left": 21.15
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 35,
-  "parked_topics": 37
+  "open_topics": 34,
+  "parked_topics": 36
 }
