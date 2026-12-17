@@ -1,0 +1,178 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-17T17:32:33+05:30",
+      "check": {
+        "duration": 28.53,
+        "words": 83,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.7,
+        "warnings": [],
+        "speech_differences": [
+          "'constellations' heard as 'constellation' after 'spill into the'",
+          "'skywatchers' heard as 'skywashers' after 'light australian aboriginal'",
+          "'tinamou' heard as 'tenemu' after 'incas mapped a'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "iNaturalist",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong curiosity gap about mapping darkness.",
+        "clarity": "Easy to follow progression from nebula to folklore.",
+        "payoff": "Solid payoff showing how cultures saw animals in cosmic dust.",
+        "visuals": "Ground bird photo breaks the astronomical immersion.",
+        "loop": "Last line connects smoothly back to the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 8,
+          "problem": "shows a terrestrial bird on dirt instead of the sky constellation"
+        }
+      ],
+      "speech": [
+        {
+          "beat": 8,
+          "word": "tinamou",
+          "respelling": "tin uh moo"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "Explores ancient cultural astronomy rather than modern space agency missions.",
+      "judge": "gemini-3.8-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-17T17:35:20+05:30",
+      "check": {
+        "duration": 27.67,
+        "words": 83,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.8,
+        "warnings": [],
+        "speech_differences": [
+          "'into' heard as 'under' after 'its borders spill'",
+          "'tinamou' heard as 'moo' after 'incas mapped a'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "iNaturalist",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "Mapping constellations out of pure darkness is an immediate curiosity trigger.",
+        "clarity": "Explains the concept, the physical nature of the dark nebula, and cultural examples with crystal clarity.",
+        "payoff": "Connecting the physics of interstellar dust to Aboriginal and Inca folklore delivers a satisfying cultural payoff.",
+        "visuals": "Crisp astrophotography illustrating the dark nebula and constellations, though cutaways to a terrestrial bird feel slightly disjointed.",
+        "loop": "The final thought on never needing bright stars flows seamlessly back into the opening hook."
+      },
+      "frames": [],
+      "speech": [
+        {
+          "beat": 8,
+          "word": "tinamou",
+          "respelling": "tin uh moo"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "",
+      "judge": "gemini-3.8-flash",
+      "passed": true
+    },
+    {
+      "at": "2026-12-17T17:43:53+05:30",
+      "check": {
+        "duration": 27.67,
+        "words": 83,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.8,
+        "warnings": [],
+        "speech_differences": [
+          "'into' heard as 'under' after 'its borders spill'",
+          "'tinamou' heard as 'moo' after 'incas mapped a'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "iNaturalist",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The concept of mapping darkness is a strong, curious opening.",
+        "clarity": "Very easy to follow the progression from the physical location to the cultural significance.",
+        "payoff": "The reveal that major civilizations used shadows instead of stars is satisfying.",
+        "visuals": "Most frames are excellent, but beat 8 breaks immersion by showing a literal bird on Earth.",
+        "loop": "The transition from 'map the sky' back to 'Ancient astronomers' is perfectly seamless."
+      },
+      "frames": [
+        {
+          "beat": 8,
+          "problem": "The frame shows a literal bird in a forest, which is off-topic for a space video and fails to visualize the dark nebula constellation."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 5,
+          "word": "into",
+          "respelling": "in too"
+        },
+        {
+          "beat": 8,
+          "word": "tinamou",
+          "respelling": "tin a moo"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "This Short provides a unique cultural and historical lens on astronomy, contrasting well with the previous mission-centric episodes.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "kept_round": 2
+}

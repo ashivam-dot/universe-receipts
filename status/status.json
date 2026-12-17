@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-17T17:20:08+05:30",
+  "updated_at": "2026-12-17T23:08:45+05:30",
   "day": 77,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MA1WHKNRFAD6TMTVYASQDZKR",
+    "id": "ta-01MA2H4X86XHYMCGZ4B3CKJ6XR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-17T17:05:26+05:30",
-    "started_at_utc": "2026-12-17T11:35:26+00:00",
-    "seconds": 882
+    "started_at": "2026-12-17T23:05:21+05:30",
+    "started_at_utc": "2026-12-17T17:35:21+00:00",
+    "seconds": 205
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.9
+      "seconds": 1.4
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 1.4
+      "seconds": 0.9
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.9
+      "seconds": 5.1
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.7
+      "seconds": 0.9
     },
     {
       "name": "on youtube",
@@ -45,118 +45,64 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep589 at 6 h: ahead of the channel's earlier Shorts at this age: 1123 views against a median of 741 (1.5x)",
-      "seconds": 4.3
+      "detail": "ep580 at 72 h: behind the channel's earlier Shorts at this age: 744 views against a median of 1019 (0.7x); learnings: Updated recent channel medians and reinforced 9 core rules while validating setup eliminations, jeopardy hooks, and discovery payoffs across 10 newly reviewed episodes.",
+      "seconds": 92.3
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep616 rejected (low scores: payoff, visuals); ep617 rejected (low scores: hook, payoff, visuals; 2 frame problems)",
-      "seconds": 13.6
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "163 subscribers",
-      "seconds": 9.5
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Diagnosed ep588 through ep480; updated hypothesis evidence on cutting mid-script mission logistics, avoiding redundant summary loops, and framing hooks around personal jeopardy.",
-      "seconds": 291.8
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 3.7
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 215.0
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "1 added",
-      "seconds": 204.3
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-077.md",
-      "seconds": 4.9
+      "detail": "ep618 rejected (research: fewer than two readable sources); ep619 unfinished (RuntimeError: ep619: every take said things that aren't in the script); ep620 ready; ep621 rejected (research: The sources provide fewer than 10 dual-sourced facts, lacking two-source corroboration for key story elements including the 100-light-year size, 1785 discovery, and stellar mass.)",
+      "seconds": 15.7
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.4
+      "seconds": 0.2
     },
     {
       "name": "preflight ep581",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.4
+      "seconds": 0.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 14.8
+      "seconds": 12.3
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep618",
-      "ok": true,
-      "detail": "Tire Assault Vehicle (1995): NASA modified a toy RC monster truck with a cordless drill to defuse ticking Space Shuttle tires",
-      "seconds": 21.7
+      "seconds": 0.4
     },
     {
       "name": "start ep619",
       "ok": true,
       "detail": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
-      "seconds": 1.6
+      "seconds": 0.7
     },
     {
-      "name": "start ep620",
+      "name": "start ep622",
       "ok": true,
-      "detail": "Coalsack Nebula (1499): an ink-black cosmic void so dense that ancient cultures mapped constellations out of its darkness",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep621",
-      "ok": true,
-      "detail": "IC 2177 (1785): a 100-light-year bird of cosmic dust carved by a single massive star",
-      "seconds": 0.9
+      "detail": "Terra (satellite) (1999): designed to survive only six years, NASA's flagship Earth monitor operated for nearly twenty-seven before sending its final photo",
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 13.8
+      "seconds": 12.6
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.8
+      "seconds": 0.3
     }
   ],
   "errors": [
@@ -166,16 +112,14 @@
   "owner_action": [],
   "notes": [],
   "inventory": {
-    "total": 47,
+    "total": 48,
     "in_buffer": 3,
-    "waiting": 44,
+    "waiting": 45,
     "target": 14,
     "making": [],
     "remote": [
-      "ep618",
       "ep619",
-      "ep620",
-      "ep621"
+      "ep622"
     ]
   },
   "queue": [
@@ -459,64 +403,72 @@
       "title": "The Accidental Photo That Changed Earth",
       "series": "Mission Files",
       "score": 25
+    },
+    {
+      "id": "ep620",
+      "title": "The Sky's Darkest Secret",
+      "series": "Space Got Weird",
+      "score": 22
     }
   ],
   "made": [
     {
-      "id": "ep616",
+      "id": "ep618",
       "outcome": "rejected",
-      "topic": "Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat",
-      "reason": "low scores: payoff, visuals"
+      "topic": "Tire Assault Vehicle (1995): NASA modified a toy RC monster truck with a cordless drill to defuse ticking Space Shuttle tires",
+      "reason": "research: fewer than two readable sources"
     },
     {
-      "id": "ep617",
+      "id": "ep619",
+      "outcome": "unfinished",
+      "topic": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
+      "reason": "RuntimeError: ep619: every take said things that aren't in the script",
+      "quota": false,
+      "overloaded": false
+    },
+    {
+      "id": "ep620",
+      "outcome": "ready",
+      "topic": "Coalsack Nebula (1499): an ink-black cosmic void so dense that ancient cultures mapped constellations out of its darkness",
+      "title": "The Sky's Darkest Secret",
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797509633/universereceipts/ep620-3e33afa1.mp4"
+    },
+    {
+      "id": "ep621",
       "outcome": "rejected",
-      "topic": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
-      "reason": "low scores: hook, payoff, visuals; 2 frame problems"
+      "topic": "IC 2177 (1785): a 100-light-year bird of cosmic dust carved by a single massive star",
+      "reason": "research: The sources provide fewer than 10 dual-sourced facts, lacking two-source corroboration for key story elements including the 100-light-year size, 1785 discovery, and stellar mass."
     }
   ],
   "spawned": [
     {
-      "id": "ep618",
-      "topic": "Tire Assault Vehicle (1995): NASA modified a toy RC monster truck with a cordless drill to defuse ticking Space Shuttle tires",
-      "call_id": "fc-01MA1XCDVMTGG72B2AA3D45WX3"
-    },
-    {
       "id": "ep619",
       "topic": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
-      "call_id": "fc-01MA1XCFEQEH98EQX451R62FPF"
+      "call_id": "fc-01MA2HAWR01GE3B4TCB8Z2SNKT"
     },
     {
-      "id": "ep620",
-      "topic": "Coalsack Nebula (1499): an ink-black cosmic void so dense that ancient cultures mapped constellations out of its darkness",
-      "call_id": "fc-01MA1XCGAYA1Y3HWH2SF2DMJ3Y"
-    },
-    {
-      "id": "ep621",
-      "topic": "IC 2177 (1785): a 100-light-year bird of cosmic dust carved by a single massive star",
-      "call_id": "fc-01MA1XCH8F0MCQSS261WY0MYF4"
+      "id": "ep622",
+      "topic": "Terra (satellite) (1999): designed to survive only six years, NASA's flagship Earth monitor operated for nearly twenty-seven before sending its final photo",
+      "call_id": "fc-01MA2HAXACAEYM3NBDRFGVGFS4"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep618",
-      "topic": "Tire Assault Vehicle (1995): NASA modified a toy RC monster truck with a cordless drill to defuse ticking Space Shuttle tires",
-      "spawned_at": "2026-12-17T17:19:44+05:30"
-    },
-    {
       "id": "ep619",
       "topic": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
-      "spawned_at": "2026-12-17T17:19:45+05:30"
+      "spawned_at": "2026-12-17T23:08:25+05:30"
     },
     {
-      "id": "ep620",
-      "topic": "Coalsack Nebula (1499): an ink-black cosmic void so dense that ancient cultures mapped constellations out of its darkness",
-      "spawned_at": "2026-12-17T17:19:46+05:30"
-    },
-    {
-      "id": "ep621",
-      "topic": "IC 2177 (1785): a 100-light-year bird of cosmic dust carved by a single massive star",
-      "spawned_at": "2026-12-17T17:19:47+05:30"
+      "id": "ep622",
+      "topic": "Terra (satellite) (1999): designed to survive only six years, NASA's flagship Earth monitor operated for nearly twenty-seven before sending its final photo",
+      "spawned_at": "2026-12-17T23:08:25+05:30"
     }
   ],
   "published": [],
@@ -524,36 +476,34 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 25,
+    "calls": 16,
     "by_model": {
-      "gemini-3.7-flash": 3,
-      "gemini-3.5-flash-lite": 6,
-      "gemini-3.6-flash": 6,
-      "gemini-3-flash-preview": 8,
-      "gemini-3.8-flash": 2
+      "gemini-3.8-flash": 11,
+      "gemini-3.5-flash-lite": 4,
+      "gemini-3-flash-preview": 1
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 6,
+    "modal": 3,
     "runner": 0
   },
   "daily_done": "2026-12-17",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 7.1,
+    "metered": 7.25,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 174,
+    "cloud": 172,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 20.9
+    "modal_credit_left": 20.75
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 34,
+  "open_topics": 33,
   "parked_topics": 36
 }

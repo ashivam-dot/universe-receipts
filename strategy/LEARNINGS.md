@@ -93,16 +93,16 @@ contradiction.
 | ep434 | Space Got Weird | statement, scale_ladder | 565 | 50% | 71.2% | 125% | 0 | – |
 | ep463 | Space Myths, Busted | statement, scale_ladder | 1082 | 46% | 80.0% | 128% | 4 | – |
 | ep467 | Scale Breaker | statement, mystery | 927 | 46% | 155.2% | 202% | 0 | – |
-| ep588 | Mission Files | contradiction, mystery | 1064 | 57% | 93.3% | 153% | 1 | Contradiction hook and escalating narrative drove cohort-best likes (2.8/100) and 93.3% AVP, though tidy biographical wrap-up prevented a seamless loop and limited comments. |
-| ep565 | Mission Files | statement, mystery | 848 | 42% | 87.0% | 136% | 1 | Interstellar sensor payoff sustained high 87.1% AVP and 3.0 likes/100, but technical transit specs slowed mid-script pacing and depressed engaged share to 42.1%. |
-| ep483 | The Universe Is Terrifying | statement, mystery | 1053 | 51% | 88.1% | 135% | 4 | Stellar explosion premise drove early rewatches and above-median likes (2.4/100), but premature deflating reassurance in beat 6 weakened completion. |
-| ep535 | Mission Files | statement, scale_ladder | 1206 | 51% | 54.7% | 112% | 0 | High-concept spacecraft brain surgery secured strong early distribution (1,206 early reach), but generic setup analogy collapsed mid retention and dragged AVP to 54.7%. |
-| ep600 | Scale Breaker | statement, scale_ladder | 364 | 47% | 92.4% | 154% | 1 | Seamless syntactic loop yielded an exceptional 92.4% AVP, but catalog specifications in early beats stalled initial reach (364 early views) and engaged share. |
-| ep592 | Space Myths, Busted | statement, record | 1208 | 51% | 66.2% | 117% | 1 | Blunt myth-busting hook attracted solid reach (1,208 early views), but mid-script historical tangents and a redundant summary ending hurt retention (66.2% AVP). |
-| ep584 | The Universe Is Terrifying | statement, mystery | 929 | 48% | 71.9% | 128% | 1 | Rogue black hole premise maintained feed placement, but heavy physics exposition and a flat circular ending muted viewer likes (1.4/100). |
-| ep580 | Mission Files | statement, myth_vs_fact | 642 | 48% | 70.3% | 127% | 1 | High-stakes probe survival drove solid 2.6 likes/100, but an abstract setup bridge in beat 2 slowed initial velocity (642 early reach vs 1,001.5 median). |
-| ep579 | Mission Files | statement, myth_vs_fact | 1442 | 50% | 71.6% | 120% | 0 | Compelling human milestone hook fueled 1,442 early views, but replacing scientific discovery payoff with dry landing logistics dampened likes to 1.3/100. |
-| ep480 | Scale Breaker | statement, story | 950 | – | – | – | – | Intriguing interstellar bubble topic generated 3.3 likes/100, but passive observational opening phrasing slowed velocity below peak cohorts (950 early views). |
+| ep588 | Mission Files | contradiction, mystery | 1064 | 57% | 93.3% | 153% | 1 | Contradiction hook and career escalation drove exceptional retention and likes, but a tidy biographical ending lacked rewatch pull and audience comments. |
+| ep565 | Mission Files | statement, mystery | 848 | 42% | 87.0% | 136% | 1 | Opening contrast hook and sensor survival payoff secured high likes and completion, though radio transit trivia slowed mid-video pacing and hurt engaged share. |
+| ep483 | The Universe Is Terrifying | statement, mystery | 1053 | 51% | 88.1% | 135% | 4 | Strong mystery statement hook sustained early rewatches and above-median likes, but premature reassurance deflated end tension and stalled feed distribution. |
+| ep535 | Mission Files | statement, scale_ladder | 1206 | 51% | 54.7% | 112% | 0 | High feed share powered initial reach, but non-essential setup beats in beat 2 derailed mid-roll retention and dragged average view percentage below median. |
+| ep600 | Scale Breaker | statement, scale_ladder | 364 | 47% | 92.4% | 154% | 1 | Seamless loop drove massive rewatches and high completion, but catalog payload specs and textbook backstory depressed swipe conversion and stalled early reach. |
+| ep592 | Space Myths, Busted | statement, record | 1208 | 51% | 66.2% | 117% | 1 | Direct myth-busting hook held solid swipe engagement, but historical tangents about Saturn and a repetitive recap ending cratered end retention. |
+| ep584 | The Universe Is Terrifying | statement, mystery | 929 | 48% | 71.9% | 128% | 1 | Strong runaway black hole premise captured feed share, but heavy physics exposition and a circular summary ending hurt likes and late completion. |
+| ep580 | Mission Files | statement, myth_vs_fact | 642 | 48% | 70.3% | 127% | 1 | Gripping opening crisis hook delivered solid completion likes, but a mid-script catalog of probe failures and recap ending stalled forward velocity. |
+| ep579 | Mission Files | statement, myth_vs_fact | 1442 | 50% | 71.6% | 120% | 0 | Bold human milestone hook drove explosive early reach, but cataloging landing logistics over tangible scientific discovery payoffs lowered like rates. |
+| ep480 | Scale Breaker | statement, story | 950 | – | – | – | – | Deep cosmic curiosity drove excellent like sentiment, but passive observational phrasing in the hook limited initial velocity compared to top cohort benchmarks. |
 
 ## Log
 
@@ -330,3 +330,4 @@ contradiction.
 - 2026-12-16: Evaluated 10 recent reviews (ep467 through ep579), expanding evidence for seamless loop syntax, cutting early technical trivia, and replacing mid-script logistics with physical discovery payoffs.
 - 2026-12-17: Evaluated recent reviews; updated performance analyses across 49 Shorts while keeping proven playbook rules intact.
 - 2026-12-17: Diagnosed ep588 through ep480; updated hypothesis evidence on cutting mid-script mission logistics, avoiding redundant summary loops, and framing hooks around personal jeopardy.
+- 2026-12-17: Updated recent channel medians and reinforced 9 core rules while validating setup eliminations, jeopardy hooks, and discovery payoffs across 10 newly reviewed episodes.
