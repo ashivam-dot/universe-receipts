@@ -105,7 +105,7 @@ unexplained, not alien.
 | 2026-12-01 | Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications — parked (ep558) | Space Got Weird | Follow-up to ep495, which broke out (1,094 views in 12 h, 5.1x the median) |
 | 2026-12-01 | Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles — done (ep612) | Space Got Weird | NASA's APOD featured high-resolution images of the impact's global reshaping effect today. |
 | 2026-12-01 | Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through — dropped (ep615) | Space Myths, Busted | The cluster is trending following yesterday's APOD of a rare Supermoon-Pleiades conjunction. |
-| 2026-12-02 | Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle — parked (ep561) | Space Myths, Busted | Follow-up to ep468, which broke out (1,104 views in 9 h, 3.9x the median) |
+| 2026-12-02 | Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle — making (ep619) | Space Myths, Busted | Follow-up to ep468, which broke out (1,104 views in 9 h, 3.9x the median) |
 | 2026-12-02 | Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built — parked (ep564) | Space Myths, Busted | Follow-up to ep468, which broke out (1,104 views in 9 h, 3.9x the median) |
 | 2026-12-03 | STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed — parked (ep571) | Mission Files | Follow-up to ep510, which broke out (1,241 views in 12 h, 5.2x the median) |
 | 2026-12-03 | COSTAR (1993): to fix the blurry vision of the Hubble Space Telescope, NASA installed a device containing ten tiny, high-precision mirrors that acted like a pair of prescription glasses — parked (ep570) | Mission Files | Follow-up to ep510, which broke out (1,241 views in 12 h, 5.2x the median) |
@@ -119,8 +119,10 @@ unexplained, not alien.
 | 2026-12-09 | Nancy Grace Roman (1959): NASA's first female executive was told women had no future in astronomy before she pioneered the Hubble Space Telescope — done (ep588) | Mission Files | Trending on Wikipedia with nearly 30,000 pageviews in a single day. |
 | 2026-12-10 | Chandra X-ray Observatory (1999): its mirrors are polished so extraordinarily smooth that if scaled to the size of Earth, the tallest bump would be under six feet high — done (ep600) | Scale Breaker | NASA's Chandra observatory is in the news after confirming the tightest-orbiting supermassive black hole pair ever discovered in the early universe. |
 | 2026-12-11 | Fornax Cluster (1999): astronomers discovered a bizarre class of ultra-compact dwarf galaxies stripped down to their naked cores by cluster gravity — parked (ep605) | Space Got Weird | Featured as NASA's Astronomy Picture of the Day on December 11, 2026. |
-| 2026-12-15 | IC 2177 (1785): a 100-light-year bird of cosmic dust carved by a single massive star | Scale Breaker | Featured on NASA's Astronomy Picture of the Day showcasing the detailed wings of the Seagull Nebula. |
-| 2026-12-16 | Coalsack Nebula (1499): an ink-black cosmic void so dense that ancient cultures mapped constellations out of its darkness | Space Got Weird | Hubble released new imagery revealing active star formation hidden inside the Coalsack Nebula. |
+| 2026-12-15 | IC 2177 (1785): a 100-light-year bird of cosmic dust carved by a single massive star — making (ep621) | Scale Breaker | Featured on NASA's Astronomy Picture of the Day showcasing the detailed wings of the Seagull Nebula. |
+| 2026-12-16 | Coalsack Nebula (1499): an ink-black cosmic void so dense that ancient cultures mapped constellations out of its darkness — making (ep620) | Space Got Weird | Hubble released new imagery revealing active star formation hidden inside the Coalsack Nebula. |
+| 2026-12-17 | Tire Assault Vehicle (1995): NASA modified a toy RC monster truck with a cordless drill to defuse ticking Space Shuttle tires — making (ep618) | Space Got Weird | Trending on English Wikipedia with over 21,000 views in a single day. |
+| 2026-12-17 | Terra (satellite) (1999): designed to survive only six years, NASA's flagship Earth monitor operated for nearly twenty-seven before sending its final photo | Mission Files | In NASA news after transmitting its official parting shot to conclude a historic 27-year mission. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -139,6 +141,7 @@ unexplained, not alien.
 | Jan 31 | Ham (chimpanzee) (1961): on Jan 31, the first hominid in space survived a runaway rocket boost and flooded capsule landing to prove humans could fly | Near Misses |
 | Feb 2 | Kepler space telescope (2011): on Feb 2, NASA announced the observatory's first bounty of over 1,200 candidate worlds, proving that planets outnumber stars across the galaxy | Scale Breaker |
 | Feb 3 | Luna 9 (1966): on Feb 3, humanity achieved the first soft landing on the Moon, disproving fears that spacecraft would sink into deep lunar dust | Mission Files |
+| Feb 6 | Falcon Heavy test flight (2018): on Feb 6, a commercial rocket hurled an electric sports car into deep space carrying a dummy astronaut with a David Bowie track on continuous loop | Space Got Weird |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
 | Dec 3 | Mars Polar Lander (1999): NASA lost contact with the probe during descent after a sensor mistakenly triggered engine shutdown early — done (ep515) | Mission Files |
 | Dec 4 | Mars Pathfinder (1996): on this day, NASA launched a mission that used giant airbags to bounce across the Martian surface like a ball — done (ep516) | Mission Files |
@@ -522,10 +525,10 @@ unexplained, not alien.
 - Outer space: despite popular depictions of instant freezing, the vacuum of space is an insulator where overheating is a bigger danger than losing body heat — done (ep503)
 - Moon (2010): high-resolution lunar orbiter images revealed that Earth's Moon is shrinking as its core slowly cools — dropped (ep611)
 - Moon (2014): Earth's Moon isn't a perfect sphere, but is shaped like a lopsided lemon due to early Earth's gravitational pull — dropped (ep613)
-- Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat — making (ep616)
+- Outer space (2000): empty space itself isn't cold, as a vacuum has no temperature at all because there are no particles to hold heat — dropped (ep616)
 - Moon (1969): despite glowing bright white in the night sky, the Moon's surface is actually as dark and reflective as worn asphalt — done (ep589)
 - Galileo Galilei (1609): Galileo did not invent the telescope, but was simply among the first to turn an existing Dutch spyglass toward the night sky — done (ep592)
 - Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth — parked (ep598)
 - Jupiter (2007): for decades we called Jupiter our 'cosmic vacuum cleaner', but supercomputers revealed it hurls just as many lethal comets toward Earth as it blocks — dropped (ep601)
 - Pluto (1930): Pluto was found hunting for a giant planet that didn't exist; its discovery was an astronomical coincidence based on faulty math — done (ep602)
-- Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators — making (ep617)
+- Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators — parked (ep617)

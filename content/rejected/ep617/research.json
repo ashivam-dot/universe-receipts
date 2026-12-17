@@ -1,0 +1,278 @@
+{
+  "viable": true,
+  "reason": "The sources provide multi-site cross-verification for 18 distinct historical and technical claims debunking Sputnik's complexity.",
+  "story": "When the Soviet Union launched Sputnik 1 on October 4, 1957, it triggered instant hysteria across the United States. Americans feared an advanced military platform was actively spying on them from space. In reality, the world's first artificial satellite was completely blind and deaf. Facing severe schedule delays with an elaborate scientific laboratory known as Object D, Soviet chief designer Sergei Korolev stripped the payload down to an elementary design dubbed PS-1. Sputnik was merely a 23-inch polished metal sphere containing three silver-zinc batteries and a simple one-watt radio transmitter pressurized with dry nitrogen. It had no cameras, no recording tape, and no guidance system—all it could do was orbit and broadcast continuous beeps on frequencies accessible to civilian ham radio operators. Yet those primitive radio pulses proved the Soviets had built a functioning intercontinental rocket, kicking off the Space Race.",
+  "angle": "Despite causing nationwide panic that an advanced Soviet super-weapon was watching America, Sputnik 1 was completely blind and deaf—carrying zero cameras or scientific instruments, it was just a pressurized metal sphere broadcasting a simple radio beep.",
+  "claims": [
+    {
+      "claim": "The Soviet Union launched Sputnik 1 into Earth orbit on October 4, 1957.",
+      "sources": [
+        "S1",
+        "S4",
+        "S6",
+        "S7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Sputnik 1 was the world's first artificial Earth satellite.",
+      "sources": [
+        "S1",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The satellite was a spherical metal body measuring 23 inches (58 centimeters) in diameter.",
+      "sources": [
+        "S1",
+        "S4",
+        "S5",
+        "S7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Sputnik 1 weighed approximately 183 to 184 pounds (83 kilograms).",
+      "sources": [
+        "S1",
+        "S4",
+        "S7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Sputnik 1 featured four external radio antennas trailing behind its body.",
+      "sources": [
+        "S1",
+        "S4",
+        "S7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Two of the satellite's antennas were 7.9 feet (2.4 meters) long and two were 9.5 feet (2.9 meters) long.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The interior of the satellite was pressurized with dry nitrogen.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The satellite was launched from the Baikonur Cosmodrome in Kazakhstan.",
+      "sources": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Sputnik 1 circled the globe with an orbital period of approximately 96 minutes.",
+      "sources": [
+        "S1",
+        "S4",
+        "S7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Due to booster performance issues, Sputnik 1 reached an orbit roughly 310 miles (500 kilometers) lower than intended.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Sputnik 1 carried no cameras or sophisticated equipment; its sole active function was broadcasting repeating radio beeps.",
+      "sources": [
+        "S1",
+        "S2",
+        "S5",
+        "S7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The satellite's radio transmitters operated on battery power for approximately three weeks.",
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "After three months in orbit, Sputnik 1 re-entered the atmosphere and burned up.",
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Russian name 'Sputnik' translates into English as 'fellow traveler' or 'traveling companion.'",
+      "sources": [
+        "S1",
+        "S4",
+        "S7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Sergei Korolev was the chief Soviet rocket designer behind the R-7 rocket and Sputnik satellite program.",
+      "sources": [
+        "S1",
+        "S3",
+        "S7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Soviet Council of Ministers officially approved switching to the simplified satellite PS-1 on February 15, 1957.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Hours after the launch, the University of Illinois Astronomy Department built an improvised interferometer to track Sputnik's signals and compute its ephemeris.",
+      "sources": [
+        "S2",
+        "S6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The launch of Sputnik 1 triggered the Cold War Space Race between the United States and the Soviet Union.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4",
+        "S7"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "disputed": [
+    "S4 states Sputnik 1 'orbited the Earth for 21 days', whereas S1 and S5 clarify that it remained in orbit for three months until January 4, 1958, and only its battery transmissions lasted 21 to 22 days; scripts should distinguish transmitter lifetime from orbital lifetime.",
+    "S4 claims Leonid Sedov 'created the Sputnik 1', whereas primary Soviet design bureau records (S1, S3, S7) show Sergei Korolev headed the project while Sedov served as a scientific spokesperson; scripts should attribute the engineering to Korolev.",
+    "A claim that debris found in a backyard in Encino, California on December 8, 1957 came from Sputnik 1 is treated as unproven in S1; scripts should leave this out."
+  ],
+  "visuals": [
+    {
+      "subject": "Sputnik 1 backup unit or museum replica",
+      "queries": [
+        "Sputnik 1 replica",
+        "Sputnik 1 model Cosmosphere"
+      ]
+    },
+    {
+      "subject": "Chief designer Sergei Korolev",
+      "queries": [
+        "Sergei Korolev portrait",
+        "Sergei Korolev 1950s"
+      ]
+    },
+    {
+      "subject": "Internal diagram and components of Sputnik 1",
+      "queries": [
+        "Sputnik 1 diagram",
+        "Sputnik 1 scheme"
+      ]
+    },
+    {
+      "subject": "R-7 rocket at Baikonur Cosmodrome",
+      "queries": [
+        "R-7 rocket launch pad",
+        "Sputnik rocket Baikonur"
+      ]
+    },
+    {
+      "subject": "President Dwight D. Eisenhower addressing the nation or press",
+      "queries": [
+        "Dwight Eisenhower press conference 1957",
+        "President Eisenhower oval office"
+      ]
+    },
+    {
+      "subject": "Vanguard TV-3 rocket explosion on the launch pad",
+      "queries": [
+        "Vanguard TV-3 explosion",
+        "Vanguard rocket failure 1957"
+      ]
+    },
+    {
+      "subject": "Lovell Radio Telescope at Jodrell Bank",
+      "queries": [
+        "Lovell Telescope Jodrell Bank",
+        "Jodrell Bank 1957"
+      ]
+    },
+    {
+      "subject": "Wernher von Braun holding Explorer 1 model",
+      "queries": [
+        "Wernher von Braun Explorer 1",
+        "Explorer 1 model Pickering Van Allen Von Braun"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1",
+      "url": "https://en.wikipedia.org/wiki/Sputnik_1",
+      "title": "Sputnik 1",
+      "site": "wikipedia.org"
+    },
+    {
+      "label": "S2",
+      "url": "https://en.wikipedia.org/wiki/Sputnik_crisis",
+      "title": "Sputnik crisis",
+      "site": "wikipedia.org"
+    },
+    {
+      "label": "S3",
+      "url": "https://web.archive.org/web/20061007175859/http://www.hq.nasa.gov/office/pao/History/monograph10/korspace.html",
+      "title": "Untitled Document",
+      "site": "nasa.gov"
+    },
+    {
+      "label": "S4",
+      "url": "https://www.space.com/17852-sputnik-space-race-first-satellite-photos.html",
+      "title": "Sputnik 1, Earth's First Artificial Satellite in Photos",
+      "site": "space.com"
+    },
+    {
+      "label": "S5",
+      "url": "https://www.pbs.org/wgbh/nova/military/sputnik-declassified.html",
+      "title": "Sputnik Declassified â NOVA | PBS",
+      "site": "pbs.org"
+    },
+    {
+      "label": "S6",
+      "url": "https://web.archive.org/web/20070504130814/http://www.astro.uiuc.edu/department/history.shtml",
+      "title": "Department of Astronomy",
+      "site": "uiuc.edu"
+    },
+    {
+      "label": "S7",
+      "url": "https://www.macalester.edu/russian-studies/about/resources/miscellany/sputnik/",
+      "title": "Sputnik",
+      "site": "macalester.edu"
+    }
+  ],
+  "topic": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
+  "series": "Space Myths, Busted"
+}

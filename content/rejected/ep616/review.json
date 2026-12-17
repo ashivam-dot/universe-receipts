@@ -1,0 +1,159 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-17T11:33:59+05:30",
+      "check": {
+        "duration": 29.92,
+        "words": 82,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.5,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 3,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Engaging concept that quickly grabs viewer attention.",
+        "clarity": "Middle beats stray into unrelated gas composition facts.",
+        "payoff": "Explanation of the underlying scent origin feels incomplete.",
+        "visuals": "Beat 6 features a technical diagram with unreadable text.",
+        "loop": "Seamless flow from the final beat back to the start."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Contains small, unreadable diagram text unsuited for mobile."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 5: Focus on scent-producing molecules rather than gas ratios.",
+        "Beat 6: Cut heliopause distance detail to keep story streamlined."
+      ],
+      "better_than_last": "Features a more novel scientific premise than recent episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-17T11:37:56+05:30",
+      "check": {
+        "duration": 31.13,
+        "words": 81,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.7,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Sensory premise provides an immediate and intriguing entry point.",
+        "clarity": "Logical flow from local effects to deep space origins.",
+        "payoff": "NASA's fragrance expert adds a surprising real-world validation.",
+        "visuals": "Quality is high but some frames are data-heavy or generic.",
+        "loop": "The mention of dust transitions smoothly back to the opening."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Infographic is mostly text and illegible on mobile screens."
+        },
+        {
+          "beat": 7,
+          "problem": "Generic building shot is visually weak compared to space content."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This episode leverages sensory details more effectively than the technical narrative of Ep 607.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-17T11:39:46+05:30",
+      "check": {
+        "duration": 31.13,
+        "words": 81,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.7,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "An intriguing sensory claim effectively halts the scroll.",
+        "clarity": "The transition from observation to scientific cause is logical.",
+        "payoff": "The ending feels more like a fun fact than a mind-bending twist.",
+        "visuals": "Most imagery is relevant, though one beat misses the subject.",
+        "loop": "Visual and narrative repetition provides a smooth transition."
+      },
+      "frames": [
+        {
+          "beat": 7,
+          "problem": "Shows astronaut Tim Peake instead of a fragrance expert or chemist."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 7: This means the metallic scent is actually stardust from dying stars.",
+        "Beat 8: The smell of the cosmos literally clings to an astronaut's helmet."
+      ],
+      "better_than_last": "Explores a unique sensory aspect of space rather than typical visual milestones.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "verdict": "rejected",
+  "reason": "low scores: payoff, visuals",
+  "rejected_at": "2026-12-17T11:39:46+05:30"
+}

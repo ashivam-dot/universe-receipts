@@ -1,0 +1,173 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-17T11:27:08+05:30",
+      "check": {
+        "duration": 33.53,
+        "words": 87,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'sergei' heard as 'sergey' after 'soviet chief designer'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong initial hook highlighting the lack of instruments.",
+        "clarity": "Simple structure and clear progression of technical facts.",
+        "payoff": "Satisfying connection between probe simplicity and the radio beeps.",
+        "visuals": "Good vintage visuals, though beat 7 reuses beat 4 image.",
+        "loop": "Natural audio transitions cleanly into the opening statement."
+      },
+      "frames": [
+        {
+          "beat": 7,
+          "problem": "Same picture as beat 4."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Maintains a tight historical focus on hardware specifications.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-17T11:29:14+05:30",
+      "check": {
+        "duration": 29.17,
+        "words": 87,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'(nothing)' heard as 'the' after '9.5 feet long'",
+          "'sputnik is sole active function was broadcasting repeating radio beeps' heard as '(nothing)' after 'simple battery transmitters'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 3,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The 'zero instruments' fact is a fantastic, counter-intuitive hook for such a famous object.",
+        "clarity": "Beat 8 is 13 words long but compressed into 0.8 seconds, making the narration completely unintelligible.",
+        "payoff": "The reveal of the simple radio beeps is the intended payoff but is lost because of the pacing error in beat 8.",
+        "visuals": "The historical photos are high quality, though the visual for beat 7 shows the exterior while describing the interior.",
+        "loop": "The script circles back to the 'simple' nature of the launch, creating a solid conceptual loop."
+      },
+      "frames": [
+        {
+          "beat": 7,
+          "problem": "The frame shows the satellite's exterior while the narration describes internal components like nitrogen and battery transmitters."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 3,
+          "word": "Korolev",
+          "respelling": "ko ro lyov"
+        }
+      ],
+      "rewrite": [
+        "Beat 7: Dry nitrogen inside protected the battery transmitters.",
+        "Beat 8: It only broadcast repeating radio beeps."
+      ],
+      "better_than_last": "The hook is more effective than ep612 and ep607 by leading with a surprising 'zero' count of expected technology.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-17T11:32:45+05:30",
+      "check": {
+        "duration": 29.4,
+        "words": 81,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The opening fact is informative but lacks the tension needed to stop a swipe.",
+        "clarity": "The narrative flow from the designer to technical specifications is very easy to follow.",
+        "payoff": "The conclusion merely summarizes the opening instead of providing a surprising new twist.",
+        "visuals": "Historical imagery is largely on-topic, though some frames are visually repetitive or text-heavy.",
+        "loop": "The transition from the final line back to the start is grammatically seamless."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "The image is nearly identical to the composition used in beat five."
+        },
+        {
+          "beat": 8,
+          "problem": "The frame is mostly text and lacks the visual impact of the spacecraft."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Humanity's first satellite was launched completely blind.",
+        "Beat 9: The global Space Race began with"
+      ],
+      "better_than_last": "Provides a more cohesive technical focus on the hardware than the asteroid redirect episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1,
+  "verdict": "rejected",
+  "reason": "low scores: hook, payoff, visuals; 2 frame problems",
+  "rejected_at": "2026-12-17T11:32:45+05:30"
+}
