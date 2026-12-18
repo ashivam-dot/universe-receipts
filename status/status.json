@@ -1,118 +1,82 @@
 {
-  "updated_at": "2026-12-18T17:14:23+05:30",
+  "updated_at": "2026-12-18T23:06:51+05:30",
   "day": 78,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MA4EYC62YEH2SVSP9T5P9N7R",
+    "id": "ta-01MA53HHV1A8JWFJFBPCQXRWHR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-18T17:05:18+05:30",
-    "started_at_utc": "2026-12-18T11:35:18+00:00",
-    "seconds": 545
+    "started_at": "2026-12-18T23:05:30+05:30",
+    "started_at_utc": "2026-12-18T17:35:30+00:00",
+    "seconds": 80
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.2
+      "seconds": 2.3
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 1.0
+      "seconds": 4.0
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.9
+      "seconds": 5.5
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.6
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 3.8
+      "seconds": 3.6
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 7.9
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "163 subscribers",
-      "seconds": 12.7
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Analyzed 10 Shorts (ep565 to ep589), updating support for seamless loop setups, pruning technical specs, and prompt-driven endings while retaining 9 proven rules.",
-      "seconds": 235.0
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 3.7
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "0 added",
-      "seconds": 115.8
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "3 added",
-      "seconds": 97.6
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-078.md",
-      "seconds": 4.6
+      "seconds": 7.4
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.6
     },
     {
       "name": "preflight ep581",
       "ok": true,
-      "detail": "video downloads whole (16 MB in 0 s)",
-      "seconds": 0.3
+      "detail": "video still hosted",
+      "seconds": 0.7
+    },
+    {
+      "name": "preflight ep603",
+      "ok": true,
+      "detail": "video downloads whole (21 MB in 0 s)",
+      "seconds": 0.9
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 12.7
+      "seconds": 12.6
     },
     {
       "name": "schedule ep607",
@@ -444,10 +408,8 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 3,
-    "by_model": {
-      "gemini-3.8-flash": 3
-    },
+    "calls": 0,
+    "by_model": {},
     "out_of_quota": []
   },
   "renders": {
