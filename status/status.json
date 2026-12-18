@@ -1,82 +1,82 @@
 {
-  "updated_at": "2026-12-18T23:06:51+05:30",
-  "day": 78,
+  "updated_at": "2026-12-19T05:06:24+05:30",
+  "day": 79,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MA53HHV1A8JWFJFBPCQXRWHR",
+    "id": "ta-01MA5R4QMP1246REJ1MQ1ABVKR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-18T23:05:30+05:30",
-    "started_at_utc": "2026-12-18T17:35:30+00:00",
-    "seconds": 80
+    "started_at": "2026-12-19T05:05:17+05:30",
+    "started_at_utc": "2026-12-18T23:35:17+00:00",
+    "seconds": 68
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.3
+      "seconds": 1.4
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 4.0
+      "seconds": 0.8
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.5
+      "seconds": 4.7
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.7
+      "seconds": 0.8
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 3.6
+      "seconds": 3.2
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 7.4
+      "seconds": 6.5
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.6
+      "seconds": 0.1
     },
     {
       "name": "preflight ep581",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.7
+      "seconds": 0.3
     },
     {
       "name": "preflight ep603",
       "ok": true,
-      "detail": "video downloads whole (21 MB in 0 s)",
-      "seconds": 0.9
+      "detail": "video still hosted",
+      "seconds": 0.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 12.6
+      "seconds": 11.3
     },
     {
       "name": "schedule ep607",
