@@ -142,6 +142,7 @@ unexplained, not alien.
 | Feb 2 | Kepler space telescope (2011): on Feb 2, NASA announced the observatory's first bounty of over 1,200 candidate worlds, proving that planets outnumber stars across the galaxy | Scale Breaker |
 | Feb 3 | Luna 9 (1966): on Feb 3, humanity achieved the first soft landing on the Moon, disproving fears that spacecraft would sink into deep lunar dust | Mission Files |
 | Feb 6 | Falcon Heavy test flight (2018): on Feb 6, a commercial rocket hurled an electric sports car into deep space carrying a dummy astronaut with a David Bowie track on continuous loop | Space Got Weird |
+| Feb 7 | STS-41-B (1984): on Feb 7, Bruce McCandless stepped out of the shuttle with no safety tether, becoming the first human satellite floating free in space | Mission Files |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
 | Dec 3 | Mars Polar Lander (1999): NASA lost contact with the probe during descent after a sensor mistakenly triggered engine shutdown early — done (ep515) | Mission Files |
 | Dec 4 | Mars Pathfinder (1996): on this day, NASA launched a mission that used giant airbags to bounce across the Martian surface like a ball — done (ep516) | Mission Files |
@@ -341,6 +342,7 @@ unexplained, not alien.
 - Saturn V (1967): burning 20 tons of propellant every single second at liftoff, this Moon rocket unleashed more raw power than 85 Hoover Dams combined — done (ep572)
 - Orion Nebula (1610): a stellar nursery 24 light-years across that packs enough dense gas and cosmic dust to build over 2,000 stars like our Sun — done (ep577)
 - Heliosphere (1977): our Sun inflates a colossal magnetic shield around the entire solar system that blocks deadly deep-space cosmic rays — dropped (ep591)
+- Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast
 
 ### Mission Files
 
@@ -386,6 +388,7 @@ unexplained, not alien.
 - International Space Station (2018): astronauts discovered a mysterious, man-made drill hole in a docked capsule that was slowly leaking the station's air into the vacuum of space — done (ep567)
 - Apollo 12 (1969): astronauts pinpoint-landed next to a robotic probe that had sat on the Moon for years, retrieving parts to find Earth bacteria had seemingly survived — done (ep574)
 - Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera — done (ep593)
+- Michael Collins (astronaut) (1969): while orbiting behind the far side of the Moon alone, he became the most isolated human in history
 
 ### Space Got Weird
 

@@ -1,89 +1,125 @@
 {
-  "updated_at": "2026-12-18T11:13:51+05:30",
+  "updated_at": "2026-12-18T17:14:23+05:30",
   "day": 78,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MA3TB8BST6CNW9VTPDEA1W4R",
+    "id": "ta-01MA4EYC62YEH2SVSP9T5P9N7R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-18T11:05:21+05:30",
-    "started_at_utc": "2026-12-18T05:35:21+00:00",
-    "seconds": 510
+    "started_at": "2026-12-18T17:05:18+05:30",
+    "started_at_utc": "2026-12-18T11:35:18+00:00",
+    "seconds": 545
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.5
+      "seconds": 1.2
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 3.1
+      "seconds": 1.0
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.8
+      "seconds": 4.9
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.7
+      "seconds": 0.6
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep579 at 72 h: ahead of the channel's earlier Shorts at this age: 1508 views against a median of 1018 (1.5x); ep589 at 24 h: ahead of the channel's earlier Shorts at this age: 1149 views against a median of 929 (1.2x); learnings: Integrated review diagnoses for ep480 through ep600, reinforcing evidence against verbatim recap endings and early catalog trivia while tracking engagement gains from sensory comparisons.",
-      "seconds": 437.3
+      "detail": "no checkpoint due",
+      "seconds": 3.8
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 6.9
+      "seconds": 7.9
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "163 subscribers",
+      "seconds": 12.7
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Analyzed 10 Shorts (ep565 to ep589), updating support for seamless loop setups, pruning technical specs, and prompt-driven endings while retaining 9 proven rules.",
+      "seconds": 235.0
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 3.7
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "0 added",
+      "seconds": 115.8
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "3 added",
+      "seconds": 97.6
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-078.md",
+      "seconds": 4.6
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
-      "name": "requeue ep581",
+      "name": "preflight ep581",
       "ok": true,
-      "detail": "back to waiting after Buffer failed it (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
-      "seconds": 0.8
+      "detail": "video downloads whole (16 MB in 0 s)",
+      "seconds": 0.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 13.9
-    },
-    {
-      "name": "schedule ep581",
-      "ok": true,
-      "detail": "2026-12-18T19:00:00-05:00",
-      "seconds": 1.2
+      "seconds": 12.7
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.4
+      "seconds": 0.5
     }
   ],
   "errors": [
@@ -403,13 +439,7 @@
   "made": [],
   "spawned": [],
   "in_cloud": [],
-  "published": [
-    {
-      "id": "ep581",
-      "title": "How Mariner 2 Shattered the Myth of Venus",
-      "due_at": "2026-12-18T19:00:00-05:00"
-    }
-  ],
+  "published": [],
   "live": 165,
   "failed_posts": [],
   "not_live": [],
@@ -424,17 +454,17 @@
     "modal": 0,
     "runner": 0
   },
-  "daily_done": "2026-12-17",
+  "daily_done": "2026-12-18",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 7.37,
+    "metered": 7.4,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": null,
   "starved": 0,
   "made_here": 0,
-  "open_topics": 33,
+  "open_topics": 36,
   "parked_topics": 36
 }
