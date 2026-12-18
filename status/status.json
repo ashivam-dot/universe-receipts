@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-18T05:06:40+05:30",
+  "updated_at": "2026-12-18T11:13:51+05:30",
   "day": 78,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MA35R3DXNVNEYPR87JCNSEYR",
+    "id": "ta-01MA3TB8BST6CNW9VTPDEA1W4R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-18T05:05:22+05:30",
-    "started_at_utc": "2026-12-17T23:35:22+00:00",
-    "seconds": 78
+    "started_at": "2026-12-18T11:05:21+05:30",
+    "started_at_utc": "2026-12-18T05:35:21+00:00",
+    "seconds": 510
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.7
+      "seconds": 1.5
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 1.1
+      "seconds": 3.1
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.5
+      "seconds": 4.8
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep480 language en/None -> en",
-      "seconds": 1.0
+      "detail": "every live Short is in English",
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
@@ -45,32 +45,38 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.7
+      "detail": "ep579 at 72 h: ahead of the channel's earlier Shorts at this age: 1508 views against a median of 1018 (1.5x); ep589 at 24 h: ahead of the channel's earlier Shorts at this age: 1149 views against a median of 929 (1.2x); learnings: Integrated review diagnoses for ep480 through ep600, reinforcing evidence against verbatim recap endings and early catalog trivia while tracking engagement gains from sensory comparisons.",
+      "seconds": 437.3
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep619 ready; ep622 ready",
-      "seconds": 12.3
+      "detail": "nothing in the cloud",
+      "seconds": 6.9
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
-      "name": "preflight ep581",
+      "name": "requeue ep581",
       "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.5
+      "detail": "back to waiting after Buffer failed it (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
+      "seconds": 0.8
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 11.9
+      "seconds": 13.9
+    },
+    {
+      "name": "schedule ep581",
+      "ok": true,
+      "detail": "2026-12-18T19:00:00-05:00",
+      "seconds": 1.2
     },
     {
       "name": "schedule ep607",
@@ -97,7 +103,7 @@
     {
       "id": "ep581",
       "title": "How Mariner 2 Shattered the Myth of Venus",
-      "due_at": "2026-12-17T19:00:00-05:00"
+      "due_at": "2026-12-18T19:00:00-05:00"
     },
     {
       "id": "ep603",
@@ -394,61 +400,35 @@
       "score": 21
     }
   ],
-  "made": [
-    {
-      "id": "ep619",
-      "outcome": "ready",
-      "topic": "Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle",
-      "title": "The North Star Is Only Temporary",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 5,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797529395/universereceipts/ep619-4bd0bd44.mp4"
-    },
-    {
-      "id": "ep622",
-      "outcome": "ready",
-      "topic": "Terra (satellite) (1999): designed to survive only six years, NASA's flagship Earth monitor operated for nearly twenty-seven before sending its final photo",
-      "title": "Why NASA Stopped Steering Its Flagship Satellite",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 5,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797530020/universereceipts/ep622-5a08d8e2.mp4"
-    }
-  ],
+  "made": [],
   "spawned": [],
   "in_cloud": [],
-  "published": [],
+  "published": [
+    {
+      "id": "ep581",
+      "title": "How Mariner 2 Shattered the Myth of Venus",
+      "due_at": "2026-12-18T19:00:00-05:00"
+    }
+  ],
   "live": 165,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 11,
+    "calls": 3,
     "by_model": {
-      "gemini-3.6-flash": 5,
-      "gemini-3.5-flash-lite": 3,
-      "gemini-3.7-flash": 1,
-      "gemini-3.5-flash": 2
+      "gemini-3.8-flash": 3
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 3,
+    "modal": 0,
     "runner": 0
   },
   "daily_done": "2026-12-17",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 7.36,
+    "metered": 7.37,
     "billed": 0.0
   },
   "modal_credit": 30.0,
