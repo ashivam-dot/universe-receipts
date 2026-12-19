@@ -1,70 +1,64 @@
 {
-  "updated_at": "2026-12-19T05:06:24+05:30",
+  "updated_at": "2026-12-19T11:07:47+05:30",
   "day": 79,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MA5R4QMP1246REJ1MQ1ABVKR",
+    "id": "ta-01MA6CQW1EP0JV37W4ZFZDPM2R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-19T05:05:17+05:30",
-    "started_at_utc": "2026-12-18T23:35:17+00:00",
-    "seconds": 68
+    "started_at": "2026-12-19T11:05:23+05:30",
+    "started_at_utc": "2026-12-19T05:35:23+00:00",
+    "seconds": 144
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.4
+      "seconds": 2.1
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 0.8
+      "seconds": 2.0
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.7
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep581 to 'Mission Files'",
+      "seconds": 6.0
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.8
+      "detail": "ep589 language en/None -> en",
+      "seconds": 1.4
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.2
+      "detail": "ep480 at 72 h: level with the channel's earlier Shorts at this age: 1073 views against a median of 1019 (1.1x); learnings: Logged diagnoses for ep565 through ep589, reinforcing retention penalties for technical catalog trivia and verbatim hook recaps while confirming high engagement from counterintuitive physical comparisons.",
+      "seconds": 72.1
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 6.5
+      "seconds": 7.0
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.1
-    },
-    {
-      "name": "preflight ep581",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.3
+      "seconds": 0.5
     },
     {
       "name": "preflight ep603",
@@ -76,7 +70,7 @@
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 11.3
+      "seconds": 12.0
     },
     {
       "name": "schedule ep607",
@@ -92,19 +86,14 @@
   "owner_action": [],
   "notes": [],
   "inventory": {
-    "total": 50,
-    "in_buffer": 3,
+    "total": 49,
+    "in_buffer": 2,
     "waiting": 47,
     "target": 14,
     "making": [],
     "remote": []
   },
   "queue": [
-    {
-      "id": "ep581",
-      "title": "How Mariner 2 Shattered the Myth of Venus",
-      "due_at": "2026-12-18T19:00:00-05:00"
-    },
     {
       "id": "ep603",
       "title": "The 50-Year Secret of Apollo 17",
@@ -404,12 +393,14 @@
   "spawned": [],
   "in_cloud": [],
   "published": [],
-  "live": 165,
+  "live": 166,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 0,
-    "by_model": {},
+    "calls": 2,
+    "by_model": {
+      "gemini-3.8-flash": 2
+    },
     "out_of_quota": []
   },
   "renders": {
@@ -420,7 +411,7 @@
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 7.4,
+    "metered": 7.41,
     "billed": 0.0
   },
   "modal_credit": 30.0,
