@@ -1,125 +1,83 @@
 {
-  "updated_at": "2026-12-19T17:12:47+05:30",
+  "updated_at": "2026-12-19T23:06:34+05:30",
   "day": 79,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MA71B2AX0KQX990BDK8EE2CR",
+    "id": "ta-01MA7NY87C88FGX0T9DBQG2K6R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-19T17:05:18+05:30",
-    "started_at_utc": "2026-12-19T11:35:18+00:00",
-    "seconds": 449
+    "started_at": "2026-12-19T23:05:17+05:30",
+    "started_at_utc": "2026-12-19T17:35:17+00:00",
+    "seconds": 76
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.8
+      "seconds": 1.2
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 1.4
+      "seconds": 0.9
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.8
+      "seconds": 5.2
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.6
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep581 at 6 h: ahead of the channel's earlier Shorts at this age: 1094 views against a median of 743 (1.5x)",
-      "seconds": 4.3
+      "detail": "no checkpoint due",
+      "seconds": 3.5
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 7.2
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "163 subscribers",
-      "seconds": 14.9
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Logged diagnoses for ep565 through ep589, reinforcing that tangible physical comparisons drive high engagement while closed endings suppress comments.",
-      "seconds": 175.2
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 4.1
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "0 added",
-      "seconds": 32.9
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 140.5
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-079.md",
-      "seconds": 4.5
+      "seconds": 7.3
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.3
+      "seconds": 0.1
     },
     {
       "name": "preflight ep603",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.7
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 12.9
+      "seconds": 12.8
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.4
+      "seconds": 0.3
     }
   ],
   "errors": [
@@ -439,10 +397,8 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 3,
-    "by_model": {
-      "gemini-3.8-flash": 3
-    },
+    "calls": 0,
+    "by_model": {},
     "out_of_quota": []
   },
   "renders": {
