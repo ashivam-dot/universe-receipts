@@ -141,6 +141,7 @@ unexplained, not alien.
 | Jan 31 | Ham (chimpanzee) (1961): on Jan 31, the first hominid in space survived a runaway rocket boost and flooded capsule landing to prove humans could fly | Near Misses |
 | Feb 2 | Kepler space telescope (2011): on Feb 2, NASA announced the observatory's first bounty of over 1,200 candidate worlds, proving that planets outnumber stars across the galaxy | Scale Breaker |
 | Feb 3 | Luna 9 (1966): on Feb 3, humanity achieved the first soft landing on the Moon, disproving fears that spacecraft would sink into deep lunar dust | Mission Files |
+| Feb 5 | Apollo 14 (1971): on Feb 5, a jammed landing radar nearly forced astronauts to abort their lunar descent until ground control bypassed the radar switch just 18,000 feet above the Moon | Near Misses |
 | Feb 6 | Falcon Heavy test flight (2018): on Feb 6, a commercial rocket hurled an electric sports car into deep space carrying a dummy astronaut with a David Bowie track on continuous loop | Space Got Weird |
 | Feb 7 | STS-41-B (1984): on Feb 7, Bruce McCandless stepped out of the shuttle with no safety tether, becoming the first human satellite floating free in space | Mission Files |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
@@ -343,6 +344,7 @@ unexplained, not alien.
 - Orion Nebula (1610): a stellar nursery 24 light-years across that packs enough dense gas and cosmic dust to build over 2,000 stars like our Sun — done (ep577)
 - Heliosphere (1977): our Sun inflates a colossal magnetic shield around the entire solar system that blocks deadly deep-space cosmic rays — dropped (ep591)
 - Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast
+- Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes
 
 ### Mission Files
 
