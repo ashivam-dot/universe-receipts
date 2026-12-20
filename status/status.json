@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-20T17:15:19+05:30",
+  "updated_at": "2026-12-20T23:06:37+05:30",
   "day": 80,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MA9KQS7XK3M99GAFX37QP7MR",
+    "id": "ta-01MAA8AZFYJ92HN6GE2HJ4S43R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-20T17:05:15+05:30",
-    "started_at_utc": "2026-12-20T11:35:15+00:00",
-    "seconds": 604
+    "started_at": "2026-12-20T23:05:18+05:30",
+    "started_at_utc": "2026-12-20T17:35:18+00:00",
+    "seconds": 80
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.2
+      "seconds": 1.3
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 0.5
+      "seconds": 1.4
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 3.8
+      "seconds": 5.0
     },
     {
       "name": "languages",
@@ -40,67 +40,19 @@
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep603 at 6 h: ahead of the channel's earlier Shorts at this age: 1218 views against a median of 750 (1.6x)",
-      "seconds": 2.6
+      "detail": "no checkpoint due",
+      "seconds": 3.8
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 4.5
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "163 subscribers",
-      "seconds": 10.1
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Logged review diagnoses for ep483-ep581; recomputed 10-Short medians showing early reach at 1083.5 and engaged share steady at 50.5%, reinforcing evidence that mid-script trivia and literal loop recap",
-      "seconds": 130.2
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 2.3
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "0 added",
-      "seconds": 53.6
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "1 added",
-      "seconds": 223.8
-    },
-    {
-      "name": "weekly review",
-      "ok": true,
-      "detail": "week-12.md",
-      "seconds": 132.7
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-080.md",
-      "seconds": 2.8
+      "seconds": 7.5
     },
     {
       "name": "buffer channel",
@@ -109,17 +61,23 @@
       "seconds": 0.2
     },
     {
+      "name": "preflight ep606",
+      "ok": true,
+      "detail": "video downloads whole (14 MB in 1 s)",
+      "seconds": 0.9
+    },
+    {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 8.0
+      "seconds": 13.4
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.3
+      "seconds": 0.9
     }
   ],
   "errors": [
@@ -434,10 +392,8 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 4,
-    "by_model": {
-      "gemini-3.8-flash": 4
-    },
+    "calls": 0,
+    "by_model": {},
     "out_of_quota": []
   },
   "renders": {
@@ -448,7 +404,7 @@
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 7.47,
+    "metered": 7.48,
     "billed": 0.0
   },
   "modal_credit": 30.0,
