@@ -136,6 +136,7 @@ unexplained, not alien.
 | Jan 16 | NASA Astronaut Group 8 (1978): on Jan 16, NASA announced its landmark ' Thirty-Five New Guys' astronaut class, selecting its first female and minority space travelers | Mission Files |
 | Jan 18 | Soyuz 5 (1969): on Jan 18, a cosmonaut survived a terrifying nose-first reentry when his service module failed to separate before atmospheric braking | Near Misses |
 | Jan 24 | Voyager 2 (1986): on Jan 24, humanity made its first and only close encounter with Uranus, discovering that its magnetic field was knocked completely lopsided | Mission Files |
+| Jan 26 | Ranger 3 (1962): on Jan 26, NASA launched a probe to crash-land an instrument capsule on the Moon, but a guidance system failure made it miss the entire lunar surface by 22,000 miles | Near Misses |
 | Jan 27 | Apollo 1 (1967): on Jan 27, a flash fire swept through the command module during a launchpad test, taking the lives of three astronauts and forcing NASA to rebuild the spacecraft | Near Misses |
 | Jan 31 | Explorer 1 (1958): on Jan 31, America launched its first satellite, which accidentally discovered the Van Allen radiation belts when intense cosmic radiation overloaded its Geiger counter to zero | Mission Files |
 | Jan 31 | Ham (chimpanzee) (1961): on Jan 31, the first hominid in space survived a runaway rocket boost and flooded capsule landing to prove humans could fly | Near Misses |
