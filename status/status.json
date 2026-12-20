@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-20T23:06:37+05:30",
-  "day": 80,
+  "updated_at": "2026-12-21T05:06:24+05:30",
+  "day": 81,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MAA8AZFYJ92HN6GE2HJ4S43R",
+    "id": "ta-01MAAWY4EC7EMZYNC823Q61WMR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-20T23:05:18+05:30",
-    "started_at_utc": "2026-12-20T17:35:18+00:00",
-    "seconds": 80
+    "started_at": "2026-12-21T05:05:16+05:30",
+    "started_at_utc": "2026-12-20T23:35:16+00:00",
+    "seconds": 68
   },
   "stages": [
     {
@@ -22,19 +22,19 @@
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 1.4
+      "seconds": 0.9
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.0
+      "seconds": 4.7
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.6
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
@@ -46,13 +46,13 @@
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 3.8
+      "seconds": 3.2
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 7.5
+      "seconds": 6.5
     },
     {
       "name": "buffer channel",
@@ -63,21 +63,21 @@
     {
       "name": "preflight ep606",
       "ok": true,
-      "detail": "video downloads whole (14 MB in 1 s)",
-      "seconds": 0.9
+      "detail": "video still hosted",
+      "seconds": 0.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 13.4
+      "seconds": 11.7
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.9
+      "seconds": 0.7
     }
   ],
   "errors": [
