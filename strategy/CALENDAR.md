@@ -123,6 +123,8 @@ unexplained, not alien.
 | 2026-12-16 | Coalsack Nebula (1499): an ink-black cosmic void so dense that ancient cultures mapped constellations out of its darkness — done (ep620) | Space Got Weird | Hubble released new imagery revealing active star formation hidden inside the Coalsack Nebula. |
 | 2026-12-17 | Tire Assault Vehicle (1995): NASA modified a toy RC monster truck with a cordless drill to defuse ticking Space Shuttle tires — dropped (ep618) | Space Got Weird | Trending on English Wikipedia with over 21,000 views in a single day. |
 | 2026-12-17 | Terra (satellite) (1999): designed to survive only six years, NASA's flagship Earth monitor operated for nearly twenty-seven before sending its final photo — done (ep622) | Mission Files | In NASA news after transmitting its official parting shot to conclude a historic 27-year mission. |
+| 2026-12-21 | Canopus (1964): used by NASA as a cosmic lighthouse to navigate deep space, though early missions were nearly derailed by mistaking floating paint flakes for the star | Mission Files | The star is trending due to interest in the Dune franchise, where it serves as the host star for the planet Arrakis. |
+| 2026-12-21 | NGC 1365 (2013): a galaxy whose central supermassive black hole spins at nearly the speed of light, physically dragging the fabric of space-time along with it — making (ep623) | Space Got Weird | Featured as the NASA Astronomy Picture of the Day for December 21, 2026. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -145,6 +147,7 @@ unexplained, not alien.
 | Feb 5 | Apollo 14 (1971): on Feb 5, a jammed landing radar nearly forced astronauts to abort their lunar descent until ground control bypassed the radar switch just 18,000 feet above the Moon | Near Misses |
 | Feb 6 | Falcon Heavy test flight (2018): on Feb 6, a commercial rocket hurled an electric sports car into deep space carrying a dummy astronaut with a David Bowie track on continuous loop | Space Got Weird |
 | Feb 7 | STS-41-B (1984): on Feb 7, Bruce McCandless stepped out of the shuttle with no safety tether, becoming the first human satellite floating free in space | Mission Files |
+| Feb 11 | First observation of gravitational waves (2016): on this day, scientists announced the detection of ripples in spacetime from two colliding black holes | Mission Files |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
 | Dec 3 | Mars Polar Lander (1999): NASA lost contact with the probe during descent after a sensor mistakenly triggered engine shutdown early — done (ep515) | Mission Files |
 | Dec 4 | Mars Pathfinder (1996): on this day, NASA launched a mission that used giant airbags to bounce across the Martian surface like a ball — done (ep516) | Mission Files |
@@ -160,7 +163,7 @@ unexplained, not alien.
 | Dec 19 | Apollo 17 (1972): on Dec 19, humanity's final lunar crew splashed down safely in the Pacific Ocean, officially bringing the Apollo moon program to an end — done (ep603) | Mission Files |
 | Dec 21 | Apollo 8 (1968): on this day, the first humans to ever leave Earth orbit entered lunar gravity and broadcast Christmas Eve from space — done (ep606) | Mission Files |
 | Dec 21 | Apollo 8 (1968): on Dec 21, NASA launched Apollo 8, sending the first human crew beyond Earth orbit toward the Moon — done (ep607) | Mission Files |
-| Dec 25 | James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time | Mission Files |
+| Dec 25 | James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time — making (ep624) | Mission Files |
 | Dec 27 | Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils | Space Got Weird |
 | Dec 27 | Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses | Space Myths, Busted |
 | Dec 28 | Neptune (1612): on Dec 28, Galileo recorded Neptune in his notebook, but mistook the distant planet for a faint star | Space Got Weird |
@@ -346,6 +349,7 @@ unexplained, not alien.
 - Heliosphere (1977): our Sun inflates a colossal magnetic shield around the entire solar system that blocks deadly deep-space cosmic rays — dropped (ep591)
 - Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast
 - Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes
+- Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth
 
 ### Mission Files
 
@@ -392,6 +396,7 @@ unexplained, not alien.
 - Apollo 12 (1969): astronauts pinpoint-landed next to a robotic probe that had sat on the Moon for years, retrieving parts to find Earth bacteria had seemingly survived — done (ep574)
 - Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera — done (ep593)
 - Michael Collins (astronaut) (1969): while orbiting behind the far side of the Moon alone, he became the most isolated human in history
+- Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million
 
 ### Space Got Weird
 
@@ -444,6 +449,7 @@ unexplained, not alien.
 - Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds — dropped (ep610)
 - Lagrange point (1772): invisible gravitational balance pockets where spacecraft can hover permanently without burning any fuel — done (ep597)
 - Apollo 11 (1969): upon returning to Earth, Neil Armstrong and Buzz Aldrin had to fill out a signed US Customs declaration form listing 'moon rocks and dust' at Honolulu airport — dropped (ep609)
+- International Space Station (2019): a dozen bottles of French Bordeaux were aged in orbit for a year to see how weightlessness affects the taste of wine
 
 ### Near Misses
 
@@ -477,6 +483,7 @@ unexplained, not alien.
 - Skylab 1 (1973): launch damage tore off the station's heat shield and solar panels, forcing astronauts to deploy an emergency parasol in space to prevent it from melting — dropped (ep433)
 - Apollo 13 (1970): the stranded crew survived their return journey by building a makeshift air filter out of duct tape, cardboard, and a sock — done (ep369)
 - Apollo 13 (1970): the oxygen tank explosion was so violent it blew an entire 13-foot panel off the service module, which the crew only saw right before reentry — dropped (ep420)
+- Apollo 13 (1970): the crew only survived because they were on a 'free-return' path that used the Moon's gravity as a slingshot to hurl them back toward Earth
 
 ### Space Myths, Busted
 
@@ -538,3 +545,5 @@ unexplained, not alien.
 - Jupiter (2007): for decades we called Jupiter our 'cosmic vacuum cleaner', but supercomputers revealed it hurls just as many lethal comets toward Earth as it blocks — dropped (ep601)
 - Pluto (1930): Pluto was found hunting for a giant planet that didn't exist; its discovery was an astronomical coincidence based on faulty math — done (ep602)
 - Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators — parked (ep617)
+- Plasma (physics) (1879): the Sun is not actually a ball of gas, but a superheated state of matter called plasma that conducts electricity
+- Rings of Saturn (1859): James Clerk Maxwell proved the rings aren't solid sheets, as gravity would shatter any solid ring into the billions of particles we see today

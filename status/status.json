@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-21T11:09:14+05:30",
+  "updated_at": "2026-12-21T17:16:36+05:30",
   "day": 81,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MABHHAY6ZEJJM212D6F8T23R",
+    "id": "ta-01MAC64H3G4TXRMDW0R5ABY2ZR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-21T11:05:17+05:30",
-    "started_at_utc": "2026-12-21T05:35:17+00:00",
-    "seconds": 237
+    "started_at": "2026-12-21T17:05:25+05:30",
+    "started_at_utc": "2026-12-21T11:35:25+00:00",
+    "seconds": 671
   },
   "stages": [
     {
@@ -28,13 +28,13 @@
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.8
+      "seconds": 5.6
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep581 language en/None -> en",
-      "seconds": 0.9
+      "detail": "every live Short is in English",
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
@@ -45,32 +45,99 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep603 at 24 h: ahead of the channel's earlier Shorts at this age: 1319 views against a median of 931 (1.4x); learnings: Updated performance diagnoses through ep603, adding new evidence to hypotheses on delivering tangible scientific payoffs and replacing flat recap endings with debate prompts.",
-      "seconds": 163.5
+      "detail": "no checkpoint due",
+      "seconds": 3.2
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 7.7
+      "seconds": 6.6
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "164 subscribers",
+      "seconds": 11.7
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Updated reviews through ep603, reinforcing that mid-script trivia tangents and verbatim hook restatements consistently depress retention and audience engagement.",
+      "seconds": 285.6
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 3.4
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "2 added",
+      "seconds": 197.3
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "7 added",
+      "seconds": 69.2
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-081.md",
+      "seconds": 3.9
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.1
+      "seconds": 0.3
     },
     {
       "name": "preflight ep606",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.2
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 13.0
+      "seconds": 11.2
+    },
+    {
+      "name": "schedule ep607",
+      "ok": false,
+      "detail": "",
+      "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+      "seconds": 0.4
+    },
+    {
+      "name": "start ep623",
+      "ok": true,
+      "detail": "NGC 1365 (2013): a galaxy whose central supermassive black hole spins at nearly the speed of light, physically dragging the fabric of space-time along with it",
+      "seconds": 2.1
+    },
+    {
+      "name": "start ep624",
+      "ok": true,
+      "detail": "James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time",
+      "seconds": 1.9
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 11.3
     },
     {
       "name": "schedule ep607",
@@ -81,6 +148,7 @@
     }
   ],
   "errors": [
+    "schedule ep607: RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
     "schedule ep607: RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
   ],
   "owner_action": [],
@@ -91,7 +159,10 @@
     "waiting": 47,
     "target": 14,
     "making": [],
-    "remote": []
+    "remote": [
+      "ep623",
+      "ep624"
+    ]
   },
   "queue": [
     {
@@ -385,16 +456,39 @@
     }
   ],
   "made": [],
-  "spawned": [],
-  "in_cloud": [],
+  "spawned": [
+    {
+      "id": "ep623",
+      "topic": "NGC 1365 (2013): a galaxy whose central supermassive black hole spins at nearly the speed of light, physically dragging the fabric of space-time along with it",
+      "call_id": "fc-01MAC6RZVV2S8CN997N30ENR53"
+    },
+    {
+      "id": "ep624",
+      "topic": "James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time",
+      "call_id": "fc-01MAC6S1QS2P85A802VMWBD0CR"
+    }
+  ],
+  "in_cloud": [
+    {
+      "id": "ep623",
+      "topic": "NGC 1365 (2013): a galaxy whose central supermassive black hole spins at nearly the speed of light, physically dragging the fabric of space-time along with it",
+      "spawned_at": "2026-12-21T17:16:17+05:30"
+    },
+    {
+      "id": "ep624",
+      "topic": "James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time",
+      "spawned_at": "2026-12-21T17:16:19+05:30"
+    }
+  ],
   "published": [],
   "live": 167,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 2,
+    "calls": 3,
     "by_model": {
-      "gemini-3.8-flash": 2
+      "gemini-3.8-flash": 1,
+      "gemini-3-flash-preview": 2
     },
     "out_of_quota": []
   },
@@ -402,17 +496,22 @@
     "modal": 0,
     "runner": 0
   },
-  "daily_done": "2026-12-20",
+  "daily_done": "2026-12-21",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 7.48,
+    "metered": 7.52,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": null,
+  "capacity": {
+    "cloud": 170,
+    "runner": 0,
+    "runner_minutes": 0,
+    "modal_credit_left": 20.48
+  },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 39,
+  "open_topics": 46,
   "parked_topics": 36
 }
