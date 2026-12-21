@@ -1,64 +1,64 @@
 {
-  "updated_at": "2026-12-21T23:07:34+05:30",
-  "day": 81,
+  "updated_at": "2026-12-22T05:06:56+05:30",
+  "day": 82,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MACTQPH8ASQN1JD83K2YZ1GR",
+    "id": "ta-01MADFAWJNVXK7ZQGH8H68X5AR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-21T23:05:26+05:30",
-    "started_at_utc": "2026-12-21T17:35:26+00:00",
-    "seconds": 128
+    "started_at": "2026-12-22T05:05:24+05:30",
+    "started_at_utc": "2026-12-21T23:35:24+00:00",
+    "seconds": 92
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.0
+      "seconds": 1.8
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 2.4
+      "seconds": 0.8
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.6
+      "seconds": 4.5
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.7
+      "seconds": 0.6
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 4.4
+      "seconds": 3.1
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep623 ready; ep624 ready",
-      "seconds": 14.2
+      "detail": "ep625 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
+      "seconds": 10.9
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.4
+      "seconds": 0.2
     },
     {
       "name": "preflight ep606",
@@ -70,7 +70,7 @@
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 14.1
+      "seconds": 10.6
     },
     {
       "name": "schedule ep607",
@@ -80,23 +80,23 @@
       "seconds": 0.5
     },
     {
-      "name": "start ep625",
+      "name": "start ep626",
       "ok": true,
-      "detail": "Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils",
-      "seconds": 6.6
+      "detail": "Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses",
+      "seconds": 1.0
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 13.5
+      "seconds": 10.5
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.6
+      "seconds": 0.4
     }
   ],
   "errors": [
@@ -104,15 +104,20 @@
     "schedule ep607: RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
   ],
   "owner_action": [],
-  "notes": [],
+  "notes": [
+    "ep625 stopped on Gemini's free quota; it resumes in a later run",
+    "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset"
+  ],
   "inventory": {
     "total": 50,
     "in_buffer": 1,
     "waiting": 49,
     "target": 14,
-    "making": [],
-    "remote": [
+    "making": [
       "ep625"
+    ],
+    "remote": [
+      "ep626"
     ]
   },
   "queue": [
@@ -420,46 +425,26 @@
   ],
   "made": [
     {
-      "id": "ep623",
-      "outcome": "ready",
-      "topic": "NGC 1365 (2013): a galaxy whose central supermassive black hole spins at nearly the speed of light, physically dragging the fabric of space-time along with it",
-      "title": "The Black Hole at the Universe's Speed Limit",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797855343/universereceipts/ep623-ebc57160.mp4"
-    },
-    {
-      "id": "ep624",
-      "outcome": "ready",
-      "topic": "James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time",
-      "title": "The Loneliest Machine in the Universe",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797854657/universereceipts/ep624-08ed821f.mp4"
+      "id": "ep625",
+      "outcome": "unfinished",
+      "topic": "Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
     }
   ],
   "spawned": [
     {
-      "id": "ep625",
-      "topic": "Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils",
-      "call_id": "fc-01MACTVJ6XNQ1DP3Q8ARYQSY7K"
+      "id": "ep626",
+      "topic": "Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses",
+      "call_id": "fc-01MADFDQP02VF41A12TFN54REZ"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep625",
-      "topic": "Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils",
-      "spawned_at": "2026-12-21T23:07:13+05:30"
+      "id": "ep626",
+      "topic": "Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses",
+      "spawned_at": "2026-12-22T05:06:39+05:30"
     }
   ],
   "published": [],
@@ -467,35 +452,32 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 16,
+    "calls": 5,
     "by_model": {
-      "gemini-3.8-flash": 3,
-      "gemini-3.5-flash-lite": 4,
-      "gemini-3-flash-preview": 8,
-      "gemini-3.7-flash": 1
+      "gemini-3.5-flash-lite": 5
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 4,
+    "modal": 1,
     "runner": 0
   },
   "daily_done": "2026-12-21",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 7.67,
+    "metered": 7.74,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 169,
+    "cloud": 168,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 20.33
+    "modal_credit_left": 20.26
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 45,
+  "open_topics": 44,
   "parked_topics": 36
 }
