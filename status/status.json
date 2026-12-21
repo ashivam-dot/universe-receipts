@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-21T05:06:24+05:30",
+  "updated_at": "2026-12-21T11:09:14+05:30",
   "day": 81,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MAAWY4EC7EMZYNC823Q61WMR",
+    "id": "ta-01MABHHAY6ZEJJM212D6F8T23R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-21T05:05:16+05:30",
-    "started_at_utc": "2026-12-20T23:35:16+00:00",
-    "seconds": 68
+    "started_at": "2026-12-21T11:05:17+05:30",
+    "started_at_utc": "2026-12-21T05:35:17+00:00",
+    "seconds": 237
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.3
+      "seconds": 2.1
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 0.9
+      "seconds": 1.1
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.7
+      "seconds": 4.8
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.7
+      "detail": "ep581 language en/None -> en",
+      "seconds": 0.9
     },
     {
       "name": "on youtube",
@@ -45,39 +45,39 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.2
+      "detail": "ep603 at 24 h: ahead of the channel's earlier Shorts at this age: 1319 views against a median of 931 (1.4x); learnings: Updated performance diagnoses through ep603, adding new evidence to hypotheses on delivering tangible scientific payoffs and replacing flat recap endings with debate prompts.",
+      "seconds": 163.5
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 6.5
+      "seconds": 7.7
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "preflight ep606",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 11.7
+      "seconds": 13.0
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.7
+      "seconds": 0.4
     }
   ],
   "errors": [
@@ -392,8 +392,10 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 0,
-    "by_model": {},
+    "calls": 2,
+    "by_model": {
+      "gemini-3.8-flash": 2
+    },
     "out_of_quota": []
   },
   "renders": {
