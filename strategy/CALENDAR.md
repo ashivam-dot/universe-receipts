@@ -124,7 +124,7 @@ unexplained, not alien.
 | 2026-12-17 | Tire Assault Vehicle (1995): NASA modified a toy RC monster truck with a cordless drill to defuse ticking Space Shuttle tires — dropped (ep618) | Space Got Weird | Trending on English Wikipedia with over 21,000 views in a single day. |
 | 2026-12-17 | Terra (satellite) (1999): designed to survive only six years, NASA's flagship Earth monitor operated for nearly twenty-seven before sending its final photo — done (ep622) | Mission Files | In NASA news after transmitting its official parting shot to conclude a historic 27-year mission. |
 | 2026-12-21 | Canopus (1964): used by NASA as a cosmic lighthouse to navigate deep space, though early missions were nearly derailed by mistaking floating paint flakes for the star | Mission Files | The star is trending due to interest in the Dune franchise, where it serves as the host star for the planet Arrakis. |
-| 2026-12-21 | NGC 1365 (2013): a galaxy whose central supermassive black hole spins at nearly the speed of light, physically dragging the fabric of space-time along with it — making (ep623) | Space Got Weird | Featured as the NASA Astronomy Picture of the Day for December 21, 2026. |
+| 2026-12-21 | NGC 1365 (2013): a galaxy whose central supermassive black hole spins at nearly the speed of light, physically dragging the fabric of space-time along with it — done (ep623) | Space Got Weird | Featured as the NASA Astronomy Picture of the Day for December 21, 2026. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -163,8 +163,8 @@ unexplained, not alien.
 | Dec 19 | Apollo 17 (1972): on Dec 19, humanity's final lunar crew splashed down safely in the Pacific Ocean, officially bringing the Apollo moon program to an end — done (ep603) | Mission Files |
 | Dec 21 | Apollo 8 (1968): on this day, the first humans to ever leave Earth orbit entered lunar gravity and broadcast Christmas Eve from space — done (ep606) | Mission Files |
 | Dec 21 | Apollo 8 (1968): on Dec 21, NASA launched Apollo 8, sending the first human crew beyond Earth orbit toward the Moon — done (ep607) | Mission Files |
-| Dec 25 | James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time — making (ep624) | Mission Files |
-| Dec 27 | Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils | Space Got Weird |
+| Dec 25 | James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time — done (ep624) | Mission Files |
+| Dec 27 | Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils — making (ep625) | Space Got Weird |
 | Dec 27 | Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses | Space Myths, Busted |
 | Dec 28 | Neptune (1612): on Dec 28, Galileo recorded Neptune in his notebook, but mistook the distant planet for a faint star | Space Got Weird |
 | Dec 30 | Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own | Scale Breaker |

@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-21T17:16:36+05:30",
+  "updated_at": "2026-12-21T23:07:34+05:30",
   "day": 81,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MAC64H3G4TXRMDW0R5ABY2ZR",
+    "id": "ta-01MACTQPH8ASQN1JD83K2YZ1GR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-21T17:05:25+05:30",
-    "started_at_utc": "2026-12-21T11:35:25+00:00",
-    "seconds": 671
+    "started_at": "2026-12-21T23:05:26+05:30",
+    "started_at_utc": "2026-12-21T17:35:26+00:00",
+    "seconds": 128
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.1
+      "seconds": 2.0
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 1.1
+      "seconds": 2.4
     },
     {
       "name": "playlists",
@@ -46,61 +46,19 @@
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 3.2
+      "seconds": 4.4
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "nothing in the cloud",
-      "seconds": 6.6
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "164 subscribers",
-      "seconds": 11.7
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Updated reviews through ep603, reinforcing that mid-script trivia tangents and verbatim hook restatements consistently depress retention and audience engagement.",
-      "seconds": 285.6
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 3.4
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 197.3
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "7 added",
-      "seconds": 69.2
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-081.md",
-      "seconds": 3.9
+      "detail": "ep623 ready; ep624 ready",
+      "seconds": 14.2
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.3
+      "seconds": 0.4
     },
     {
       "name": "preflight ep606",
@@ -112,39 +70,33 @@
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 11.2
+      "seconds": 14.1
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
-      "name": "start ep623",
+      "name": "start ep625",
       "ok": true,
-      "detail": "NGC 1365 (2013): a galaxy whose central supermassive black hole spins at nearly the speed of light, physically dragging the fabric of space-time along with it",
-      "seconds": 2.1
-    },
-    {
-      "name": "start ep624",
-      "ok": true,
-      "detail": "James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time",
-      "seconds": 1.9
+      "detail": "Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils",
+      "seconds": 6.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 11.3
+      "seconds": 13.5
     },
     {
       "name": "schedule ep607",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.4
+      "seconds": 0.6
     }
   ],
   "errors": [
@@ -154,14 +106,13 @@
   "owner_action": [],
   "notes": [],
   "inventory": {
-    "total": 48,
+    "total": 50,
     "in_buffer": 1,
-    "waiting": 47,
+    "waiting": 49,
     "target": 14,
     "making": [],
     "remote": [
-      "ep623",
-      "ep624"
+      "ep625"
     ]
   },
   "queue": [
@@ -453,31 +404,62 @@
       "title": "Why NASA Stopped Steering Its Flagship Satellite",
       "series": "Mission Files",
       "score": 21
-    }
-  ],
-  "made": [],
-  "spawned": [
+    },
     {
       "id": "ep623",
-      "topic": "NGC 1365 (2013): a galaxy whose central supermassive black hole spins at nearly the speed of light, physically dragging the fabric of space-time along with it",
-      "call_id": "fc-01MAC6RZVV2S8CN997N30ENR53"
+      "title": "The Black Hole at the Universe's Speed Limit",
+      "series": "Space Got Weird",
+      "score": 20
     },
     {
       "id": "ep624",
+      "title": "The Loneliest Machine in the Universe",
+      "series": "Mission Files",
+      "score": 23
+    }
+  ],
+  "made": [
+    {
+      "id": "ep623",
+      "outcome": "ready",
+      "topic": "NGC 1365 (2013): a galaxy whose central supermassive black hole spins at nearly the speed of light, physically dragging the fabric of space-time along with it",
+      "title": "The Black Hole at the Universe's Speed Limit",
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797855343/universereceipts/ep623-ebc57160.mp4"
+    },
+    {
+      "id": "ep624",
+      "outcome": "ready",
       "topic": "James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time",
-      "call_id": "fc-01MAC6S1QS2P85A802VMWBD0CR"
+      "title": "The Loneliest Machine in the Universe",
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1797854657/universereceipts/ep624-08ed821f.mp4"
+    }
+  ],
+  "spawned": [
+    {
+      "id": "ep625",
+      "topic": "Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils",
+      "call_id": "fc-01MACTVJ6XNQ1DP3Q8ARYQSY7K"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep623",
-      "topic": "NGC 1365 (2013): a galaxy whose central supermassive black hole spins at nearly the speed of light, physically dragging the fabric of space-time along with it",
-      "spawned_at": "2026-12-21T17:16:17+05:30"
-    },
-    {
-      "id": "ep624",
-      "topic": "James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time",
-      "spawned_at": "2026-12-21T17:16:19+05:30"
+      "id": "ep625",
+      "topic": "Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils",
+      "spawned_at": "2026-12-21T23:07:13+05:30"
     }
   ],
   "published": [],
@@ -485,33 +467,35 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 3,
+    "calls": 16,
     "by_model": {
-      "gemini-3.8-flash": 1,
-      "gemini-3-flash-preview": 2
+      "gemini-3.8-flash": 3,
+      "gemini-3.5-flash-lite": 4,
+      "gemini-3-flash-preview": 8,
+      "gemini-3.7-flash": 1
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 0,
+    "modal": 4,
     "runner": 0
   },
   "daily_done": "2026-12-21",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 7.52,
+    "metered": 7.67,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 170,
+    "cloud": 169,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 20.48
+    "modal_credit_left": 20.33
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 46,
+  "open_topics": 45,
   "parked_topics": 36
 }
