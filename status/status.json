@@ -1,58 +1,58 @@
 {
-  "updated_at": "2026-12-22T05:06:56+05:30",
+  "updated_at": "2026-12-22T11:10:10+05:30",
   "day": 82,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MADFAWJNVXK7ZQGH8H68X5AR",
+    "id": "ta-01MAE3Y24P1SQAQKMZPA12J3JR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-22T05:05:24+05:30",
-    "started_at_utc": "2026-12-21T23:35:24+00:00",
-    "seconds": 92
+    "started_at": "2026-12-22T11:05:18+05:30",
+    "started_at_utc": "2026-12-22T05:35:18+00:00",
+    "seconds": 292
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.8
+      "seconds": 1.6
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "168 posts",
-      "seconds": 0.8
+      "seconds": 1.3
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.5
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep606 to 'Mission Files'",
+      "seconds": 5.7
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.6
+      "detail": "ep603 language en/None -> en",
+      "seconds": 1.4
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.1
+      "detail": "ep581 at 72 h: level with the channel's earlier Shorts at this age: 1127 views against a median of 1020 (1.1x); learnings: Logged diagnoses for ep535-ep603, reinforced hypotheses on mid-script tangents and circular loops, and updated 10-Short baseline medians.",
+      "seconds": 183.0
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep625 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
-      "seconds": 10.9
+      "detail": "ep626 unfinished (RuntimeError: ep626 script still breaks the rules: ['Use 65 to 95 spoken words in total (you have 100): cut at least 5 words, aiming for about 80, by lengthening or trimming the middle beats rather than the hook. Words now: beat 1: 10, beat 2: 10, beat 3: 9, beat 4: 10, beat 5: 11, beat 6: 9, beat 7: 8, beat 8: 11, beat 9: 10, beat 10: 12.'])",
+      "seconds": 10.4
     },
     {
       "name": "buffer channel",
@@ -61,70 +61,98 @@
       "seconds": 0.2
     },
     {
-      "name": "preflight ep606",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.6
-    },
-    {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 10.6
+      "seconds": 14.7
     },
     {
       "name": "schedule ep607",
+      "ok": true,
+      "detail": "2026-12-22T19:00:00-05:00",
+      "seconds": 0.4
+    },
+    {
+      "name": "schedule ep614",
+      "ok": true,
+      "detail": "2026-12-24T19:00:00-05:00",
+      "seconds": 0.6
+    },
+    {
+      "name": "schedule ep624",
+      "ok": true,
+      "detail": "2026-12-25T19:00:00-05:00",
+      "seconds": 0.7
+    },
+    {
+      "name": "schedule ep599",
       "ok": false,
       "detail": "",
-      "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.5
+      "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+      "seconds": 0.6
     },
     {
       "name": "start ep626",
       "ok": true,
       "detail": "Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses",
-      "seconds": 1.0
+      "seconds": 0.7
+    },
+    {
+      "name": "start ep627",
+      "ok": true,
+      "detail": "Neptune (1612): on Dec 28, Galileo recorded Neptune in his notebook, but mistook the distant planet for a faint star",
+      "seconds": 0.5
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 10.5
+      "seconds": 13.1
     },
     {
-      "name": "schedule ep607",
+      "name": "schedule ep599",
       "ok": false,
       "detail": "",
-      "error": "RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.4
+      "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+      "seconds": 0.6
     }
   ],
   "errors": [
-    "schedule ep607: RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-    "schedule ep607: RuntimeError: Buffer rejected ep607: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+    "schedule ep599: RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "schedule ep599: RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
   ],
   "owner_action": [],
   "notes": [
-    "ep625 stopped on Gemini's free quota; it resumes in a later run",
     "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset"
   ],
   "inventory": {
-    "total": 50,
-    "in_buffer": 1,
-    "waiting": 49,
+    "total": 49,
+    "in_buffer": 3,
+    "waiting": 46,
     "target": 14,
     "making": [
       "ep625"
     ],
     "remote": [
-      "ep626"
+      "ep626",
+      "ep627"
     ]
   },
   "queue": [
     {
-      "id": "ep606",
-      "title": "The Audacious Gamble of Apollo 8",
-      "due_at": "2026-12-21T19:00:00-05:00"
+      "id": "ep607",
+      "title": "The Moon Mission NASA Never Planned",
+      "due_at": "2026-12-22T19:00:00-05:00"
+    },
+    {
+      "id": "ep614",
+      "title": "The Accidental Photo That Changed Earth",
+      "due_at": "2026-12-24T19:00:00-05:00"
+    },
+    {
+      "id": "ep624",
+      "title": "The Loneliest Machine in the Universe",
+      "due_at": "2026-12-25T19:00:00-05:00"
     }
   ],
   "waiting": [
@@ -375,22 +403,10 @@
       "score": 22
     },
     {
-      "id": "ep607",
-      "title": "The Moon Mission NASA Never Planned",
-      "series": "Mission Files",
-      "score": 20
-    },
-    {
       "id": "ep612",
       "title": "NASA Shoved an Asteroid Off Course",
       "series": "Space Got Weird",
       "score": 20
-    },
-    {
-      "id": "ep614",
-      "title": "The Accidental Photo That Changed Earth",
-      "series": "Mission Files",
-      "score": 25
     },
     {
       "id": "ep619",
@@ -415,21 +431,15 @@
       "title": "The Black Hole at the Universe's Speed Limit",
       "series": "Space Got Weird",
       "score": 20
-    },
-    {
-      "id": "ep624",
-      "title": "The Loneliest Machine in the Universe",
-      "series": "Mission Files",
-      "score": 23
     }
   ],
   "made": [
     {
-      "id": "ep625",
+      "id": "ep626",
       "outcome": "unfinished",
-      "topic": "Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
+      "topic": "Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses",
+      "reason": "RuntimeError: ep626 script still breaks the rules: ['Use 65 to 95 spoken words in total (you have 100): cut at least 5 words, aiming for about 80, by lengthening or trimming the middle beats rather than the hook. Words now: beat 1: 10, beat 2: 10, beat 3: 9, beat 4: 10, beat 5: 11, beat 6: 9, beat 7: 8, beat 8: 11, beat 9: 10, beat 10: 12.']",
+      "quota": false,
       "overloaded": false
     }
   ],
@@ -437,24 +447,54 @@
     {
       "id": "ep626",
       "topic": "Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses",
-      "call_id": "fc-01MADFDQP02VF41A12TFN54REZ"
+      "call_id": "fc-01MAE46NR2E2WRXQVFC6V6SRK2"
+    },
+    {
+      "id": "ep627",
+      "topic": "Neptune (1612): on Dec 28, Galileo recorded Neptune in his notebook, but mistook the distant planet for a faint star",
+      "call_id": "fc-01MAE46P9HZTC6KYFR1R4FHBG5"
     }
   ],
   "in_cloud": [
     {
       "id": "ep626",
       "topic": "Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses",
-      "spawned_at": "2026-12-22T05:06:39+05:30"
+      "spawned_at": "2026-12-22T11:09:48+05:30"
+    },
+    {
+      "id": "ep627",
+      "topic": "Neptune (1612): on Dec 28, Galileo recorded Neptune in his notebook, but mistook the distant planet for a faint star",
+      "spawned_at": "2026-12-22T11:09:49+05:30"
     }
   ],
-  "published": [],
-  "live": 167,
+  "published": [
+    {
+      "id": "ep607",
+      "title": "The Moon Mission NASA Never Planned",
+      "due_at": "2026-12-22T19:00:00-05:00"
+    },
+    {
+      "id": "ep614",
+      "title": "The Accidental Photo That Changed Earth",
+      "due_at": "2026-12-24T19:00:00-05:00"
+    },
+    {
+      "id": "ep624",
+      "title": "The Loneliest Machine in the Universe",
+      "due_at": "2026-12-25T19:00:00-05:00"
+    }
+  ],
+  "live": 168,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 5,
+    "calls": 12,
     "by_model": {
-      "gemini-3.5-flash-lite": 5
+      "gemini-3.8-flash": 2,
+      "gemini-3.5-flash-lite": 6,
+      "gemini-3.7-flash": 1,
+      "gemini-3-flash-preview": 2,
+      "gemini-3.6-flash": 1
     },
     "out_of_quota": []
   },
@@ -466,7 +506,7 @@
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 7.74,
+    "metered": 7.78,
     "billed": 0.0
   },
   "modal_credit": 30.0,
@@ -474,10 +514,10 @@
     "cloud": 168,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 20.26
+    "modal_credit_left": 20.22
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 44,
+  "open_topics": 43,
   "parked_topics": 36
 }
