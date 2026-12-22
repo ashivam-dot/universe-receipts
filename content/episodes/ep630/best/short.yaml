@@ -1,0 +1,213 @@
+id: ep630
+title: How the Moon Fits Inside the US
+series: Scale Breaker
+format: v3
+description: The Moon looks like a massive world, but its diameter is actually shorter than a drive from New York to Las Vegas.
+sources:
+- https://en.wikipedia.org/wiki/Moon
+- http://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html
+- http://planck.esa.int/science-e/www/object/index.cfm?fobjectid=31412
+- https://en.wikipedia.org/wiki/Apollo_11
+- https://www.nature.com/articles/s41550-024-02306-8
+hashtags:
+- '#space'
+- '#moon'
+- '#nasa'
+tags:
+- astronomy
+- lunar facts
+- Apollo mission
+- scale
+- Moon water
+- space science
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: The Moon is narrower than the United States.
+  emphasis:
+  - narrower
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Earthrise_over_Compton_crater_-LRO_full_res.jpg/1920px-Earthrise_over_Compton_crater_-LRO_full_res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Earthrise over Compton crater -LRO full res.jpg
+      credit: NASA / Goddard Space Flight Center / Arizona State University
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Earthrise_over_Compton_crater_-LRO_full_res.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.18
+    box:
+    - 0.38
+    - 0.05
+    - 0.62
+    - 0.3
+    card:
+      kind: fact
+      big: 2,160 miles
+      small: Moon's diameter
+- text: It looks like a giant world ruling our night sky.
+  emphasis:
+  - giant world
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/A_VLT_Unit_Telescope_and_the_Moon_%28eso-paranal-15%29.jpg/3840px-A_VLT_Unit_Telescope_and_the_Moon_%28eso-paranal-15%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: A VLT Unit Telescope and the Moon (eso-paranal-15).jpg
+      credit: ESO/G.Hüdepohl (atacamaphoto.com)
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:A_VLT_Unit_Telescope_and_the_Moon_(eso-paranal-15).jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.75
+    focus_y: 0.62
+    box:
+    - 0.62
+    - 0.35
+    - 0.88
+    - 0.87
+- text: But its diameter is only about 2,160 miles.
+  emphasis:
+  - 2,160 miles
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Panorama_of_the_Moon.tif/lossy-page1-1920px-Panorama_of_the_Moon.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Panorama of the Moon.tif
+      credit: Малов Андрей
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Panorama_of_the_Moon.tif
+    fallbacks:
+    - card
+    - color
+    motion: pan_down
+    focus_x: 0.57
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 2,160 MILES
+      small: Diameter
+- text: Driving from New York to Las Vegas takes longer.
+  emphasis:
+  - longer
+  sfx: whoosh
+  visual:
+    reuse: 3
+    motion: zoom_in
+    focus_x: 0.57
+    focus_y: 0.5
+- text: Exactly twelve humans have walked its airless surface.
+  emphasis:
+  - twelve humans
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Aldrin_Apollo_11_%283x5_crop%29.jpg/960px-Aldrin_Apollo_11_%283x5_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Aldrin Apollo 11 (3x5 crop).jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_(3x5_crop).jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.2
+- text: They found a landscape dark as worn asphalt.
+  emphasis:
+  - dark
+  - asphalt
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/AS12-46-6824_%2821077301504%29.jpg/3840px-AS12-46-6824_%2821077301504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: AS12-46-6824 (21077301504).jpg
+      credit: Project Apollo Archive
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:AS12-46-6824_(21077301504).jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Researchers once believed this dusty wasteland was bone-dry.
+  emphasis:
+  - bone-dry
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Duke_on_the_Craters_Edge_-_GPN-2000-001132.jpg/1920px-Duke_on_the_Craters_Edge_-_GPN-2000-001132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Duke on the Craters Edge - GPN-2000-001132.jpg
+      credit: NASA John W. Young
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Duke_on_the_Craters_Edge_-_GPN-2000-001132.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.68
+    focus_y: 0.42
+    box:
+    - 0.6
+    - 0.25
+    - 0.78
+    - 0.58
+- text: Modern samples reveal this small rock actually holds water.
+  emphasis:
+  - holds water
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/The_geologic_map_of_the_Moon_at_1-2.5M_scale.png/3840px-The_geologic_map_of_the_Moon_at_1-2.5M_scale.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: The geologic map of the Moon at 1-2.5M scale.png
+      credit: Jinzhu Ji, Dijun Guo, Jianzhong Liu, Shengbo Chen, Zongcheng Ling, Xiaozhong Ding, Kunying Han, Jianping Chen,
+        Weiming Cheng, Kai Zhu, Jingwen Liu, Juntao Wang, Jian Chen, Ziyuan Ouyang
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:The_geologic_map_of_the_Moon_at_1-2.5M_scale.png
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.25
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: LUNAR WATER
+      small: Discovery
+- text: It is a surprisingly wet world smaller than America.
+  emphasis:
+  - smaller than America
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.18
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: A 2,160 MILE BALL

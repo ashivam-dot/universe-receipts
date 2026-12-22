@@ -168,7 +168,7 @@ unexplained, not alien.
 | Dec 21 | Apollo 8 (1968): on Dec 21, NASA launched Apollo 8, sending the first human crew beyond Earth orbit toward the Moon — done (ep607) | Mission Files |
 | Dec 25 | James Webb Space Telescope (2021): on Christmas Day, NASA launched a $10 billion observatory into deep space to look back to the beginning of time — done (ep624) | Mission Files |
 | Dec 27 | Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils — making (ep625) | Space Got Weird |
-| Dec 27 | Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses — making (ep626) | Space Myths, Busted |
+| Dec 27 | Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses — parked (ep626) | Space Myths, Busted |
 | Dec 28 | Neptune (1612): on Dec 28, Galileo recorded Neptune in his notebook, but mistook the distant planet for a faint star — making (ep627) | Space Got Weird |
 | Dec 30 | Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own | Scale Breaker |
 | Dec 30 | Cassini–Huygens (2000): on this day, the probe used Jupiter’s massive gravity to slingshot toward Saturn, capturing the most detailed photos of the gas giant ever taken | Mission Files |
@@ -452,7 +452,7 @@ unexplained, not alien.
 - Atmosphere of Neptune (2020): deep inside Neptune's atmosphere, intense pressure literally crushes methane into continuous showers of real diamonds — dropped (ep610)
 - Lagrange point (1772): invisible gravitational balance pockets where spacecraft can hover permanently without burning any fuel — done (ep597)
 - Apollo 11 (1969): upon returning to Earth, Neil Armstrong and Buzz Aldrin had to fill out a signed US Customs declaration form listing 'moon rocks and dust' at Honolulu airport — dropped (ep609)
-- International Space Station (2019): a dozen bottles of French Bordeaux were aged in orbit for a year to see how weightlessness affects the taste of wine
+- International Space Station (2019): a dozen bottles of French Bordeaux were aged in orbit for a year to see how weightlessness affects the taste of wine — making (ep632)
 - Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record
 
 ### Near Misses
@@ -549,7 +549,7 @@ unexplained, not alien.
 - Jupiter (2007): for decades we called Jupiter our 'cosmic vacuum cleaner', but supercomputers revealed it hurls just as many lethal comets toward Earth as it blocks — dropped (ep601)
 - Pluto (1930): Pluto was found hunting for a giant planet that didn't exist; its discovery was an astronomical coincidence based on faulty math — done (ep602)
 - Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators — parked (ep617)
-- Plasma (physics) (1879): the Sun is not actually a ball of gas, but a superheated state of matter called plasma that conducts electricity
+- Plasma (physics) (1879): the Sun is not actually a ball of gas, but a superheated state of matter called plasma that conducts electricity — making (ep633)
 - Rings of Saturn (1859): James Clerk Maxwell proved the rings aren't solid sheets, as gravity would shatter any solid ring into the billions of particles we see today
 - Mars (1976): the planet isn't actually red; a simple scratch on its surface reveals that Martian rocks are actually grey — making (ep629)
-- Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects
+- Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects — making (ep631)

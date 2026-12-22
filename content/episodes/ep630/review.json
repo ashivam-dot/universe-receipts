@@ -1,0 +1,128 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-22T17:29:22+05:30",
+      "check": {
+        "duration": 28.47,
+        "words": 80,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.7,
+        "warnings": [],
+        "speech_differences": [
+          "'worn' heard as 'war and' after 'as dark as'",
+          "'41%' heard as '0.41%' after 'lunar minerals holding'",
+          "'that is' heard as '(nothing)' after 'holding 41% water'",
+          "'a rock' heard as 'rocks' after 'of liquid for'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong scale-based comparison paired with immediate on-screen text.",
+        "clarity": "Logical progression from physical size to human exploration history.",
+        "payoff": "The water fact lacks a strong narrative bridge from size.",
+        "visuals": "The MSG Sphere image is confusing and appears non-astronomical.",
+        "loop": "Seamlessly returns to the initial premise of American geography."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "wrong object; shows an LED building rather than a celestial body."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 6,
+          "word": "worn",
+          "respelling": "warn"
+        },
+        {
+          "beat": 8,
+          "word": "41 percent",
+          "respelling": "forty one per cent"
+        },
+        {
+          "beat": 9,
+          "word": "a rock",
+          "respelling": "ah rock"
+        }
+      ],
+      "rewrite": [
+        "Beat 8: Modern samples reveal this small rock actually holds water.",
+        "Beat 9: It is a surprisingly wet world smaller than America."
+      ],
+      "better_than_last": "The use of relatable road-trip distances provides a better sense of scale than the technical satellite data in recent episodes.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-22T17:35:13+05:30",
+      "check": {
+        "duration": 26.87,
+        "words": 77,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.2,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strongly relatable size comparison provides immediate interest.",
+        "clarity": "Narrative flows logically from physical size to environmental composition.",
+        "payoff": "The water discovery provides a secondary hook but feels slightly disconnected.",
+        "visuals": "Lunar photography is high quality, but data visualizations are cluttered.",
+        "loop": "Seamless transition from the closing thought back to the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 8,
+          "problem": "Mostly text; the geologic map is unreadable at phone size."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: Modern samples reveal this small rock is actually hiding billions of tons of water.",
+        "Beat 9: Making this wet world feel even smaller than America."
+      ],
+      "better_than_last": "This episode uses a localized geographic comparison that is more tangible than previous abstract space concepts.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 2
+}

@@ -1,0 +1,169 @@
+id: ep627
+title: Galileo's Lost Planet
+series: Space Got Weird
+format: v3
+description: Galileo recorded Neptune in his notebook in 1612, but mistook the distant ice giant for a faint star.
+sources:
+- https://en.wikipedia.org/wiki/Neptune
+- https://www.nbcnews.com/id/wbna31835303
+- https://science.nasa.gov/neptune/neptune-facts/
+- http://www.nineplanets.org/neptune.html
+hashtags:
+- '#space'
+- '#galileo'
+- '#neptune'
+tags:
+- Galileo
+- Neptune
+- astronomy
+- planets
+- history
+- telescope
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Galileo accidentally discovered Neptune two centuries early.
+  emphasis:
+  - discovered Neptune
+  - two centuries early
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg/1920px-Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg
+      credit: Justus Sustermans
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.48
+    focus_y: 0.35
+    box:
+    - 0.25
+    - 0.15
+    - 0.75
+    - 0.85
+- text: Most people think the distant ice giant was found much later.
+  emphasis:
+  - ice giant
+  - found much later
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Neptune_Voyager2_color_calibrated.png/960px-Neptune_Voyager2_color_calibrated.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Neptune Voyager2 color calibrated.png
+      credit: NASA / Voyager 2 / PDS / OPUS / Ardenau4
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: He plotted points matching the planet's exact coordinates while tracking Jupiter.
+  emphasis:
+  - exact coordinates
+  - tracking Jupiter
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Map_of_Jupiter.jpg/1920px-Map_of_Jupiter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Map of Jupiter.jpg
+      credit: NASA/JPL/Space Science Institute
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Map_of_Jupiter.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The distant world was stationary as it entered a retrograde cycle.
+  emphasis:
+  - stationary
+  - retrograde cycle
+  sfx: riser
+  visual:
+    source: url
+    url: https://live.staticflickr.com/1801/42663916354_8216dc1af1_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: New Ideal Atlas, printed in 1909, an antique celestial astronomical chart of the phases of the moon, theory of
+        seasons a
+      credit: Free Public Domain Illustrations by rawpixel
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/153584064@N07/42663916354
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.3
+- text: His crude telescope could not detect motion over such a short window.
+  emphasis:
+  - crude telescope
+  - detect motion
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://live.staticflickr.com/7839/32262663677_a129282fd4_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: Telescopes
+      credit: aiva.
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/59487880@N00/32262663677
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.4
+    box:
+    - 0.3
+    - 0.1
+    - 0.7
+    - 0.5
+- text: He simply mistook the giant for a faint, fixed star.
+  emphasis:
+  - faint, fixed star
+  sfx: pop
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/7/70/PIA00063_Neptune_-_True_Color_of_Clouds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: PIA00063 Neptune - True Color of Clouds.jpg
+      credit: NASA/JPL
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:PIA00063_Neptune_-_True_Color_of_Clouds.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: History missed an accidental sighting of Neptune.
+  emphasis:
+  - missed an accidental sighting
+  - Neptune
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.48
+    focus_y: 0.35
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: 200 YEARS EARLY

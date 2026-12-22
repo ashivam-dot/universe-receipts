@@ -1,8 +1,9 @@
 id: ep625
-title: The Martian Meteorite That Stunned the White House
+title: The Mars Rock That Reached the White House
 series: Space Got Weird
 format: v3
-description: Discover how a greenish rock found in Antarctica sparked a global debate over alien life and a presidential address.
+description: A greenish stone from Antarctica sparked a global debate and a presidential address. This 4-billion-year-old
+  Martian meteorite still shapes the search for alien life today.
 sources:
 - https://en.wikipedia.org/wiki/Allan_Hills_84001
 - https://web.archive.org/web/20200416194540/https://www2.jpl.nasa.gov/snc/clinton.html
@@ -17,11 +18,10 @@ hashtags:
 tags:
 - Allan Hills 84001
 - Mars meteorite
-- alien life
+- alien fossils
 - astrobiology
-- Antarctica
 - Bill Clinton
-- space exploration
+- Antarctica
 voice:
   engine: gemini
   voice: Zubenelgenubi
@@ -33,7 +33,7 @@ voice:
 beats:
 - text: President Clinton addressed the nation over a Martian rock.
   emphasis:
-  - Martian rock
+  - addressed the nation
   sfx: whoosh
   visual:
     source: url
@@ -48,50 +48,73 @@ beats:
     - color
     motion: pan_down
     focus_x: 0.75
-    focus_y: 0.35
+    focus_y: 0.3
     box:
-    - 0.548
-    - 0.113
-    - 0.958
-    - 0.807
-- text: Hunters found the greenish rock in Antarctica on December 27, 1984.
+    - 0.58
+    - 0.18
+    - 0.92
+    - 0.65
+- text: Scientists found the greenish stone on an Antarctic ice field.
   emphasis:
-  - Antarctica
-  - December 27, 1984
+  - Antarctic ice field
   visual:
-    source: card
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a9/Polarstern-cruise_ANT-I_2_x_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Polarstern-cruise ANT-I 2 x hg.jpg
+      credit: Hannes Grobe
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Polarstern-cruise_ANT-I_2_x_hg.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.6
     card:
       kind: dateline
       big: December 27, 1984
       small: Antarctica
-    motion: zoom_in
-- text: Researchers realized the 1.93 kilogram fragment had been blasted off Mars.
+- text: This 4-billion-year-old fragment was blasted off Mars by an impact.
   emphasis:
   - blasted off Mars
   sfx: riser
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Giant_Impacts_on_Ancient_Mars_%28Artist%E2%80%99s_Concept%29_%28PIA26635%29.jpg/3840px-Giant_Impacts_on_Ancient_Mars_%28Artist%E2%80%99s_Concept%29_%28PIA26635%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Giant_Impacts_on_Ancient_Mars_%28Artist%E2%80%99s_Concept%29_%28PIA26635%29.tiff/lossy-page1-3840px-Giant_Impacts_on_Ancient_Mars_%28Artist%E2%80%99s_Concept%29_%28PIA26635%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Giant Impacts on Ancient Mars (Artist’s Concept) (PIA26635).jpg
+      title: Giant Impacts on Ancient Mars (Artist’s Concept) (PIA26635).tiff
       credit: NASA/JPL-Caltech
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Giant_Impacts_on_Ancient_Mars_(Artist%E2%80%99s_Concept)_(PIA26635).jpg
+      url: https://commons.wikimedia.org/wiki/File:Giant_Impacts_on_Ancient_Mars_(Artist%E2%80%99s_Concept)_(PIA26635).tiff
     fallbacks:
     - card
     - color
     motion: pan_right
-    focus_x: 0.5
-    focus_y: 0.5
+    focus_x: 0.7
+    focus_y: 0.25
     card:
       kind: fact
-      big: 1.93 kilograms
-      small: Meteorite mass
-- text: NASA announced in August 1996 it might contain trace evidence of ancient life.
+      big: 4 billion years
+      small: Meteorite age
+- text: A NASA team claimed it held microscopic alien fossils in 1996.
   emphasis:
-  - ancient life
+  - alien fossils
   sfx: whoosh
+  visual:
+    source: card
+    card:
+      kind: dateline
+      big: August 1996
+      small: NASA Headquarters
+    motion: zoom_in
+- text: Their images showed tiny, worm-like shapes tucked inside the rock.
+  emphasis:
+  - worm-like shapes
+  sfx: pop
+  pause_after: 0.4
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/ALH84001_structures.jpg/1920px-ALH84001_structures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -103,14 +126,17 @@ beats:
       url: https://commons.wikimedia.org/wiki/File:ALH84001_structures.jpg
     fallbacks:
     - color
-    motion: pan_left
-    focus_x: 0.5
+    motion: pan_right
+    focus_x: 0.55
     focus_y: 0.5
-- text: The team showed microscopic tubular structures resembling bacteria.
+    box:
+    - 0.35
+    - 0.32
+    - 0.68
+    - 0.78
+- text: Critics later proved these shapes could form without any life.
   emphasis:
-  - tubular structures
-  sfx: pop
-  pause_after: 0.4
+  - without any life
   visual:
     source: url
     url: https://live.staticflickr.com/1620/25644677234_c97e950c2a_b.jpg
@@ -122,44 +148,47 @@ beats:
       url: https://www.flickr.com/photos/12527956@N07/25644677234
     fallbacks:
     - color
-    motion: pan_right
-    focus_x: 0.5
-    focus_y: 0.5
-- text: Later studies proved similar globules could form through inorganic processes.
-  emphasis:
-  - inorganic processes
-  visual:
-    source: url
-    url: https://live.staticflickr.com/7427/9511393480_de0590a47a_b.jpg
-    credit:
-      source: Flickr via Openverse
-      title: Meteorite
-      credit: tonynetone
-      license: CC BY 2.0
-      url: https://www.flickr.com/photos/26208889@N05/9511393480
-    fallbacks:
-    - color
     motion: pan_left
-    focus_x: 0.5
-    focus_y: 0.5
-- text: That intense global debate helped found modern astrobiology.
+    focus_x: 0.2
+    focus_y: 0.8
+    box:
+    - 0.02
+    - 0.6
+    - 0.38
+    - 0.98
+- text: This single rock still drives the search for Martian life today.
   emphasis:
-  - modern astrobiology
+  - Martian life
   sfx: whoosh
   visual:
-    reuse: 6
-    motion: zoom_in
-    focus_x: 0.5
-    focus_y: 0.5
-- text: A president spoke publicly about the mysterious space rock.
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/NASA%E2%80%99s_Perseverance_Rover_Completes_Mars_Sample_Depot_%28SVS31217%29.tiff/lossy-page1-3840px-NASA%E2%80%99s_Perseverance_Rover_Completes_Mars_Sample_Depot_%28SVS31217%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: NASA’s Perseverance Rover Completes Mars Sample Depot (SVS31217).tiff
+      credit: NASA's Scientific Visualization Studio - Karen Fox, Amy Moran
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Perseverance_Rover_Completes_Mars_Sample_Depot_(SVS31217).tiff
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.72
+    focus_y: 0.45
+    box:
+    - 0.58
+    - 0.32
+    - 0.88
+    - 0.75
+- text: The world stopped when President Clinton addressed the nation.
   emphasis:
-  - mysterious space rock
+  - addressed the nation
   sfx: pop
+  pause_after: 0.4
   visual:
     reuse: 1
     motion: zoom_out
     focus_x: 0.75
-    focus_y: 0.35
+    focus_y: 0.3
 look: bold
 music:
   path: bed:wonder
@@ -167,4 +196,4 @@ music:
   fade_out: 1.0
 captions:
   hook_size: 150
-hook_text: WHITE HOUSE ADDRESS ON MARS
+hook_text: A SPEECH ON MARS

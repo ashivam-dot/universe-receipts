@@ -52,10 +52,10 @@ beats:
     - 0.15
     - 0.75
     - 0.85
-- text: Most people think the distant ice giant was found much later.
+- text: Most people think the ice giant was only found in 1846.
   emphasis:
-  - ice giant
-  - found much later
+  - only found
+  - '1846'
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Neptune_Voyager2_color_calibrated.png/960px-Neptune_Voyager2_color_calibrated.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -66,52 +66,63 @@ beats:
       license: CC0
       url: https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png
     fallbacks:
+    - card
     - color
     motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
-- text: He plotted points matching the planet's exact coordinates while tracking Jupiter.
+    card:
+      kind: dateline
+      big: '1846'
+      small: Official discovery
+- text: But his notebook records the planet's exact coordinates in 1612.
   emphasis:
   - exact coordinates
-  - tracking Jupiter
+  - '1612'
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Map_of_Jupiter.jpg/1920px-Map_of_Jupiter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/0/06/Galileo_Galilei_%281564_-_1642%29_-_A_di_7_di_Gennaio_1610_Giove_-_Manuscript_of_observations_of_Jupiter_and_its_satellites%2C_January_1610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Map of Jupiter.jpg
-      credit: NASA/JPL/Space Science Institute
+      title: Galileo Galilei (1564 - 1642) - A di 7 di Gennaio 1610 Giove - Manuscript of observations of Jupiter and its
+        satellites, January 1610.jpg
+      credit: Galileo Galilei
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Map_of_Jupiter.jpg
+      url: https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564_-_1642)_-_A_di_7_di_Gennaio_1610_Giove_-_Manuscript_of_observations_of_Jupiter_and_its_satellites,_January_1610.jpg
     fallbacks:
+    - card
     - color
-    motion: zoom_out
+    motion: pan_down
     focus_x: 0.5
     focus_y: 0.5
-- text: The distant world was stationary as it entered a retrograde cycle.
+    card:
+      kind: dateline
+      big: '1612'
+      small: Galileo's Notebook
+- text: Neptune was almost stationary as it entered its retrograde cycle.
   emphasis:
   - stationary
   - retrograde cycle
-  sfx: riser
   visual:
     source: url
-    url: https://live.staticflickr.com/1801/42663916354_8216dc1af1_b.jpg
+    url: https://live.staticflickr.com/1766/43332056722_dbc5fcc0fa_b.jpg
     credit:
       source: Flickr via Openverse
-      title: New Ideal Atlas, printed in 1909, an antique celestial astronomical chart of the phases of the moon, theory of
-        seasons a
+      title: A colorful solar system chart from The Twentieth Century Atlas of Popular Astronomy (1908), by Thomas Heath BA
+        (1861-194
       credit: Free Public Domain Illustrations by rawpixel
       license: CC BY 2.0
-      url: https://www.flickr.com/photos/153584064@N07/42663916354
+      url: https://www.flickr.com/photos/153584064@N07/43332056722
     fallbacks:
     - color
-    motion: pan_up
+    motion: pan_left
     focus_x: 0.5
-    focus_y: 0.3
-- text: His crude telescope could not detect motion over such a short window.
+    focus_y: 0.5
+- text: His small telescope could not detect motion over such a short window.
   emphasis:
-  - crude telescope
   - detect motion
+  - short window
+  sfx: riser
   pause_after: 0.4
   visual:
     source: url
@@ -126,34 +137,40 @@ beats:
     - color
     motion: pan_right
     focus_x: 0.5
-    focus_y: 0.4
+    focus_y: 0.5
     box:
-    - 0.3
     - 0.1
-    - 0.7
-    - 0.5
-- text: He simply mistook the giant for a faint, fixed star.
+    - 0.15
+    - 0.9
+    - 0.85
+- text: He recorded it simply as a faint, fixed star.
   emphasis:
   - faint, fixed star
   sfx: pop
+  pause_after: 0.4
   visual:
     source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/7/70/PIA00063_Neptune_-_True_Color_of_Clouds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/PIA01491_Neptune_and_Triton.jpg/1920px-PIA01491_Neptune_and_Triton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: PIA00063 Neptune - True Color of Clouds.jpg
-      credit: NASA/JPL
+      title: PIA01491 Neptune and Triton.jpg
+      credit: NASA, JPL
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:PIA00063_Neptune_-_True_Color_of_Clouds.jpg
+      url: https://commons.wikimedia.org/wiki/File:PIA01491_Neptune_and_Triton.jpg
     fallbacks:
     - color
-    motion: zoom_in
-    focus_x: 0.5
-    focus_y: 0.5
-- text: History missed an accidental sighting of Neptune.
+    motion: pan_up
+    focus_x: 0.38
+    focus_y: 0.13
+    box:
+    - 0.28
+    - 0.05
+    - 0.48
+    - 0.22
+- text: And nobody realized that the planet was hiding in plain sight.
   emphasis:
-  - missed an accidental sighting
-  - Neptune
+  - nobody realized
+  - plain sight
   visual:
     reuse: 1
     motion: zoom_out

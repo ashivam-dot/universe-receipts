@@ -1,0 +1,103 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-22T17:20:52+05:30",
+      "check": {
+        "duration": 32.06,
+        "words": 79,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Flickr via Openverse",
+          "Flickr via Openverse",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Opening on a US president addressing the nation over a Mars rock instantly hooks viewers.",
+        "clarity": "The timeline and scientific progression are easy to follow with one clear point per beat.",
+        "payoff": "The twist that the microscopic structures were inorganic chemistry rather than alien life is satisfying.",
+        "visuals": "Beat 6 uses an unidentified, plain dark rock that does not show the microscopic globules being discussed.",
+        "loop": "Beat 8 just rephrases Beat 1, making the loop feel like a redundant restart rather than a continuous sentence."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Shows a generic dark stone instead of the microscopic mineral globules mentioned in the beat."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: \"All because in August 1996,\""
+      ],
+      "better_than_last": "It grounds the science in a recognizable historical moment with President Clinton, creating a stronger immediate hook than ep623 or ep622.",
+      "judge": "gemini-3.7-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-22T17:33:27+05:30",
+      "check": {
+        "duration": 27.33,
+        "words": 71,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Presidential angle is engaging.",
+        "clarity": "Story progression is simple.",
+        "payoff": "Conclusion lacks a punchy twist.",
+        "visuals": "Archival stills are high quality.",
+        "loop": "Grammatical transition is seamless."
+      },
+      "frames": [
+        {
+          "beat": 7,
+          "problem": "Shows Viking lander mission from 1970s instead of 1990s research."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 7: This single rock still drives the search for Martian life today."
+      ],
+      "better_than_last": "Utilizes more specific historical archival footage than episode 623.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1
+}
