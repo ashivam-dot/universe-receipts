@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-22T23:07:50+05:30",
-  "day": 82,
+  "updated_at": "2026-12-23T05:07:09+05:30",
+  "day": 83,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MAFD4FTC2TE046BEAAMKMS6R",
+    "id": "ta-01MAG1QM5WW9CS572EMZBVK9CR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-22T23:05:27+05:30",
-    "started_at_utc": "2026-12-22T17:35:27+00:00",
-    "seconds": 143
+    "started_at": "2026-12-23T05:05:19+05:30",
+    "started_at_utc": "2026-12-22T23:35:19+00:00",
+    "seconds": 110
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 3.1
+      "seconds": 1.7
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "171 posts",
-      "seconds": 1.8
+      "seconds": 2.5
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.4
+      "seconds": 4.6
     },
     {
       "name": "languages",
@@ -46,69 +46,69 @@
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 3.8
+      "seconds": 3.4
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep625 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep626 rejected (low scores: payoff); ep627 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep628 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-",
-      "seconds": 26.2
+      "detail": "ep631 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep632 rejected (research: The provided sources do not contain any information about aging French Bordeaux wine on the International Space Station in 2019.); ep633 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
+      "seconds": 13.0
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "preflight ep607",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.4
+      "seconds": 0.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 13.2
+      "seconds": 12.0
     },
     {
       "name": "schedule ep599",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.5
+      "seconds": 0.6
     },
     {
-      "name": "start ep631",
+      "name": "start ep634",
       "ok": true,
-      "detail": "Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects",
-      "seconds": 10.4
+      "detail": "Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own",
+      "seconds": 0.7
     },
     {
-      "name": "start ep632",
+      "name": "start ep635",
       "ok": true,
-      "detail": "International Space Station (2019): a dozen bottles of French Bordeaux were aged in orbit for a year to see how weightlessness affects the taste of wine",
-      "seconds": 1.7
+      "detail": "Cassini–Huygens (2000): on this day, the probe used Jupiter’s massive gravity to slingshot toward Saturn, capturing the most detailed photos of the gas giant ever taken",
+      "seconds": 0.6
     },
     {
-      "name": "start ep633",
+      "name": "start ep636",
       "ok": true,
-      "detail": "Plasma (physics) (1879): the Sun is not actually a ball of gas, but a superheated state of matter called plasma that conducts electricity",
-      "seconds": 0.9
+      "detail": "Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record",
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 12.7
+      "seconds": 12.1
     },
     {
       "name": "schedule ep599",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.5
+      "seconds": 0.6
     }
   ],
   "errors": [
@@ -117,11 +117,8 @@
   ],
   "owner_action": [],
   "notes": [
-    "ep625 stopped on Gemini's free quota; it resumes in a later run",
-    "ep627 stopped on Gemini's free quota; it resumes in a later run",
-    "ep628 stopped on Gemini's free quota; it resumes in a later run",
-    "ep629 stopped on Gemini's free quota; it resumes in a later run",
-    "ep630 stopped on Gemini's free quota; it resumes in a later run",
+    "ep631 stopped on Gemini's free quota; it resumes in a later run",
+    "ep633 stopped on Gemini's free quota; it resumes in a later run",
     "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset"
   ],
   "inventory": {
@@ -134,12 +131,14 @@
       "ep627",
       "ep628",
       "ep629",
-      "ep630"
+      "ep630",
+      "ep631",
+      "ep633"
     ],
     "remote": [
-      "ep631",
-      "ep632",
-      "ep633"
+      "ep634",
+      "ep635",
+      "ep636"
     ]
   },
   "queue": [
@@ -439,47 +438,23 @@
   ],
   "made": [
     {
-      "id": "ep625",
+      "id": "ep631",
       "outcome": "unfinished",
-      "topic": "Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils",
+      "topic": "Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
     },
     {
-      "id": "ep626",
+      "id": "ep632",
       "outcome": "rejected",
-      "topic": "Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses",
-      "reason": "low scores: payoff"
+      "topic": "International Space Station (2019): a dozen bottles of French Bordeaux were aged in orbit for a year to see how weightlessness affects the taste of wine",
+      "reason": "research: The provided sources do not contain any information about aging French Bordeaux wine on the International Space Station in 2019."
     },
     {
-      "id": "ep627",
+      "id": "ep633",
       "outcome": "unfinished",
-      "topic": "Neptune (1612): on Dec 28, Galileo recorded Neptune in his notebook, but mistook the distant planet for a faint star",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep628",
-      "outcome": "unfinished",
-      "topic": "Apollo 13 (1970): the crew only survived because they were on a 'free-return' path that used the Moon's gravity as a slingshot to hurl them back toward Earth",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep629",
-      "outcome": "unfinished",
-      "topic": "Mars (1976): the planet isn't actually red; a simple scratch on its surface reveals that Martian rocks are actually grey",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep630",
-      "outcome": "unfinished",
-      "topic": "Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast",
+      "topic": "Plasma (physics) (1879): the Sun is not actually a ball of gas, but a superheated state of matter called plasma that conducts electricity",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
@@ -487,36 +462,36 @@
   ],
   "spawned": [
     {
-      "id": "ep631",
-      "topic": "Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects",
-      "call_id": "fc-01MAFD8RD6Q666KB5R64BVF082"
+      "id": "ep634",
+      "topic": "Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own",
+      "call_id": "fc-01MAG1TR9ZAC7STZGVZ9DBTZR7"
     },
     {
-      "id": "ep632",
-      "topic": "International Space Station (2019): a dozen bottles of French Bordeaux were aged in orbit for a year to see how weightlessness affects the taste of wine",
-      "call_id": "fc-01MAFD8T1ED9XFX5RAMTKSX0HJ"
+      "id": "ep635",
+      "topic": "Cassini–Huygens (2000): on this day, the probe used Jupiter’s massive gravity to slingshot toward Saturn, capturing the most detailed photos of the gas giant ever taken",
+      "call_id": "fc-01MAG1TRXHHV417WQGFDJY1MT8"
     },
     {
-      "id": "ep633",
-      "topic": "Plasma (physics) (1879): the Sun is not actually a ball of gas, but a superheated state of matter called plasma that conducts electricity",
-      "call_id": "fc-01MAFD8TXSZE37E685HJB81S3A"
+      "id": "ep636",
+      "topic": "Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record",
+      "call_id": "fc-01MAG1TSH8ARS79XV51JWAF6GG"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep631",
-      "topic": "Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects",
-      "spawned_at": "2026-12-22T23:07:28+05:30"
+      "id": "ep634",
+      "topic": "Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own",
+      "spawned_at": "2026-12-23T05:06:49+05:30"
     },
     {
-      "id": "ep632",
-      "topic": "International Space Station (2019): a dozen bottles of French Bordeaux were aged in orbit for a year to see how weightlessness affects the taste of wine",
-      "spawned_at": "2026-12-22T23:07:30+05:30"
+      "id": "ep635",
+      "topic": "Cassini–Huygens (2000): on this day, the probe used Jupiter’s massive gravity to slingshot toward Saturn, capturing the most detailed photos of the gas giant ever taken",
+      "spawned_at": "2026-12-23T05:06:50+05:30"
     },
     {
-      "id": "ep633",
-      "topic": "Plasma (physics) (1879): the Sun is not actually a ball of gas, but a superheated state of matter called plasma that conducts electricity",
-      "spawned_at": "2026-12-22T23:07:31+05:30"
+      "id": "ep636",
+      "topic": "Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record",
+      "spawned_at": "2026-12-23T05:06:51+05:30"
     }
   ],
   "published": [],
@@ -524,36 +499,33 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 41,
+    "calls": 12,
     "by_model": {
-      "gemini-3.7-flash": 3,
-      "gemini-3.5-flash-lite": 12,
-      "gemini-3-flash-preview": 22,
-      "gemini-3.8-flash": 3,
-      "gemini-flash-latest": 1
+      "gemini-3.5-flash-lite": 11,
+      "gemini-3-flash-preview": 1
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 12,
+    "modal": 2,
     "runner": 0
   },
   "daily_done": "2026-12-22",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 8.31,
+    "metered": 8.38,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 164,
+    "cloud": 163,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 19.69
+    "modal_credit_left": 19.62
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 43,
+  "open_topics": 40,
   "parked_topics": 37
 }
