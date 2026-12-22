@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-22T11:10:10+05:30",
+  "updated_at": "2026-12-22T17:16:30+05:30",
   "day": 82,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MAE3Y24P1SQAQKMZPA12J3JR",
+    "id": "ta-01MAERH7QWC9208XFDMH3SF4VR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-22T11:05:18+05:30",
-    "started_at_utc": "2026-12-22T05:35:18+00:00",
-    "seconds": 292
+    "started_at": "2026-12-22T17:05:23+05:30",
+    "started_at_utc": "2026-12-22T11:35:23+00:00",
+    "seconds": 667
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.6
+      "seconds": 1.8
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "168 posts",
-      "seconds": 1.3
+      "detail": "171 posts",
+      "seconds": 1.2
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep606 to 'Mission Files'",
-      "seconds": 5.7
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 4.6
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep603 language en/None -> en",
-      "seconds": 1.4
+      "detail": "every live Short is in English",
+      "seconds": 0.6
     },
     {
       "name": "on youtube",
@@ -45,76 +45,130 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep581 at 72 h: level with the channel's earlier Shorts at this age: 1127 views against a median of 1020 (1.1x); learnings: Logged diagnoses for ep535-ep603, reinforced hypotheses on mid-script tangents and circular loops, and updated 10-Short baseline medians.",
-      "seconds": 183.0
+      "detail": "ep606 at 6 h: level with the channel's earlier Shorts at this age: 715 views against a median of 757 (0.9x)",
+      "seconds": 3.4
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep626 unfinished (RuntimeError: ep626 script still breaks the rules: ['Use 65 to 95 spoken words in total (you have 100): cut at least 5 words, aiming for about 80, by lengthening or trimming the middle beats rather than the hook. Words now: beat 1: 10, beat 2: 10, beat 3: 9, beat 4: 10, beat 5: 11, beat 6: 9, beat 7: 8, beat 8: 11, beat 9: 10, beat 10: 12.'])",
-      "seconds": 10.4
+      "detail": "ep626 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep627 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
+      "seconds": 10.7
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "164 subscribers",
+      "seconds": 9.8
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Promoted tech-spec restrictions to Rule 2 and consolidated looping rules to Rule 6 following widespread retention drops in recap endings.",
+      "seconds": 483.6
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 2.7
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "2 added",
+      "seconds": 24.7
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "4 added",
+      "seconds": 41.7
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-082.md",
+      "seconds": 3.3
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.3
+    },
+    {
+      "name": "preflight ep607",
+      "ok": true,
+      "detail": "video downloads whole (13 MB in 1 s)",
+      "seconds": 1.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 14.7
-    },
-    {
-      "name": "schedule ep607",
-      "ok": true,
-      "detail": "2026-12-22T19:00:00-05:00",
-      "seconds": 0.4
-    },
-    {
-      "name": "schedule ep614",
-      "ok": true,
-      "detail": "2026-12-24T19:00:00-05:00",
-      "seconds": 0.6
-    },
-    {
-      "name": "schedule ep624",
-      "ok": true,
-      "detail": "2026-12-25T19:00:00-05:00",
-      "seconds": 0.7
+      "seconds": 10.0
     },
     {
       "name": "schedule ep599",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.6
+      "seconds": 0.5
+    },
+    {
+      "name": "start ep625",
+      "ok": true,
+      "detail": "Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils",
+      "seconds": 1.5
     },
     {
       "name": "start ep626",
       "ok": true,
       "detail": "Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses",
-      "seconds": 0.7
+      "seconds": 1.5
     },
     {
       "name": "start ep627",
       "ok": true,
       "detail": "Neptune (1612): on Dec 28, Galileo recorded Neptune in his notebook, but mistook the distant planet for a faint star",
-      "seconds": 0.5
+      "seconds": 1.5
+    },
+    {
+      "name": "start ep628",
+      "ok": true,
+      "detail": "Apollo 13 (1970): the crew only survived because they were on a 'free-return' path that used the Moon's gravity as a slingshot to hurl them back toward Earth",
+      "seconds": 0.8
+    },
+    {
+      "name": "start ep629",
+      "ok": true,
+      "detail": "Mars (1976): the planet isn't actually red; a simple scratch on its surface reveals that Martian rocks are actually grey",
+      "seconds": 0.8
+    },
+    {
+      "name": "start ep630",
+      "ok": true,
+      "detail": "Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast",
+      "seconds": 1.1
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 13.1
+      "seconds": 9.6
     },
     {
       "name": "schedule ep599",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.6
+      "seconds": 0.5
     }
   ],
   "errors": [
@@ -123,19 +177,22 @@
   ],
   "owner_action": [],
   "notes": [
-    "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset"
+    "ep626 stopped on Gemini's free quota; it resumes in a later run",
+    "ep627 stopped on Gemini's free quota; it resumes in a later run"
   ],
   "inventory": {
     "total": 49,
     "in_buffer": 3,
     "waiting": 46,
     "target": 14,
-    "making": [
-      "ep625"
-    ],
+    "making": [],
     "remote": [
+      "ep625",
       "ep626",
-      "ep627"
+      "ep627",
+      "ep628",
+      "ep629",
+      "ep630"
     ]
   },
   "queue": [
@@ -438,86 +495,115 @@
       "id": "ep626",
       "outcome": "unfinished",
       "topic": "Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses",
-      "reason": "RuntimeError: ep626 script still breaks the rules: ['Use 65 to 95 spoken words in total (you have 100): cut at least 5 words, aiming for about 80, by lengthening or trimming the middle beats rather than the hook. Words now: beat 1: 10, beat 2: 10, beat 3: 9, beat 4: 10, beat 5: 11, beat 6: 9, beat 7: 8, beat 8: 11, beat 9: 10, beat 10: 12.']",
-      "quota": false,
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
+    },
+    {
+      "id": "ep627",
+      "outcome": "unfinished",
+      "topic": "Neptune (1612): on Dec 28, Galileo recorded Neptune in his notebook, but mistook the distant planet for a faint star",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
       "overloaded": false
     }
   ],
   "spawned": [
     {
+      "id": "ep625",
+      "topic": "Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils",
+      "call_id": "fc-01MAES5FGG5APBG0AWYQ9HBW7F"
+    },
+    {
       "id": "ep626",
       "topic": "Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses",
-      "call_id": "fc-01MAE46NR2E2WRXQVFC6V6SRK2"
+      "call_id": "fc-01MAES5GYRAC41B7FPTWVRP7X0"
     },
     {
       "id": "ep627",
       "topic": "Neptune (1612): on Dec 28, Galileo recorded Neptune in his notebook, but mistook the distant planet for a faint star",
-      "call_id": "fc-01MAE46P9HZTC6KYFR1R4FHBG5"
+      "call_id": "fc-01MAES5JCGX1R9N6ZY123YN5E6"
+    },
+    {
+      "id": "ep628",
+      "topic": "Apollo 13 (1970): the crew only survived because they were on a 'free-return' path that used the Moon's gravity as a slingshot to hurl them back toward Earth",
+      "call_id": "fc-01MAES5K4HGJCXQY0HRNZ9QHAV"
+    },
+    {
+      "id": "ep629",
+      "topic": "Mars (1976): the planet isn't actually red; a simple scratch on its surface reveals that Martian rocks are actually grey",
+      "call_id": "fc-01MAES5KW58BNRB3YQK5Y5GP5J"
+    },
+    {
+      "id": "ep630",
+      "topic": "Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast",
+      "call_id": "fc-01MAES5MQF0MS3XREBXH55DNAY"
     }
   ],
   "in_cloud": [
     {
+      "id": "ep625",
+      "topic": "Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils",
+      "spawned_at": "2026-12-22T17:16:09+05:30"
+    },
+    {
       "id": "ep626",
       "topic": "Johannes Kepler (1571): he discovered that planets don't move in perfect circles, but in 'squashed' ovals called ellipses",
-      "spawned_at": "2026-12-22T11:09:48+05:30"
+      "spawned_at": "2026-12-22T17:16:11+05:30"
     },
     {
       "id": "ep627",
       "topic": "Neptune (1612): on Dec 28, Galileo recorded Neptune in his notebook, but mistook the distant planet for a faint star",
-      "spawned_at": "2026-12-22T11:09:49+05:30"
-    }
-  ],
-  "published": [
-    {
-      "id": "ep607",
-      "title": "The Moon Mission NASA Never Planned",
-      "due_at": "2026-12-22T19:00:00-05:00"
+      "spawned_at": "2026-12-22T17:16:12+05:30"
     },
     {
-      "id": "ep614",
-      "title": "The Accidental Photo That Changed Earth",
-      "due_at": "2026-12-24T19:00:00-05:00"
+      "id": "ep628",
+      "topic": "Apollo 13 (1970): the crew only survived because they were on a 'free-return' path that used the Moon's gravity as a slingshot to hurl them back toward Earth",
+      "spawned_at": "2026-12-22T17:16:13+05:30"
     },
     {
-      "id": "ep624",
-      "title": "The Loneliest Machine in the Universe",
-      "due_at": "2026-12-25T19:00:00-05:00"
+      "id": "ep629",
+      "topic": "Mars (1976): the planet isn't actually red; a simple scratch on its surface reveals that Martian rocks are actually grey",
+      "spawned_at": "2026-12-22T17:16:14+05:30"
+    },
+    {
+      "id": "ep630",
+      "topic": "Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast",
+      "spawned_at": "2026-12-22T17:16:15+05:30"
     }
   ],
+  "published": [],
   "live": 168,
   "failed_posts": [],
   "not_live": [],
   "llm": {
     "calls": 12,
     "by_model": {
-      "gemini-3.8-flash": 2,
-      "gemini-3.5-flash-lite": 6,
-      "gemini-3.7-flash": 1,
-      "gemini-3-flash-preview": 2,
-      "gemini-3.6-flash": 1
+      "gemini-3-flash-preview": 6,
+      "gemini-3.5-flash-lite": 6
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 1,
+    "modal": 3,
     "runner": 0
   },
-  "daily_done": "2026-12-21",
+  "daily_done": "2026-12-22",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 7.78,
+    "metered": 7.92,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 168,
+    "cloud": 167,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 20.22
+    "modal_credit_left": 20.08
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 43,
+  "open_topics": 46,
   "parked_topics": 36
 }

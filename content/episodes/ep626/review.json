@@ -54,6 +54,71 @@
       "better_than_last": "This script presents a more engaging narrative arc than ep622 by focusing on historical rivalry.",
       "judge": "gemini-3.6-flash",
       "passed": false
+    },
+    {
+      "at": "2026-12-22T11:13:45+05:30",
+      "check": {
+        "duration": 32.03,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.1,
+        "warnings": [],
+        "speech_differences": [
+          "'believed' heard as 'believes' after '2 millennia everyone'",
+          "'(nothing)' heard as 'comple' after 'vastness of space'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 2
+      },
+      "notes": {
+        "hook": "Factual opening lacks an immediate curiosity gap.",
+        "clarity": "Narrative moves logically from historical belief to discovery.",
+        "payoff": "Conclusion satisfies the premise but lacks a surprising twist.",
+        "visuals": "Archival documents and portraits are high-quality and relevant.",
+        "loop": "The ending phrasing is too terminal for a seamless loop."
+      },
+      "frames": [],
+      "speech": [
+        {
+          "beat": 2,
+          "word": "believed",
+          "respelling": "be leevd"
+        },
+        {
+          "beat": 4,
+          "word": "Brahe",
+          "respelling": "brah"
+        },
+        {
+          "beat": 5,
+          "word": "Johannes",
+          "respelling": "yo hahn ess"
+        }
+      ],
+      "rewrite": [
+        "Beat 10: Math shows that all across the cosmos..."
+      ],
+      "better_than_last": "The use of period-specific sketches provides a more authentic feel than the graphics in the Webb telescope episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
     }
   ],
   "best_round": 1

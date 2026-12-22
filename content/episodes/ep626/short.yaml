@@ -1,9 +1,9 @@
 id: ep626
-title: The Ancient Myth of Perfect Orbits
+title: The Truth About Our Squashed Orbits
 series: Space Myths, Busted
 format: v3
-description: Astronomer Johannes Kepler shattered two thousand years of tradition when he discovered that planets move in
-  ellipses rather than circles.
+description: Astronomer Johannes Kepler shattered two thousand years of tradition by proving planets move in ellipses rather
+  than perfect circles.
 sources:
 - https://en.wikipedia.org/wiki/Johannes_Kepler
 - https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion
@@ -37,18 +37,18 @@ beats:
   sfx: whoosh
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/1280px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/5/59/2427%28Kobzar%29_asteroid_orbit.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Mars - August 30 2021 - Flickr - Kevin M. Gill.png
-      credit: Kevin Gill from Los Angeles, CA, United States
-      license: CC BY 2.0
-      url: https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png
+      title: 2427(Kobzar) asteroid orbit.png
+      credit: This is a screenshot taken from Jet Propulsion Laboratory site.
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:2427(Kobzar)_asteroid_orbit.png
     fallbacks:
     - color
-    motion: zoom_out
-    focus_x: 0.5
-    focus_y: 0.5
+    motion: pan_right
+    focus_x: 0.52
+    focus_y: 0.54
 - text: For two millennia, everyone believed space followed divine geometry.
   emphasis:
   - divine geometry
@@ -91,7 +91,6 @@ beats:
 - text: Astronomer Tycho Brahe handed his messiest data to a rival.
   emphasis:
   - messiest data
-  - rival
   sfx: whoosh
   visual:
     source: url
@@ -115,7 +114,6 @@ beats:
 - text: He assigned Johannes Kepler the difficult task of mapping Mars.
   emphasis:
   - Johannes Kepler
-  - mapping Mars
   visual:
     source: url
     url: https://upload.wikimedia.org/wikipedia/commons/7/74/JKepler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
@@ -231,14 +229,14 @@ beats:
     motion: pan_right
     focus_x: 0.5
     focus_y: 0.5
-- text: Calculations prove that in the vastness of space...
+- text: Math shows that all across the cosmos...
   emphasis:
-  - vastness of space
+  - across the cosmos
   visual:
     reuse: 1
-    motion: zoom_in
-    focus_x: 0.5
-    focus_y: 0.5
+    motion: zoom_out
+    focus_x: 0.52
+    focus_y: 0.54
 look: bold
 music:
   path: bed:chase
@@ -246,4 +244,4 @@ music:
   fade_out: 1.0
 captions:
   hook_size: 150
-hook_text: THE COSMIC CIRCLE MYTH
+hook_text: THE PERFECT CIRCLE MYTH
