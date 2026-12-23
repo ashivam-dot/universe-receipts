@@ -1,8 +1,8 @@
 id: ep633
-title: The Sun Is Not Made of Gas
+title: Why the Sun Is Not Made of Gas
 series: Space Myths, Busted
 format: v3
-description: Discover why the Sun and most of the universe are actually made of plasma, the superheated fourth state of matter.
+description: Learn why the Sun and most of the universe are actually made of plasma, the superheated fourth state of matter.
 sources:
 - https://en.wikipedia.org/wiki/Plasma_(physics)
 - https://biologyinsights.com/how-was-plasma-discovered-as-a-state-of-matter/
@@ -17,6 +17,7 @@ tags:
 - astronomy
 - physics
 - states of matter
+- universe
 voice:
   engine: gemini
   voice: Zubenelgenubi
@@ -47,7 +48,7 @@ beats:
 - text: It's pure plasma, the superheated fourth state of matter.
   emphasis:
   - pure plasma
-  - fourth state of matter
+  - fourth state
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Lightning3.jpg/1280px-Lightning3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -62,10 +63,33 @@ beats:
     motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
-- text: Physicist Sir William Crookes first spotted radiant matter back in 1879.
+- text: On Earth, plasma appears in lightning bolts and neon signs.
   emphasis:
-  - Sir William Crookes
+  - lightning bolts
+  - neon signs
+  visual:
+    source: url
+    url: https://live.staticflickr.com/5468/9672651296_f56099bf1f_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: wea00610
+      credit: NOAA Photo Library
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/51647007@N08/9672651296
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.6
+    box:
+    - 0.38
+    - 0.49
+    - 0.61
+    - 0.69
+- text: Sir William Crookes first called it radiant matter in 1879.
+  emphasis:
   - radiant matter
+  - '1879'
   visual:
     source: url
     url: https://upload.wikimedia.org/wikipedia/commons/5/50/Sir_William_Crookes_1906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
@@ -78,29 +102,6 @@ beats:
     fallbacks:
     - card
     - color
-    motion: pan_down
-    focus_x: 0.5
-    focus_y: 0.5
-    card:
-      kind: dateline
-      big: '1879'
-      small: William Crookes
-- text: Irving Langmuir named it plasma after human blood by 1928.
-  emphasis:
-  - Irving Langmuir
-  - human blood
-  visual:
-    source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Irving_Langmuir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit:
-      source: Wikimedia Commons
-      title: Irving Langmuir.jpg
-      credit: Unknown authorUnknown author
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Irving_Langmuir.jpg
-    fallbacks:
-    - card
-    - color
     motion: pan_up
     focus_x: 0.5
     focus_y: 0.35
@@ -108,35 +109,53 @@ beats:
     - 0.25
     - 0.1
     - 0.75
-    - 0.9
+    - 0.65
     card:
-      kind: quote
-      big: Plasma
-      small: Irving Langmuir
+      kind: dateline
+      big: '1879'
+      small: Radiant Matter
 - text: Unlike ordinary air, this stuff carries electric and magnetic currents.
   emphasis:
-  - electric and magnetic
+  - electric
+  - magnetic
   sfx: riser
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Lightning_in_Dallas_2015.jpg/3840px-Lightning_in_Dallas_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Artist%E2%80%99s_impression_of_an_exoplanet_with_a_magnetic_field_%28eso2606a%29.tiff/lossy-page1-3840px-Artist%E2%80%99s_impression_of_an_exoplanet_with_a_magnetic_field_%28eso2606a%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Lightning in Dallas 2015.jpg
-      credit: NOAA Photo Library
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Lightning_in_Dallas_2015.jpg
+      title: Artist’s impression of an exoplanet with a magnetic field (eso2606a).tiff
+      credit: ESO/M. Kornmesser, L. Calçada
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_an_exoplanet_with_a_magnetic_field_(eso2606a).tiff
     fallbacks:
     - color
     motion: pan_right
     focus_x: 0.5
     focus_y: 0.5
-- text: Over ninety-nine percent of the visible universe is made of plasma.
+- text: It means the solid world we know is a rare cosmic exception.
   emphasis:
-  - ninety-nine percent
-  - visible universe
+  - rare cosmic exception
   sfx: pop
   pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/NASA_Earthrise_AS08-14-2383_Apollo_8_1968-12-24.jpg/1920px-NASA_Earthrise_AS08-14-2383_Apollo_8_1968-12-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: NASA Earthrise AS08-14-2383 Apollo 8 1968-12-24.jpg
+      credit: NASA/Bill Anders
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:NASA_Earthrise_AS08-14-2383_Apollo_8_1968-12-24.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.57
+    focus_y: 0.48
+- text: Over ninety-nine percent of the visible universe is pure plasma.
+  emphasis:
+  - ninety-nine percent
+  - pure plasma
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg/3840px-Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -150,16 +169,17 @@ beats:
     fallbacks:
     - card
     - color
-    motion: zoom_in
+    motion: zoom_out
     focus_x: 0.5
     focus_y: 0.5
     card:
       kind: fact
       big: 99%
-      small: of visible universe
-- text: That's why the Sun isn't actually a giant ball of gas.
+      small: of the Universe
+- text: Nearly everything in space confirms the Sun isn't gas.
   emphasis:
-  - giant ball of gas
+  - confirms
+  - isn't gas
   sfx: whoosh
   visual:
     reuse: 1
@@ -173,4 +193,3 @@ music:
   fade_out: 1.0
 captions:
   hook_size: 150
-hook_text: THE SUN IS NOT GAS

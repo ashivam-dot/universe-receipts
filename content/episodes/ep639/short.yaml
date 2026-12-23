@@ -2,7 +2,7 @@ id: ep639
 title: The Million-Dollar Moon Bag Sold for $995
 series: Mission Files
 format: v3
-description: An Apollo 11 moon rock bag was mistakenly sold at auction for $995 before a federal court ruled it worth millions.
+description: A clerical error led the U.S. government to sell a genuine Apollo 11 moon rock bag for less than a thousand dollars.
 sources:
 - https://www.space.com/35067-apollo-11-moon-rock-bag-result.html
 - http://www.collectspace.com/news/news-121516b-apollo11-moon-rock-bag-lawsuits.html
@@ -13,8 +13,9 @@ hashtags:
 tags:
 - Apollo 11
 - moon rocks
-- auction
 - NASA
+- auction
+- Nancy Carlson
 - space history
 voice:
   engine: gemini
@@ -28,17 +29,16 @@ beats:
 - text: The government accidentally sold a priceless Apollo bag for $995.
   emphasis:
   - accidentally sold
-  - $995
   sfx: whoosh
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Apollo_11_Crew.jpg/3840px-Apollo_11_Crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/e/e5/The_Apollo_11_Prime_Crew_-_GPN-2000-001164.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Apollo 11 Crew.jpg
+      title: The Apollo 11 Prime Crew - GPN-2000-001164.jpg
       credit: NASA
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg
+      url: https://commons.wikimedia.org/wiki/File:The_Apollo_11_Prime_Crew_-_GPN-2000-001164.jpg
     fallbacks:
     - card
     - color
@@ -49,10 +49,9 @@ beats:
       kind: fact
       big: $995
       small: Auction sale price
-- text: Most people assume NASA guards every single piece of moon hardware.
+- text: We assume NASA guards every single piece of lunar history.
   emphasis:
-  - Most people assume
-  - guards every single piece
+  - NASA guards
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/LUNAR_SAMPLES_-_NARA_-_17470453.jpg/3840px-LUNAR_SAMPLES_-_NARA_-_17470453.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -65,104 +64,114 @@ beats:
     fallbacks:
     - color
     motion: pan_left
-    focus_x: 0.5
-    focus_y: 0.5
-- text: Instead, this simple white zippered pouch got mixed up in a criminal inventory error.
+    focus_x: 0.45
+    focus_y: 0.48
+    box:
+    - 0.24
+    - 0.2
+    - 0.64
+    - 0.75
+- text: This simple white pouch was lost due to a government clerical mistake.
   emphasis:
-  - mixed up
-  - inventory error
-  sfx: riser
-  visual:
-    source: card
-    card:
-      kind: fact
-      big: Lunar Sample Return
-      small: Bag label
-    motion: zoom_in
-- text: An Illinois woman bought it at a U.S. Marshals Service auction.
-  emphasis:
-  - Illinois woman
-  - U.S. Marshals Service
-  sfx: whoosh
-  visual:
-    source: card
-    card:
-      kind: dateline
-      big: February 2015
-      small: U.S. Marshals Auction
-    motion: zoom_in
-- text: Only when she sent it to NASA did anyone test the fabric.
-  emphasis:
-  - sent it to NASA
-  - test the fabric
+  - clerical mistake
   visual:
     source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/8/80/Engineers_and_technicians_pore_over_data_during_moment-of-inertia_testing_on_the_Orion_PA-1_Abort_Flight_Test_module_in_the_NASA_DFRC_Flight_Loads_Laboratory_%28ED08-0230-357%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    url: https://live.staticflickr.com/65535/48334390986_45dacf1114_b.jpg
     credit:
-      source: Wikimedia Commons
-      title: Engineers and technicians pore over data during moment-of-inertia testing on the Orion PA-1 Abort Flight Test
-        module in the NASA DFRC Flight Loads Laboratory (ED08-0230-357).jpg
-      credit: NASA Armstrong Flight Research Center / NASA/Tony Landis
+      source: Nasa via Openverse
+      title: Apollo 11 first photo by Neil Armstrong after setting foot on Moon
+      credit: Apollo Image Gallery
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Engineers_and_technicians_pore_over_data_during_moment-of-inertia_testing_on_the_Orion_PA-1_Abort_Flight_Test_module_in_the_NASA_DFRC_Flight_Loads_Laboratory_(ED08-0230-357).jpg
+      url: https://www.flickr.com/photos/136485307@N06/48334390986
     fallbacks:
+    - card
     - color
     motion: zoom_out
-    focus_x: 0.5
-    focus_y: 0.5
-- text: Tests revealed genuine lunar dust still embedded from the first landing.
-  emphasis:
-  - genuine lunar dust
-  - first landing
-  sfx: pop
-  pause_after: 0.4
-  visual:
-    source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/View_of_undisturbed_lunar_sediment_as_core_tube_from_Apollo_11_is_opened_%28S69-40945%29.jpg/1920px-View_of_undisturbed_lunar_sediment_as_core_tube_from_Apollo_11_is_opened_%28S69-40945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit:
-      source: Wikimedia Commons
-      title: View of undisturbed lunar sediment as core tube from Apollo 11 is opened (S69-40945).jpg
-      credit: NASA Johnson Space Center
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:View_of_undisturbed_lunar_sediment_as_core_tube_from_Apollo_11_is_opened_(S69-40945).jpg
-    fallbacks:
-    - card
-    - color
-    motion: zoom_in
-    focus_x: 0.5
-    focus_y: 0.5
+    focus_x: 0.22
+    focus_y: 0.74
+    box:
+    - 0.13
+    - 0.65
+    - 0.31
+    - 0.83
     card:
       kind: fact
-      big: Lunar Dust
-      small: Found in fabric
-- text: A federal judge ruled she was the rightful owner of the million-dollar artifact.
+      big: Clerical Error
+      small: The cause of sale
+- text: It was seized from a museum curator and auctioned in Texas.
   emphasis:
-  - rightful owner
-  - million-dollar artifact
+  - seized
+  - auctioned
   sfx: whoosh
   visual:
     source: url
-    url: https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA5L2xvYzIwMjE3NTU3MTgtaW1hZ2UuanBn.jpg
+    url: https://upload.wikimedia.org/wikipedia/commons/8/82/Lyndon_Baines_Johnson_Library_and_Museum_-_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
-      source: Rawpixel via Openverse
-      title: U.S. Courthouse & Federal Office
-      credit: Carol M Highsmith
-      license: CC0
-      url: https://www.rawpixel.com/image/8069096/photo-image-person-wood-public-domain
+      source: Wikimedia Commons
+      title: Lyndon Baines Johnson Library and Museum - 7.jpg
+      credit: LBJLibraryNow
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Lyndon_Baines_Johnson_Library_and_Museum_-_7.jpg
     fallbacks:
-    - card
+    - color
+    motion: pan_left
+    focus_x: 0.6
+    focus_y: 0.65
+- text: An Illinois woman named Nancy Carlson bought it for pocket change.
+  emphasis:
+  - Nancy Carlson
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/5/5d/United_States_Post_Office_and_Federal_Building_in_Wichita%2C_Kansas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: United States Post Office and Federal Building in Wichita, Kansas.jpg
+      credit: Staryu
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:United_States_Post_Office_and_Federal_Building_in_Wichita,_Kansas.jpg
+    fallbacks:
     - color
     motion: pan_right
     focus_x: 0.5
     focus_y: 0.5
+- text: When she sent it to NASA, they found dust from the 1969 landing.
+  emphasis:
+  - dust from the 1969 landing
+  sfx: riser
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Apollo_11_Lunar_Core_Sample_10005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Apollo 11 Lunar Core Sample 10005.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Apollo_11_Lunar_Core_Sample_10005.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.0
+    - 0.27
+    - 1.0
+    - 0.74
+- text: NASA didn't want to return it, but a judge ruled for Carlson.
+  emphasis:
+  - judge ruled
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: card
     card:
       kind: quote
       big: Good faith purchaser
       small: Judge J. Thomas Marten
+    motion: zoom_in
 - text: That priceless moon rock bag was sold for under a thousand dollars.
   emphasis:
-  - priceless moon rock bag
-  - sold for under a thousand dollars
+  - under a thousand dollars
   visual:
     reuse: 1
     motion: zoom_out
@@ -175,3 +184,4 @@ music:
   fade_out: 1.0
 captions:
   hook_size: 150
+hook_text: $1.8 MILLION MISTAKE

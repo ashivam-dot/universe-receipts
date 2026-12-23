@@ -6,20 +6,20 @@
     },
     {
       "style": "question",
-      "text": "Did the Moon's gravity really save Apollo 13?"
+      "text": "Was Apollo 13 really on a safe path home?"
     },
     {
       "style": "statement",
-      "text": "An exploding ship was aimed directly into deep space."
+      "text": "An exploding ship was headed straight into deep space."
     }
   ],
   "hook_style": "statement",
   "structure": "mystery",
   "title": "The Apollo 13 Slingshot Myth",
-  "description": "Most people believe Apollo 13 was on a safe path home when it exploded, but the crew actually had to fight to get back to Earth.",
+  "description": "Most believe Apollo 13 was on a safe path home when it exploded, but the crew actually had to fight to hit Earth.",
   "hashtags": [
     "#space",
-    "#apollo13",
+    "#apollo13wheeling",
     "#nasa"
   ],
   "tags": [
@@ -39,6 +39,7 @@
       "sfx": "whoosh",
       "pause_after": 0.12,
       "claims": [
+        7,
         8
       ],
       "visual": "Official mission insignia of Apollo 13 featuring horses pulling a chariot, 1970",
@@ -59,7 +60,7 @@
     {
       "text": "An oxygen tank exploded 200,000 miles away from home.",
       "emphasis": [
-        "oxygen tank exploded"
+        "oxygen tank"
       ],
       "sfx": "pop",
       "pause_after": 0.4,
@@ -84,7 +85,7 @@
     {
       "text": "We assume the crew was on a safe slingshot trajectory.",
       "emphasis": [
-        "safe slingshot"
+        "slingshot"
       ],
       "sfx": "none",
       "pause_after": 0.12,
@@ -107,9 +108,9 @@
       }
     },
     {
-      "text": "But 30 hours in, the crew had intentionally steered away.",
+      "text": "But 30 hours in, they'd intentionally steered away.",
       "emphasis": [
-        "intentionally steered"
+        "steered away"
       ],
       "sfx": "none",
       "pause_after": 0.12,
@@ -132,17 +133,16 @@
       }
     },
     {
-      "text": "They needed a steeper angle to reach their landing site.",
+      "text": "They had to reach a landing site called Fra Mauro.",
       "emphasis": [
-        "steeper angle"
+        "Fra Mauro"
       ],
       "sfx": "none",
       "pause_after": 0.12,
       "claims": [
-        5,
-        7
+        5
       ],
-      "visual": "Orbital photograph of the Fra Mauro highlands on the Moon",
+      "visual": "Orbital photograph of the Fra Mauro highlands on the Moon, 1970",
       "subjects": [
         "Fra Mauro (lunar crater)"
       ],
@@ -158,13 +158,14 @@
       }
     },
     {
-      "text": "Without a new burn, the ship would have drifted into deep space.",
+      "text": "Without a new burn, they would have missed Earth completely.",
       "emphasis": [
-        "deep space"
+        "missed Earth"
       ],
       "sfx": "riser",
       "pause_after": 0.12,
       "claims": [
+        7,
         13
       ],
       "visual": "Artist's concept of the Apollo spacecraft drifting through a starfield",
@@ -185,13 +186,12 @@
     {
       "text": "Commander Jim Lovell fired the lunar lander's engine for 35 seconds.",
       "emphasis": [
-        "lunar lander's engine"
+        "35 seconds"
       ],
       "sfx": "pop",
       "pause_after": 0.4,
       "claims": [
         3,
-        11,
         13
       ],
       "visual": "Official NASA portrait of Apollo 13 Commander Jim Lovell, 1970",
@@ -206,15 +206,15 @@
       "card": {
         "kind": "fact",
         "big": "35 SECONDS",
-        "small": "LUNAR ENGINE BURN"
+        "small": "ENGINE BURN"
       }
     },
     {
-      "text": "This restored the free-return path that brought them home.",
+      "text": "This restored the path that carried them home.",
       "emphasis": [
-        "brought them home"
+        "carried them home"
       ],
-      "sfx": "whoosh",
+      "sfx": "none",
       "pause_after": 0.12,
       "claims": [
         13,
@@ -236,24 +236,25 @@
       }
     },
     {
-      "text": "Before that burn, the ship was aimed to miss Earth entirely.",
+      "text": "Which means until that critical maneuver,",
       "emphasis": [
-        "miss Earth"
+        "critical maneuver"
       ],
       "sfx": "none",
       "pause_after": 0.12,
       "claims": [
-        7,
         13
       ],
-      "visual": "View of a distant crescent Earth as seen from the Apollo 13 spacecraft",
+      "visual": "Astronauts Jim Lovell, Jack Swigert, and Fred Haise on the recovery ship, 1970",
       "subjects": [
-        "Apollo 13"
+        "Apollo 13",
+        "Jim Lovell",
+        "Jack Swigert"
       ],
       "year": 1970,
       "queries": [
-        "Apollo 13 earth photograph",
-        "crescent earth from space"
+        "Apollo 13 crew recovery",
+        "USS Iwo Jima Apollo 13"
       ],
       "card": {
         "kind": "none",
@@ -262,7 +263,7 @@
       }
     }
   ],
-  "hook_text": "LOST IN SPACE",
+  "hook_text": "THE SLINGSHOT MYTH",
   "loop": true,
-  "better_than_last": "Improved the mystery structure by starting with a misconception to fix the engagement issues seen in ep579, and corrected emphasis to be a continuous phrase."
+  "better_than_last": "Improved the loop by implementing the reviewer's suggested syntactical fragment to better bridge back to the opening hook."
 }

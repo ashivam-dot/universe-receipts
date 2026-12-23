@@ -2,7 +2,7 @@
   "hooks": [
     {
       "style": "statement",
-      "text": "Pluto wasn't demoted for being too small."
+      "text": "Pluto didn't lose its planet status just for being small."
     },
     {
       "style": "contradiction",
@@ -15,8 +15,8 @@
   ],
   "hook_style": "statement",
   "structure": "scale_ladder",
-  "title": "Why Pluto Lost Its Planet Status",
-  "description": "Pluto wasn't demoted for being small, but because it shares its orbit with thousands of icy bodies.",
+  "title": "Why Pluto Really Got Demoted",
+  "description": "Pluto wasn't demoted for being small, but because it shares its busy neighborhood with thousands of other icy worlds.",
   "hashtags": [
     "#space",
     "#pluto",
@@ -27,14 +27,14 @@
     "Kuiper Belt",
     "astronomy",
     "dwarf planet",
-    "solar system",
+    "Solar System",
     "IAU"
   ],
   "beats": [
     {
-      "text": "Pluto wasn't demoted for being too small.",
+      "text": "Pluto didn't lose its planet status just for being small.",
       "emphasis": [
-        "too small"
+        "planet status"
       ],
       "sfx": "whoosh",
       "pause_after": 0.12,
@@ -57,17 +57,16 @@
       }
     },
     {
-      "text": "It orbits alongside thousands of other icy objects.",
+      "text": "It orbits alongside thousands of other frozen worlds.",
       "emphasis": [
-        "thousands of other",
-        "icy objects"
+        "thousands"
       ],
       "sfx": "none",
       "pause_after": 0.12,
       "claims": [
         3
       ],
-      "visual": "Artist concept of the Kuiper belt by NASA, 2015",
+      "visual": "Artist's concept of the Kuiper belt by NASA, 2015",
       "subjects": [
         "Kuiper belt"
       ],
@@ -83,16 +82,16 @@
       }
     },
     {
-      "text": "This vast region stretches from Neptune at thirty astronomical units.",
+      "text": "This icy region starts thirty astronomical units from the Sun.",
       "emphasis": [
         "thirty astronomical units"
       ],
-      "sfx": "none",
+      "sfx": "whoosh",
       "pause_after": 0.12,
       "claims": [
         4
       ],
-      "visual": "Solar system orbits diagram showing Neptune and Kuiper belt, 2015",
+      "visual": "Solar system orbits diagram showing Neptune and the Kuiper belt, 2015",
       "subjects": [
         "Neptune",
         "Kuiper belt"
@@ -105,11 +104,11 @@
       "card": {
         "kind": "fact",
         "big": "30 AU",
-        "small": "Neptune's orbit distance"
+        "small": "Neptune's orbit"
       }
     },
     {
-      "text": "Out to fifty astronomical units from the Sun.",
+      "text": "It reaches all the way to fifty astronomical units.",
       "emphasis": [
         "fifty astronomical units"
       ],
@@ -130,17 +129,43 @@
       "card": {
         "kind": "fact",
         "big": "50 AU",
-        "small": "Outer Kuiper belt edge"
+        "small": "Belt edge"
       }
     },
     {
-      "text": "The International Astronomical Union set a strict new rule.",
+      "text": "We found objects there like Eris that rivaled Pluto's size.",
       "emphasis": [
-        "strict new rule"
+        "Eris"
       ],
       "sfx": "riser",
       "pause_after": 0.12,
       "claims": [
+        6
+      ],
+      "visual": "Artist's concept of the dwarf planet Eris by NASA, 2006",
+      "subjects": [
+        "Eris (dwarf planet)"
+      ],
+      "year": 2006,
+      "queries": [
+        "Eris dwarf planet artist concept NASA",
+        "Eris and Dysnomia illustration"
+      ],
+      "card": {
+        "kind": "none",
+        "big": "",
+        "small": ""
+      }
+    },
+    {
+      "text": "The International Astronomical Union changed the rules in 2006.",
+      "emphasis": [
+        "changed the rules"
+      ],
+      "sfx": "pop",
+      "pause_after": 0.4,
+      "claims": [
+        1,
         2
       ],
       "visual": "International Astronomical Union meeting hall, 2006",
@@ -153,22 +178,49 @@
         "IAU conference 2006"
       ],
       "card": {
-        "kind": "none",
-        "big": "",
-        "small": ""
+        "kind": "dateline",
+        "big": "2006",
+        "small": "IAU Vote"
       }
     },
     {
-      "text": "A real planet must clear its orbital neighborhood.",
+      "text": "Sharing its region with thousands of icy objects cost it the title.",
       "emphasis": [
-        "clear its orbital"
+        "cost it the title"
       ],
-      "sfx": "pop",
-      "pause_after": 0.4,
+      "sfx": "none",
+      "pause_after": 0.12,
+      "claims": [
+        1,
+        3
+      ],
+      "visual": "Illustration of Pluto and other Kuiper Belt objects, 2015",
+      "subjects": [
+        "Pluto",
+        "Kuiper belt"
+      ],
+      "year": 2006,
+      "queries": [
+        "Pluto orbit inclination diagram",
+        "Kuiper belt artist concept NASA"
+      ],
+      "card": {
+        "kind": "fact",
+        "big": "Thousands",
+        "small": "Icy objects"
+      }
+    },
+    {
+      "text": "A real planet must clear everything else out of its orbit.",
+      "emphasis": [
+        "clear everything else"
+      ],
+      "sfx": "whoosh",
+      "pause_after": 0.12,
       "claims": [
         2
       ],
-      "visual": "Diagram of cleared planetary orbits by NASA, 2006",
+      "visual": "Diagram of cleared versus uncleared planetary orbits, 2006",
       "subjects": [
         "Planet"
       ],
@@ -184,51 +236,25 @@
       }
     },
     {
-      "text": "Because it shares its path, its planetary size didn't matter.",
+      "text": "Pluto failed that test because its neighborhood is just too crowded.",
       "emphasis": [
-        "shares its path",
-        "didn't matter"
+        "too crowded"
       ],
       "sfx": "none",
       "pause_after": 0.12,
       "claims": [
-        1,
+        2,
         3
       ],
-      "visual": "New Horizons high resolution view of Pluto, 2015",
+      "visual": "Artist's concept of the crowded Kuiper belt, 2015",
       "subjects": [
+        "Kuiper belt",
         "Pluto"
       ],
       "year": 2006,
       "queries": [
-        "Pluto true color New Horizons",
-        "Pluto surface close up"
-      ],
-      "card": {
-        "kind": "none",
-        "big": "",
-        "small": ""
-      }
-    },
-    {
-      "text": "That is why Pluto wasn't demoted for being too small.",
-      "emphasis": [
-        "too small"
-      ],
-      "sfx": "none",
-      "pause_after": 0.12,
-      "claims": [
-        1
-      ],
-      "visual": "New Horizons spacecraft artist concept, 2006",
-      "subjects": [
-        "New Horizons",
-        "Pluto"
-      ],
-      "year": 2006,
-      "queries": [
-        "New Horizons space probe artist concept",
-        "Pluto true color New Horizons"
+        "Kuiper belt artist concept NASA",
+        "Pluto global view New Horizons"
       ],
       "card": {
         "kind": "none",
@@ -237,7 +263,7 @@
       }
     }
   ],
-  "hook_text": "NOT DEMOTED FOR SIZE",
+  "hook_text": "THE CROWDED ORBIT",
   "loop": true,
-  "better_than_last": "Applied scale ladder structure seamlessly from familiar world to cosmic scale while establishing a tight loop back to the hook."
+  "better_than_last": "Adjusted the final beat to logically flow into the hook without verbatim repetition while fixing the emphasis matching error in beat 1."
 }

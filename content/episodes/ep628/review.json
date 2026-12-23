@@ -1,0 +1,61 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-23T17:22:41+05:30",
+      "check": {
+        "duration": 26.6,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'them' heard as 'him' after 'path that brought'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Nasa via Openverse",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Strong counter-intuitive statement grabs attention quickly.",
+        "clarity": "Logical sequence that explains orbital changes simply.",
+        "payoff": "Satisfying historical correction that resolves the hook.",
+        "visuals": "Multiple assets suffer from severe artifacts or inaccurate depictions.",
+        "loop": "Beat 9 repeats the opening premise verbatim instead of flowing into it."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Severely degraded, noisy visual with poor clarity."
+        },
+        {
+          "beat": 5,
+          "problem": "Shows the lunar lander on the Moon, which Apollo 13 never reached."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 9: \"Which means until that critical maneuver,\""
+      ],
+      "better_than_last": "It sets up a historical misconception and high-stakes conflict faster than recent episodes.",
+      "judge": "gemini-3.7-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 1
+}

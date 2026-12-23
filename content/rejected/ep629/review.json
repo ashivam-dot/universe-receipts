@@ -1,0 +1,190 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-22T17:36:22+05:30",
+      "check": {
+        "duration": 25.73,
+        "words": 85,
+        "integrated_lufs": -13.8,
+        "true_peak_dbfs": -3.1,
+        "warnings": [],
+        "speech_differences": [
+          "'ve' heard as 'have' after 'for centuries we'",
+          "'is' heard as 'has' after 'dust the surface'",
+          "'arsia' heard as 'arcea' after 'at the volcano'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strongly challenges a common belief with an immediate visual contrast.",
+        "clarity": "Narrative flows logically from surface appearance to subterranean reality.",
+        "payoff": "The shift from color to cave temperature feels like two different topics.",
+        "visuals": "High-quality orbital and surface assets that support the script well.",
+        "loop": "Ends on the hook's core premise for a natural repeat."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "The map is text-heavy and labels are difficult to read on mobile."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 4,
+          "word": "Arsia",
+          "respelling": "are see uh"
+        }
+      ],
+      "rewrite": [
+        "Beat 7: Change to 'These dark volcanic rocks hold heat, making caves warmer than the surface.'",
+        "Beat 8: Change to 'They provide the grey, rocky shelter future explorers need to survive.'"
+      ],
+      "better_than_last": "It provides a more grounded sense of physical exploration compared to the more abstract black hole physics of episode 623.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-23T17:23:22+05:30",
+      "check": {
+        "duration": 30.87,
+        "words": 89,
+        "integrated_lufs": -13.8,
+        "true_peak_dbfs": -2.1,
+        "warnings": [],
+        "speech_differences": [
+          "'arsia' heard as 'arcea' after 'at the volcano'",
+          "'grey' heard as 'gray' after 'they provide the'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strongly challenges common knowledge about the planet's color.",
+        "clarity": "Narrative flows logically from surface dust to habitable caves.",
+        "payoff": "Connecting geological facts to human survival provides good value.",
+        "visuals": "Images are high quality but feel repetitive in middle beats.",
+        "loop": "Seamlessly transitions from the crust back to the red illusion."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Frame is repetitive and doesn't show the specific 'pits' mentioned."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 4,
+          "word": "Arsia",
+          "respelling": "ar see ah"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "Provides a more compelling link between science and human utility than ep623.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-23T17:25:13+05:30",
+      "check": {
+        "duration": 28.97,
+        "words": 89,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.6,
+        "warnings": [],
+        "speech_differences": [
+          "'arsia' heard as 'arcea' after 'at the volcano'",
+          "'grey' heard as 'gray' after 'they provide the'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong counter-intuitive claim.",
+        "clarity": "Concepts follow a logical sequence.",
+        "payoff": "Fact is interesting but lacks a dramatic punch.",
+        "visuals": "Several frames are too small or slightly off-topic.",
+        "loop": "Thematic return is smooth and natural."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "Shows light-colored sand rather than dark volcanic rock."
+        },
+        {
+          "beat": 5,
+          "problem": "Topographic map makes the pits invisible at mobile scale."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 4,
+          "word": "Arsia",
+          "respelling": "are see ah"
+        }
+      ],
+      "rewrite": [
+        "Beat 3: Use a photo of dark basaltic rock found by rovers.",
+        "Beat 5: Replace map with a high-resolution close-up of one pit."
+      ],
+      "better_than_last": "The visual hook is more disruptive and immediate than the technical focus of ep 622.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1,
+  "verdict": "rejected",
+  "reason": "low scores: payoff, visuals; 2 frame problems",
+  "rejected_at": "2026-12-23T17:25:13+05:30"
+}

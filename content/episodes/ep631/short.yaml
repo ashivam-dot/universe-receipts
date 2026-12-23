@@ -1,8 +1,9 @@
 id: ep631
-title: Why Pluto Lost Its Planet Status
+title: Why Pluto Really Got Demoted
 series: Space Myths, Busted
 format: v3
-description: Pluto wasn't demoted for being small, but because it shares its orbit with thousands of icy bodies.
+description: Pluto wasn't demoted for being small, but because it shares its busy neighborhood with thousands of other icy
+  worlds.
 sources:
 - https://en.wikipedia.org/wiki/Dwarf_planet
 - https://web.archive.org/web/20110629155731/http://www.nasa.gov/vision/universe/solarsystem/erisf-20060914.html
@@ -18,7 +19,7 @@ tags:
 - Kuiper Belt
 - astronomy
 - dwarf planet
-- solar system
+- Solar System
 - IAU
 voice:
   engine: gemini
@@ -29,9 +30,9 @@ voice:
   direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
     and playful, natural rises and falls, never an announcer or documentary voice
 beats:
-- text: Pluto wasn't demoted for being too small.
+- text: Pluto didn't lose its planet status just for being small.
   emphasis:
-  - too small
+  - planet status
   sfx: whoosh
   visual:
     source: url
@@ -47,36 +48,36 @@ beats:
     motion: zoom_out
     focus_x: 0.5
     focus_y: 0.5
-- text: It orbits alongside thousands of other icy objects.
+- text: It orbits alongside thousands of other frozen worlds.
   emphasis:
-  - thousands of other
-  - icy objects
+  - thousands
   visual:
     source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/c/c7/Relative_sizes_of_the_largest_known_Kuiper_Belt_%28heic0110b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Dwarf_Comparison1.jpg/960px-Dwarf_Comparison1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Relative sizes of the largest known Kuiper Belt (heic0110b).jpg
-      credit: ESA, ESO, Astrovirtel & Gerhard Hahn (German Aerospace Center, DLR)
+      title: Dwarf Comparison1.jpg
+      credit: NASA
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Relative_sizes_of_the_largest_known_Kuiper_Belt_(heic0110b).jpg
+      url: https://commons.wikimedia.org/wiki/File:Dwarf_Comparison1.jpg
     fallbacks:
     - color
-    motion: pan_left
+    motion: pan_up
     focus_x: 0.5
     focus_y: 0.5
-- text: This vast region stretches from Neptune at thirty astronomical units.
+- text: This icy region starts thirty astronomical units from the Sun.
   emphasis:
   - thirty astronomical units
+  sfx: whoosh
   visual:
     source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Voyager_2_Neptune_and_Triton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/The_orbit_of_2001_KX76_compared_to_the_orbit_of_the_planets_%28heic0110c%29.tiff/lossy-page1-1920px-The_orbit_of_2001_KX76_compared_to_the_orbit_of_the_planets_%28heic0110c%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Voyager 2 Neptune and Triton.jpg
-      credit: NASA / Jet Propulsion Lab
+      title: The orbit of 2001 KX76 compared to the orbit of the planets (heic0110c).tiff
+      credit: ESA, ESO, Astrovirtel & Gerhard Hahn (German Aerospace Center, DLR)
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Voyager_2_Neptune_and_Triton.jpg
+      url: https://commons.wikimedia.org/wiki/File:The_orbit_of_2001_KX76_compared_to_the_orbit_of_the_planets_(heic0110c).tiff
     fallbacks:
     - card
     - color
@@ -86,21 +87,56 @@ beats:
     card:
       kind: fact
       big: 30 AU
-      small: Neptune's orbit distance
-- text: Out to fifty astronomical units from the Sun.
+      small: Neptune's orbit
+- text: It reaches all the way to fifty astronomical units.
   emphasis:
   - fifty astronomical units
   visual:
-    source: card
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/5/53/2014_MU69_orbit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: 2014 MU69 orbit.jpg
+      credit: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:2014_MU69_orbit.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
     card:
       kind: fact
       big: 50 AU
-      small: Outer Kuiper belt edge
-    motion: zoom_in
-- text: The International Astronomical Union set a strict new rule.
+      small: Belt edge
+- text: We found objects there like Eris that rivaled Pluto's size.
   emphasis:
-  - strict new rule
+  - Eris
   sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Pluto_and_Eris.png/3840px-Pluto_and_Eris.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Pluto and Eris.png
+      credit: 'Pluto in True Color - High-Res.jpg: created by NASA
+
+        Artist''s impression dwarf planet Eris.jpg: European Southern Observatory. Calçada and Nick Risinger (skysurvey.org)
+
+        derivative work: BlueHypercane76'
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Pluto_and_Eris.png
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The International Astronomical Union changed the rules in 2006.
+  emphasis:
+  - changed the rules
+  sfx: pop
+  pause_after: 0.4
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Press_Conference_on_Pluto_-_IAU_General_Assembly_2006_%28DSC_4955%29.jpg/960px-Press_Conference_on_Pluto_-_IAU_General_Assembly_2006_%28DSC_4955%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -111,15 +147,46 @@ beats:
       license: CC BY 4.0
       url: https://commons.wikimedia.org/wiki/File:Press_Conference_on_Pluto_-_IAU_General_Assembly_2006_(DSC_4955).jpg
     fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.4
+    box:
+    - 0.1
+    - 0.2
+    - 0.9
+    - 0.8
+    card:
+      kind: dateline
+      big: '2006'
+      small: IAU Vote
+- text: Sharing its region with thousands of icy objects cost it the title.
+  emphasis:
+  - cost it the title
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/14-281-KuiperBeltObject-ArtistsConcept-20141015.jpg/960px-14-281-KuiperBeltObject-ArtistsConcept-20141015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: 14-281-KuiperBeltObject-ArtistsConcept-20141015.jpg
+      credit: ASA, ESA, and G. Bacon (STScI)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:14-281-KuiperBeltObject-ArtistsConcept-20141015.jpg
+    fallbacks:
+    - card
     - color
     motion: pan_right
     focus_x: 0.5
     focus_y: 0.5
-- text: A real planet must clear its orbital neighborhood.
+    card:
+      kind: fact
+      big: Thousands
+      small: Icy objects
+- text: A real planet must clear everything else out of its orbit.
   emphasis:
-  - clear its orbital
-  sfx: pop
-  pause_after: 0.4
+  - clear everything else
+  sfx: whoosh
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Montage_of_Our_Solar_System.jpg/1920px-Montage_of_Our_Solar_System.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -134,27 +201,9 @@ beats:
     motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
-- text: Because it shares its path, its planetary size didn't matter.
+- text: Pluto failed that test because its neighborhood is just too crowded.
   emphasis:
-  - shares its path
-  - didn't matter
-  visual:
-    source: url
-    url: https://live.staticflickr.com/65535/51962009674_cb79747d92_b.jpg
-    credit:
-      source: Flickr via Openverse
-      title: Pluto Closeup
-      credit: AVAO Astronomical Objects
-      license: CC BY 2.0
-      url: https://www.flickr.com/photos/185130090@N02/51962009674
-    fallbacks:
-    - color
-    motion: zoom_out
-    focus_x: 0.5
-    focus_y: 0.5
-- text: That is why Pluto wasn't demoted for being too small.
-  emphasis:
-  - too small
+  - too crowded
   visual:
     reuse: 1
     motion: zoom_in
@@ -167,4 +216,4 @@ music:
   fade_out: 1.0
 captions:
   hook_size: 150
-hook_text: NOT DEMOTED FOR SIZE
+hook_text: THE CROWDED ORBIT

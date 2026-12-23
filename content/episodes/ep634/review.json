@@ -1,0 +1,113 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-23T17:19:13+05:30",
+      "check": {
+        "duration": 34.79,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.4,
+        "warnings": [],
+        "speech_differences": [
+          "'(nothing)' heard as 'are' after 'andromeda is now'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Nasa via Openverse",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Intriguing historical premise, though lacks immediate urgency.",
+        "clarity": "Clear, logical progression of a single historical discovery.",
+        "payoff": "Effective pivot from past distance measurements to future collision.",
+        "visuals": "Multiple frames contain distracting diagram text or mismatched subjects.",
+        "loop": "Last line connects smoothly into the starting premise."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Image contains heavy diagram text and labels."
+        },
+        {
+          "beat": 7,
+          "problem": "Image is dominated by header text and logos."
+        },
+        {
+          "beat": 8,
+          "problem": "Frame shows M32 dwarf galaxy instead of Andromeda approaching Earth."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Stronger thematic payoff connecting Hubble's discovery to a dramatic cosmic outcome than recent episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-23T17:22:44+05:30",
+      "check": {
+        "duration": 33.23,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Nasa via Openverse",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The idea that we once thought we were the entire universe is a classic, effective hook.",
+        "clarity": "Very easy to follow the transition from historical mystery to scientific proof.",
+        "payoff": "The twist about Andromeda being a 'cannibal' heading for us adds a nice modern punch.",
+        "visuals": "Strong use of historical and modern imagery, though one reuse is slightly off-topic.",
+        "loop": "Perfectly circular logic that bridges the conclusion back to the initial state of ignorance."
+      },
+      "frames": [
+        {
+          "beat": 8,
+          "problem": "shows the dwarf galaxy M32 again instead of the subject, Andromeda"
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This episode uses a clean, high-impact title card in beat 4 to land the scale of the discovery better than the pure narration in episode 623.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 2
+}

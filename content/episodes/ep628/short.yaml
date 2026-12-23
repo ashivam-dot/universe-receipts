@@ -2,8 +2,7 @@ id: ep628
 title: The Apollo 13 Slingshot Myth
 series: Near Misses
 format: v3
-description: Most people believe Apollo 13 was on a safe path home when it exploded, but the crew actually had to fight to
-  get back to Earth.
+description: Most believe Apollo 13 was on a safe path home when it exploded, but the crew actually had to fight to hit Earth.
 sources:
 - https://en.wikipedia.org/wiki/Apollo_13
 - https://www.nasa.gov/missions/apollo/apollo-13-mission-details/
@@ -11,7 +10,7 @@ sources:
 - https://airandspace.si.edu/explore/stories/apollo-missions/apollo-13
 hashtags:
 - '#space'
-- '#apollo13'
+- '#apollo13wheeling'
 - '#nasa'
 tags:
 - Apollo 13
@@ -54,31 +53,31 @@ beats:
     - 0.6
 - text: An oxygen tank exploded 200,000 miles away from home.
   emphasis:
-  - oxygen tank exploded
+  - oxygen tank
   sfx: pop
   pause_after: 0.4
   visual:
     source: url
-    url: https://live.staticflickr.com/634/21889618442_f9a84c0ec4_b.jpg
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Apollo_13_photographed_immediately_after_explosion_%28S70-34857%29.jpg/3840px-Apollo_13_photographed_immediately_after_explosion_%28S70-34857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
-      source: Nasa via Openverse
-      title: AS13-58-8462
-      credit: Apollo Image Gallery
+      source: Wikimedia Commons
+      title: Apollo 13 photographed immediately after explosion (S70-34857).jpg
+      credit: NASA
       license: Public domain
-      url: https://www.flickr.com/photos/136485307@N06/21889618442
+      url: https://commons.wikimedia.org/wiki/File:Apollo_13_photographed_immediately_after_explosion_(S70-34857).jpg
     fallbacks:
     - card
     - color
-    motion: zoom_in
-    focus_x: 0.57
-    focus_y: 0.54
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
     card:
       kind: fact
       big: 200,000 MILES
       small: FROM EARTH
 - text: We assume the crew was on a safe slingshot trajectory.
   emphasis:
-  - safe slingshot
+  - slingshot
   visual:
     source: url
     url: https://upload.wikimedia.org/wikipedia/commons/f/fa/Circumlunar-free-return-trajectory.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
@@ -93,76 +92,66 @@ beats:
     motion: pan_right
     focus_x: 0.5
     focus_y: 0.5
-- text: But 30 hours in, the crew had intentionally steered away.
+- text: But 30 hours in, they'd intentionally steered away.
   emphasis:
-  - intentionally steered
+  - steered away
   visual:
     source: url
-    url: https://live.staticflickr.com/65535/49760765403_6316172a62_b.jpg
+    url: https://upload.wikimedia.org/wikipedia/commons/e/ec/Mission_Operations_Control_Room_during_Apollo_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
-      source: Flickr via Openverse
-      title: Apollo 13 Mission Control with Fred Haise and Gene Kranz
-      credit: jurvetson
-      license: CC BY 2.0
-      url: https://www.flickr.com/photos/44124348109@N01/49760765403
+      source: Wikimedia Commons
+      title: Mission Operations Control Room during Apollo 13.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Mission_Operations_Control_Room_during_Apollo_13.jpg
     fallbacks:
     - card
     - color
     motion: pan_left
     focus_x: 0.5
-    focus_y: 0.45
+    focus_y: 0.6
     card:
       kind: fact
       big: 30 HOURS
       small: INTO THE MISSION
-- text: They needed a steeper angle to reach their landing site.
+- text: They had to reach a landing site called Fra Mauro.
   emphasis:
-  - steeper angle
+  - Fra Mauro
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/APOLLO_13_-_ART_CONCEPT_%28S70-31774%29.jpg/3840px-APOLLO_13_-_ART_CONCEPT_%28S70-31774%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/8/86/Saturn_Apollo_Program_%289407059%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: APOLLO 13 - ART CONCEPT (S70-31774).jpg
-      credit: NASA Johnson Space Center
+      title: Saturn Apollo Program (9407059).jpg
+      credit: NASA Marshall Space Flight Center
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:APOLLO_13_-_ART_CONCEPT_(S70-31774).jpg
+      url: https://commons.wikimedia.org/wiki/File:Saturn_Apollo_Program_(9407059).jpg
     fallbacks:
     - color
-    motion: pan_right
-    focus_x: 0.48
-    focus_y: 0.4
-    box:
-    - 0.35
-    - 0.2
-    - 0.6
-    - 0.7
-- text: Without a new burn, the ship would have drifted into deep space.
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Without a new burn, they would have missed Earth completely.
   emphasis:
-  - deep space
+  - missed Earth
   sfx: riser
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/AS13-60-8579_%2822008641136%29.jpg/1920px-AS13-60-8579_%2822008641136%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/1/12/Vitino%2C_Deep_space_exploration_radio_telescope%2C_Crimea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: AS13-60-8579 (22008641136).jpg
-      credit: Project Apollo Archive
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:AS13-60-8579_(22008641136).jpg
+      title: Vitino, Deep space exploration radio telescope, Crimea.jpg
+      credit: Vyacheslav Argenberg
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Vitino,_Deep_space_exploration_radio_telescope,_Crimea.jpg
     fallbacks:
     - color
-    motion: zoom_in
-    focus_x: 0.54
-    focus_y: 0.8
-    box:
-    - 0.38
-    - 0.66
-    - 0.7
-    - 0.96
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
 - text: Commander Jim Lovell fired the lunar lander's engine for 35 seconds.
   emphasis:
-  - lunar lander's engine
+  - 35 seconds
   sfx: pop
   pause_after: 0.4
   visual:
@@ -189,32 +178,26 @@ beats:
       kind: fact
       big: 35 SECONDS
       small: LUNAR ENGINE BURN
-- text: This restored the free-return path that brought them home.
+- text: This restored the path that carried them home.
   emphasis:
-  - brought them home
-  sfx: whoosh
+  - carried them home
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Apollo_13_splashdown_%28S70-35638%29.jpg/1920px-Apollo_13_splashdown_%28S70-35638%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/7/71/Apollo13_splashdown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Apollo 13 splashdown (S70-35638).jpg
-      credit: National Museum of the U.S. Navy
+      title: Apollo13 splashdown.jpg
+      credit: NASA
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Apollo_13_splashdown_(S70-35638).jpg
+      url: https://commons.wikimedia.org/wiki/File:Apollo13_splashdown.jpg
     fallbacks:
     - color
-    motion: pan_up
+    motion: zoom_in
     focus_x: 0.5
-    focus_y: 0.3
-    box:
-    - 0.2
-    - 0.2
-    - 0.9
-    - 0.4
-- text: Before that burn, the ship was aimed to miss Earth entirely.
+    focus_y: 0.5
+- text: Which means until that critical maneuver,
   emphasis:
-  - miss Earth
+  - critical maneuver
   visual:
     reuse: 1
     motion: zoom_in
@@ -227,4 +210,4 @@ music:
   fade_out: 1.0
 captions:
   hook_size: 150
-hook_text: LOST IN SPACE
+hook_text: THE SLINGSHOT MYTH

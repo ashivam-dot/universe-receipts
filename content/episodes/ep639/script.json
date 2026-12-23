@@ -16,7 +16,7 @@
   "hook_style": "statement",
   "structure": "myth_vs_fact",
   "title": "The Million-Dollar Moon Bag Sold for $995",
-  "description": "An Apollo 11 moon rock bag was mistakenly sold at auction for $995 before a federal court ruled it worth millions.",
+  "description": "A clerical error led the U.S. government to sell a genuine Apollo 11 moon rock bag for less than a thousand dollars.",
   "hashtags": [
     "#space",
     "#apollo11",
@@ -25,16 +25,16 @@
   "tags": [
     "Apollo 11",
     "moon rocks",
-    "auction",
     "NASA",
+    "auction",
+    "Nancy Carlson",
     "space history"
   ],
   "beats": [
     {
       "text": "The government accidentally sold a priceless Apollo bag for $995.",
       "emphasis": [
-        "accidentally sold",
-        "$995"
+        "accidentally sold"
       ],
       "sfx": "whoosh",
       "pause_after": 0.12,
@@ -50,34 +50,33 @@
       "year": 1969,
       "queries": [
         "Apollo 11 crew portrait",
-        "Apollo 11 astronauts NASA"
+        "Apollo 11 astronauts"
       ],
       "card": {
         "kind": "fact",
         "big": "$995",
-        "small": "Auction sale price"
+        "small": "Auction price"
       }
     },
     {
-      "text": "Most people assume NASA guards every single piece of moon hardware.",
+      "text": "We assume NASA guards every single piece of lunar history.",
       "emphasis": [
-        "Most people assume",
-        "guards every single piece"
+        "NASA guards"
       ],
       "sfx": "none",
       "pause_after": 0.12,
       "claims": [
         7
       ],
-      "visual": "photograph of Moon rocks collected during Apollo 11, 1969",
+      "visual": "photograph of moon rocks collected during Apollo 11, 1969",
       "subjects": [
-        "Apollo 11",
-        "Moon rock"
+        "Moon rock",
+        "Apollo 11"
       ],
       "year": 1969,
       "queries": [
-        "Apollo 11 moon rock samples",
-        "Lunar sample basalt NASA"
+        "Apollo 11 moon rocks",
+        "lunar sample 10044"
       ],
       "card": {
         "kind": "none",
@@ -86,78 +85,51 @@
       }
     },
     {
-      "text": "Instead, this simple white zippered pouch got mixed up in a criminal inventory error.",
+      "text": "This simple white pouch was lost due to a government clerical mistake.",
       "emphasis": [
-        "mixed up",
-        "inventory error"
+        "clerical mistake"
       ],
-      "sfx": "riser",
+      "sfx": "none",
       "pause_after": 0.12,
       "claims": [
         6,
         11
       ],
-      "visual": "photograph of Apollo 11 lunar sample storage bag, 1969",
+      "visual": "photograph of the Apollo 11 lunar sample storage bag, 1969",
       "subjects": [
         "Apollo 11"
       ],
       "year": 1969,
       "queries": [
-        "Lunar Sample Return bag Apollo 11",
-        "Apollo 11 artifact bag"
+        "Apollo 11 moon bag",
+        "Lunar Sample Return bag"
       ],
       "card": {
         "kind": "fact",
-        "big": "Lunar Sample Return",
-        "small": "Bag label"
+        "big": "Clerical Error",
+        "small": "The cause of sale"
       }
     },
     {
-      "text": "An Illinois woman bought it at a U.S. Marshals Service auction.",
+      "text": "It was seized from a museum curator and auctioned in Texas.",
       "emphasis": [
-        "Illinois woman",
-        "U.S. Marshals Service"
+        "seized",
+        "auctioned"
       ],
       "sfx": "whoosh",
       "pause_after": 0.12,
       "claims": [
-        2,
-        3
+        3,
+        4
       ],
-      "visual": "photograph of U.S. District Court courtroom interior, Kansas, 2017",
+      "visual": "photograph of the Texas state capitol, 2015",
       "subjects": [
-        "U.S. District Court for the District of Kansas"
+        "Texas"
       ],
       "year": 2015,
       "queries": [
-        "U.S. District Court courtroom",
-        "Kansas federal courthouse"
-      ],
-      "card": {
-        "kind": "dateline",
-        "big": "February 2015",
-        "small": "U.S. Marshals Auction"
-      }
-    },
-    {
-      "text": "Only when she sent it to NASA did anyone test the fabric.",
-      "emphasis": [
-        "sent it to NASA",
-        "test the fabric"
-      ],
-      "sfx": "none",
-      "pause_after": 0.12,
-      "claims": [
-        8
-      ],
-      "visual": "photograph of NASA laboratory testing equipment, 2015",
-      "subjects": [
-        "NASA"
-      ],
-      "year": 2015,
-      "queries": [
-        "NASA laboratory testing",
-        "scientific analysis lab"
+        "Texas landscape",
+        "Texas map"
       ],
       "card": {
         "kind": "none",
@@ -166,52 +138,76 @@
       }
     },
     {
-      "text": "Tests revealed genuine lunar dust still embedded from the first landing.",
+      "text": "An Illinois woman named Nancy Carlson bought it for pocket change.",
       "emphasis": [
-        "genuine lunar dust",
-        "first landing"
+        "Nancy Carlson"
       ],
-      "sfx": "pop",
-      "pause_after": 0.4,
+      "sfx": "none",
+      "pause_after": 0.12,
+      "claims": [
+        2
+      ],
+      "visual": "photograph of the Kansas federal courthouse interior, 2017",
+      "subjects": [
+        "United States District Court for the District of Kansas"
+      ],
+      "year": 2015,
+      "queries": [
+        "Kansas federal courthouse",
+        "courtroom interior"
+      ],
+      "card": {
+        "kind": "none",
+        "big": "",
+        "small": ""
+      }
+    },
+    {
+      "text": "When she sent it to NASA, they found dust from the 1969 landing.",
+      "emphasis": [
+        "dust from the 1969 landing"
+      ],
+      "sfx": "riser",
+      "pause_after": 0.12,
       "claims": [
         1,
-        8,
-        9
+        8
       ],
-      "visual": "photograph of lunar dust microscope view, 1969",
+      "visual": "photograph of a lunar dust sample under a microscope, 1969",
       "subjects": [
-        "Moon rock"
+        "Moon rock",
+        "Regolith"
       ],
       "year": 1969,
       "queries": [
         "lunar dust microscope",
-        "Apollo lunar soil sample"
+        "moon soil macro"
       ],
       "card": {
-        "kind": "fact",
-        "big": "Lunar Dust",
-        "small": "Found in fabric"
+        "kind": "none",
+        "big": "",
+        "small": ""
       }
     },
     {
-      "text": "A federal judge ruled she was the rightful owner of the million-dollar artifact.",
+      "text": "NASA didn't want to return it, but a judge ruled for Carlson.",
       "emphasis": [
-        "rightful owner",
-        "million-dollar artifact"
+        "judge ruled"
       ],
-      "sfx": "whoosh",
-      "pause_after": 0.12,
+      "sfx": "pop",
+      "pause_after": 0.4,
       "claims": [
-        10
+        10,
+        12
       ],
-      "visual": "photograph of U.S. District Court judge bench, 2017",
+      "visual": "photograph of a gavel on a federal judge bench, 2017",
       "subjects": [
-        "U.S. District Court for the District of Kansas"
+        "Judge"
       ],
       "year": 2017,
       "queries": [
-        "federal courthouse bench",
-        "courtroom gavel judge"
+        "judge gavel",
+        "courtroom"
       ],
       "card": {
         "kind": "quote",
@@ -222,23 +218,22 @@
     {
       "text": "That priceless moon rock bag was sold for under a thousand dollars.",
       "emphasis": [
-        "priceless moon rock bag",
-        "sold for under a thousand dollars"
+        "under a thousand dollars"
       ],
       "sfx": "none",
       "pause_after": 0.12,
       "claims": [
         2
       ],
-      "visual": "photograph of Apollo 11 Lunar Module Eagle on the Moon, 1969",
+      "visual": "photograph of the Apollo 11 Lunar Module Eagle on the Moon, 1969",
       "subjects": [
         "Apollo 11",
-        "Lunar Module Eagle"
+        "Lunar Module"
       ],
       "year": 1969,
       "queries": [
-        "Apollo 11 Lunar Module Eagle on the Moon",
-        "Aldrin on Moon surface NASA"
+        "Apollo 11 Eagle on Moon",
+        "Buzz Aldrin surface NASA"
       ],
       "card": {
         "kind": "none",
@@ -247,7 +242,7 @@
       }
     }
   ],
-  "hook_text": "",
+  "hook_text": "$1.8 MILLION MISTAKE",
   "loop": true,
-  "better_than_last": "This episode applies the proven rule to open immediately inside the story with a high-stakes fact while maintaining a seamless circular loop back to the hook."
+  "better_than_last": "I applied the reviewer's specific beat 3 wording and utilized a seamless loop that echoes the 'sold for' premise of the hook."
 }
