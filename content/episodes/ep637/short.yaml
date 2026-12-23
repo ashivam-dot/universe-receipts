@@ -1,0 +1,139 @@
+id: ep637
+title: How Maxwell Cracked Saturn's Rings
+series: Space Myths, Busted
+format: v3
+description: Discover how physicist James Clerk Maxwell proved Saturn's rings are made of countless orbiting particles rather
+  than solid sheets.
+sources:
+- https://en.wikipedia.org/wiki/Rings_of_Saturn
+- https://web.archive.org/web/20090321071339/http://www2.jpl.nasa.gov/saturn/back.html
+hashtags:
+- '#space'
+- '#saturn'
+- '#astronomy'
+tags:
+- Saturn rings
+- James Clerk Maxwell
+- astronomy history
+- solar system
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Saturn's solid-looking rings would be instantly torn apart by gravity.
+  emphasis:
+  - torn apart
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/PIA17172_Saturn_eclipse_mosaic_bright_crop.jpg/3840px-PIA17172_Saturn_eclipse_mosaic_bright_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: PIA17172 Saturn eclipse mosaic bright crop.jpg
+      credit: NASA / JPL-Caltech / Space Science Institute
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:PIA17172_Saturn_eclipse_mosaic_bright_crop.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Galileo first saw them as strange ears hugging the giant planet.
+  emphasis:
+  - strange ears
+  visual:
+    source: card
+    card:
+      kind: dateline
+      big: '1610'
+      small: Galileo's Telescope
+    motion: zoom_in
+- text: For centuries, astronomers debated if those bands were solid sheets.
+  emphasis:
+  - solid sheets
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/b/bf/Pierre-Simon%2C_marquis_de_Laplace_%281745-1827%29_-_Gu%C3%A9rin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Pierre-Simon, marquis de Laplace (1745-1827) - Guérin.jpg
+      credit: Jean-Baptiste Paulin Guérin
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Pierre-Simon,_marquis_de_Laplace_(1745-1827)_-_Gu%C3%A9rin.jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Then a British physicist used pure mathematics to shatter the myth.
+  emphasis:
+  - pure mathematics
+  sfx: riser
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/d/dd/James_Clerk_Maxwell_sitting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: James Clerk Maxwell sitting.jpg
+      credit: Unknown authorUnknown author
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:James_Clerk_Maxwell_sitting.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: '1859'
+      small: James Clerk Maxwell
+- text: He proved any continuous fluid ring would quickly become unstable.
+  emphasis:
+  - unstable
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: Unstable
+      small: Solid rings cannot survive
+    motion: zoom_in
+- text: The bands must be countless small particles orbiting independently.
+  emphasis:
+  - countless small particles
+  visual:
+    source: url
+    url: https://iiif.wellcomecollection.org/image/V0024779/full/!1920,1920/0/default.jpg
+    credit:
+      source: Wellcome Collection
+      title: 'Astronomy: a diagram of the phases of the moon, and the rings of Saturn. Engraving.'
+      credit: Wellcome Collection
+      license: Public domain
+      url: https://wellcomecollection.org/works/nas5cwfs
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Gravity ensures those brilliant rings remain shattered bits today.
+  emphasis:
+  - shattered bits
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150

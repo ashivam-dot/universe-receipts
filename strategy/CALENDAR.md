@@ -127,6 +127,7 @@ unexplained, not alien.
 | 2026-12-21 | NGC 1365 (2013): a galaxy whose central supermassive black hole spins at nearly the speed of light, physically dragging the fabric of space-time along with it — done (ep623) | Space Got Weird | Featured as the NASA Astronomy Picture of the Day for December 21, 2026. |
 | 2026-12-22 | Lunar Reconnaissance Orbiter (2009): a mission that hacked the Moon's gravity to fly for decades on a single tank of fuel | Mission Files | NASA just revealed the mission extended its life by decades by using gravity instead of thrusters to steer. |
 | 2026-12-22 | Asteroseismology (1960): the study of acoustic oscillations that turn every star in the sky into a giant, singing musical instrument | Space Got Weird | Trending via NASA's Astronomy Picture of the Day featuring the 'songs' of stars revealed by new Gaia data. |
+| 2026-12-23 | Winter solstice (1672): the shortest day of the year does not have the earliest sunset — making (ep640) | Space Myths, Busted | Trending on Wikipedia with over 69,000 views around the December solstice. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -149,6 +150,7 @@ unexplained, not alien.
 | Feb 5 | Apollo 14 (1971): on Feb 5, a jammed landing radar nearly forced astronauts to abort their lunar descent until ground control bypassed the radar switch just 18,000 feet above the Moon | Near Misses |
 | Feb 6 | Falcon Heavy test flight (2018): on Feb 6, a commercial rocket hurled an electric sports car into deep space carrying a dummy astronaut with a David Bowie track on continuous loop | Space Got Weird |
 | Feb 7 | STS-41-B (1984): on Feb 7, Bruce McCandless stepped out of the shuttle with no safety tether, becoming the first human satellite floating free in space | Mission Files |
+| Feb 8 | Allende meteorite (1969): on Feb 8, a massive fireball exploded over Mexico, scattering rocks containing stardust older than our own Sun | Scale Breaker |
 | Feb 11 | First observation of gravitational waves (2016): on this day, scientists announced the detection of ripples in spacetime from two colliding black holes | Mission Files |
 | Feb 12 | NEAR Shoemaker (2001): on this day, a spacecraft designed only to orbit an asteroid made a surprise landing and survived | Mission Files |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
@@ -345,14 +347,14 @@ unexplained, not alien.
 - International Space Station (1998): orbiting Earth at 17,500 miles per hour, astronauts aboard the space station experience 16 sunrises and 16 sunsets every 24 hours — done (ep491)
 - Voyager 1 (1998): became the most distant human-made object in history, overtaking Pioneer 10 while traveling over 38,000 miles per hour relative to the Sun — done (ep586)
 - Solar eclipse: the Sun is roughly 400 times wider than the Moon and 400 times farther away, creating a near-perfect cosmic matching size in our sky — done (ep504)
-- Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop — parked (ep536)
+- Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop — making (ep643)
 - Observable universe (2024): there are an estimated two trillion galaxies in space, meaning there are more galaxies than grains of sand on Earth — done (ep548)
 - Saturn V (1967): burning 20 tons of propellant every single second at liftoff, this Moon rocket unleashed more raw power than 85 Hoover Dams combined — done (ep572)
 - Orion Nebula (1610): a stellar nursery 24 light-years across that packs enough dense gas and cosmic dust to build over 2,000 stars like our Sun — done (ep577)
 - Heliosphere (1977): our Sun inflates a colossal magnetic shield around the entire solar system that blocks deadly deep-space cosmic rays — dropped (ep591)
 - Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast — making (ep630)
 - Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes — making (ep638)
-- Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth
+- Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth — making (ep641)
 
 ### Mission Files
 
@@ -398,7 +400,7 @@ unexplained, not alien.
 - International Space Station (2018): astronauts discovered a mysterious, man-made drill hole in a docked capsule that was slowly leaking the station's air into the vacuum of space — done (ep567)
 - Apollo 12 (1969): astronauts pinpoint-landed next to a robotic probe that had sat on the Moon for years, retrieving parts to find Earth bacteria had seemingly survived — done (ep574)
 - Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera — done (ep593)
-- Michael Collins (astronaut) (1969): while orbiting behind the far side of the Moon alone, he became the most isolated human in history
+- Michael Collins (astronaut) (1969): while orbiting behind the far side of the Moon alone, he became the most isolated human in history — making (ep642)
 - Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million — making (ep639)
 
 ### Space Got Weird
