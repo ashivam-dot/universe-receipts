@@ -351,7 +351,7 @@ unexplained, not alien.
 - Orion Nebula (1610): a stellar nursery 24 light-years across that packs enough dense gas and cosmic dust to build over 2,000 stars like our Sun — done (ep577)
 - Heliosphere (1977): our Sun inflates a colossal magnetic shield around the entire solar system that blocks deadly deep-space cosmic rays — dropped (ep591)
 - Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast — making (ep630)
-- Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes
+- Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes — making (ep638)
 - Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth
 
 ### Mission Files
@@ -399,7 +399,7 @@ unexplained, not alien.
 - Apollo 12 (1969): astronauts pinpoint-landed next to a robotic probe that had sat on the Moon for years, retrieving parts to find Earth bacteria had seemingly survived — done (ep574)
 - Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera — done (ep593)
 - Michael Collins (astronaut) (1969): while orbiting behind the far side of the Moon alone, he became the most isolated human in history
-- Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million
+- Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million — making (ep639)
 
 ### Space Got Weird
 
@@ -550,6 +550,6 @@ unexplained, not alien.
 - Pluto (1930): Pluto was found hunting for a giant planet that didn't exist; its discovery was an astronomical coincidence based on faulty math — done (ep602)
 - Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators — parked (ep617)
 - Plasma (physics) (1879): the Sun is not actually a ball of gas, but a superheated state of matter called plasma that conducts electricity — making (ep633)
-- Rings of Saturn (1859): James Clerk Maxwell proved the rings aren't solid sheets, as gravity would shatter any solid ring into the billions of particles we see today
+- Rings of Saturn (1859): James Clerk Maxwell proved the rings aren't solid sheets, as gravity would shatter any solid ring into the billions of particles we see today — making (ep637)
 - Mars (1976): the planet isn't actually red; a simple scratch on its surface reveals that Martian rocks are actually grey — making (ep629)
 - Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects — making (ep631)

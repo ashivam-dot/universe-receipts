@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-23T05:07:09+05:30",
+  "updated_at": "2026-12-23T11:08:25+05:30",
   "day": 83,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MAG1QM5WW9CS572EMZBVK9CR",
+    "id": "ta-01MAGPAQWYE29JYPN47SDJC77R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-23T05:05:19+05:30",
-    "started_at_utc": "2026-12-22T23:35:19+00:00",
-    "seconds": 110
+    "started_at": "2026-12-23T11:05:17+05:30",
+    "started_at_utc": "2026-12-23T05:35:17+00:00",
+    "seconds": 188
   },
   "stages": [
     {
@@ -22,13 +22,13 @@
       "name": "sync",
       "ok": true,
       "detail": "171 posts",
-      "seconds": 2.5
+      "seconds": 2.2
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.6
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep607 to 'Mission Files'",
+      "seconds": 5.0
     },
     {
       "name": "languages",
@@ -45,14 +45,14 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.4
+      "detail": "ep603 at 72 h: ahead of the channel's earlier Shorts at this age: 1428 views against a median of 1020 (1.4x); ep606 at 24 h: level with the channel's earlier Shorts at this age: 876 views against a median of 938 (0.9x); learnings: Tightened focus today: moving away from historical data-dumping towards narrative tension, prioritizing loop-friendly open endings and cutting mid-script jargon to stabilize retention.",
+      "seconds": 74.8
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep631 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep632 rejected (research: The provided sources do not contain any information about aging French Bordeaux wine on the International Space Station in 2019.); ep633 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
-      "seconds": 13.0
+      "detail": "ep634 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep635 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep636 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
+      "seconds": 12.8
     },
     {
       "name": "buffer channel",
@@ -61,54 +61,48 @@
       "seconds": 0.1
     },
     {
-      "name": "preflight ep607",
-      "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.3
-    },
-    {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 12.0
+      "seconds": 13.1
     },
     {
       "name": "schedule ep599",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+      "seconds": 0.4
+    },
+    {
+      "name": "start ep637",
+      "ok": true,
+      "detail": "Rings of Saturn (1859): James Clerk Maxwell proved the rings aren't solid sheets, as gravity would shatter any solid ring into the billions of particles we see today",
       "seconds": 0.6
     },
     {
-      "name": "start ep634",
+      "name": "start ep638",
       "ok": true,
-      "detail": "Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own",
-      "seconds": 0.7
+      "detail": "Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes",
+      "seconds": 0.5
     },
     {
-      "name": "start ep635",
+      "name": "start ep639",
       "ok": true,
-      "detail": "Cassini–Huygens (2000): on this day, the probe used Jupiter’s massive gravity to slingshot toward Saturn, capturing the most detailed photos of the gas giant ever taken",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep636",
-      "ok": true,
-      "detail": "Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record",
-      "seconds": 0.6
+      "detail": "Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million",
+      "seconds": 0.5
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 12.1
+      "seconds": 12.7
     },
     {
       "name": "schedule ep599",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep599: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.6
+      "seconds": 0.4
     }
   ],
   "errors": [
@@ -117,13 +111,14 @@
   ],
   "owner_action": [],
   "notes": [
-    "ep631 stopped on Gemini's free quota; it resumes in a later run",
-    "ep633 stopped on Gemini's free quota; it resumes in a later run",
+    "ep634 stopped on Gemini's free quota; it resumes in a later run",
+    "ep635 stopped on Gemini's free quota; it resumes in a later run",
+    "ep636 stopped on Gemini's free quota; it resumes in a later run",
     "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset"
   ],
   "inventory": {
-    "total": 49,
-    "in_buffer": 3,
+    "total": 48,
+    "in_buffer": 2,
     "waiting": 46,
     "target": 14,
     "making": [
@@ -133,20 +128,18 @@
       "ep629",
       "ep630",
       "ep631",
-      "ep633"
-    ],
-    "remote": [
+      "ep633",
       "ep634",
       "ep635",
       "ep636"
+    ],
+    "remote": [
+      "ep637",
+      "ep638",
+      "ep639"
     ]
   },
   "queue": [
-    {
-      "id": "ep607",
-      "title": "The Moon Mission NASA Never Planned",
-      "due_at": "2026-12-22T19:00:00-05:00"
-    },
     {
       "id": "ep614",
       "title": "The Accidental Photo That Changed Earth",
@@ -438,23 +431,25 @@
   ],
   "made": [
     {
-      "id": "ep631",
+      "id": "ep634",
       "outcome": "unfinished",
-      "topic": "Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects",
+      "topic": "Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
     },
     {
-      "id": "ep632",
-      "outcome": "rejected",
-      "topic": "International Space Station (2019): a dozen bottles of French Bordeaux were aged in orbit for a year to see how weightlessness affects the taste of wine",
-      "reason": "research: The provided sources do not contain any information about aging French Bordeaux wine on the International Space Station in 2019."
+      "id": "ep635",
+      "outcome": "unfinished",
+      "topic": "Cassini–Huygens (2000): on this day, the probe used Jupiter’s massive gravity to slingshot toward Saturn, capturing the most detailed photos of the gas giant ever taken",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
     },
     {
-      "id": "ep633",
+      "id": "ep636",
       "outcome": "unfinished",
-      "topic": "Plasma (physics) (1879): the Sun is not actually a ball of gas, but a superheated state of matter called plasma that conducts electricity",
+      "topic": "Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
@@ -462,70 +457,83 @@
   ],
   "spawned": [
     {
-      "id": "ep634",
-      "topic": "Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own",
-      "call_id": "fc-01MAG1TR9ZAC7STZGVZ9DBTZR7"
+      "id": "ep637",
+      "topic": "Rings of Saturn (1859): James Clerk Maxwell proved the rings aren't solid sheets, as gravity would shatter any solid ring into the billions of particles we see today",
+      "call_id": "fc-01MAGPG77MSS7KZA6Q0YNCNEP6"
     },
     {
-      "id": "ep635",
-      "topic": "Cassini–Huygens (2000): on this day, the probe used Jupiter’s massive gravity to slingshot toward Saturn, capturing the most detailed photos of the gas giant ever taken",
-      "call_id": "fc-01MAG1TRXHHV417WQGFDJY1MT8"
+      "id": "ep638",
+      "topic": "Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes",
+      "call_id": "fc-01MAGPG7RCBXG5S3PJ1M281YEP"
     },
     {
-      "id": "ep636",
-      "topic": "Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record",
-      "call_id": "fc-01MAG1TSH8ARS79XV51JWAF6GG"
+      "id": "ep639",
+      "topic": "Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million",
+      "call_id": "fc-01MAGPG87W7YB2T68A03Y84FD0"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep634",
-      "topic": "Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own",
-      "spawned_at": "2026-12-23T05:06:49+05:30"
+      "id": "ep637",
+      "topic": "Rings of Saturn (1859): James Clerk Maxwell proved the rings aren't solid sheets, as gravity would shatter any solid ring into the billions of particles we see today",
+      "spawned_at": "2026-12-23T11:08:04+05:30"
     },
     {
-      "id": "ep635",
-      "topic": "Cassini–Huygens (2000): on this day, the probe used Jupiter’s massive gravity to slingshot toward Saturn, capturing the most detailed photos of the gas giant ever taken",
-      "spawned_at": "2026-12-23T05:06:50+05:30"
+      "id": "ep638",
+      "topic": "Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes",
+      "spawned_at": "2026-12-23T11:08:05+05:30"
     },
     {
-      "id": "ep636",
-      "topic": "Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record",
-      "spawned_at": "2026-12-23T05:06:51+05:30"
+      "id": "ep639",
+      "topic": "Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million",
+      "spawned_at": "2026-12-23T11:08:05+05:30"
     }
   ],
   "published": [],
-  "live": 168,
+  "live": 169,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 12,
+    "calls": 28,
     "by_model": {
-      "gemini-3.5-flash-lite": 11,
-      "gemini-3-flash-preview": 1
+      "gemini-3.5-flash": 3,
+      "gemini-3-flash-preview": 2,
+      "gemini-3.1-flash-lite": 1,
+      "gemini-3.5-flash-lite": 16,
+      "gemini-3.7-flash": 2,
+      "gemini-3.8-flash": 2,
+      "gemini-3.6-flash": 1,
+      "gemini-flash-latest": 1
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3-flash-preview",
+      "gemini-3.5-flash",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "gemini-flash-latest"
+    ]
   },
   "renders": {
-    "modal": 2,
+    "modal": 5,
     "runner": 0
   },
   "daily_done": "2026-12-22",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 8.38,
+    "metered": 8.53,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 163,
+    "cloud": 162,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 19.62
+    "modal_credit_left": 19.47
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 40,
+  "open_topics": 37,
   "parked_topics": 37
 }

@@ -1,0 +1,227 @@
+id: ep635
+title: How NASA Slingshot Cassini to Saturn
+series: Mission Files
+format: v3
+description: To reach Saturn, navigators sent the massive nuclear-powered Cassini orbiter on an extreme planetary gravity-assist
+  route across the solar system.
+sources:
+- https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens
+- https://science.nasa.gov/mission/cassini/quick-facts/
+- https://www.space.com/5244-nasa-extends-cassini-probe-mission-saturn.html
+- https://en.wikipedia.org/wiki/Gravity_assist
+- https://sci.esa.int/web/cassini-huygens/-/47052-huygens
+- https://web.archive.org/web/20090425172653/http://planetary.org/explore/topics/cassini_huygens/tour.html#xm
+- https://www.nature.com/articles/s41550-023-02160-0
+hashtags:
+- '#space'
+- '#cassini'
+- '#saturn'
+tags:
+- cassini
+- saturn
+- jupiter
+- nasa
+- space exploration
+- gravity assist
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: NASA hurled a nuclear probe at Earth to reach Saturn.
+  emphasis:
+  - nuclear probe
+  - reach Saturn
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Cassini_proximals_overhead.jpg/1280px-Cassini_proximals_overhead.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Cassini proximals overhead.jpg
+      credit: NASA Jet Propulsion Laboratory
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Cassini_proximals_overhead.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.55
+    focus_y: 0.45
+    box:
+    - 0.18
+    - 0.08
+    - 0.68
+    - 0.94
+- text: The twenty-two-foot Cassini orbiter was way too heavy for a direct shot.
+  emphasis:
+  - twenty-two-foot
+  - too heavy
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Cassini-Huygens_is_installed_to_the_payload_adapter.jpg/1280px-Cassini-Huygens_is_installed_to_the_payload_adapter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Cassini-Huygens is installed to the payload adapter.jpg
+      credit: Unknown authorUnknown author
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Cassini-Huygens_is_installed_to_the_payload_adapter.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.45
+    box:
+    - 0.25
+    - 0.15
+    - 0.75
+    - 0.75
+    card:
+      kind: fact
+      big: 22 FEET
+      small: Cassini orbiter height
+- text: Navigators had to play planetary pinball across the solar system.
+  emphasis:
+  - planetary pinball
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/8/83/Space_probe_trajectory_example.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Space probe trajectory example.png
+      credit: Orion 8
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Space_probe_trajectory_example.png
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Cassini looped past Venus, then skimmed just 1,171 kilometers above Earth.
+  emphasis:
+  - 1,171 kilometers
+  - above Earth
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/3/3d/Released_to_Public_Earth_by_NASA_%28NASA%2C_GPN-2000-001437%29_%28241635550%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Released to Public Earth by NASA (NASA, GPN-2000-001437) (241635550).jpg
+      credit: pingnews.com
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Released_to_Public_Earth_by_NASA_(NASA,_GPN-2000-001437)_(241635550).jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.35
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 1,171 KM
+      small: Earth flyby altitude
+- text: Jupiter's crushing gravity whipped the massive spacecraft toward Saturn in 2000.
+  emphasis:
+  - crushing gravity
+  - Saturn
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Portrait_of_Jupiter_from_Cassini.jpg/1280px-Portrait_of_Jupiter_from_Cassini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Portrait of Jupiter from Cassini.jpg
+      credit: NASA/JPL/Space Science Institute
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Portrait_of_Jupiter_from_Cassini.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.42
+    focus_y: 0.5
+    box:
+    - 0.1
+    - 0.03
+    - 0.8
+    - 0.97
+    card:
+      kind: dateline
+      big: December 2000
+      small: Jupiter flyby
+- text: After seven years in transit, Cassini finally slipped into Saturn's orbit.
+  emphasis:
+  - seven years
+  - Saturn's orbit
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cassini_Saturn_Orbit_Insertion.tif/lossy-page1-3840px-Cassini_Saturn_Orbit_Insertion.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Cassini Saturn Orbit Insertion.tif
+      credit: NASA/JPL
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Cassini_Saturn_Orbit_Insertion.tif
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.45
+    focus_y: 0.45
+    box:
+    - 0.03
+    - 0.25
+    - 0.72
+    - 0.98
+    card:
+      kind: fact
+      big: 7 YEARS
+      small: Cruise to Saturn
+- text: That stolen momentum let it discover organic hydrogen cyanide erupting from Enceladus.
+  emphasis:
+  - hydrogen cyanide
+  - Enceladus
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Dramatic_plumes%2C_both_large_and_small%2C_spray_water_ice_out_from_many_locations_along_the_famed_tiger_stripes_near_the_south_pole_of_Saturn%E2%80%99s_moon_Enceladus_in_this_image_released_on_Feb_23_%28newly-found-organics-in-enceladus-plumes%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Dramatic plumes, both large and small, spray water ice out from many locations along the famed tiger stripes
+        near the south pole of Saturn’s moon Enceladus in this image released on Feb 23 (newly-found-organics-in-enceladus-plumes).jpg
+      credit: NASA/JPL-Caltech/Space Science Institute
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Dramatic_plumes,_both_large_and_small,_spray_water_ice_out_from_many_locations_along_the_famed_tiger_stripes_near_the_south_pole_of_Saturn%E2%80%99s_moon_Enceladus_in_this_image_released_on_Feb_23_(newly-found-organics-in-enceladus-plumes).jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.7
+    card:
+      kind: fact
+      big: CYANIDE
+      small: Organic plumes detected
+- text: None of it happens without diving right back toward Earth.
+  emphasis:
+  - diving right back
+  - Earth
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.55
+    focus_y: 0.45
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: GRAVITY PINBALL TO SATURN

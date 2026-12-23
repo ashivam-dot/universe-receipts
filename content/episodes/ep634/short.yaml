@@ -1,0 +1,204 @@
+id: ep634
+title: The Day the Universe Became Infinite
+series: Scale Breaker
+format: v3
+description: In 1924, Edwin Hubble proved that Andromeda was not a local gas cloud, but an entire galaxy millions of light-years
+  away.
+sources:
+- https://en.wikipedia.org/wiki/Andromeda_Galaxy
+- https://web.archive.org/web/20140604191905/http://www.nasa.gov/mission_pages/hubble/science/milky-way-collide.html
+- https://en.wikipedia.org/wiki/Edwin_Hubble
+- https://web.archive.org/web/20181116120359/http://www.astronomy.com/news/2005/11/first-direct-distance-to-andromeda
+- https://www.nature.com/articles/s41550-018-0533-x
+hashtags:
+- '#space'
+- '#andromeda'
+- '#astronomy'
+tags:
+- edwin hubble
+- andromeda galaxy
+- milky way
+- astronomy
+- space facts
+- cosmology
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Astronomers once believed our Milky Way was the entire universe.
+  emphasis:
+  - entire universe
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/ESO-VLT-Laser-phot-33a-07.jpg/3840px-ESO-VLT-Laser-phot-33a-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: ESO-VLT-Laser-phot-33a-07.jpg
+      credit: ESO/Y. Beletsky
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: They thought the faint Andromeda smudge was just local gas.
+  emphasis:
+  - local gas
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/e/ea/Die_Gartenlaube_%281892%29_b_879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Die Gartenlaube (1892) b 879.jpg
+      credit: various
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1892)_b_879.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Astronomer Edwin Hubble tracked pulsating variable stars inside it.
+  emphasis:
+  - Edwin Hubble
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Studio_portrait_photograph_of_Edwin_Powell_Hubble.JPG/1280px-Studio_portrait_photograph_of_Edwin_Powell_Hubble.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Studio portrait photograph of Edwin Powell Hubble.JPG
+      credit: Johan Hagemeyer
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Studio_portrait_photograph_of_Edwin_Powell_Hubble.JPG
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.4
+    box:
+    - 0.3
+    - 0.1
+    - 0.9
+    - 0.9
+- text: His calculations proved it sat 2.5 million light-years away.
+  emphasis:
+  - 2.5 million
+  sfx: whoosh
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 2.5 Million
+      small: light-years to Andromeda
+    motion: zoom_in
+- text: It wasn't a gas cloud, but an independent galaxy.
+  emphasis:
+  - independent galaxy
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/M31%2C_the_Andromeda_Galaxy%2C_Killarney_Provincial_Park_Observatory.jpg/3840px-M31%2C_the_Andromeda_Galaxy%2C_Killarney_Provincial_Park_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: M31, the Andromeda Galaxy, Killarney Provincial Park Observatory.jpg
+      credit: Brucewaters
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:M31,_the_Andromeda_Galaxy,_Killarney_Provincial_Park_Observatory.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Two billion years ago, Andromeda cannibalized another massive galaxy.
+  emphasis:
+  - cannibalized
+  sfx: riser
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/c/cb/Evidence_of_a_Galactic_Collision.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Evidence of a Galactic Collision.jpg
+      credit: NASA/JPL-Caltech/D. Block (Anglo American Cosmic Dust Lab, SA)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Evidence_of_a_Galactic_Collision.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 2 Billion Years
+      small: since major galactic merger
+- text: The dwarf satellite M32 is just its stripped remnant core.
+  emphasis:
+  - remnant core
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/d/dc/Messier_032_2MASS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Messier 032 2MASS.jpg
+      credit: Two Micron All Sky Survey (2MASS), a joint project of the University of Massachusetts and the Infrared Processing
+        and Analysis Center/California Institute of Technology, funded by the National Aeronau
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Messier_032_2MASS.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Even stranger, Andromeda is now hurtling straight toward us.
+  emphasis:
+  - straight toward us
+  sfx: whoosh
+  visual:
+    reuse: 7
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Gravity will eventually force both giant galaxies to merge.
+  emphasis:
+  - merge
+  visual:
+    source: url
+    url: https://live.staticflickr.com/8023/7309213060_d585413262_b.jpg
+    credit:
+      source: Nasa via Openverse
+      title: NASA's Hubble Shows Milky Way is Destined for Head-On Collision
+      credit: NASA Goddard Photo and Video
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/24662369@N07/7309213060
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Before that calculation, nobody knew other galaxies existed.
+  emphasis:
+  - existed
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: ONLY ONE GALAXY

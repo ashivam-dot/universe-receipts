@@ -11,9 +11,9 @@ Recompute daily and after each Short's 24- and 72-hour reviews, over Shorts with
 | Measure | Where it comes from | Channel median | Target |
 |---|---|---|---|
 | Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 50% | 70%+; under 60% rarely takes off |
-| Average percentage viewed | `analytics.averageViewPercentage` | 72.1% | 80%+ (loops can push it past 100%) |
-| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 127% | rising week over week |
-| Subscribers per 1,000 views | `subscribersGained` / `views` | 0.4 | 2+ |
+| Average percentage viewed | `analytics.averageViewPercentage` | 72.2% | 80%+ (loops can push it past 100%) |
+| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 128% | rising week over week |
+| Subscribers per 1,000 views | `subscribersGained` / `views` | 0.8 | 2+ |
 | Likes per 100 views | `likes` / `views` | 1.9 | 4+ |
 
 ## Rules we've proven
@@ -25,25 +25,25 @@ also copy it into `strategy/SCRIPT-RULES.md`, then cite the evidence here. (Cons
 each promoted on two Shorts; their evidence is kept below.)
 
 - Open with a high-stakes question, active crisis, or cosmic paradox within the first 3 seconds to maximize distribution. Evidence: ep346, ep356, ep380, ep378 (median early_reach 1655.5) vs ep365, ep387, ep412, ep413 (median 579.0).
-- No jargon, catalog names, or technical specifications in the first half; replace with one familiar physical comparison to prevent reach stalls. Evidence: ep600, ep414, ep409, ep475 (median early_reach 147.5) vs ep603, ep581, ep589, ep483 (median 1131.5).
-- Front-load human social proof or 'you' perspective immediately in the script to boost distribution reach. Evidence: ep260, ep265, ep356, ep360, ep442 (median early_reach 1273.0) vs ep345, ep347, ep355, ep367, ep409 (median 660.0).
-- Anchor hooks with authority institutions (NASA, Apollo) or named historical missions to improve distribution. Evidence: ep137, ep262, ep265, ep352, ep356 (median early_reach 1375.0) vs ep186, ep185, ep197, ep172 (median 711.0).
-- Start hooks with immediate sensory action or physical catastrophe rather than abstract numeric ratios or mission counters to maximize engaged share. Evidence: ep544, ep510, ep516, ep491 (median ES 54.1%) vs ep417, ep475, ep451, ep460 (median ES 40.6%).
 - Replace resolving factual endings or verbatim hook recaps with an unfinished syntactical fragment or open setup phrase to drive seamless loops. Evidence: ep072, ep201, ep262, ep268, ep380, ep387, ep487, ep482, ep491 (median AVP 95.2%) vs ep535, ep580, ep579, ep480, ep589, ep592 (median AVP 68.6%).
-- End right after the climax: no aftermath subplot or redundant summary to avoid retention drops. Evidence: ep165, ep266, ep346, ep347, ep352, ep355 (median AVP 80.5%) vs ep186, ep172, ep195, ep197, ep221, ep254 (median 66.4%).
 - End scripts with an open friction line, debate prompt, or unresolved dilemma to stimulate likes and interaction. Evidence: ep351, ep356, ep357, ep369, ep451, ep515, ep529 (median likes/100 2.51) vs ep380, ep387, ep488, ep429, ep417, ep440 (median 1.55).
 - Immediately deliver on the hook's specific promise in beat 2 instead of inserting generic setup sentences to prevent early reach stalls. Evidence: ep434, ep519, ep535, ep580, ep600 (median early_reach 642.0) vs ep409, ep414, ep460, ep475 (median 112.5).
+- End right after the climax: no aftermath subplot or redundant summary to avoid retention drops. Evidence: ep165, ep266, ep346, ep347, ep352, ep355 (median AVP 80.5%) vs ep186, ep172, ep195, ep197, ep221, ep254 (median 66.4%).
+- Start hooks with immediate sensory action or physical catastrophe rather than abstract numeric ratios or mission counters to maximize engaged share. Evidence: ep544, ep510, ep516, ep491 (median ES 54.1%) vs ep417, ep475, ep451, ep460 (median ES 40.6%).
+- Front-load human social proof or 'you' perspective immediately in the script to boost distribution reach. Evidence: ep260, ep265, ep356, ep360, ep442 (median early_reach 1273.0) vs ep345, ep347, ep355, ep367, ep409 (median 660.0).
+- Anchor hooks with authority institutions (NASA, Apollo) or named historical missions to improve distribution. Evidence: ep137, ep262, ep265, ep352, ep356 (median early_reach 1375.0) vs ep186, ep185, ep197, ep172 (median 711.0).
+- No jargon, catalog names, or technical specifications in the first half; replace with one familiar physical comparison to prevent reach stalls. Evidence: ep600, ep414, ep409, ep475 (median early_reach 147.5) vs ep603, ep581, ep589, ep483 (median 1131.5).
 
 ## Hypotheses to test (from research, not yet our data)
 
 At most 8. Each is tested against the current rules on comparable Shorts before it becomes a rule.
 
-- Replace mission logs and navigational logistics with tangible physical and scientific discovery payoffs to sustain sentiment and interaction.
-- Replace resolving factual endings with a debate prompt or paradox to arrest end-retention drops and provoke comments.
-- Lead with startling physical contrasts in the hook rather than static mission statements to boost early engaged share.
-- Eliminate mid-script narrative backtracking and historical side-trivia in favor of continuous physical escalation toward the climax.
-- Frame opening hooks around personal jeopardy or active conflict rather than passive observation to accelerate early reach velocity.
-- Replace passive historical beats in mid-script with an active, relatable dilemma to convert retention into engagement.
+- Replace mid-script catalog of technical facts or timeline milestones with continuous, direct physical escalation to sustain retention.
+- Replace factual recaps at the end with a circular bridge that returns to the opening hook’s core conflict to force a rewatch.
+- Eliminate mid-script historical tangents that do not serve the primary narrative climax to prevent viewer drop-off.
+- Replace passive mission logs in mid-script with a single high-tension personal or scientific realization.
+- Frame opening hooks as an immediate contradiction or paradox rather than a passive observation to boost early engagement.
+- Replace dry summary endings with an forward-looking threat or emotional peak to provoke interaction.
 
 ## Scoreboard
 
@@ -52,7 +52,6 @@ contradiction.
 
 | Short | Series | Hook style | Observed 24-30h views | Engaged share | Avg % viewed | Watching at 10% | Subs gained | Likely reason |
 |---|---|---|---|---|---|---|---|---|
-| ep414 | Mission Files | statement, record | 160 | 44% | 87.8% | 139% | 0 | – |
 | ep409 | Scale Breaker | statement, scale_ladder | 135 | 49% | 57.6% | 112% | 0 | – |
 | ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 94.4% | 144% | 4 | – |
 | ep429 | Mission Files | statement, mystery | 995 | 49% | 75.4% | 124% | 0 | – |
@@ -63,7 +62,7 @@ contradiction.
 | ep512 | Mission Files | statement, mystery | 110 | 49% | 75.0% | 120% | 0 | – |
 | ep450 | Scale Breaker | statement, mystery | 10 | 50% | 59.2% | – | 0 | – |
 | ep451 | The Universe Is Terrifying | statement, mystery | 1012 | 42% | 73.4% | 116% | 0 | – |
-| ep495 | Space Got Weird | statement, story | 1130 | 45% | 66.8% | 111% | 0 | – |
+| ep495 | Space Got Weird | statement, story | 1130 | 45% | 66.7% | 111% | 0 | – |
 | ep457 | Space Got Weird | contradiction, myth_vs_fact | 1464 | 49% | 92.2% | 126% | 0 | – |
 | ep466 | The Universe Is Terrifying | statement, mystery | 844 | 44% | 89.0% | 135% | 2 | – |
 | ep468 | Space Myths, Busted | statement, mystery | 1251 | 46% | 87.3% | 133% | 0 | – |
@@ -91,16 +90,17 @@ contradiction.
 | ep588 | Mission Files | contradiction, mystery | 1064 | 57% | 93.3% | 153% | 1 | – |
 | ep565 | Mission Files | statement, mystery | 848 | 42% | 87.0% | 136% | 1 | – |
 | ep483 | The Universe Is Terrifying | statement, mystery | 1053 | 51% | 94.3% | 144% | 4 | – |
-| ep535 | Mission Files | statement, scale_ladder | 1206 | 52% | 54.7% | 112% | 0 | Strong hook reach but pacing died on a technical analogy; rewatch failed due to a non-looping ending. |
-| ep600 | Scale Breaker | statement, scale_ladder | 364 | 47% | 93.5% | 155% | 1 | Pacing killed by technical catalog specs early; visuals and a strong seamless loop drove massive rewatch despite low reach. |
-| ep592 | Space Myths, Busted | statement, record | 1208 | 50% | 65.7% | 117% | 1 | Blunt mystery hook drove engagement, but pacing failed late on a redundant recap ending that choked the loop. |
-| ep584 | The Universe Is Terrifying | statement, mystery | 929 | 48% | 72.2% | 128% | 1 | Topic reach held, but retention bled through technical exposition; lack of a final threat beat resulted in low likes. |
-| ep580 | Mission Files | statement, myth_vs_fact | 642 | 48% | 71.3% | 126% | 1 | Strong hook hold, but pacing stalled on a list of technical mishaps; recap ending failed to drive rewatches. |
-| ep579 | Mission Files | statement, myth_vs_fact | 1442 | 50% | 72.0% | 119% | 0 | High-interest topic reached a large audience, but retention cratered on dry mission logs and a verbatim recap ending. |
-| ep480 | Scale Breaker | statement, story | 950 | 56% | 83.8% | 139% | 1 | High-concept visuals earned likes, but pacing suffered from mid-script fact overload and a literal recap ending. |
-| ep589 | Space Myths, Busted | statement, mystery | 1149 | 55% | 133.3% | 184% | 0 | Exceptionally high resonance and likes, but hook hold was average and retention dropped on a vague conclusion. |
-| ep581 | Mission Files | statement, scale_ladder | 1114 | 53% | 70.9% | 123% | 0 | Exceptional late retention from solid pacing, but the hook conversion failed to capture scrollers due to slow setup. |
-| ep603 | Mission Files | statement, story | 1319 | 46% | 93.9% | 147% | 0 | Mystery premise drove high reach, but the abrupt ending without a scientific payoff or prompt resulted in zero comments. |
+| ep535 | Mission Files | statement, scale_ladder | 1206 | 52% | 54.7% | 112% | 0 | – |
+| ep600 | Scale Breaker | statement, scale_ladder | 364 | 47% | 93.5% | 155% | 1 | Looping setup strong, but mid-script jargon stalled engagement. |
+| ep592 | Space Myths, Busted | statement, record | 1208 | 50% | 65.8% | 117% | 1 | Strong hook-to-retention, but historical tangents caused late-stage drop. |
+| ep584 | The Universe Is Terrifying | statement, mystery | 929 | 48% | 72.2% | 128% | 1 | High feed share but suffered from poor end-retention and low like-conversion. |
+| ep580 | Mission Files | statement, myth_vs_fact | 642 | 48% | 71.3% | 126% | 1 | Good initial hold but mid-script list of failures caused viewer fatigue. |
+| ep579 | Mission Files | statement, myth_vs_fact | 1442 | 50% | 72.0% | 119% | 0 | Strong midpoint hold, but dry mission log detours hurt final retention. |
+| ep480 | Scale Breaker | statement, story | 950 | 56% | 83.8% | 139% | 1 | High-concept hook worked well, but mid-script fact overload killed late retention. |
+| ep589 | Space Myths, Busted | statement, mystery | 1149 | 55% | 132.9% | 184% | 0 | High resonance and likes, but failed to sustain late-video retention. |
+| ep581 | Mission Files | statement, scale_ladder | 1114 | 53% | 71.0% | 123% | 0 | Excellent late-retention and rewatch, but poor hook-conversion limited total reach. |
+| ep603 | Mission Files | statement, story | 1319 | 46% | 91.7% | 142% | 1 | Strong hook, but secondary historical details led to significant drop-off. |
+| ep606 | Mission Files | statement, record | 876 | – | – | – | – | High-stakes premise but lacked emotional payoff for likes and rewatches. |
 
 ## Log
 
@@ -339,3 +339,4 @@ contradiction.
 - 2026-12-21: Updated reviews through ep603, reinforcing that mid-script trivia tangents and verbatim hook restatements consistently depress retention and audience engagement.
 - 2026-12-22: Logged diagnoses for ep535-ep603, reinforced hypotheses on mid-script tangents and circular loops, and updated 10-Short baseline medians.
 - 2026-12-22: Promoted tech-spec restrictions to Rule 2 and consolidated looping rules to Rule 6 following widespread retention drops in recap endings.
+- 2026-12-23: Tightened focus today: moving away from historical data-dumping towards narrative tension, prioritizing loop-friendly open endings and cutting mid-script jargon to stabilize retention.
