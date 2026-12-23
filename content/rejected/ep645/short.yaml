@@ -1,0 +1,196 @@
+id: ep645
+title: When the U.S. Built a Ring Around Earth
+series: Space Got Weird
+format: v3
+description: During the Cold War, the U.S. military launched nearly 500 million copper needles to build a synthetic ring around
+  Earth.
+sources:
+- https://en.wikipedia.org/wiki/Project_West_Ford
+- https://web.archive.org/web/20181107122231/https://www.wired.com/2013/08/project-west-ford/
+- http://www.damninteresting.com/?p=516
+hashtags:
+- '#space'
+- '#spacefriction'
+- '#coldwar'
+tags:
+- project west ford
+- project needles
+- space debris
+- cold war space
+- orbital ring
+- lincoln laboratory
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: The U.S. military tried to give Earth a ring.
+  emphasis:
+  - military
+  - ring
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Debris-GEO1280.jpg/960px-Debris-GEO1280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Debris-GEO1280.jpg
+      credit: NASA image
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Debris-GEO1280.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It began with a needle under one inch long.
+  emphasis:
+  - needle
+  - one inch
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 1.8 cm
+      small: Needle length
+    motion: zoom_in
+- text: Engineers packed twenty kilograms of needles onto a spacecraft.
+  emphasis:
+  - twenty kilograms
+  - spacecraft
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 20 kg
+      small: Needle payload
+    motion: zoom_in
+- text: Nearly 500 million needles deployed into orbit in 1963.
+  emphasis:
+  - 500 million
+  - orbit
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Atlas_Agena_with_Mariner_1.jpg/1920px-Atlas_Agena_with_Mariner_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Atlas Agena with Mariner 1.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Atlas_Agena_with_Mariner_1.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 500 million
+      small: Copper dipoles
+- text: They spread thousands of kilometers into a reflective belt.
+  emphasis:
+  - thousands of kilometers
+  - reflective belt
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Debris_cloud_stages.png/1280px-Debris_cloud_stages.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Debris cloud stages.png
+      credit: SierraNevata
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Debris_cloud_stages.png
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The plan bounced military radio signals across the ocean.
+  emphasis:
+  - military radio
+  - across the ocean
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Millstone_Hill_Radar_-_Haystack_Observatory_-_DSC04019.JPG/1920px-Millstone_Hill_Radar_-_Haystack_Observatory_-_DSC04019.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Millstone Hill Radar - Haystack Observatory - DSC04019.JPG
+      credit: Daderot
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Millstone_Hill_Radar_-_Haystack_Observatory_-_DSC04019.JPG
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Voice signals traveled from California to Massachusetts.
+  emphasis:
+  - Voice signals
+  - California to Massachusetts
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Westford_Radio_Telescope_-_Haystack_Observatory_-_DSC03999.JPG/3840px-Westford_Radio_Telescope_-_Haystack_Observatory_-_DSC03999.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Westford Radio Telescope - Haystack Observatory - DSC03999.JPG
+      credit: Daderot
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Westford_Radio_Telescope_-_Haystack_Observatory_-_DSC03999.JPG
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: Voice link
+      small: Coast to coast
+- text: Astronomers protested, and Pravda accused America of dirtying space.
+  emphasis:
+  - protested
+  - dirtying space
+  sfx: riser
+  visual:
+    source: card
+    card:
+      kind: quote
+      big: U.S.A. Dirties Space
+      small: Pravda headline
+    motion: zoom_in
+- text: Dozens of needle clumps remain trapped in orbit.
+  emphasis:
+  - needle clumps
+  - in orbit
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    reuse: 7
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: That floating junk is all that remains of Earth's ring.
+  emphasis:
+  - floating junk
+  - Earth's ring
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: 500 MILLION METAL NEEDLES

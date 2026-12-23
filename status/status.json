@@ -1,144 +1,126 @@
 {
-  "updated_at": "2026-12-23T23:08:36+05:30",
-  "day": 83,
+  "updated_at": "2026-12-24T05:07:38+05:30",
+  "day": 84,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MAHZH4MY8FB9EV885B8ZRG2R",
+    "id": "ta-01MAJM48533RCX73TT5CG8WNHR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-23T23:05:26+05:30",
-    "started_at_utc": "2026-12-23T17:35:26+00:00",
-    "seconds": 190
+    "started_at": "2026-12-24T05:05:23+05:30",
+    "started_at_utc": "2026-12-23T23:35:23+00:00",
+    "seconds": 135
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 3.3
+      "seconds": 2.6
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "171 posts",
-      "seconds": 1.8
+      "detail": "175 posts",
+      "seconds": 1.2
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 6.3
+      "seconds": 10.2
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.7
+      "seconds": 0.6
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 3.8
+      "seconds": 3.9
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep625 ready; ep627 ready; ep628 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep629 rejected (low scores: payoff, visuals; 2 frame problems); ep630 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep631 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini",
-      "seconds": 69.7
+      "detail": "ep638 unfinished (RuntimeError: ep638: every take said things that aren't in the script); ep644 unfinished (RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10); ep645 rejected (low scores: visuals); ep646 rejected (research: only 0 claims have two different sites)",
+      "seconds": 19.0
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.3
+      "seconds": 0.2
+    },
+    {
+      "name": "preflight ep599",
+      "ok": true,
+      "detail": "video downloads whole (16 MB in 1 s)",
+      "seconds": 1.3
     },
     {
       "name": "preflight ep614",
       "ok": true,
-      "detail": "video downloads whole (13 MB in 1 s)",
-      "seconds": 1.9
+      "detail": "video still hosted",
+      "seconds": 0.5
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 17.2
-    },
-    {
-      "name": "schedule ep625",
-      "ok": true,
-      "detail": "2026-12-27T19:00:00-05:00",
-      "seconds": 1.2
-    },
-    {
-      "name": "schedule ep627",
-      "ok": true,
-      "detail": "2026-12-28T19:00:00-05:00",
-      "seconds": 1.2
-    },
-    {
-      "name": "schedule ep635",
-      "ok": true,
-      "detail": "2026-12-30T19:00:00-05:00",
-      "seconds": 0.8
-    },
-    {
-      "name": "schedule ep599",
-      "ok": true,
-      "detail": "2026-12-23T19:00:00-05:00",
-      "seconds": 0.7
+      "seconds": 12.8
     },
     {
       "name": "schedule ep620",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep620: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep638",
-      "ok": true,
-      "detail": "Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes",
-      "seconds": 2.4
+      "seconds": 0.4
     },
     {
       "name": "start ep644",
       "ok": true,
       "detail": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
-      "seconds": 1.4
+      "seconds": 3.1
     },
     {
-      "name": "start ep645",
+      "name": "start ep647",
       "ok": true,
-      "detail": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
-      "seconds": 2.4
+      "detail": "Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth",
+      "seconds": 1.6
     },
     {
-      "name": "start ep646",
+      "name": "start ep648",
       "ok": true,
-      "detail": "Canopus (1964): used by NASA as a cosmic lighthouse to navigate deep space, though early missions were nearly derailed by mistaking floating paint flakes for the star",
-      "seconds": 1.3
+      "detail": "Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy",
+      "seconds": 0.9
+    },
+    {
+      "name": "start ep649",
+      "ok": true,
+      "detail": "Asteroseismology (1960): the study of acoustic oscillations that turn every star in the sky into a giant, singing musical instrument",
+      "seconds": 1.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 13.1
+      "seconds": 12.6
     },
     {
       "name": "schedule ep620",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep620: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.6
+      "seconds": 0.4
     }
   ],
   "errors": [
@@ -147,14 +129,6 @@
   ],
   "owner_action": [],
   "notes": [
-    "ep628 stopped on Gemini's free quota; it resumes in a later run",
-    "ep630 stopped on Gemini's free quota; it resumes in a later run",
-    "ep631 stopped on Gemini's free quota; it resumes in a later run",
-    "ep634 stopped on Gemini's free quota; it resumes in a later run",
-    "ep636 stopped on Gemini's free quota; it resumes in a later run",
-    "ep639 stopped on Gemini's free quota; it resumes in a later run",
-    "ep641 stopped on Gemini's free quota; it resumes in a later run",
-    "ep642 stopped on Gemini's free quota; it resumes in a later run",
     "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset"
   ],
   "inventory": {
@@ -173,10 +147,10 @@
       "ep642"
     ],
     "remote": [
-      "ep638",
       "ep644",
-      "ep645",
-      "ep646"
+      "ep647",
+      "ep648",
+      "ep649"
     ]
   },
   "queue": [
@@ -503,274 +477,114 @@
   ],
   "made": [
     {
-      "id": "ep625",
-      "outcome": "ready",
-      "topic": "Allan Hills 84001 (1984): on Dec 27, scientists found a meteorite from Mars in Antarctica that later launched a global debate over alien microfossils",
-      "title": "The Mars Rock That Reached the White House",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798026487/universereceipts/ep625-6a12b10f.mp4"
-    },
-    {
-      "id": "ep627",
-      "outcome": "ready",
-      "topic": "Neptune (1612): on Dec 28, Galileo recorded Neptune in his notebook, but mistook the distant planet for a faint star",
-      "title": "Galileo's Lost Planet",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 5,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798026854/universereceipts/ep627-52f3d1cd.mp4"
-    },
-    {
-      "id": "ep628",
-      "outcome": "unfinished",
-      "topic": "Apollo 13 (1970): the crew only survived because they were on a 'free-return' path that used the Moon's gravity as a slingshot to hurl them back toward Earth",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep629",
-      "outcome": "rejected",
-      "topic": "Mars (1976): the planet isn't actually red; a simple scratch on its surface reveals that Martian rocks are actually grey",
-      "reason": "low scores: payoff, visuals; 2 frame problems"
-    },
-    {
-      "id": "ep630",
-      "outcome": "unfinished",
-      "topic": "Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep631",
-      "outcome": "unfinished",
-      "topic": "Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep633",
-      "outcome": "ready",
-      "topic": "Plasma (physics) (1879): the Sun is not actually a ball of gas, but a superheated state of matter called plasma that conducts electricity",
-      "title": "Why the Sun Is Not Made of Gas",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 5,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798026938/universereceipts/ep633-b0ea0e5f.mp4"
-    },
-    {
-      "id": "ep634",
-      "outcome": "unfinished",
-      "topic": "Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep635",
-      "outcome": "ready",
-      "topic": "Cassini–Huygens (2000): on this day, the probe used Jupiter’s massive gravity to slingshot toward Saturn, capturing the most detailed photos of the gas giant ever taken",
-      "title": "How NASA Slingshot Cassini to Saturn",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 5,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798026808/universereceipts/ep635-8c81f238.mp4"
-    },
-    {
-      "id": "ep636",
-      "outcome": "unfinished",
-      "topic": "Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep637",
-      "outcome": "ready",
-      "topic": "Rings of Saturn (1859): James Clerk Maxwell proved the rings aren't solid sheets, as gravity would shatter any solid ring into the billions of particles we see today",
-      "title": "How Maxwell Cracked Saturn's Rings",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798026557/universereceipts/ep637-8d103f81.mp4"
-    },
-    {
       "id": "ep638",
       "outcome": "unfinished",
       "topic": "Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes",
+      "reason": "RuntimeError: ep638: every take said things that aren't in the script",
+      "quota": false,
+      "overloaded": false
+    },
+    {
+      "id": "ep644",
+      "outcome": "unfinished",
+      "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
       "reason": "RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10",
       "quota": false,
       "overloaded": false
     },
     {
-      "id": "ep639",
-      "outcome": "unfinished",
-      "topic": "Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep640",
+      "id": "ep645",
       "outcome": "rejected",
-      "topic": "Winter solstice (1672): the shortest day of the year does not have the earliest sunset",
-      "reason": "research: The provided sources detail the Basilica of San Petronio and Cassini's 1655 meridian line, but contain no information explaining the astronomical phenomenon of why the winter solstice does not coincide with the earliest sunset, making it impossible to produce 10 multi-sourced claims for the topic."
+      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
+      "reason": "low scores: visuals"
     },
     {
-      "id": "ep641",
-      "outcome": "unfinished",
-      "topic": "Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep642",
-      "outcome": "unfinished",
-      "topic": "Michael Collins (astronaut) (1969): while orbiting behind the far side of the Moon alone, he became the most isolated human in history",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep643",
-      "outcome": "ready",
-      "topic": "Nereid (moon) (1989): Neptune's moon has such an elongated orbit that its distance from the planet swings by over five million miles every single loop",
-      "title": "The Neptune Moon That Massively Breaks the Rules",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 5,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798027076/universereceipts/ep643-06367210.mp4"
+      "id": "ep646",
+      "outcome": "rejected",
+      "topic": "Canopus (1964): used by NASA as a cosmic lighthouse to navigate deep space, though early missions were nearly derailed by mistaking floating paint flakes for the star",
+      "reason": "research: only 0 claims have two different sites"
     }
   ],
   "spawned": [
     {
-      "id": "ep638",
-      "topic": "Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes",
-      "call_id": "fc-01MAHZPS2FDFH06NR59TWK2ABD"
-    },
-    {
       "id": "ep644",
       "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
-      "call_id": "fc-01MAHZPTDVFJ6DSV2VHVQ6GWWS"
+      "call_id": "fc-01MAJM87238KT8ASVVGBF60J8K"
     },
     {
-      "id": "ep645",
-      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
-      "call_id": "fc-01MAHZPWSAJJF9QVKK8MYWT9CK"
+      "id": "ep647",
+      "topic": "Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth",
+      "call_id": "fc-01MAJM88KKMHFJZA821T9QAH99"
     },
     {
-      "id": "ep646",
-      "topic": "Canopus (1964): used by NASA as a cosmic lighthouse to navigate deep space, though early missions were nearly derailed by mistaking floating paint flakes for the star",
-      "call_id": "fc-01MAHZPY2HTYZP4MPH768502FT"
+      "id": "ep648",
+      "topic": "Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy",
+      "call_id": "fc-01MAJM89EBGQT4Q9JRJF61VGA9"
+    },
+    {
+      "id": "ep649",
+      "topic": "Asteroseismology (1960): the study of acoustic oscillations that turn every star in the sky into a giant, singing musical instrument",
+      "call_id": "fc-01MAJM8B0P11E172N1SB4DKPHC"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep638",
-      "topic": "Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes",
-      "spawned_at": "2026-12-23T23:08:11+05:30"
-    },
-    {
       "id": "ep644",
       "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
-      "spawned_at": "2026-12-23T23:08:12+05:30"
+      "spawned_at": "2026-12-24T05:07:14+05:30"
     },
     {
-      "id": "ep645",
-      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
-      "spawned_at": "2026-12-23T23:08:15+05:30"
+      "id": "ep647",
+      "topic": "Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth",
+      "spawned_at": "2026-12-24T05:07:15+05:30"
     },
     {
-      "id": "ep646",
-      "topic": "Canopus (1964): used by NASA as a cosmic lighthouse to navigate deep space, though early missions were nearly derailed by mistaking floating paint flakes for the star",
-      "spawned_at": "2026-12-23T23:08:16+05:30"
+      "id": "ep648",
+      "topic": "Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy",
+      "spawned_at": "2026-12-24T05:07:16+05:30"
+    },
+    {
+      "id": "ep649",
+      "topic": "Asteroseismology (1960): the study of acoustic oscillations that turn every star in the sky into a giant, singing musical instrument",
+      "spawned_at": "2026-12-24T05:07:18+05:30"
     }
   ],
-  "published": [
-    {
-      "id": "ep625",
-      "title": "The Mars Rock That Reached the White House",
-      "due_at": "2026-12-27T19:00:00-05:00"
-    },
-    {
-      "id": "ep627",
-      "title": "Galileo's Lost Planet",
-      "due_at": "2026-12-28T19:00:00-05:00"
-    },
-    {
-      "id": "ep635",
-      "title": "How NASA Slingshot Cassini to Saturn",
-      "due_at": "2026-12-30T19:00:00-05:00"
-    },
-    {
-      "id": "ep599",
-      "title": "The Most Crowded Neighborhood in Space",
-      "due_at": "2026-12-23T19:00:00-05:00"
-    }
-  ],
+  "published": [],
   "live": 169,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 57,
+    "calls": 15,
     "by_model": {
-      "gemini-3.6-flash": 9,
-      "gemini-3-flash-preview": 28,
-      "gemini-3.7-flash": 4,
-      "gemini-3.5-flash-lite": 14,
-      "gemini-3.8-flash": 2
+      "gemini-3.6-flash": 3,
+      "gemini-3.5-flash-lite": 6,
+      "gemini-3.8-flash": 1,
+      "gemini-3.7-flash": 1,
+      "gemini-3.5-flash": 1,
+      "gemini-3-flash-preview": 3
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 30,
+    "modal": 3,
     "runner": 0
   },
   "daily_done": "2026-12-23",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 9.4,
+    "metered": 9.54,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 155,
+    "cloud": 153,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 18.6
+    "modal_credit_left": 18.46
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 35,
-  "parked_topics": 35
+  "open_topics": 34,
+  "parked_topics": 34
 }
