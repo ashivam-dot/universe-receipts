@@ -106,7 +106,7 @@ unexplained, not alien.
 | 2026-12-01 | Dimorphos (2022): the DART impact didn't just leave a crater—it likely reshaped the entire moonlet like a bag of loose marbles — done (ep612) | Space Got Weird | NASA's APOD featured high-resolution images of the impact's global reshaping effect today. |
 | 2026-12-01 | Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through — dropped (ep615) | Space Myths, Busted | The cluster is trending following yesterday's APOD of a rare Supermoon-Pleiades conjunction. |
 | 2026-12-02 | Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle — done (ep619) | Space Myths, Busted | Follow-up to ep468, which broke out (1,104 views in 9 h, 3.9x the median) |
-| 2026-12-02 | Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built — making (ep644) | Space Myths, Busted | Follow-up to ep468, which broke out (1,104 views in 9 h, 3.9x the median) |
+| 2026-12-02 | Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built — dropped (ep644) | Space Myths, Busted | Follow-up to ep468, which broke out (1,104 views in 9 h, 3.9x the median) |
 | 2026-12-03 | STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed — parked (ep571) | Mission Files | Follow-up to ep510, which broke out (1,241 views in 12 h, 5.2x the median) |
 | 2026-12-03 | COSTAR (1993): to fix the blurry vision of the Hubble Space Telescope, NASA installed a device containing ten tiny, high-precision mirrors that acted like a pair of prescription glasses — parked (ep570) | Mission Files | Follow-up to ep510, which broke out (1,241 views in 12 h, 5.2x the median) |
 | 2026-12-03 | Abell 35 (1966): a ghostly planetary nebula that is being physically abandoned by its own star — dropped (ep569) | Space Got Weird | Featured in NASA's APOD for December 2, 2026, highlighting its bizarre star-nebula separation. |
@@ -128,6 +128,7 @@ unexplained, not alien.
 | 2026-12-22 | Lunar Reconnaissance Orbiter (2009): a mission that hacked the Moon's gravity to fly for decades on a single tank of fuel — making (ep650) | Mission Files | NASA just revealed the mission extended its life by decades by using gravity instead of thrusters to steer. |
 | 2026-12-22 | Asteroseismology (1960): the study of acoustic oscillations that turn every star in the sky into a giant, singing musical instrument — dropped (ep649) | Space Got Weird | Trending via NASA's Astronomy Picture of the Day featuring the 'songs' of stars revealed by new Gaia data. |
 | 2026-12-23 | Winter solstice (1672): the shortest day of the year does not have the earliest sunset — dropped (ep640) | Space Myths, Busted | Trending on Wikipedia with over 69,000 views around the December solstice. |
+| 2026-12-24 | NGC 2264 (1784): a cluster of newborn stars whose X-ray emissions form a glowing cosmic Christmas tree | Space Got Weird | Featured on NASA APOD for the holiday season. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -153,6 +154,7 @@ unexplained, not alien.
 | Feb 8 | Allende meteorite (1969): on Feb 8, a massive fireball exploded over Mexico, scattering rocks containing stardust older than our own Sun | Scale Breaker |
 | Feb 11 | First observation of gravitational waves (2016): on this day, scientists announced the detection of ripples in spacetime from two colliding black holes | Mission Files |
 | Feb 12 | NEAR Shoemaker (2001): on this day, a spacecraft designed only to orbit an asteroid made a surprise landing and survived | Mission Files |
+| Feb 17 | Vanguard 2 (1959): on Feb 17, humanity launched its very first weather satellite into orbit, though unstable satellite wobble blurred most of its early climate photos | Mission Files |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
 | Dec 3 | Mars Polar Lander (1999): NASA lost contact with the probe during descent after a sensor mistakenly triggered engine shutdown early — done (ep515) | Mission Files |
 | Dec 4 | Mars Pathfinder (1996): on this day, NASA launched a mission that used giant airbags to bounce across the Martian surface like a ball — done (ep516) | Mission Files |
@@ -281,6 +283,7 @@ unexplained, not alien.
 - Supermassive black hole (2024): the supermassive black hole at the center of the Milky Way is spinning so fast it warps space into a cosmic funnel — done (ep573)
 - Voyager 1 (2012): as the probe entered interstellar space, it detected an eerie, low-frequency hum vibrating through deep space plasma — done (ep466)
 - Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph — done (ep584)
+- Rings of Saturn (2018): Cassini revealed that Saturn's rings are actively draining into the planet through a magnetic rain of ice, destined to vanish completely in under 300 million years — making (ep651)
 
 ### Scale Breaker
 
@@ -456,6 +459,7 @@ unexplained, not alien.
 - Apollo 11 (1969): upon returning to Earth, Neil Armstrong and Buzz Aldrin had to fill out a signed US Customs declaration form listing 'moon rocks and dust' at Honolulu airport — dropped (ep609)
 - International Space Station (2019): a dozen bottles of French Bordeaux were aged in orbit for a year to see how weightlessness affects the taste of wine — dropped (ep632)
 - Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record — making (ep636)
+- International Space Station (2008): NASA installed an advanced life support recycling system that converts 93 percent of all astronaut sweat and urine back into drinkable water — making (ep652)
 
 ### Near Misses
 

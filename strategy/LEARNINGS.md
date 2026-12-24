@@ -14,7 +14,7 @@ Recompute daily and after each Short's 24- and 72-hour reviews, over Shorts with
 | Average percentage viewed | `analytics.averageViewPercentage` | 72.0% | 80%+ (loops can push it past 100%) |
 | Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 126% | rising week over week |
 | Subscribers per 1,000 views | `subscribersGained` / `views` | 0.7 | 2+ |
-| Likes per 100 views | `likes` / `views` | 1.7 | 4+ |
+| Likes per 100 views | `likes` / `views` | 1.6 | 4+ |
 
 ## Rules we've proven
 
@@ -91,16 +91,16 @@ contradiction.
 | ep483 | The Universe Is Terrifying | statement, mystery | 1053 | 51% | 94.3% | 144% | 4 | – |
 | ep535 | Mission Files | statement, scale_ladder | 1206 | 52% | 54.7% | 112% | 0 | – |
 | ep600 | Scale Breaker | statement, scale_ladder | 364 | 47% | 93.5% | 155% | 1 | – |
-| ep592 | Space Myths, Busted | statement, record | 1208 | 50% | 65.8% | 117% | 1 | Blunt statement hook drove 0.504 engaged share, but mid-script historical tangent and redundant recap loop dropped late retention. |
-| ep584 | The Universe Is Terrifying | statement, mystery | 929 | 48% | 72.2% | 128% | 1 | Strong premise held 0.972 feed share, but technical exposition and circular summary ending dropped end retention and likes (1.4/100). |
-| ep580 | Mission Files | statement, myth_vs_fact | 642 | 48% | 71.3% | 126% | 1 | High early hold from hook, but mid-script failure catalog stalled momentum and recap loop reduced rewatch value; early_reach 642 at 24.0h vs median 1032.0. |
-| ep579 | Mission Files | statement, myth_vs_fact | 1442 | 50% | 72.0% | 119% | 0 | Conflict hook drove high early reach (1442 at 29.5h vs median 1032.0), but mid-script mission log data and verbatim hook repeat hurt end retention. |
-| ep480 | Scale Breaker | statement, story | 950 | 56% | 83.8% | 139% | 1 | High concept hook achieved 0.563 engaged share, but mid-script fact overload dropped retention before a verbatim loop ending. |
-| ep589 | Space Myths, Busted | statement, mystery | 1149 | 55% | 132.9% | 184% | 0 | Compelling topic drove channel-high 3.4 likes/100 and 132.87% AVP, though vague trailing ending reduced late hold. |
-| ep581 | Mission Files | statement, scale_ladder | 1114 | 53% | 71.1% | 123% | 0 | Strong late retention (71.10% AVP), but slow contrast setup depressed engaged share to 0.528; early_reach 1114 at 29.6h. |
-| ep603 | Mission Files | statement, story | 1319 | 46% | 90.2% | 142% | 1 | Sealed dirt hook drove 1319 early_reach at 29.5h, but splashdown backstory beat slowed second-half retention. |
-| ep606 | Mission Files | statement, record | 876 | 60% | 53.1% | 112% | 0 | High-stakes lunar hook maintained 876 early_reach at 29.5h, but matter-of-fact pacing and flat summary ending suppressed likes (0.8/100). |
-| ep607 | Mission Files | contradiction, myth_vs_fact | 632 | – | – | – | – | Myth-busting topic achieved 1.4 likes/100, but slow start without immediate high-stakes crisis choked reach (632 early_reach at 29.6h). |
+| ep592 | Space Myths, Busted | statement, record | 1208 | 50% | 65.8% | 117% | 1 | Strong contradiction hook drove high early reach (1,208 at 27.1h), but AVP lagged median at 65.8% because mid-script tangents and a verbatim recap ending flattened late retention. |
+| ep584 | The Universe Is Terrifying | statement, mystery | 929 | 48% | 72.2% | 128% | 1 | Midnight mystery hook achieved solid early reach (929 at 29.5h), yet dry technical physics exposition and a circular summary ending depressed likes/100 to 1.41. |
+| ep580 | Mission Files | statement, myth_vs_fact | 642 | 48% | 71.3% | 126% | 1 | Afternoon slot distribution stalled at 642 early views (24.0h) as cataloging multiple technical failure events mid-script choked narrative momentum and loop payoff. |
+| ep579 | Mission Files | statement, myth_vs_fact | 1442 | 50% | 72.0% | 119% | 0 | Compelling human astronaut hook drove 1,442 early views (29.5h), but dry rover telemetry detours and a verbatim hook recap limited likes/100 to 1.25 and flattened completion. |
+| ep480 | Scale Breaker | statement, story | 950 | 56% | 83.8% | 139% | 1 | Evocative cosmic void premise generated 56.3% engaged share and 2.87 likes/100, lifting AVP to 83.8% despite heavy mid-script astrophysics density. |
+| ep589 | Space Myths, Busted | statement, mystery | 1149 | 55% | 132.9% | 184% | 0 | Exceptional sensory contrast hook generated 3.33 likes/100 and an outstanding 132.9% AVP, though the trailing final beat lost some loop rewatch potential. |
+| ep581 | Mission Files | statement, scale_ladder | 1114 | 53% | 71.1% | 123% | 0 | Solid early reach (1,114 at 29.6h) and strong late hold (AVP 71.1%), but an explanatory background hook suppressed engaged share below top peers to 52.8%. |
+| ep603 | Mission Files | statement, story | 1319 | 46% | 90.2% | 142% | 1 | High early reach (1,319 at 29.5h) and 90.2% AVP from an intriguing sealed-sample mystery hook, though splashdown date details slowed mid-to-late pacing. |
+| ep606 | Mission Files | statement, record | 876 | 60% | 53.1% | 112% | 0 | Audacious mission premise yielded strong 59.9% engaged share, but reach lagged (876 at 29.5h) and likes stalled at 0.71/100 due to a flat, matter-of-fact summary ending. |
+| ep607 | Mission Files | contradiction, myth_vs_fact | 632 | – | – | – | – | Early reach stalled at 632 views (29.6h) because beat 2 delayed delivery on the high-stakes promise and lacked an immediate crisis hook. |
 
 ## Log
 
@@ -342,3 +342,4 @@ contradiction.
 - 2026-12-23: Tightened focus today: moving away from historical data-dumping towards narrative tension, prioritizing loop-friendly open endings and cutting mid-script jargon to stabilize retention.
 - 2026-12-23: Reviewed 10 Shorts (ep600 through ep606), recomputed 10-Short medians, and incorporated diagnoses targeting mid-script historical tangents and circular loop endings.
 - 2026-12-24: Reviewed performance data and diagnoses for 10 recent Shorts to refine mid-video pacing and loop ending guidelines.
+- 2026-12-24: Analyzed reviews for ep592 through ep607, validating that mid-script historical detours and verbatim recap endings consistently depress late retention across mission narratives.
