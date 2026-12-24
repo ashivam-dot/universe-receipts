@@ -11,10 +11,10 @@ Recompute daily and after each Short's 24- and 72-hour reviews, over Shorts with
 | Measure | Where it comes from | Channel median | Target |
 |---|---|---|---|
 | Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 50% | 70%+; under 60% rarely takes off |
-| Average percentage viewed | `analytics.averageViewPercentage` | 72.2% | 80%+ (loops can push it past 100%) |
-| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 128% | rising week over week |
-| Subscribers per 1,000 views | `subscribersGained` / `views` | 0.8 | 2+ |
-| Likes per 100 views | `likes` / `views` | 1.9 | 4+ |
+| Average percentage viewed | `analytics.averageViewPercentage` | 72.0% | 80%+ (loops can push it past 100%) |
+| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 126% | rising week over week |
+| Subscribers per 1,000 views | `subscribersGained` / `views` | 0.7 | 2+ |
+| Likes per 100 views | `likes` / `views` | 1.7 | 4+ |
 
 ## Rules we've proven
 
@@ -52,7 +52,6 @@ contradiction.
 
 | Short | Series | Hook style | Observed 24-30h views | Engaged share | Avg % viewed | Watching at 10% | Subs gained | Likely reason |
 |---|---|---|---|---|---|---|---|---|
-| ep409 | Scale Breaker | statement, scale_ladder | 135 | 49% | 57.6% | 112% | 0 | – |
 | ep488 | Space Got Weird | statement, myth_vs_fact | 1009 | 52% | 94.4% | 144% | 4 | – |
 | ep429 | Mission Files | statement, mystery | 995 | 49% | 75.4% | 124% | 0 | – |
 | ep460 | Mission Files | statement, story | 90 | 34% | 62.1% | 112% | 0 | – |
@@ -65,8 +64,8 @@ contradiction.
 | ep495 | Space Got Weird | statement, story | 1130 | 45% | 66.7% | 111% | 0 | – |
 | ep457 | Space Got Weird | contradiction, myth_vs_fact | 1464 | 49% | 92.2% | 126% | 0 | – |
 | ep466 | The Universe Is Terrifying | statement, mystery | 844 | 44% | 89.0% | 135% | 2 | – |
-| ep468 | Space Myths, Busted | statement, mystery | 1251 | 46% | 87.3% | 133% | 0 | – |
-| ep544 | Scale Breaker | statement, story | 146 | 54% | 65.8% | 111% | 0 | – |
+| ep468 | Space Myths, Busted | statement, mystery | 1251 | 45% | 87.3% | 133% | 0 | – |
+| ep544 | Scale Breaker | statement, story | 146 | 54% | 65.7% | 111% | 0 | – |
 | ep510 | Mission Files | statement, mystery | 1309 | 54% | 60.6% | 118% | 1 | – |
 | ep475 | Mission Files | statement, story | 43 | 39% | 86.6% | 129% | 0 | – |
 | ep515 | Mission Files | statement, record | 1175 | 50% | 62.7% | 121% | 1 | – |
@@ -91,16 +90,17 @@ contradiction.
 | ep565 | Mission Files | statement, mystery | 848 | 42% | 87.0% | 136% | 1 | – |
 | ep483 | The Universe Is Terrifying | statement, mystery | 1053 | 51% | 94.3% | 144% | 4 | – |
 | ep535 | Mission Files | statement, scale_ladder | 1206 | 52% | 54.7% | 112% | 0 | – |
-| ep600 | Scale Breaker | statement, scale_ladder | 364 | 47% | 93.5% | 155% | 1 | Below median early reach (364 vs 1032) and engaged share (46.9% vs 50.1%) caused by technical catalog specs in beats 2-3, but seamless loop design drove exceptional AVP (93.5% vs 72.2%). |
-| ep592 | Space Myths, Busted | statement, record | 1208 | 50% | 65.8% | 117% | 1 | Above median early reach (1208 vs 1032) and solid swipe hold from blunt myth hook, but mid-script Saturn tangent and redundant recap ending caused late retention to crater (AVP 65.8% vs 72.2%). |
-| ep584 | The Universe Is Terrifying | statement, mystery | 929 | 48% | 72.2% | 128% | 1 | Slightly below median early reach (929 vs 1032) and depressed likes (1.4 vs 1.9 per 100) as dense physics exposition and a flat circular summary bled late retention. |
-| ep580 | Mission Files | statement, myth_vs_fact | 642 | 48% | 71.3% | 126% | 1 | Below median early reach (642 vs 1032) and low engaged share (48.5%) as rapid cataloging of separate technical failures stalled mid-roll narrative momentum. |
-| ep579 | Mission Files | statement, myth_vs_fact | 1442 | 50% | 72.0% | 119% | 0 | Well above median early reach (1442 vs 1032) powered by strong human conflict hook, though dry mission log data in beats 6-8 depressed late retention and likes (1.3 vs 1.9 per 100). |
-| ep480 | Scale Breaker | statement, story | 950 | 56% | 83.8% | 139% | 1 | Near median early reach (950 vs 1032) with superior engaged share (56.3% vs 50.1%) and AVP (83.8%), though fact overload in the middle and a literal recap ending capped completion. |
-| ep589 | Space Myths, Busted | statement, mystery | 1149 | 55% | 132.9% | 184% | 0 | Above median early reach (1149 vs 1032), strong engaged share (55.1%), and standout likes (3.3 vs 1.9 per 100) and AVP (132.9%), though trailing final beat lost potential loopers. |
-| ep581 | Mission Files | statement, scale_ladder | 1114 | 53% | 71.0% | 123% | 0 | Above median early reach (1114 vs 1032) and steady late retention, but beat 3 backstory backtracking suppressed early swipe conversion and likes (1.3 vs 1.9 per 100). |
-| ep603 | Mission Files | statement, story | 1319 | 46% | 91.7% | 142% | 1 | Well above median early reach (1319 vs 1032) and strong AVP (91.7%) driven by high-intrigue time-lock hook, despite Pacific splashdown details slowing pacing before payoff. |
-| ep606 | Mission Files | statement, record | 876 | – | – | – | – | Below median early reach (876 vs 1032) and depressed likes (0.7 vs 1.9 per 100) due to matter-of-fact chronological delivery and an unresolved, dry summary conclusion. |
+| ep600 | Scale Breaker | statement, scale_ladder | 364 | 47% | 93.5% | 155% | 1 | – |
+| ep592 | Space Myths, Busted | statement, record | 1208 | 50% | 65.8% | 117% | 1 | Blunt statement hook drove 0.504 engaged share, but mid-script historical tangent and redundant recap loop dropped late retention. |
+| ep584 | The Universe Is Terrifying | statement, mystery | 929 | 48% | 72.2% | 128% | 1 | Strong premise held 0.972 feed share, but technical exposition and circular summary ending dropped end retention and likes (1.4/100). |
+| ep580 | Mission Files | statement, myth_vs_fact | 642 | 48% | 71.3% | 126% | 1 | High early hold from hook, but mid-script failure catalog stalled momentum and recap loop reduced rewatch value; early_reach 642 at 24.0h vs median 1032.0. |
+| ep579 | Mission Files | statement, myth_vs_fact | 1442 | 50% | 72.0% | 119% | 0 | Conflict hook drove high early reach (1442 at 29.5h vs median 1032.0), but mid-script mission log data and verbatim hook repeat hurt end retention. |
+| ep480 | Scale Breaker | statement, story | 950 | 56% | 83.8% | 139% | 1 | High concept hook achieved 0.563 engaged share, but mid-script fact overload dropped retention before a verbatim loop ending. |
+| ep589 | Space Myths, Busted | statement, mystery | 1149 | 55% | 132.9% | 184% | 0 | Compelling topic drove channel-high 3.4 likes/100 and 132.87% AVP, though vague trailing ending reduced late hold. |
+| ep581 | Mission Files | statement, scale_ladder | 1114 | 53% | 71.1% | 123% | 0 | Strong late retention (71.10% AVP), but slow contrast setup depressed engaged share to 0.528; early_reach 1114 at 29.6h. |
+| ep603 | Mission Files | statement, story | 1319 | 46% | 90.2% | 142% | 1 | Sealed dirt hook drove 1319 early_reach at 29.5h, but splashdown backstory beat slowed second-half retention. |
+| ep606 | Mission Files | statement, record | 876 | 60% | 53.1% | 112% | 0 | High-stakes lunar hook maintained 876 early_reach at 29.5h, but matter-of-fact pacing and flat summary ending suppressed likes (0.8/100). |
+| ep607 | Mission Files | contradiction, myth_vs_fact | 632 | – | – | – | – | Myth-busting topic achieved 1.4 likes/100, but slow start without immediate high-stakes crisis choked reach (632 early_reach at 29.6h). |
 
 ## Log
 
@@ -341,3 +341,4 @@ contradiction.
 - 2026-12-22: Promoted tech-spec restrictions to Rule 2 and consolidated looping rules to Rule 6 following widespread retention drops in recap endings.
 - 2026-12-23: Tightened focus today: moving away from historical data-dumping towards narrative tension, prioritizing loop-friendly open endings and cutting mid-script jargon to stabilize retention.
 - 2026-12-23: Reviewed 10 Shorts (ep600 through ep606), recomputed 10-Short medians, and incorporated diagnoses targeting mid-script historical tangents and circular loop endings.
+- 2026-12-24: Reviewed performance data and diagnoses for 10 recent Shorts to refine mid-video pacing and loop ending guidelines.

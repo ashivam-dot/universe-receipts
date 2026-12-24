@@ -31,6 +31,8 @@ voice:
   max_pause: 0.25
   direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
     and playful, natural rises and falls, never an announcer or documentary voice
+  say:
+    Kochab: ko kab
 beats:
 - text: The Egyptian pyramids were never built facing Polaris.
   emphasis:
@@ -178,16 +180,16 @@ beats:
   - Kochab
   visual:
     source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Ursa_Major2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    url: https://upload.wikimedia.org/wikipedia/commons/2/25/Ursa_minor_-_Corbinian_Thomas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Ursa Major2.jpg
-      credit: Sidney Hall
+      title: Ursa minor - Corbinian Thomas.jpg
+      credit: Corbinian Thomas
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Ursa_Major2.jpg
+      url: https://commons.wikimedia.org/wiki/File:Ursa_minor_-_Corbinian_Thomas.jpg
     fallbacks:
     - color
-    motion: pan_right
+    motion: zoom_out
     focus_x: 0.5
     focus_y: 0.5
 - text: Yet that endless wobble will make Thuban our North Star again around 20,000 AD.
@@ -196,12 +198,10 @@ beats:
   - 20,000 AD
   sfx: riser
   visual:
-    source: card
-    card:
-      kind: dateline
-      big: 20,000 AD
-      small: Thuban returns as pole star
+    reuse: 7
     motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
 - text: Everyone just assumes the Great Pyramid pointed at Polaris.
   emphasis:
   - Great Pyramid

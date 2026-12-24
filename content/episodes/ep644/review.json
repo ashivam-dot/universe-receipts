@@ -1,0 +1,67 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-24T05:11:01+05:30",
+      "check": {
+        "duration": 36.2,
+        "words": 94,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.6,
+        "warnings": [],
+        "speech_differences": [
+          "'precession' heard as 'procession' after 'circle that cosmic'",
+          "'kochab' heard as 'kokop' after 'and the star'",
+          "'thuban' heard as 'thubin' after 'wobble will make'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong opening premise grabs viewer attention.",
+        "clarity": "Precession concepts are explained simply.",
+        "payoff": "Future astronomical shift provides satisfying resolution.",
+        "visuals": "Relevant diagrams used but title text cropped.",
+        "loop": "Final line transitions smoothly back to start."
+      },
+      "frames": [
+        {
+          "beat": 7,
+          "problem": "Shows Ursa Major diagram instead of Kochab."
+        },
+        {
+          "beat": 8,
+          "problem": "Title text is cropped at the top."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 7,
+          "word": "Kochab",
+          "respelling": "ko kab"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "Delivers a more direct narrative progression than previous astronomy shorts.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 1
+}

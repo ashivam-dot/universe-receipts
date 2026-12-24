@@ -1,126 +1,108 @@
 {
-  "updated_at": "2026-12-24T05:07:38+05:30",
+  "updated_at": "2026-12-24T11:09:37+05:30",
   "day": 84,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MAJM48533RCX73TT5CG8WNHR",
+    "id": "ta-01MAK8QE1GHYEDXPJZCYHC0H1R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-24T05:05:23+05:30",
-    "started_at_utc": "2026-12-23T23:35:23+00:00",
-    "seconds": 135
+    "started_at": "2026-12-24T11:05:27+05:30",
+    "started_at_utc": "2026-12-24T05:35:27+00:00",
+    "seconds": 250
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.6
+      "seconds": 3.4
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "175 posts",
-      "seconds": 1.2
+      "seconds": 2.5
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 10.2
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep599 to 'Scale Breaker'",
+      "seconds": 7.2
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.6
+      "detail": "ep606 language en/None -> en",
+      "seconds": 1.9
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.9
+      "detail": "ep607 at 24 h: behind the channel's earlier Shorts at this age: 632 views against a median of 931 (0.7x); learnings: Reviewed performance data and diagnoses for 10 recent Shorts to refine mid-video pacing and loop ending guidelines.",
+      "seconds": 145.2
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep638 unfinished (RuntimeError: ep638: every take said things that aren't in the script); ep644 unfinished (RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10); ep645 rejected (low scores: visuals); ep646 rejected (research: only 0 claims have two different sites)",
-      "seconds": 19.0
+      "detail": "ep644 unfinished (RuntimeError: no Gemini TTS model read the script: gemini-3.1-flash-tts-preview: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10); ep647 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep648 rejected (research: only 4 claims have two different sites); ep649 rejected (research: fewer than two readable sources)",
+      "seconds": 26.2
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
-    },
-    {
-      "name": "preflight ep599",
-      "ok": true,
-      "detail": "video downloads whole (16 MB in 1 s)",
-      "seconds": 1.3
+      "seconds": 0.3
     },
     {
       "name": "preflight ep614",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.5
+      "seconds": 1.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 12.8
+      "seconds": 8.8
     },
     {
       "name": "schedule ep620",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep620: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.4
+      "seconds": 1.0
     },
     {
       "name": "start ep644",
       "ok": true,
       "detail": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
-      "seconds": 3.1
+      "seconds": 3.4
     },
     {
-      "name": "start ep647",
+      "name": "start ep650",
       "ok": true,
-      "detail": "Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth",
-      "seconds": 1.6
-    },
-    {
-      "name": "start ep648",
-      "ok": true,
-      "detail": "Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep649",
-      "ok": true,
-      "detail": "Asteroseismology (1960): the study of acoustic oscillations that turn every star in the sky into a giant, singing musical instrument",
-      "seconds": 1.6
+      "detail": "Lunar Reconnaissance Orbiter (2009): a mission that hacked the Moon's gravity to fly for decades on a single tank of fuel",
+      "seconds": 1.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 12.6
+      "seconds": 8.3
     },
     {
       "name": "schedule ep620",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep620: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.4
+      "seconds": 0.6
     }
   ],
   "errors": [
@@ -129,11 +111,12 @@
   ],
   "owner_action": [],
   "notes": [
+    "ep647 stopped on Gemini's free quota; it resumes in a later run",
     "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset"
   ],
   "inventory": {
-    "total": 54,
-    "in_buffer": 6,
+    "total": 53,
+    "in_buffer": 5,
     "waiting": 48,
     "target": 14,
     "making": [
@@ -144,21 +127,15 @@
       "ep636",
       "ep639",
       "ep641",
-      "ep642"
+      "ep642",
+      "ep647"
     ],
     "remote": [
       "ep644",
-      "ep647",
-      "ep648",
-      "ep649"
+      "ep650"
     ]
   },
   "queue": [
-    {
-      "id": "ep599",
-      "title": "The Most Crowded Neighborhood in Space",
-      "due_at": "2026-12-23T19:00:00-05:00"
-    },
     {
       "id": "ep614",
       "title": "The Accidental Photo That Changed Earth",
@@ -477,103 +454,83 @@
   ],
   "made": [
     {
-      "id": "ep638",
-      "outcome": "unfinished",
-      "topic": "Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes",
-      "reason": "RuntimeError: ep638: every take said things that aren't in the script",
-      "quota": false,
-      "overloaded": false
-    },
-    {
       "id": "ep644",
       "outcome": "unfinished",
       "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
-      "reason": "RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10",
+      "reason": "RuntimeError: no Gemini TTS model read the script: gemini-3.1-flash-tts-preview: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10",
       "quota": false,
       "overloaded": false
     },
     {
-      "id": "ep645",
-      "outcome": "rejected",
-      "topic": "Project West Ford (1963): the U.S. military launched nearly 500 million copper needles into orbit to create a man-made ring around the planet for radio communications",
-      "reason": "low scores: visuals"
+      "id": "ep647",
+      "outcome": "unfinished",
+      "topic": "Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
     },
     {
-      "id": "ep646",
+      "id": "ep648",
       "outcome": "rejected",
-      "topic": "Canopus (1964): used by NASA as a cosmic lighthouse to navigate deep space, though early missions were nearly derailed by mistaking floating paint flakes for the star",
-      "reason": "research: only 0 claims have two different sites"
+      "topic": "Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy",
+      "reason": "research: only 4 claims have two different sites"
+    },
+    {
+      "id": "ep649",
+      "outcome": "rejected",
+      "topic": "Asteroseismology (1960): the study of acoustic oscillations that turn every star in the sky into a giant, singing musical instrument",
+      "reason": "research: fewer than two readable sources"
     }
   ],
   "spawned": [
     {
       "id": "ep644",
       "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
-      "call_id": "fc-01MAJM87238KT8ASVVGBF60J8K"
+      "call_id": "fc-01MAK8ZB3PY4X6W1973V448BXK"
     },
     {
-      "id": "ep647",
-      "topic": "Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth",
-      "call_id": "fc-01MAJM88KKMHFJZA821T9QAH99"
-    },
-    {
-      "id": "ep648",
-      "topic": "Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy",
-      "call_id": "fc-01MAJM89EBGQT4Q9JRJF61VGA9"
-    },
-    {
-      "id": "ep649",
-      "topic": "Asteroseismology (1960): the study of acoustic oscillations that turn every star in the sky into a giant, singing musical instrument",
-      "call_id": "fc-01MAJM8B0P11E172N1SB4DKPHC"
+      "id": "ep650",
+      "topic": "Lunar Reconnaissance Orbiter (2009): a mission that hacked the Moon's gravity to fly for decades on a single tank of fuel",
+      "call_id": "fc-01MAK8ZCDPJYTMZW56SMQQ1372"
     }
   ],
   "in_cloud": [
     {
       "id": "ep644",
       "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
-      "spawned_at": "2026-12-24T05:07:14+05:30"
+      "spawned_at": "2026-12-24T11:09:23+05:30"
     },
     {
-      "id": "ep647",
-      "topic": "Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth",
-      "spawned_at": "2026-12-24T05:07:15+05:30"
-    },
-    {
-      "id": "ep648",
-      "topic": "Large Magellanic Cloud (964): a satellite galaxy orbiting the Milky Way that is doomed to be completely cannibalized by our own galaxy",
-      "spawned_at": "2026-12-24T05:07:16+05:30"
-    },
-    {
-      "id": "ep649",
-      "topic": "Asteroseismology (1960): the study of acoustic oscillations that turn every star in the sky into a giant, singing musical instrument",
-      "spawned_at": "2026-12-24T05:07:18+05:30"
+      "id": "ep650",
+      "topic": "Lunar Reconnaissance Orbiter (2009): a mission that hacked the Moon's gravity to fly for decades on a single tank of fuel",
+      "spawned_at": "2026-12-24T11:09:24+05:30"
     }
   ],
   "published": [],
-  "live": 169,
+  "live": 170,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 15,
+    "calls": 12,
     "by_model": {
       "gemini-3.6-flash": 3,
-      "gemini-3.5-flash-lite": 6,
-      "gemini-3.8-flash": 1,
-      "gemini-3.7-flash": 1,
-      "gemini-3.5-flash": 1,
-      "gemini-3-flash-preview": 3
+      "gemini-3.5-flash-lite": 8,
+      "gemini-3-flash-preview": 1
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3.7-flash",
+      "gemini-3.8-flash"
+    ]
   },
   "renders": {
-    "modal": 3,
+    "modal": 2,
     "runner": 0
   },
   "daily_done": "2026-12-23",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 9.54,
+    "metered": 9.63,
     "billed": 0.0
   },
   "modal_credit": 30.0,
@@ -581,10 +538,10 @@
     "cloud": 153,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 18.46
+    "modal_credit_left": 18.37
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 34,
+  "open_topics": 33,
   "parked_topics": 34
 }
