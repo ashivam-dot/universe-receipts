@@ -1,0 +1,168 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-23T17:19:17+05:30",
+      "check": {
+        "duration": 22.53,
+        "words": 70,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Familiar topic that lacks an immediate high-stakes hook.",
+        "clarity": "Logical breakdown of the IAU orbital neighborhood rule.",
+        "payoff": "Reasoning is clear but offers minimal novel surprise.",
+        "visuals": "Diagram in beat 2 contains small text and visible watermarks.",
+        "loop": "Ends naturally on the opening concept for a smooth repeat."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Diagram contains small unreadable text and visual watermarks."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Pluto didn't lose its planet status just for being small.",
+        "Beat 7: Sharing its region with thousands of icy objects cost it the title."
+      ],
+      "better_than_last": "Offers a more direct, singular focus on classification criteria compared to recent episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-23T17:27:00+05:30",
+      "check": {
+        "duration": 32.37,
+        "words": 90,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "Successfully challenges a common belief about Pluto's size within the first few seconds.",
+        "clarity": "Each beat builds logically toward the definition of a planet.",
+        "payoff": "The specific 'clearing the neighborhood' requirement is a satisfying technical payoff.",
+        "visuals": "The use of low-resolution scientific charts and the wrong orbital region looks unpolished.",
+        "loop": "Transitions seamlessly from the 'crowded neighborhood' back to the 'size' misconception."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "The diagram contains too much small text to be legible on a phone screen."
+        },
+        {
+          "beat": 4,
+          "problem": "This scatter plot is mostly text and empty space, which is not visually engaging."
+        },
+        {
+          "beat": 7,
+          "problem": "The visual highlights the Oort Cloud, but the script is discussing Pluto's Kuiper Belt neighborhood."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This script achieves higher clarity and a more seamless loop than ep 623 or ep 622.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-24T17:30:47+05:30",
+      "check": {
+        "duration": 28.13,
+        "words": 90,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Challenges a common myth effectively in the first seconds.",
+        "clarity": "Easy to follow progression about Kuiper belt objects.",
+        "payoff": "The orbit-clearing rule provides a simple conclusion.",
+        "visuals": "Diagrams contain text labels too small for phone screens.",
+        "loop": "Seamless transition from the ending back to the opening line."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "Diagram text is too small to read on a mobile screen."
+        },
+        {
+          "beat": 4,
+          "problem": "Labels on the orbit map are unreadable at phone size."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: A real planet must clear out its entire orbital path."
+      ],
+      "better_than_last": "It explains the scientific reasoning behind demotion more clearly than prior episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "verdict": "rejected",
+  "reason": "low scores: payoff, visuals; 2 frame problems",
+  "rejected_at": "2026-12-24T17:30:47+05:30"
+}

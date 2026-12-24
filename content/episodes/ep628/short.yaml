@@ -136,17 +136,8 @@ beats:
   - missed Earth
   sfx: riser
   visual:
-    source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/1/12/Vitino%2C_Deep_space_exploration_radio_telescope%2C_Crimea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit:
-      source: Wikimedia Commons
-      title: Vitino, Deep space exploration radio telescope, Crimea.jpg
-      credit: Vyacheslav Argenberg
-      license: CC BY 4.0
-      url: https://commons.wikimedia.org/wiki/File:Vitino,_Deep_space_exploration_radio_telescope,_Crimea.jpg
-    fallbacks:
-    - color
-    motion: pan_left
+    reuse: 5
+    motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
 - text: Commander Jim Lovell fired the lunar lander's engine for 35 seconds.

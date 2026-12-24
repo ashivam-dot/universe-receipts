@@ -106,8 +106,61 @@
       "rewrite": [],
       "better_than_last": "This episode uses a clean, high-impact title card in beat 4 to land the scale of the discovery better than the pure narration in episode 623.",
       "judge": "gemini-3-flash-preview",
+      "passed": true
+    },
+    {
+      "at": "2026-12-24T17:30:51+05:30",
+      "check": {
+        "duration": 36.6,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.3,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Nasa via Openverse",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Mildly intriguing historical premise, but lacks urgent curiosity.",
+        "clarity": "Easy to follow, though the narrative branches abruptly into future collision.",
+        "payoff": "The ending loops back to Hubble rather than paying off the incoming collision.",
+        "visuals": "Clear archival imagery, but beat 8 repeats M32 instead of showing Andromeda.",
+        "loop": "Seamless phrasing transition back into the opening premise."
+      },
+      "frames": [
+        {
+          "beat": 8,
+          "problem": "Shows dwarf galaxy M32 instead of Andromeda approaching."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Astronomers once believed our Milky Way was the entire universe, until a single calculation changed everything.",
+        "Beat 10: Before Hubble calculated that distance, nobody even knew other galaxies existed to collide with us."
+      ],
+      "better_than_last": "Connects a historical observational breakthrough directly to the Milky Way's ultimate cosmic fate.",
+      "judge": "gemini-3.7-flash",
       "passed": false
     }
   ],
-  "best_round": 2
+  "best_round": 2,
+  "kept_round": 2
 }

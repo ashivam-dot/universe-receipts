@@ -55,7 +55,106 @@
       "better_than_last": "It sets up a historical misconception and high-stakes conflict faster than recent episodes.",
       "judge": "gemini-3.7-flash",
       "passed": false
+    },
+    {
+      "at": "2026-12-24T17:34:56+05:30",
+      "check": {
+        "duration": 25.93,
+        "words": 82,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong opening statement quickly grabs viewer interest.",
+        "clarity": "Clear single-idea structure keeps narrative easy to follow.",
+        "payoff": "Reveals the historical reason for the trajectory shift effectively.",
+        "visuals": "Mostly fitting images, though beat 6 dish is slightly off-topic.",
+        "loop": "Seamlessly connects the ending phrase back to the lead line."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Shows a ground radio dish antenna instead of spacecraft trajectory or Earth miss."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This Short delivers a clearer single historical narrative arc than recent episodes.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-24T17:37:04+05:30",
+      "check": {
+        "duration": 24.86,
+        "words": 82,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.4,
+        "warnings": [],
+        "speech_differences": [
+          "'fra mauro' heard as 'frau maro' after 'landing site called'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strongly hooks viewers by directly challenging a popular space myth.",
+        "clarity": "Explains the orbital mechanics shift clearly in simple steps.",
+        "payoff": "Satisfying reveal explaining why the trajectory was intentionally altered.",
+        "visuals": "Archival NASA imagery matches story beats well on mobile screens.",
+        "loop": "Final setup phrase connects seamlessly into the opening line."
+      },
+      "frames": [],
+      "speech": [
+        {
+          "beat": 5,
+          "word": "Fra Mauro",
+          "respelling": "frah maw ro"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "Provides a more direct historical narrative arc than recent orbital physics shorts.",
+      "judge": "gemini-3.5-flash",
+      "passed": true
     }
   ],
-  "best_round": 1
+  "best_round": 3
 }

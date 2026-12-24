@@ -1,0 +1,277 @@
+{
+  "viable": true,
+  "reason": "The sources provide over 12 cross-verified claims detailing the ISS water recycling, urine and sweat purification, and oxygen generation systems.",
+  "story": "Living in space means bringing everything you need, or making it out of what you leave behind. On the International Space Station, NASA and its international partners built an extraordinary Environmental Control and Life Support System to keep astronauts alive. The system collects every drop of moisture inside the cabin—including crew sweat, exhaled humidity, and recycled urine. The Urine Processor and Water Processor Assemblies filter and purify this wastewater using high-temperature catalytic oxidation, producing drinking water that is often cleaner than tap water on Earth. With the addition of the Brine Processor Assembly, the station now recycles 98 percent of its total water. That recovered water isn't just for drinking; the Oxygen Generation System uses electrolysis to split it into breathable oxygen and hydrogen gas, while Sabatier reactors combine exhaled carbon dioxide with hydrogen to squeeze out even more water. This closed-loop recycling makes long-term space settlement possible.",
+  "angle": "NASA recycles 98 percent of all astronaut urine, sweat, and breath on the ISS, turning it into pure drinking water and breathable oxygen essential for future Mars missions.",
+  "claims": [
+    {
+      "claim": "The ISS Environmental Control and Life Support System (ECLSS) maintains cabin atmospheric pressure and manages water and oxygen supplies.",
+      "sources": [
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The ISS Water Recovery System recycles water from astronaut urine into drinking water.",
+      "sources": [
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The cabin air recovery system collects moisture from crew breath and sweat.",
+      "sources": [
+        "S1",
+        "S2",
+        "S5",
+        "S6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Wastewater from urine distillation is delivered to a Water Processor Assembly for further purification.",
+      "sources": [
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Water Processor Assembly purifies recycled water using high-temperature catalytic oxidation.",
+      "sources": [
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Water Recovery System produces potable drinking water that meets strict purity standards.",
+      "sources": [
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "A Brine Processor Assembly was introduced to extract additional water from urine distillation brine.",
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Brine Processor Assembly boosted the total water recovery rate of the space station to 98 percent.",
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Reaching a 98 percent water recovery rate is NASA's official benchmark for long-duration human missions to Mars.",
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Oxygen Generation System uses electrolysis to split recycled water into breathable oxygen and hydrogen.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4",
+        "S6",
+        "S7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Breathable oxygen created through water electrolysis is delivered directly into the ISS cabin atmosphere.",
+      "sources": [
+        "S1",
+        "S2",
+        "S6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Hydrogen gas generated during water electrolysis is vented overboard into space.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4",
+        "S6",
+        "S7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "The Russian Elektron system also produces cabin oxygen by electrolyzing reclaimed water.",
+      "sources": [
+        "S1",
+        "S4",
+        "S6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Sabatier reactors combine exhaled carbon dioxide with waste hydrogen to produce water and methane.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Methane gas produced during the Sabatier reaction is vented out into space.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "disputed": [
+    "Historical overall water recovery numbers vary across sources: S6 (2004) states 98 percent of water was recycled, S2 states about 90 percent, and S1/S5 clarify that total water recovery rose from 93-94 percent to 98 percent after the Brine Processor Assembly was added. Script handling: Focus on the current 98 percent milestone achieved with the Brine Processor Assembly.",
+    "Original location plans for the Oxygen Generation System differed (S4 notes it was originally planned for Node 3 before being adapted for Destiny). Script handling: Focus on its operational installation inside the Destiny laboratory module."
+  ],
+  "visuals": [
+    {
+      "subject": "International Space Station in orbit",
+      "queries": [
+        "International Space Station exterior view",
+        "ISS orbital photograph",
+        "International Space Station solar arrays"
+      ]
+    },
+    {
+      "subject": "Water Recovery System rack on ISS",
+      "queries": [
+        "ISS ECLSS Water Recovery System rack",
+        "Water Processor Assembly ISS rack",
+        "Urine Processor Assembly ISS"
+      ]
+    },
+    {
+      "subject": "Astronaut working on ISS life support equipment",
+      "queries": [
+        "Astronaut maintenance ISS ECLSS",
+        "Astronaut working inside Destiny laboratory",
+        "ISS crew member life support system"
+      ]
+    },
+    {
+      "subject": "Destiny Laboratory Module interior",
+      "queries": [
+        "ISS Destiny laboratory interior",
+        "Destiny module space station",
+        "Urine Processor Assembly Destiny rack"
+      ]
+    },
+    {
+      "subject": "Brine Processor Assembly hardware",
+      "queries": [
+        "ISS Brine Processor Assembly NASA",
+        "Brine Processor Assembly hardware ISS",
+        "ECLSS Brine Processor Assembly"
+      ]
+    },
+    {
+      "subject": "Oxygen Generation System rack",
+      "queries": [
+        "Oxygen Generation System rack ISS",
+        "NASA Oxygen Generation Assembly Destiny",
+        "ISS OGS rack installation"
+      ]
+    },
+    {
+      "subject": "Space Shuttle delivering life support hardware",
+      "queries": [
+        "Space Shuttle Discovery STS-121 launch",
+        "STS-121 payload bay Leonardo module",
+        "STS-121 docking with ISS"
+      ]
+    },
+    {
+      "subject": "Sabatier reactor hardware component",
+      "queries": [
+        "Sabatier reactor hardware ISS",
+        "Carbon Dioxide Reduction Assembly ISS",
+        "Advanced Closed Loop System ESA rack"
+      ]
+    },
+    {
+      "subject": "Russian Elektron oxygen generator unit",
+      "queries": [
+        "Elektron oxygen generator Zvezda module",
+        "Russian Elektron unit ISS",
+        "Zvezda module Elektron hardware"
+      ]
+    },
+    {
+      "subject": "Diagram of ISS Environmental Control and Life Support System (illustration)",
+      "queries": [
+        "NASA ISS ECLSS system diagram illustration",
+        "Space Station water recovery loop diagram illustration",
+        "ISS air revitalization diagram illustration"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1",
+      "url": "https://en.wikipedia.org/wiki/ISS_ECLSS",
+      "title": "ISS ECLSS",
+      "site": "wikipedia.org"
+    },
+    {
+      "label": "S2",
+      "url": "https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/",
+      "title": "Environmental Control and Life Support Systems (ECLSS) - NASA",
+      "site": "nasa.gov"
+    },
+    {
+      "label": "S3",
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Advanced_Closed_Loop_System",
+      "title": "Advanced Closed Loop System",
+      "site": "esa.int"
+    },
+    {
+      "label": "S4",
+      "url": "http://www.space.com/businesstechnology/060215_techwed_iss_oxygen.html",
+      "title": "Air Apparent: New Oxygen Systems for the ISS",
+      "site": "space.com"
+    },
+    {
+      "label": "S5",
+      "url": "https://news.fiu.edu/2025/water-recycling-is-paramount-for-space-stations-and-long-duration-missions-an-environmental-engineer-explains-how-the-iss-does-it",
+      "title": "Water recycling is paramount for space stations and long-duration missions â an environmental engineer explains how the ISS does it",
+      "site": "fiu.edu"
+    },
+    {
+      "label": "S6",
+      "url": "https://web.archive.org/web/20061114010931/http://www.nasaexplores.com/show2_5_8a.php?id=04-032&gl=58",
+      "title": "NASAexplores 5-8 Article: The Air Up There",
+      "site": "nasaexplores.com"
+    },
+    {
+      "label": "S7",
+      "url": "http://www.nasaspaceflight.com/2007/07/oxygen-generating-system-activated-onboard-iss/",
+      "title": "Oxygen Generating System activated onboard ISS - NASASpaceFlight.com",
+      "site": "nasaspaceflight.com"
+    }
+  ],
+  "topic": "International Space Station (2008): NASA installed an advanced life support recycling system that converts 93 percent of all astronaut sweat and urine back into drinkable water",
+  "series": "Space Got Weird"
+}

@@ -1,0 +1,160 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-24T17:32:11+05:30",
+      "check": {
+        "duration": 29.1,
+        "words": 85,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.7,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 5,
+        "visuals": 4,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Instantly gripping opening line and graphic text that create immediate curiosity about the astronaut.",
+        "clarity": "Clean, logical progression that easily conveys Collins's location and emotional experience.",
+        "payoff": "The twist that Collins relished the quiet and felt exultation rather than loneliness completely subverts expectations.",
+        "visuals": "Historic Apollo imagery is striking, though the graphic mission patch on beat 8 is less dynamic than the spacecraft photos.",
+        "loop": "Repeating the exact words 'no human was ever more alone' back-to-back into beat 1 makes the loop feel like a stuttered restart."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [
+        "Beat 9: 'Because while floating in that pitch-black silence,'"
+      ],
+      "better_than_last": "It delivers a much stronger emotional human payoff than recent episodes by turning an existential fear of isolation into a moment of pure triumph.",
+      "judge": "gemini-3.8-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-24T17:35:20+05:30",
+      "check": {
+        "duration": 28.2,
+        "words": 86,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Engaging opening line about extreme human isolation.",
+        "clarity": "Narrative is simple to follow with a single focus per beat.",
+        "payoff": "Reframes scary solitude into a feeling of exultation.",
+        "visuals": "Imagery is generally relevant though beat 3 depicts the lander.",
+        "loop": "Final line seamlessly connects back to the opening statement."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "Shows the Lunar Module Eagle instead of the Command Module Columbia."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Delivers a stronger emotional character focus than recent planetary facts videos.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-24T17:36:58+05:30",
+      "check": {
+        "duration": 28.53,
+        "words": 86,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.6,
+        "warnings": [],
+        "speech_differences": [
+          "'exultation' heard as 'exaltation' after 'wrote he felt'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Effective hook that leverages the human intrigue of extreme isolation.",
+        "clarity": "Good distinction between the lunar walkers and the orbiting pilot.",
+        "payoff": "The emotional twist is interesting but lacks a strong narrative punch.",
+        "visuals": "Beat 3 incorrectly displays the lander on the moon's surface.",
+        "loop": "Seamless transition between the isolated theme of the end and start."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "Shows the Lunar Module on the moon instead of the Command Module in orbit."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 7,
+          "word": "exultation",
+          "respelling": "ex ul tay shun"
+        }
+      ],
+      "rewrite": [
+        "Beat 7: But Collins wasn't lonely; he felt intense exultation in the silence.",
+        "Beat 8: He loved the peace while guarding their only way home."
+      ],
+      "better_than_last": "Focuses on a human emotional narrative rather than purely technical data.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1,
+  "verdict": "rejected",
+  "reason": "low scores: payoff, visuals",
+  "rejected_at": "2026-12-24T17:36:58+05:30"
+}

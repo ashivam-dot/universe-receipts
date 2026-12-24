@@ -1,0 +1,168 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-24T17:34:05+05:30",
+      "check": {
+        "duration": 22.09,
+        "words": 73,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.1,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Nasa via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Nasa via Openverse"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 3,
+        "payoff": 3,
+        "visuals": 2,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "States the central topic clearly, though it lacks a strong dramatic curiosity gap.",
+        "clarity": "Easy to follow overall, but mentioning the sun creates a slight distraction.",
+        "payoff": "Explaining the far-side bulge using inertia offers a satisfying conceptual answer.",
+        "visuals": "Multiple frames rely on dense technical charts that are difficult to read on mobile.",
+        "loop": "The final phrase connects smoothly back into the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "mostly text with unreadable scientific map labels"
+        },
+        {
+          "beat": 6,
+          "problem": "mostly text with an unreadable line plot graph"
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 3: Remove the reference to the sun to maintain tight focus on the main tide mechanism."
+      ],
+      "better_than_last": "This episode provides a clearer step-by-step mechanical explanation of a everyday phenomenon compared to recent entries.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-24T17:38:49+05:30",
+      "check": {
+        "duration": 25.69,
+        "words": 82,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "Strongly challenges the common misconception that there is only one tide.",
+        "clarity": "The distinction between gravitational pull and inertia is explained very simply.",
+        "payoff": "Successfully solves the mystery of the far-side tide for the viewer.",
+        "visuals": "Beats 5 and 7 use technical data charts that are unreadable and confusing on mobile.",
+        "loop": "The repetition of the core fact makes the transition back to the start perfect."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "technical data map with illegible text and confusing color scale for phone size"
+        },
+        {
+          "beat": 7,
+          "problem": "statistical map of tide frequencies is off-topic for explaining inertia and is mostly text"
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 5: Replace technical map with a clear 3D animation showing the ocean bulge stretching toward the moon.",
+        "Beat 7: Replace the world map with a diagram showing Earth's center moving more than the far-side water."
+      ],
+      "better_than_last": "This script handles a complex physics concept with more clarity than the Maxwell or Cassini episodes.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-24T17:40:38+05:30",
+      "check": {
+        "duration": 24.15,
+        "words": 82,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The opening statement is a basic fact rather than an engaging mystery.",
+        "clarity": "Effectively explains the separate roles of gravitational pull and inertia.",
+        "payoff": "Provides a clear explanation but lacks a surprising emotional or narrative twist.",
+        "visuals": "Several frames are conceptually disconnected from the specific tidal points being discussed.",
+        "loop": "The identical framing of the start and end creates a seamless loop."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Navigation charts do not visually represent the common tidal misconception."
+        },
+        {
+          "beat": 7,
+          "problem": "Shows dry, cracked earth instead of an ocean bulge."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Most people assume tides only stretch toward the moon.",
+        "Beat 8: This is why most people assume tides only stretch toward the moon."
+      ],
+      "better_than_last": "This episode explains a relatable everyday phenomenon more effectively than the technical mission details of recent shorts.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "verdict": "rejected",
+  "reason": "low scores: hook, payoff, visuals; 2 frame problems",
+  "rejected_at": "2026-12-24T17:40:38+05:30"
+}

@@ -1,0 +1,171 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-23T17:19:22+05:30",
+      "check": {
+        "duration": 25.63,
+        "words": 67,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.2,
+        "warnings": [],
+        "speech_differences": [
+          "'wore' heard as 'were' after 'the gas giant'",
+          "'photopolarimeter' heard as 'photopolymetometer' after 'even a broken'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Intriguing concept, but lacks an immediate high-stakes visual or narrative grab.",
+        "clarity": "Logical timeline and easy to digest for general audiences on a single listen.",
+        "payoff": "The vinyl record visual analogy is good, but the technical ending feels abrupt.",
+        "visuals": "Mostly on-topic graphics, though frame six duplicates the visual style of frame five.",
+        "loop": "Connects the particle explanation directly back to the opening statement seamlessly."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Uses virtually the same picture asset and cropping as beat 5."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 6,
+          "word": "photopolarimeter",
+          "respelling": "foe toe poe lair im ih ter"
+        }
+      ],
+      "rewrite": [
+        "Beat 1: Change to 'In 1980, Voyager revealed Saturn's rings aren't solid, but thousands of ringlets.'",
+        "Beat 6: Change to 'Despite instrument glitches, the probe captured historic close-ups of the structure.'"
+      ],
+      "better_than_last": "Features a clearer thematic progression and stronger central analogy than ep623.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-24T17:39:35+05:30",
+      "check": {
+        "duration": 32.42,
+        "words": 89,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.1,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 2
+      },
+      "notes": {
+        "hook": "The vinyl groove comparison and bold text overlay grab attention quickly.",
+        "clarity": "The narrative follows a clean chronological flow of Voyager's 1980 encounter.",
+        "payoff": "The video ends on basic particle orbiting facts rather than a surprising final revelation.",
+        "visuals": "Beat 1 features Earth awkwardly composited next to Saturn's ring structure.",
+        "loop": "Beat 9 repeats Beat 1 almost word-for-word, creating redundant stuttering on replay."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "Earth is incorrectly composited into the frame next to Saturn's rings."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 9: Change to 'And all of this was first uncovered when...' to lead seamlessly back into Beat 1."
+      ],
+      "better_than_last": "Includes historic Voyager mission images and precise flyby telemetry metrics.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-24T17:44:08+05:30",
+      "check": {
+        "duration": 28.77,
+        "words": 85,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 5,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "A strong myth-busting opening that immediately challenges common assumptions about Saturn.",
+        "clarity": "Excellent logical progression from historical theory to specific mission results.",
+        "payoff": "The conclusion is a bit dry and functional; it fails to lean into the 'mysterious' nature of the spokes for a final punch.",
+        "visuals": "Scientific inaccuracies and poor scaling for mobile devices significantly hurt the channel's credibility.",
+        "loop": "Perfectly seamless transition that uses the final realization to reset the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 1,
+          "problem": "The frame includes a composite image of Earth in the corner which is scientifically inaccurate and misleading for a Saturn close-up."
+        },
+        {
+          "beat": 6,
+          "problem": "The graphic is a very thin horizontal strip with tiny text that is impossible to read or appreciate on a mobile screen."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: These mysterious spokes actually seemed to defy the laws of gravity.",
+        "Beat 9: The true nature of those 'record grooves' was only uncovered..."
+      ],
+      "better_than_last": "This episode provides a much more compelling historical narrative than ep637 by showing the 'before and after' of the Voyager mission discovery.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: payoff, visuals; 2 frame problems",
+  "rejected_at": "2026-12-24T17:44:08+05:30"
+}

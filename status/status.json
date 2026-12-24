@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-24T17:26:55+05:30",
+  "updated_at": "2026-12-24T23:07:36+05:30",
   "day": 84,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MAKXAKXD9XDMSYAN1FQZM1BR",
+    "id": "ta-01MAMHXSS1V1VGCJXFFV341N3R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-24T17:05:15+05:30",
-    "started_at_utc": "2026-12-24T11:35:15+00:00",
-    "seconds": 1301
+    "started_at": "2026-12-24T23:05:17+05:30",
+    "started_at_utc": "2026-12-24T17:35:17+00:00",
+    "seconds": 139
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 0.9
+      "seconds": 1.1
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "175 posts",
-      "seconds": 0.6
+      "seconds": 1.1
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.1
+      "seconds": 5.3
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.6
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
@@ -45,62 +45,20 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep599 at 6 h: level with the channel's earlier Shorts at this age: 858 views against a median of 743 (1.2x)",
-      "seconds": 3.1
+      "detail": "no checkpoint due",
+      "seconds": 4.0
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep644 unfinished (RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10); ep650 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
-      "seconds": 8.8
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "166 subscribers",
-      "seconds": 10.0
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Analyzed reviews for ep592 through ep607, validating that mid-script historical detours and verbatim recap endings consistently depress late retention across mission narratives.",
-      "seconds": 89.8
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 2.8
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "1 added",
-      "seconds": 1007.6
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "3 added",
-      "seconds": 95.1
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-084.md",
-      "seconds": 3.6
+      "detail": "ep628 ready; ep630 ready; ep631 rejected (low scores: payoff, visuals; 2 frame problems); ep634 ready; ep636 rejected (low scores: payoff, visuals; 2 frame problems); ep639 rejected (low scores: loop); ep641 ready; ep642 rejected (low scores: payoff, visuals); ep647 rejected (low scores: hook, payoff, visuals; 2 frame problems); ep650 ready; ep651 ready; ep652 unfinished (RuntimeError: ep652: every take said things that aren't in the script)",
+      "seconds": 29.0
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "preflight ep614",
@@ -109,131 +67,65 @@
       "seconds": 0.3
     },
     {
+      "name": "preflight ep624",
+      "ok": true,
+      "detail": "video downloads whole (21 MB in 1 s)",
+      "seconds": 1.5
+    },
+    {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 9.5
+      "seconds": 13.9
     },
     {
-      "name": "schedule ep620",
+      "name": "schedule ep634",
       "ok": false,
       "detail": "",
-      "error": "RuntimeError: Buffer rejected ep620: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-      "seconds": 0.4
-    },
-    {
-      "name": "start ep628",
-      "ok": true,
-      "detail": "Apollo 13 (1970): the crew only survived because they were on a 'free-return' path that used the Moon's gravity as a slingshot to hurl them back toward Earth",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep630",
-      "ok": true,
-      "detail": "Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast",
-      "seconds": 0.5
-    },
-    {
-      "name": "start ep631",
-      "ok": true,
-      "detail": "Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects",
-      "seconds": 0.5
-    },
-    {
-      "name": "start ep634",
-      "ok": true,
-      "detail": "Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own",
-      "seconds": 0.5
-    },
-    {
-      "name": "start ep636",
-      "ok": true,
-      "detail": "Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep639",
-      "ok": true,
-      "detail": "Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million",
-      "seconds": 0.5
-    },
-    {
-      "name": "start ep641",
-      "ok": true,
-      "detail": "Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth",
-      "seconds": 0.5
-    },
-    {
-      "name": "start ep642",
-      "ok": true,
-      "detail": "Michael Collins (astronaut) (1969): while orbiting behind the far side of the Moon alone, he became the most isolated human in history",
-      "seconds": 0.5
-    },
-    {
-      "name": "start ep647",
-      "ok": true,
-      "detail": "Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth",
+      "error": "RuntimeError: Buffer rejected ep634: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
       "seconds": 0.8
-    },
-    {
-      "name": "start ep650",
-      "ok": true,
-      "detail": "Lunar Reconnaissance Orbiter (2009): a mission that hacked the Moon's gravity to fly for decades on a single tank of fuel",
-      "seconds": 0.7
-    },
-    {
-      "name": "start ep651",
-      "ok": true,
-      "detail": "Rings of Saturn (2018): Cassini revealed that Saturn's rings are actively draining into the planet through a magnetic rain of ice, destined to vanish completely in under 300 million years",
-      "seconds": 0.5
     },
     {
       "name": "start ep652",
       "ok": true,
       "detail": "International Space Station (2008): NASA installed an advanced life support recycling system that converts 93 percent of all astronaut sweat and urine back into drinkable water",
-      "seconds": 0.5
+      "seconds": 0.6
+    },
+    {
+      "name": "start ep653",
+      "ok": true,
+      "detail": "Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind",
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 9.6
+      "seconds": 13.3
     },
     {
-      "name": "schedule ep620",
+      "name": "schedule ep634",
       "ok": false,
       "detail": "",
-      "error": "RuntimeError: Buffer rejected ep620: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+      "error": "RuntimeError: Buffer rejected ep634: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
       "seconds": 0.3
     }
   ],
   "errors": [
-    "schedule ep620: RuntimeError: Buffer rejected ep620: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-    "schedule ep620: RuntimeError: Buffer rejected ep620: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+    "schedule ep634: RuntimeError: Buffer rejected ep634: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+    "schedule ep634: RuntimeError: Buffer rejected ep634: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
   ],
   "owner_action": [],
-  "notes": [
-    "ep650 stopped on Gemini's free quota; it resumes in a later run"
-  ],
+  "notes": [],
   "inventory": {
-    "total": 53,
+    "total": 59,
     "in_buffer": 5,
-    "waiting": 48,
+    "waiting": 54,
     "target": 14,
     "making": [],
     "remote": [
-      "ep628",
-      "ep630",
-      "ep631",
-      "ep634",
-      "ep636",
-      "ep639",
-      "ep641",
-      "ep642",
-      "ep647",
-      "ep650",
-      "ep651",
-      "ep652"
+      "ep652",
+      "ep653"
     ]
   },
   "queue": [
@@ -535,10 +427,28 @@
       "score": 20
     },
     {
+      "id": "ep628",
+      "title": "The Apollo 13 Slingshot Myth",
+      "series": "Near Misses",
+      "score": 20
+    },
+    {
+      "id": "ep630",
+      "title": "How the Moon Fits Inside the US",
+      "series": "Scale Breaker",
+      "score": 23
+    },
+    {
       "id": "ep633",
       "title": "Why the Sun Is Not Made of Gas",
       "series": "Space Myths, Busted",
       "score": 24
+    },
+    {
+      "id": "ep634",
+      "title": "The Day the Universe Became Infinite",
+      "series": "Scale Breaker",
+      "score": 23
     },
     {
       "id": "ep637",
@@ -547,152 +457,176 @@
       "score": 23
     },
     {
+      "id": "ep641",
+      "title": "The Gas We Found in the Sun First",
+      "series": "Scale Breaker",
+      "score": 20
+    },
+    {
       "id": "ep643",
       "title": "The Neptune Moon That Massively Breaks the Rules",
       "series": "Scale Breaker",
       "score": 24
+    },
+    {
+      "id": "ep650",
+      "title": "How NASA Hacked the Moon",
+      "series": "Mission Files",
+      "score": 23
+    },
+    {
+      "id": "ep651",
+      "title": "Why Saturn's Rings Are Bleeding Away",
+      "series": "The Universe Is Terrifying",
+      "score": 23
     }
   ],
   "made": [
     {
-      "id": "ep644",
-      "outcome": "unfinished",
-      "topic": "Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built",
-      "reason": "RuntimeError: no Gemini TTS model read the script: gemini-3.8-flash-tts: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier=10",
-      "quota": false,
-      "overloaded": false
+      "id": "ep628",
+      "outcome": "ready",
+      "topic": "Apollo 13 (1970): the crew only survived because they were on a 'free-return' path that used the Moon's gravity as a slingshot to hurl them back toward Earth",
+      "title": "The Apollo 13 Slingshot Myth",
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798114024/universereceipts/ep628-f2fba3a9.mp4"
+    },
+    {
+      "id": "ep630",
+      "outcome": "ready",
+      "topic": "Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast",
+      "title": "How the Moon Fits Inside the US",
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798113985/universereceipts/ep630-f6e4457e.mp4"
+    },
+    {
+      "id": "ep631",
+      "outcome": "rejected",
+      "topic": "Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects",
+      "reason": "low scores: payoff, visuals; 2 frame problems"
+    },
+    {
+      "id": "ep634",
+      "outcome": "ready",
+      "topic": "Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own",
+      "title": "The Day the Universe Became Infinite",
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798113652/universereceipts/ep634-006d6fb2.mp4"
+    },
+    {
+      "id": "ep636",
+      "outcome": "rejected",
+      "topic": "Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record",
+      "reason": "low scores: payoff, visuals; 2 frame problems"
+    },
+    {
+      "id": "ep639",
+      "outcome": "rejected",
+      "topic": "Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million",
+      "reason": "low scores: loop"
+    },
+    {
+      "id": "ep641",
+      "outcome": "ready",
+      "topic": "Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth",
+      "title": "The Gas We Found in the Sun First",
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798113701/universereceipts/ep641-257b6dfe.mp4"
+    },
+    {
+      "id": "ep642",
+      "outcome": "rejected",
+      "topic": "Michael Collins (astronaut) (1969): while orbiting behind the far side of the Moon alone, he became the most isolated human in history",
+      "reason": "low scores: payoff, visuals"
+    },
+    {
+      "id": "ep647",
+      "outcome": "rejected",
+      "topic": "Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth",
+      "reason": "low scores: hook, payoff, visuals; 2 frame problems"
     },
     {
       "id": "ep650",
-      "outcome": "unfinished",
+      "outcome": "ready",
       "topic": "Lunar Reconnaissance Orbiter (2009): a mission that hacked the Moon's gravity to fly for decades on a single tank of fuel",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
+      "title": "How NASA Hacked the Moon",
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 5,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798113638/universereceipts/ep650-d2a15a1e.mp4"
+    },
+    {
+      "id": "ep651",
+      "outcome": "ready",
+      "topic": "Rings of Saturn (2018): Cassini revealed that Saturn's rings are actively draining into the planet through a magnetic rain of ice, destined to vanish completely in under 300 million years",
+      "title": "Why Saturn's Rings Are Bleeding Away",
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798114281/universereceipts/ep651-a40584aa.mp4"
+    },
+    {
+      "id": "ep652",
+      "outcome": "unfinished",
+      "topic": "International Space Station (2008): NASA installed an advanced life support recycling system that converts 93 percent of all astronaut sweat and urine back into drinkable water",
+      "reason": "RuntimeError: ep652: every take said things that aren't in the script",
+      "quota": false,
       "overloaded": false
     }
   ],
   "spawned": [
     {
-      "id": "ep628",
-      "topic": "Apollo 13 (1970): the crew only survived because they were on a 'free-return' path that used the Moon's gravity as a slingshot to hurl them back toward Earth",
-      "call_id": "fc-01MAKYJ0223FW037AX4JGXVG1H"
-    },
-    {
-      "id": "ep630",
-      "topic": "Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast",
-      "call_id": "fc-01MAKYJ0H27PCZ9T5366T39XPD"
-    },
-    {
-      "id": "ep631",
-      "topic": "Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects",
-      "call_id": "fc-01MAKYJ0ZN89PSCJFVMT2QJ8ZC"
-    },
-    {
-      "id": "ep634",
-      "topic": "Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own",
-      "call_id": "fc-01MAKYJ1EWTVGQBVVDYV89200A"
-    },
-    {
-      "id": "ep636",
-      "topic": "Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record",
-      "call_id": "fc-01MAKYJ20MZF5D7DX2WVHCTAJ5"
-    },
-    {
-      "id": "ep639",
-      "topic": "Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million",
-      "call_id": "fc-01MAKYJ2FRQY6MQWCEMWS7YXYP"
-    },
-    {
-      "id": "ep641",
-      "topic": "Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth",
-      "call_id": "fc-01MAKYJ2ZVH9JV09E4B2XYRQ6M"
-    },
-    {
-      "id": "ep642",
-      "topic": "Michael Collins (astronaut) (1969): while orbiting behind the far side of the Moon alone, he became the most isolated human in history",
-      "call_id": "fc-01MAKYJ3FCM9PK79PVD7A48VE7"
-    },
-    {
-      "id": "ep647",
-      "topic": "Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth",
-      "call_id": "fc-01MAKYJ4811SMTD60MPNWVMC7H"
-    },
-    {
-      "id": "ep650",
-      "topic": "Lunar Reconnaissance Orbiter (2009): a mission that hacked the Moon's gravity to fly for decades on a single tank of fuel",
-      "call_id": "fc-01MAKYJ4Y4GVDFCE75GEWZF5CK"
-    },
-    {
-      "id": "ep651",
-      "topic": "Rings of Saturn (2018): Cassini revealed that Saturn's rings are actively draining into the planet through a magnetic rain of ice, destined to vanish completely in under 300 million years",
-      "call_id": "fc-01MAKYJ5DPM0F5RG23Y4ZTHMYY"
-    },
-    {
       "id": "ep652",
       "topic": "International Space Station (2008): NASA installed an advanced life support recycling system that converts 93 percent of all astronaut sweat and urine back into drinkable water",
-      "call_id": "fc-01MAKYJ5X1E8AMS57PF14BPH71"
+      "call_id": "fc-01MAMJ1RRVBPDQSH4XG6JR3J6P"
+    },
+    {
+      "id": "ep653",
+      "topic": "Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind",
+      "call_id": "fc-01MAMJ1SA23N2TF70EBA0GSC4W"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep628",
-      "topic": "Apollo 13 (1970): the crew only survived because they were on a 'free-return' path that used the Moon's gravity as a slingshot to hurl them back toward Earth",
-      "spawned_at": "2026-12-24T17:26:34+05:30"
-    },
-    {
-      "id": "ep630",
-      "topic": "Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast",
-      "spawned_at": "2026-12-24T17:26:35+05:30"
-    },
-    {
-      "id": "ep631",
-      "topic": "Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects",
-      "spawned_at": "2026-12-24T17:26:35+05:30"
-    },
-    {
-      "id": "ep634",
-      "topic": "Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own",
-      "spawned_at": "2026-12-24T17:26:36+05:30"
-    },
-    {
-      "id": "ep636",
-      "topic": "Rings of Saturn (1980): Voyager 1 revealed the solid rings are actually thousands of individual ringlets like grooves on a record",
-      "spawned_at": "2026-12-24T17:26:36+05:30"
-    },
-    {
-      "id": "ep639",
-      "topic": "Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million",
-      "spawned_at": "2026-12-24T17:26:37+05:30"
-    },
-    {
-      "id": "ep641",
-      "topic": "Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth",
-      "spawned_at": "2026-12-24T17:26:37+05:30"
-    },
-    {
-      "id": "ep642",
-      "topic": "Michael Collins (astronaut) (1969): while orbiting behind the far side of the Moon alone, he became the most isolated human in history",
-      "spawned_at": "2026-12-24T17:26:38+05:30"
-    },
-    {
-      "id": "ep647",
-      "topic": "Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth",
-      "spawned_at": "2026-12-24T17:26:39+05:30"
-    },
-    {
-      "id": "ep650",
-      "topic": "Lunar Reconnaissance Orbiter (2009): a mission that hacked the Moon's gravity to fly for decades on a single tank of fuel",
-      "spawned_at": "2026-12-24T17:26:39+05:30"
-    },
-    {
-      "id": "ep651",
-      "topic": "Rings of Saturn (2018): Cassini revealed that Saturn's rings are actively draining into the planet through a magnetic rain of ice, destined to vanish completely in under 300 million years",
-      "spawned_at": "2026-12-24T17:26:40+05:30"
-    },
-    {
       "id": "ep652",
       "topic": "International Space Station (2008): NASA installed an advanced life support recycling system that converts 93 percent of all astronaut sweat and urine back into drinkable water",
-      "spawned_at": "2026-12-24T17:26:40+05:30"
+      "spawned_at": "2026-12-24T23:07:14+05:30"
+    },
+    {
+      "id": "ep653",
+      "topic": "Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind",
+      "spawned_at": "2026-12-24T23:07:15+05:30"
     }
   ],
   "published": [],
@@ -700,35 +634,37 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 7,
+    "calls": 36,
     "by_model": {
-      "gemini-3.8-flash": 1,
-      "gemini-3.5-flash": 2,
-      "gemini-3-flash-preview": 1,
-      "gemini-3.5-flash-lite": 3
+      "gemini-3.5-flash": 5,
+      "gemini-3.6-flash": 11,
+      "gemini-3.7-flash": 3,
+      "gemini-3-flash-preview": 10,
+      "gemini-3.5-flash-lite": 5,
+      "gemini-3.8-flash": 2
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 1,
+    "modal": 19,
     "runner": 0
   },
   "daily_done": "2026-12-24",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 9.73,
+    "metered": 10.25,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 152,
+    "cloud": 147,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 18.27
+    "modal_credit_left": 17.75
   },
   "starved": 0,
   "made_here": 0,
   "open_topics": 35,
-  "parked_topics": 34
+  "parked_topics": 37
 }
