@@ -96,7 +96,7 @@ unexplained, not alien.
 | 2026-11-25 | BepiColombo (2018): a dual-probe mission executing nine planetary flybys over seven years just to brake against the Sun's immense gravity — done (ep604) | Mission Files | Trending on Wikipedia following recent flyby milestones and orbital insertion preparations. |
 | 2026-11-27 | Tiangong space station (2021): a fully modular space station built in orbit after US law barred Chinese astronauts from the International Space Station — done (ep512) | Mission Files | Trending on English Wikipedia today with over 18,000 page views. |
 | 2026-11-27 | Richat Structure (1965): a 25-mile-wide geological dome in the Sahara so distinct from orbit that early astronauts used it as a visual landmark — done (ep513) | Space Got Weird | Featured in recent NASA Earth observation imagery taken from the International Space Station. |
-| 2026-11-28 | Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind — making (ep653) | Mission Files | Follow-up to ep429, which broke out (1,020 views in 36 h, 5.9x the median) |
+| 2026-11-28 | Gemini 9A (1966): Gene Cernan suffered a spacewalk so exhausting his heart rate hit 180 beats per minute and sweat fogged his visor completely blind — done (ep653) | Mission Files | Follow-up to ep429, which broke out (1,020 views in 36 h, 5.9x the median) |
 | 2026-11-28 | Gemini 4 (1965): after the first American spacewalk, the capsule hatch mechanism jammed open, nearly preventing the astronauts from sealing the cabin before re-entry — dropped (ep550) | Mission Files | Follow-up to ep429, which broke out (1,020 views in 36 h, 5.9x the median) |
 | 2026-11-29 | Vehicle Assembly Building (1966): a structure so massive that humid air inside can create its own rain clouds near the ceiling — done (ep544) | Scale Breaker | Featured in recent NASA news as Artemis III astronauts visit the historic facility to inspect flight hardware. |
 | 2026-12-01 | Apollo 15 postal covers incident (1971): the entire crew was permanently banned from space after smuggling hundreds of unauthorized postage stamps to the Moon to sell for profit — dropped (ep556) | Space Got Weird | Follow-up to ep457, which broke out (1,272 views in 9 h, 6.0x the median) |
@@ -134,7 +134,7 @@ unexplained, not alien.
 
 | Date | Story | Series |
 |---|---|---|
-| Jan 1 | Ceres (dwarf planet) (1801): on Jan 1, an astronomer spotted a moving point of light between Mars and Jupiter, discovering the first asteroid and the king of the asteroid belt | Scale Breaker |
+| Jan 1 | Ceres (dwarf planet) (1801): on Jan 1, an astronomer spotted a moving point of light between Mars and Jupiter, discovering the first asteroid and the king of the asteroid belt — making (ep654) | Scale Breaker |
 | Jan 3 | Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world | Mission Files |
 | Jan 10 | Project Diana (1946): on Jan 10, scientists bounced radar signals off the Moon for the first time, opening the era of radar astronomy | Mission Files |
 | Jan 11 | Titania (moon) (1787): on Jan 11, astronomer William Herschel discovered Titania and Oberon, the first two moons ever found orbiting the ice giant Uranus | Scale Breaker |

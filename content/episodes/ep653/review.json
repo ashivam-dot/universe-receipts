@@ -1,0 +1,166 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-24T23:19:25+05:30",
+      "check": {
+        "duration": 30.79,
+        "words": 88,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.5,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Rawpixel via Openverse",
+          "Flickr via Openverse",
+          "Flickr via Openverse",
+          "Rawpixel via Openverse",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong opening statistic grabs immediate attention.",
+        "clarity": "Simple linear sequence easy to follow in one pass.",
+        "payoff": "Sweat and water weight reveal delivers a good resolution.",
+        "visuals": "Reused cockpit visual for beat 7 detached from boot detail.",
+        "loop": "Final sentence links seamlessly into the initial hook."
+      },
+      "frames": [
+        {
+          "beat": 7,
+          "problem": "Reused cockpit image does not depict boots or technician draining."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Presents a more intense human-interest struggle than recent astronomy topic shorts.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-24T23:21:38+05:30",
+      "check": {
+        "duration": 30.79,
+        "words": 88,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.5,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Rawpixel via Openverse",
+          "Flickr via Openverse",
+          "Flickr via Openverse",
+          "Rawpixel via Openverse",
+          "designed card",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 5,
+        "visuals": 4,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The 180 BPM heart rate statistic creates an immediate, high-stakes physiological hook.",
+        "clarity": "The script expertly moves from the technical failure to the visceral physical consequences.",
+        "payoff": "The detail of pouring water out of the boots is a shocking and memorable payoff to the high-stress buildup.",
+        "visuals": "The historical imagery is well-selected, but the title card in beat 7 is poorly cropped at the top.",
+        "loop": "The mention of physical collapse transitions seamlessly back into the high heart rate hook for a perfect loop."
+      },
+      "frames": [
+        {
+          "beat": 7,
+          "problem": "The text at the top of the title card is cut off and hard to read."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This episode uses visceral physiological data to create a more intense human connection than the planetary facts featured in ep651 or ep643.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
+    },
+    {
+      "at": "2026-12-24T23:23:27+05:30",
+      "check": {
+        "duration": 30.79,
+        "words": 88,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.5,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Rawpixel via Openverse",
+          "Flickr via Openverse",
+          "Flickr via Openverse",
+          "Rawpixel via Openverse",
+          "designed card",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 5,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The specific heart rate combined with the 'trapped' text creates immediate high-stakes tension.",
+        "clarity": "The narrative follows a perfect logical progression from the suit failure to the physical aftermath.",
+        "payoff": "The specific detail about draining water from the boots is a fantastic, gross, and memorable ending.",
+        "visuals": "The title card in beat 7 is poorly cropped and the action shots in beats 4 and 5 are too wide to see the details described.",
+        "loop": "Ends on the state of collapse and restarts with the clinical proof of that collapse, making it very smooth."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "The astronaut is too far away in this frame to see the fogged visor mentioned in the script."
+        },
+        {
+          "beat": 5,
+          "problem": "Shows the entire spacecraft rather than the hatch struggle, making the subject too small to support the script."
+        },
+        {
+          "beat": 7,
+          "problem": "The title card text is cut off at the top of the frame."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 2,
+          "word": "Cernan",
+          "respelling": "sir nan"
+        },
+        {
+          "beat": 2,
+          "word": "Gemini",
+          "respelling": "jem ih nye"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "The physical data regarding the sweat volume provides a more visceral and grounded payoff than the recent video about Neptune's moon mass.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "kept_round": 2
+}
