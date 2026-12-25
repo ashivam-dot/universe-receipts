@@ -108,7 +108,7 @@ unexplained, not alien.
 | 2026-12-02 | Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle — done (ep619) | Space Myths, Busted | Follow-up to ep468, which broke out (1,104 views in 9 h, 3.9x the median) |
 | 2026-12-02 | Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built — dropped (ep644) | Space Myths, Busted | Follow-up to ep468, which broke out (1,104 views in 9 h, 3.9x the median) |
 | 2026-12-03 | STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed — parked (ep571) | Mission Files | Follow-up to ep510, which broke out (1,241 views in 12 h, 5.2x the median) |
-| 2026-12-03 | COSTAR (1993): to fix the blurry vision of the Hubble Space Telescope, NASA installed a device containing ten tiny, high-precision mirrors that acted like a pair of prescription glasses — making (ep656) | Mission Files | Follow-up to ep510, which broke out (1,241 views in 12 h, 5.2x the median) |
+| 2026-12-03 | COSTAR (1993): to fix the blurry vision of the Hubble Space Telescope, NASA installed a device containing ten tiny, high-precision mirrors that acted like a pair of prescription glasses — dropped (ep656) | Mission Files | Follow-up to ep510, which broke out (1,241 views in 12 h, 5.2x the median) |
 | 2026-12-03 | Abell 35 (1966): a ghostly planetary nebula that is being physically abandoned by its own star — dropped (ep569) | Space Got Weird | Featured in NASA's APOD for December 2, 2026, highlighting its bizarre star-nebula separation. |
 | 2026-12-03 | T Coronae Borealis (1946): a 'Blaze Star' that is currently priming for a massive, naked-eye explosion — done (ep568) | The Universe Is Terrifying | Highly trending as astronomers track a pre-eruption dip signaling an imminent nova event. |
 | 2026-12-04 | NGC 6164 (2024): a glowing nebula dubbed the 'Dragon's Egg' that was blasted into space when a massive star swallowed its sibling — dropped (ep576) | Space Got Weird | Featured on NASA's Astronomy Picture of the Day as 'The Dragon's Egg' |
@@ -128,14 +128,14 @@ unexplained, not alien.
 | 2026-12-22 | Lunar Reconnaissance Orbiter (2009): a mission that hacked the Moon's gravity to fly for decades on a single tank of fuel — done (ep650) | Mission Files | NASA just revealed the mission extended its life by decades by using gravity instead of thrusters to steer. |
 | 2026-12-22 | Asteroseismology (1960): the study of acoustic oscillations that turn every star in the sky into a giant, singing musical instrument — dropped (ep649) | Space Got Weird | Trending via NASA's Astronomy Picture of the Day featuring the 'songs' of stars revealed by new Gaia data. |
 | 2026-12-23 | Winter solstice (1672): the shortest day of the year does not have the earliest sunset — dropped (ep640) | Space Myths, Busted | Trending on Wikipedia with over 69,000 views around the December solstice. |
-| 2026-12-24 | NGC 2264 (1784): a cluster of newborn stars whose X-ray emissions form a glowing cosmic Christmas tree — making (ep658) | Space Got Weird | Featured on NASA APOD for the holiday season. |
-| 2026-12-25 | Defense Support Program (1970): secret satellites built to detect nuclear launches revealed dozens of multi-kiloton asteroid explosions detonating in Earth's atmosphere — making (ep657) | Near Misses | Trending on Wikipedia with over 33,000 views in a day. |
+| 2026-12-24 | NGC 2264 (1784): a cluster of newborn stars whose X-ray emissions form a glowing cosmic Christmas tree — parked (ep658) | Space Got Weird | Featured on NASA APOD for the holiday season. |
+| 2026-12-25 | Defense Support Program (1970): secret satellites built to detect nuclear launches revealed dozens of multi-kiloton asteroid explosions detonating in Earth's atmosphere — dropped (ep657) | Near Misses | Trending on Wikipedia with over 33,000 views in a day. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
 | Date | Story | Series |
 |---|---|---|
-| Jan 1 | Ceres (dwarf planet) (1801): on Jan 1, an astronomer spotted a moving point of light between Mars and Jupiter, discovering the first asteroid and the king of the asteroid belt — making (ep654) | Scale Breaker |
+| Jan 1 | Ceres (dwarf planet) (1801): on Jan 1, an astronomer spotted a moving point of light between Mars and Jupiter, discovering the first asteroid and the king of the asteroid belt — parked (ep654) | Scale Breaker |
 | Jan 3 | Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world | Mission Files |
 | Jan 10 | Project Diana (1946): on Jan 10, scientists bounced radar signals off the Moon for the first time, opening the era of radar astronomy | Mission Files |
 | Jan 11 | Titania (moon) (1787): on Jan 11, astronomer William Herschel discovered Titania and Oberon, the first two moons ever found orbiting the ice giant Uranus | Scale Breaker |
@@ -178,7 +178,7 @@ unexplained, not alien.
 | Dec 28 | Neptune (1612): on Dec 28, Galileo recorded Neptune in his notebook, but mistook the distant planet for a faint star — done (ep627) | Space Got Weird |
 | Dec 30 | Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own — done (ep634) | Scale Breaker |
 | Dec 30 | Cassini–Huygens (2000): on this day, the probe used Jupiter’s massive gravity to slingshot toward Saturn, capturing the most detailed photos of the gas giant ever taken — done (ep635) | Mission Files |
-| Jan 1 | 486958 Arrokoth (2019): on Jan 1, NASA's New Horizons probe flew past a primitive contact binary four billion miles away, revealing a celestial world shaped like a snowman — making (ep655) | Space Got Weird |
+| Jan 1 | 486958 Arrokoth (2019): on Jan 1, NASA's New Horizons probe flew past a primitive contact binary four billion miles away, revealing a celestial world shaped like a snowman — parked (ep655) | Space Got Weird |
 | Jan 2 | Luna 1 (1959): on Jan 2, humanity launched the first probe meant to strike the Moon, but a timing glitch made it miss and become the first craft to orbit the Sun | Near Misses |
 | Jan 4 | Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended | Mission Files |
 | Jan 5 | Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet | Space Got Weird |

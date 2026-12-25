@@ -1,0 +1,165 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-25T17:37:00+05:30",
+      "check": {
+        "duration": 26.47,
+        "words": 74,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -3.2,
+        "warnings": [],
+        "speech_differences": [
+          "'fused' heard as 'fuse' after 'primitive lobes gently'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 2,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Intriguing concept, though the opening phrasing lacks dramatic tension.",
+        "clarity": "Easy to follow progression of simple facts.",
+        "payoff": "The gentle fusion explanation provides a mild reveal.",
+        "visuals": "Beat 5 displays the wrong spacecraft diagram (JWST instead of New Horizons).",
+        "loop": "Smooth audio transition directly back into the opening line."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Shows diagram for James Webb Space Telescope instead of New Horizons."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Change to 'Four billion miles out, NASA found a celestial snowman.'",
+        "Beat 6: Change to 'Two ancient icy bodies gently merged to form the cosmic snowman.'"
+      ],
+      "better_than_last": "Maintains tighter timing and simpler visual focal points than recent episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-25T17:40:46+05:30",
+      "check": {
+        "duration": 26.5,
+        "words": 70,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.2,
+        "warnings": [],
+        "speech_differences": [
+          "'arrokoth' heard as 'orogoth' after 'cross that distance'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Intriguing concept catches viewer attention immediately.",
+        "clarity": "Simple structure makes facts easy to digest.",
+        "payoff": "Formation explanation provides moderate resolution.",
+        "visuals": "Beat 4 diagram displays wrong spacecraft with tiny text.",
+        "loop": "Final line transitions smoothly back to opening phrase."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Shows JWST communications diagram instead of New Horizons."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 5,
+          "word": "Arrokoth",
+          "respelling": "air oh koth"
+        }
+      ],
+      "rewrite": [
+        "Beat 6: Two icy worlds gently merged at walking speed to create the cosmic snowman."
+      ],
+      "better_than_last": "Maintains strong pacing while introducing a visually distinct outer solar system target.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-25T17:43:55+05:30",
+      "check": {
+        "duration": 26.08,
+        "words": 76,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Engaging imagery captures attention quickly.",
+        "clarity": "Clear, linear progression of facts.",
+        "payoff": "Closing fact provides a strong resolution.",
+        "visuals": "Misleading background and graphic typos.",
+        "loop": "Smooth transition between end and start."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Wrong target; shows Pluto instead of Arrokoth."
+        },
+        {
+          "beat": 6,
+          "problem": "Graphic contains a spelling error for miles."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "The narrative loop is more technically precise than ep650.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: visuals; 2 frame problems",
+  "rejected_at": "2026-12-25T17:43:55+05:30"
+}

@@ -1,0 +1,174 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-25T11:16:46+05:30",
+      "check": {
+        "duration": 42.13,
+        "words": 93,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [
+          "duration 42.13 s is outside 20-40 s"
+        ],
+        "speech_differences": [
+          "'canceled' heard as 'cancelled' after 'coin sized mirrors'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Strong curiosity hook connecting space tech to an everyday object.",
+        "clarity": "Clear linear structure explaining the defect and optical solution.",
+        "payoff": "The mirror comparison visual delivers a solid but modest resolution.",
+        "visuals": "Multiple consecutive beats reuse the exact same technical diagram.",
+        "loop": "Pacing feels slightly dragged, and total length exceeds the target cutoff."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Reuses beat 4 telescope diagram instead of showing a showerhead or illustration."
+        },
+        {
+          "beat": 6,
+          "problem": "Reuses the same diagram for a third consecutive beat."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 2: Trim to 'Hubble launched in 1990 with a flawed primary mirror.'",
+        "Beat 4: Cut beat entirely to tighten story flow and lower duration.",
+        "Beat 7: Change to 'NASA built a $50 million fix called COSTAR.'",
+        "Beat 9: Change to 'Small mirrors fixed the ninety-four-inch flaw.'"
+      ],
+      "better_than_last": "Explains a complex mechanical design pivot more intuitively than recent episodes.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-25T17:34:07+05:30",
+      "check": {
+        "duration": 29.97,
+        "words": 78,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'saved' heard as 'save' after 'simple bathroom fixture'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 5,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "Strong, intriguing hook that immediately sparks curiosity.",
+        "clarity": "The problem, inspiration, and solution are clearly explained step-by-step.",
+        "payoff": "Great before-and-after comparison showing the fix in action.",
+        "visuals": "Beat 4 reuses an unrelated galaxy image and Beat 6 relies on plain text.",
+        "loop": "The closing sentence flows seamlessly back into the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "the image of blurred stars does not match the script about studying a showerhead"
+        },
+        {
+          "beat": 6,
+          "problem": "mostly text"
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This Short delivers a stronger narrative twist by connecting a famous space failure to a surprising everyday object.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-25T17:36:50+05:30",
+      "check": {
+        "duration": 28.46,
+        "words": 78,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.3,
+        "warnings": [],
+        "speech_differences": [
+          "'spherical aberration' heard as 'sphere collaboration' after 'primary mirror severe'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 5,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "Strong opening hook connecting an everyday object to space exploration.",
+        "clarity": "Easy to follow step-by-step narrative explaining the problem and solution.",
+        "payoff": "Great resolution showing how a showerhead bracket inspired COSTAR to fix Hubble's image quality.",
+        "visuals": "Beat 4 visually repeats Beat 3's blurry images, which does not match the text about an engineer studying a showerhead.",
+        "loop": "The final line about a bathroom fixture loops seamlessly into the opening line."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Shows blurry astronomy data from beat 3, which does not match the text about engineer James Crocker studying a showerhead."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This episode features a more delightful and unexpected everyday connection than recent shorts.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: visuals",
+  "rejected_at": "2026-12-25T17:36:50+05:30"
+}

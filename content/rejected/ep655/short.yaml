@@ -1,0 +1,173 @@
+id: ep655
+title: NASA's 4-billion-mile snowman
+series: Space Got Weird
+format: v3
+description: Discover Arrokoth, the primitive cosmic snowman imaged by NASA's New Horizons spacecraft four billion miles from
+  Earth.
+sources:
+- https://en.wikipedia.org/wiki/486958_Arrokoth
+- https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts/
+- https://www.planetary.org/blogs/jason-davis/2018/nh-ut-100days.html
+- https://web.archive.org/web/20190101164301/http://pluto.jhuapl.edu/News-Center/News-Article.php?page=20190101
+- https://resolver.caltech.edu/CaltechAUTHORS:20220712-629937000
+hashtags:
+- '#space'
+- '#nasa'
+- '#newhorizons'
+tags:
+- Arrokoth
+- New Horizons
+- Kuiper Belt
+- astronomy
+- space exploration
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Four billion miles out, NASA found a celestial snowman.
+  emphasis:
+  - celestial snowman
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Reworked_composite_image_of_Arrokoth.png/1280px-Reworked_composite_image_of_Arrokoth.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Reworked composite image of Arrokoth.png
+      credit: NASA/JHUAPL/SwRI/Roman Tkachenko
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Reworked_composite_image_of_Arrokoth.png
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: NASA's New Horizons probe flew past this world on New Year's Day.
+  emphasis:
+  - New Horizons probe
+  - New Year's Day
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/4/44/Encounter_01_lg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Encounter 01 lg.jpg
+      credit: Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Encounter_01_lg.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.54
+    focus_y: 0.52
+    card:
+      kind: dateline
+      big: January 1, 2019
+      small: Kuiper Belt Flyby
+- text: The probe passed within 2,198 miles of its frozen surface.
+  emphasis:
+  - 2,198 miles
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/New_Horizons_1.jpg/1920px-New_Horizons_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: New Horizons 1.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:New_Horizons_1.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.52
+    focus_y: 0.58
+    box:
+    - 0.15
+    - 0.3
+    - 0.88
+    - 0.88
+    card:
+      kind: fact
+      big: 2,198 miles
+      small: Closest approach distance
+- text: Radio signals take over 6 hours to cross that distance to Earth.
+  emphasis:
+  - 6 hours
+  sfx: whoosh
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 6 hours
+      small: Radio signal travel time
+    motion: zoom_in
+- text: It takes nearly three hundred Earth years to complete one single orbit.
+  emphasis:
+  - three hundred Earth years
+  sfx: riser
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/2/26/Orbits_of_2014_MU69%2C_Pluto%2C_Neptune%2C_and_New_Horizons.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Orbits of 2014 MU69, Pluto, Neptune, and New Horizons.png
+      credit: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Orbits_of_2014_MU69,_Pluto,_Neptune,_and_New_Horizons.png
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 293 years
+      small: Orbital period around the Sun
+- text: Two icy worlds gently merged at walking speed to create the cosmic snowman.
+  emphasis:
+  - gently merged
+  - cosmic snowman
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/e/e4/New_Horizons_Explores_Ultima_Thule_%28noaoann19002a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: New Horizons Explores Ultima Thule (noaoann19002a).jpg
+      credit: NASA, JHU/APL, and SWRI
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:New_Horizons_Explores_Ultima_Thule_(noaoann19002a).jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.25
+    focus_y: 0.5
+    box:
+    - 0.08
+    - 0.11
+    - 0.42
+    - 0.92
+- text: That is what lies four billion miles out.
+  emphasis:
+  - four billion miles out
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150

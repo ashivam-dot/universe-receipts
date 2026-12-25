@@ -1,0 +1,161 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-25T05:12:58+05:30",
+      "check": {
+        "duration": 28.13,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Premise of an identity crisis effectively captures initial viewer interest.",
+        "clarity": "Narrative provides a straightforward and logical chronological history.",
+        "payoff": "The volcano fact is interesting but lacks a strong thematic climax.",
+        "visuals": "Images and diagrams accurately illustrate the scientific and historical context.",
+        "loop": "Conclusion flows smoothly back to the start by mirroring the hook's theme."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "The graph is text-heavy and visually cluttered for mobile screens."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: It hides an incredible secret: a volcano erupting salt-rich mud.",
+        "Beat 9: No other world has survived such a strange, active identity crisis."
+      ],
+      "better_than_last": "Effectively tracks a complex historical classification arc compared to the narrower focus of episode 653.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-25T05:16:24+05:30",
+      "check": {
+        "duration": 31.33,
+        "words": 93,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The hook is conceptually sound but lacks immediate impact.",
+        "clarity": "Chronological sequence of designations is clear.",
+        "payoff": "Revealing active mud volcanoes provides a strong conclusion.",
+        "visuals": "Specific astronomical charts and mission photos are well-integrated.",
+        "loop": "Closing phrase creates a seamless transition back to the opening."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: This world was a planet, an asteroid, and then a planet again."
+      ],
+      "better_than_last": "This episode provides a more cohesive historical narrative than the technical focus of the Saturn rings video.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-25T17:27:04+05:30",
+      "check": {
+        "duration": 27.47,
+        "words": 86,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'before' heard as '(nothing)' after 'salt rich mud'",
+          "'(nothing)' heard as 'cosm' after 'that this weird'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Repetitive phrasing in the opening line weakens the initial hook.",
+        "clarity": "Historical timeline of reclassifications is easy to follow.",
+        "payoff": "The mud volcano fact provides a decent ending twist.",
+        "visuals": "Multiple beats feature text-dense or non-English diagrams.",
+        "loop": "The final phrase seamlessly connects back to the opening beat."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Chart is text-heavy and hard to read on mobile screens."
+        },
+        {
+          "beat": 6,
+          "problem": "Diagram contains non-English text labels."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Change 'and a planet.' to 'and a dwarf planet.'"
+      ],
+      "better_than_last": "It presents a clear chronological timeline compared to recent object-focused episodes.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "verdict": "rejected",
+  "reason": "low scores: hook, payoff, visuals; 2 frame problems",
+  "rejected_at": "2026-12-25T17:27:04+05:30"
+}

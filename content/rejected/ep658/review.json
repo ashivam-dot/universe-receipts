@@ -1,0 +1,172 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-25T17:29:12+05:30",
+      "check": {
+        "duration": 32.2,
+        "words": 86,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.5,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Intriguing premise about cosmic geometric patterns grabs immediate interest.",
+        "clarity": "Logical breakdown of infrared imaging uncovering hidden stars.",
+        "payoff": "The temporary nature of the snowflake alignment provides a solid conclusion.",
+        "visuals": "Multiple frames rely on boxed borders and visible text labels.",
+        "loop": "The concluding phrase connects seamlessly to the opening sentence."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Contains visual clutter and text labels along the bottom edge."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Focuses cleanly on a single striking visual phenomenon compared to broader historical mission recaps.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-25T17:32:03+05:30",
+      "check": {
+        "duration": 32.2,
+        "words": 86,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.5,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong initial premise captures attention quickly.",
+        "clarity": "Logical sequence that is simple to follow.",
+        "payoff": "The transient nature of the structure offers a mild twist.",
+        "visuals": "Beat 4 shows telescope instead of infrared star specks.",
+        "loop": "Ends seamlessly into the starting line."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Shows telescope model instead of infrared star specks."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: As stars drift, this geometry vanishes forever.",
+        "Beat 9: NASA caught a fleeting cosmic snowflake before space erases it."
+      ],
+      "better_than_last": "Focuses on a unique visual concept compared to recent history episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-25T17:39:12+05:30",
+      "check": {
+        "duration": 31.5,
+        "words": 84,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'hid' heard as 'hit' after 'light years away'",
+          "'wheel' heard as 'wiggle' after 'they formed a'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The snowflake imagery is a strong, distinct visual hook.",
+        "clarity": "The infrared explanation effectively clarifies how stars were seen.",
+        "payoff": "The temporary nature of the geometry lacks a significant punch.",
+        "visuals": "Technical mission data and watermarks clutter several frames.",
+        "loop": "Seamlessly links the final line back to the opening discovery."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Frame contains technical mission metadata and watermarks at the bottom."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 2,
+          "word": "hid",
+          "respelling": "hid"
+        },
+        {
+          "beat": 7,
+          "word": "wheel",
+          "respelling": "weel"
+        }
+      ],
+      "rewrite": [
+        "Beat 8: This geometric alignment is a vanishing, one-time event.",
+        "Beat 9: See the snowflake cluster before the stars drift away."
+      ],
+      "better_than_last": "The snowflake metaphor provides a more cohesive visual theme than the technical rings story in ep651.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1,
+  "verdict": "rejected",
+  "reason": "low scores: payoff, visuals",
+  "rejected_at": "2026-12-25T17:39:12+05:30"
+}
