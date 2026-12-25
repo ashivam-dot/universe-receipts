@@ -1,76 +1,70 @@
 {
-  "updated_at": "2026-12-25T23:06:20+05:30",
-  "day": 85,
+  "updated_at": "2026-12-26T05:06:11+05:30",
+  "day": 86,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01MAQ4AGZY1GXZ5M9A2GCSJQFR",
+    "id": "ta-01MAQRXPGN0RHADE42C8KZG88R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-25T23:05:17+05:30",
-    "started_at_utc": "2026-12-25T17:35:17+00:00",
-    "seconds": 64
+    "started_at": "2026-12-26T05:05:22+05:30",
+    "started_at_utc": "2026-12-25T23:35:22+00:00",
+    "seconds": 49
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.1
+      "seconds": 1.8
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "skipped: Buffer's API limit is used up until Dec 28 23:35 UTC",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "direct uploads",
       "ok": true,
-      "detail": "ep650 sent",
-      "seconds": 0.5
+      "detail": "none due yet",
+      "seconds": 0.3
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep650 to 'Mission Files'",
-      "seconds": 5.3
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 4.4
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.7
+      "detail": "ep599 language en/None -> en; ep614 language en/None -> en",
+      "seconds": 1.7
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.5
+      "detail": "ep650 at 6 h: behind the channel's earlier Shorts at this age: 97 views against a median of 757 (0.1x)",
+      "seconds": 3.7
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep654 rejected (low scores: hook, payoff, visuals; 2 frame problems); ep655 rejected (low scores: visuals; 2 frame problems); ep656 rejected (low scores: visuals); ep657 rejected (research: The provided sources contain no information about asteroids, meteoroids, or atmospheric impact airbursts detected by DSP satellites, making it impossible to substantiate the pitched story.); ep658 rejected (low scores: payoff, visuals)",
-      "seconds": 15.3
+      "detail": "nothing in the cloud",
+      "seconds": 6.6
     },
     {
       "name": "publish on youtube",
       "ok": true,
       "detail": "",
-      "seconds": 15.2
-    },
-    {
-      "name": "upload ep623",
-      "ok": true,
-      "detail": "2026-12-26T19:00:00-05:00",
-      "seconds": 3.7
+      "seconds": 10.8
     }
   ],
   "errors": [],
@@ -434,63 +428,20 @@
       "score": 24
     }
   ],
-  "made": [
-    {
-      "id": "ep654",
-      "outcome": "rejected",
-      "topic": "Ceres (dwarf planet) (1801): on Jan 1, an astronomer spotted a moving point of light between Mars and Jupiter, discovering the first asteroid and the king of the asteroid belt",
-      "reason": "low scores: hook, payoff, visuals; 2 frame problems"
-    },
-    {
-      "id": "ep655",
-      "outcome": "rejected",
-      "topic": "486958 Arrokoth (2019): on Jan 1, NASA's New Horizons probe flew past a primitive contact binary four billion miles away, revealing a celestial world shaped like a snowman",
-      "reason": "low scores: visuals; 2 frame problems"
-    },
-    {
-      "id": "ep656",
-      "outcome": "rejected",
-      "topic": "COSTAR (1993): to fix the blurry vision of the Hubble Space Telescope, NASA installed a device containing ten tiny, high-precision mirrors that acted like a pair of prescription glasses",
-      "reason": "low scores: visuals"
-    },
-    {
-      "id": "ep657",
-      "outcome": "rejected",
-      "topic": "Defense Support Program (1970): secret satellites built to detect nuclear launches revealed dozens of multi-kiloton asteroid explosions detonating in Earth's atmosphere",
-      "reason": "research: The provided sources contain no information about asteroids, meteoroids, or atmospheric impact airbursts detected by DSP satellites, making it impossible to substantiate the pitched story."
-    },
-    {
-      "id": "ep658",
-      "outcome": "rejected",
-      "topic": "NGC 2264 (1784): a cluster of newborn stars whose X-ray emissions form a glowing cosmic Christmas tree",
-      "reason": "low scores: payoff, visuals"
-    }
-  ],
+  "made": [],
   "spawned": [],
   "in_cloud": [],
-  "published": [
-    {
-      "id": "ep623",
-      "title": "The Black Hole at the Universe's Speed Limit",
-      "due_at": "2026-12-26T19:00:00-05:00"
-    }
-  ],
+  "published": [],
   "live": 172,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 27,
-    "by_model": {
-      "gemini-3.5-flash": 4,
-      "gemini-3.6-flash": 14,
-      "gemini-3.5-flash-lite": 6,
-      "gemini-3-flash-preview": 2,
-      "gemini-3.8-flash": 1
-    },
+    "calls": 0,
+    "by_model": {},
     "out_of_quota": []
   },
   "renders": {
-    "modal": 9,
+    "modal": 0,
     "runner": 0
   },
   "daily_done": "2026-12-25",
