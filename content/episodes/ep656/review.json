@@ -1,0 +1,67 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-25T11:16:46+05:30",
+      "check": {
+        "duration": 42.13,
+        "words": 93,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [
+          "duration 42.13 s is outside 20-40 s"
+        ],
+        "speech_differences": [
+          "'canceled' heard as 'cancelled' after 'coin sized mirrors'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Strong curiosity hook connecting space tech to an everyday object.",
+        "clarity": "Clear linear structure explaining the defect and optical solution.",
+        "payoff": "The mirror comparison visual delivers a solid but modest resolution.",
+        "visuals": "Multiple consecutive beats reuse the exact same technical diagram.",
+        "loop": "Pacing feels slightly dragged, and total length exceeds the target cutoff."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Reuses beat 4 telescope diagram instead of showing a showerhead or illustration."
+        },
+        {
+          "beat": 6,
+          "problem": "Reuses the same diagram for a third consecutive beat."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 2: Trim to 'Hubble launched in 1990 with a flawed primary mirror.'",
+        "Beat 4: Cut beat entirely to tighten story flow and lower duration.",
+        "Beat 7: Change to 'NASA built a $50 million fix called COSTAR.'",
+        "Beat 9: Change to 'Small mirrors fixed the ninety-four-inch flaw.'"
+      ],
+      "better_than_last": "Explains a complex mechanical design pivot more intuitively than recent episodes.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 1
+}

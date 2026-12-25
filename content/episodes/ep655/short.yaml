@@ -1,0 +1,156 @@
+id: ep655
+title: NASA's 4-billion-mile snowman
+series: Space Got Weird
+format: v3
+description: Discover the primitive contact binary Arrokoth, a celestial snowman shaped world imaged by NASA's New Horizons
+  four billion miles from Earth.
+sources:
+- https://en.wikipedia.org/wiki/486958_Arrokoth
+- https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts/
+- https://www.planetary.org/blogs/jason-davis/2018/nh-ut-100days.html
+- https://web.archive.org/web/20190101164301/http://pluto.jhuapl.edu/News-Center/News-Article.php?page=20190101
+- https://resolver.caltech.edu/CaltechAUTHORS:20220712-629937000
+hashtags:
+- '#space'
+- '#nasa'
+- '#newhorizons'
+tags:
+- Arrokoth
+- New Horizons
+- Kuiper Belt
+- astronomy
+- space exploration
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: A four-billion-mile journey revealed a celestial snowman in deep space.
+  emphasis:
+  - celestial snowman
+  - deep space
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/5/52/UltimaThule-MVIC-20190318_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: UltimaThule-MVIC-20190318 (cropped).png
+      credit: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:UltimaThule-MVIC-20190318_(cropped).png
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: NASA's New Horizons probe flew past this distant world on New Year's Day.
+  emphasis:
+  - New Horizons probe
+  - New Year's Day
+  visual:
+    source: card
+    card:
+      kind: dateline
+      big: January 1, 2019
+      small: Kuiper Belt Flyby
+    motion: zoom_in
+- text: The spacecraft passed within just 2,198 miles of the object.
+  emphasis:
+  - 2,198 miles
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 2,198 miles
+      small: Closest approach distance
+    motion: zoom_in
+- text: It measures four billion miles away from the Sun.
+  emphasis:
+  - four billion miles
+  - from the Sun
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/e/ed/Outersolarsystempositions2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Outersolarsystempositions2.png
+      credit: Own work (per here and further)
+      license: CC BY 2.5
+      url: https://commons.wikimedia.org/wiki/File:Outersolarsystempositions2.png
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 4 billion miles
+      small: Distance from the Sun
+- text: Radio signals take over 6 hours to reach Earth from there.
+  emphasis:
+  - 6 hours
+  - reach Earth
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Webb_and_the_Deep_Space_Network_%2801HE5JBMEVP7EJKJD12XE590VQ%29.jpg/1920px-Webb_and_the_Deep_Space_Network_%2801HE5JBMEVP7EJKJD12XE590VQ%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Webb and the Deep Space Network (01HE5JBMEVP7EJKJD12XE590VQ).jpg
+      credit: Illustration NASA, ESA, CSA, Pam Jeffries (STScI)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Webb_and_the_Deep_Space_Network_(01HE5JBMEVP7EJKJD12XE590VQ).jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 6 hours
+      small: Radio signal travel time
+- text: Two primitive lobes gently fused together to form a cosmic snowman.
+  emphasis:
+  - two primitive lobes
+  - cosmic snowman
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Reworked_composite_image_of_Arrokoth.png/1280px-Reworked_composite_image_of_Arrokoth.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Reworked composite image of Arrokoth.png
+      credit: NASA/JHUAPL/SwRI/Roman Tkachenko
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Reworked_composite_image_of_Arrokoth.png
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: That is how a four-billion-mile journey revealed a celestial snowman.
+  emphasis:
+  - four-billion-mile journey
+  - celestial snowman
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: 4 BILLION MILES OUT

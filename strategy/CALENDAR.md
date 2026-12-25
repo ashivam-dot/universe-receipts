@@ -128,7 +128,8 @@ unexplained, not alien.
 | 2026-12-22 | Lunar Reconnaissance Orbiter (2009): a mission that hacked the Moon's gravity to fly for decades on a single tank of fuel — done (ep650) | Mission Files | NASA just revealed the mission extended its life by decades by using gravity instead of thrusters to steer. |
 | 2026-12-22 | Asteroseismology (1960): the study of acoustic oscillations that turn every star in the sky into a giant, singing musical instrument — dropped (ep649) | Space Got Weird | Trending via NASA's Astronomy Picture of the Day featuring the 'songs' of stars revealed by new Gaia data. |
 | 2026-12-23 | Winter solstice (1672): the shortest day of the year does not have the earliest sunset — dropped (ep640) | Space Myths, Busted | Trending on Wikipedia with over 69,000 views around the December solstice. |
-| 2026-12-24 | NGC 2264 (1784): a cluster of newborn stars whose X-ray emissions form a glowing cosmic Christmas tree | Space Got Weird | Featured on NASA APOD for the holiday season. |
+| 2026-12-24 | NGC 2264 (1784): a cluster of newborn stars whose X-ray emissions form a glowing cosmic Christmas tree — making (ep658) | Space Got Weird | Featured on NASA APOD for the holiday season. |
+| 2026-12-25 | Defense Support Program (1970): secret satellites built to detect nuclear launches revealed dozens of multi-kiloton asteroid explosions detonating in Earth's atmosphere — making (ep657) | Near Misses | Trending on Wikipedia with over 33,000 views in a day. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -141,6 +142,7 @@ unexplained, not alien.
 | Jan 15 | Hubble Deep Field (1996): on Jan 15, astronomers revealed a photo of a dark, empty speck of sky that contained over 3,000 ancient galaxies | Scale Breaker |
 | Jan 16 | NASA Astronaut Group 8 (1978): on Jan 16, NASA announced its landmark ' Thirty-Five New Guys' astronaut class, selecting its first female and minority space travelers | Mission Files |
 | Jan 18 | Soyuz 5 (1969): on Jan 18, a cosmonaut survived a terrifying nose-first reentry when his service module failed to separate before atmospheric braking | Near Misses |
+| Jan 22 | Apollo 5 (1968): on Jan 22, the Apollo lunar module made its first uncrewed spaceflight, nearly failing when guidance software shut down the engine until ground controllers manually took over | Mission Files |
 | Jan 24 | Voyager 2 (1986): on Jan 24, humanity made its first and only close encounter with Uranus, discovering that its magnetic field was knocked completely lopsided | Mission Files |
 | Jan 26 | Ranger 3 (1962): on Jan 26, NASA launched a probe to crash-land an instrument capsule on the Moon, but a guidance system failure made it miss the entire lunar surface by 22,000 miles | Near Misses |
 | Jan 27 | Apollo 1 (1967): on Jan 27, a flash fire swept through the command module during a launchpad test, taking the lives of three astronauts and forcing NASA to rebuild the spacecraft | Near Misses |
