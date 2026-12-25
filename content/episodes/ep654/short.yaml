@@ -1,0 +1,211 @@
+id: ep654
+title: The World with Three Identities
+series: Scale Breaker
+format: v3
+description: Ceres was once a planet, then a rock, and now a dwarf planet with its own active volcanoes.
+sources:
+- https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)
+- https://web.archive.org/web/20160130022141/http://www.iau.org/public/themes/pluto/
+- https://www.space.com/22891-ceres-dwarf-planet.html
+- https://science.nasa.gov/dwarf-planets/ceres/facts/
+hashtags:
+- '#space'
+- '#astronomy'
+- '#ceres'
+tags:
+- Ceres
+- dwarf planet
+- asteroid belt
+- Giuseppe Piazzi
+- NASA Dawn
+- space history
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: This world was a planet, an asteroid, and a planet.
+  emphasis:
+  - planet
+  - asteroid
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/5/58/Ceres_-_RC3_-_Haulani_Crater_%2822381131691%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Ceres - RC3 - Haulani Crater (22381131691).jpg
+      credit: Justin Cowart
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Ceres_-_RC3_-_Haulani_Crater_(22381131691).jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Most people think Ceres is just a silent space rock.
+  emphasis:
+  - silent
+  - space rock
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Asteroid_belt_normalized_2026-05-15.png/3840px-Asteroid_belt_normalized_2026-05-15.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Asteroid belt normalized 2026-05-15.png
+      credit: Thunkii
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Asteroid_belt_normalized_2026-05-15.png
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: But astronomers in 1801 celebrated it as a new planet.
+  emphasis:
+  - '1801'
+  - new planet
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/9/92/Giuseppe_Piazzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Giuseppe Piazzi.jpg
+      credit: F. Bordiga
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Giuseppe_Piazzi.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: Jan 1, 1801
+      small: Sicily Discovery
+- text: Giuseppe Piazzi found it exactly where a missing world belonged.
+  emphasis:
+  - Piazzi
+  - missing world
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/f/fc/Bode%27s_law_comparison.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Bode's law comparison.png
+      credit: Ryanmcdaniel at English Wikipedia
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Bode%27s_law_comparison.png
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It stayed the eighth planet for fifty years until others appeared.
+  emphasis:
+  - eighth planet
+  - others appeared
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Meyers_b13_s0105a.jpg/1920px-Meyers_b13_s0105a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Meyers b13 s0105a.jpg
+      credit: Bibliographisches Institut
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Meyers_b13_s0105a.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Scientists then demoted it to an asteroid for a century.
+  emphasis:
+  - asteroid
+  - century
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/8/86/Asteroid_Belt-cs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Asteroid Belt-cs.jpg
+      credit: Unknown author
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Asteroid_Belt-cs.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Voters in 2006 finally promoted it to a dwarf planet.
+  emphasis:
+  - '2006'
+  - dwarf planet
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Zwergplaneten.jpg/1280px-Zwergplaneten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Zwergplaneten.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Zwergplaneten.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: '2006'
+      small: Reclassification
+- text: It even hides an active volcano spewing salt-rich mud.
+  emphasis:
+  - active volcano
+  - salt-rich mud
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/0/01/PIA20349_crop_-_Ceres%27_Ahuna_Mons_side_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: PIA20349 crop - Ceres' Ahuna Mons side view.jpg
+      credit: NASA / JPL-Caltech / UCLA / Max Planck Institute for Solar System Studies / German Aerospace Center / IDA /
+        Planetary Science Institute
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:PIA20349_crop_-_Ceres%27_Ahuna_Mons_side_view.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: Ahuna Mons
+      small: Mud-spewing volcano
+- text: Before finally realizing that this weird
+  emphasis:
+  - finally realizing
+  - weird
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: PLANET, ASTEROID, DWARF
