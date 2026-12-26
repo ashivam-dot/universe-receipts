@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-26T17:12:32+05:30",
+  "updated_at": "2026-12-26T23:10:44+05:30",
   "day": 86,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01MAS242797496JQAXVBX1BJBR",
+    "id": "ta-01MASPQ7NE6RR20FW2E9PNKHXR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-26T17:05:17+05:30",
-    "started_at_utc": "2026-12-26T11:35:17+00:00",
-    "seconds": 435
+    "started_at": "2026-12-26T23:05:48+05:30",
+    "started_at_utc": "2026-12-26T17:35:48+00:00",
+    "seconds": 296
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.2
+      "seconds": 2.7
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "skipped: Buffer's API limit is used up until Dec 28 23:35 UTC",
-      "seconds": 0.1
+      "seconds": 0.6
     },
     {
       "name": "direct uploads",
       "ok": true,
-      "detail": "none due yet",
-      "seconds": 0.4
+      "detail": "ep622 sent",
+      "seconds": 0.8
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.9
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep622 to 'Mission Files'",
+      "seconds": 10.5
     },
     {
       "name": "languages",
@@ -51,62 +51,26 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep620 at 6 h: level with the channel's earlier Shorts at this age: 701 views against a median of 750 (0.9x)",
-      "seconds": 4.4
+      "detail": "ep650 at 24 h: behind the channel's earlier Shorts at this age: 126 views against a median of 930 (0.1x); learnings: Analyzed performance for 10 reviewed Shorts (ep579-ep650), updated rolling medians, and tracked evidence on mid-roll narrative pacing and loop construction.",
+      "seconds": 201.6
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 7.7
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "166 subscribers",
-      "seconds": 9.0
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Integrated diagnosis findings from ep580 through ep614 into testing hypotheses and updated rolling channel medians.",
-      "seconds": 186.3
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 3.8
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "0 added",
-      "seconds": 109.7
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "4 added",
-      "seconds": 64.6
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-086.md",
-      "seconds": 4.7
+      "seconds": 10.5
     },
     {
       "name": "publish on youtube",
       "ok": true,
       "detail": "",
-      "seconds": 13.1
+      "seconds": 23.7
+    },
+    {
+      "name": "upload ep542",
+      "ok": true,
+      "detail": "2026-12-27T21:30:00-05:00",
+      "seconds": 4.1
     }
   ],
   "errors": [],
@@ -115,9 +79,9 @@
     "Buffer's API limit is used up until Dec 29 05:05 IST, so this run left Buffer alone; the Shorts it already has still go out, and waiting Shorts are uploaded to YouTube directly until then"
   ],
   "inventory": {
-    "total": 57,
+    "total": 56,
     "in_buffer": 6,
-    "waiting": 51,
+    "waiting": 50,
     "target": 14,
     "making": [],
     "remote": []
@@ -129,12 +93,6 @@
       "due_at": "2026-12-25T19:00:00-05:00"
     },
     {
-      "id": "ep622",
-      "title": "Why NASA Stopped Steering Its Flagship Satellite",
-      "due_at": "2026-12-26T12:30:00-05:00",
-      "direct": true
-    },
-    {
       "id": "ep623",
       "title": "The Black Hole at the Universe's Speed Limit",
       "due_at": "2026-12-26T19:00:00-05:00",
@@ -144,6 +102,12 @@
       "id": "ep625",
       "title": "The Mars Rock That Reached the White House",
       "due_at": "2026-12-27T19:00:00-05:00"
+    },
+    {
+      "id": "ep542",
+      "title": "The Truth About the Face on Mars",
+      "due_at": "2026-12-27T21:30:00-05:00",
+      "direct": true
     },
     {
       "id": "ep627",
@@ -288,12 +252,6 @@
       "title": "The Robot That Bounced Off a Comet",
       "series": "Mission Files",
       "score": 20
-    },
-    {
-      "id": "ep542",
-      "title": "The Truth About the Face on Mars",
-      "series": "Space Myths, Busted",
-      "score": 23
     },
     {
       "id": "ep548",
@@ -467,15 +425,20 @@
   "made": [],
   "spawned": [],
   "in_cloud": [],
-  "published": [],
-  "live": 173,
+  "published": [
+    {
+      "id": "ep542",
+      "title": "The Truth About the Face on Mars",
+      "due_at": "2026-12-27T21:30:00-05:00"
+    }
+  ],
+  "live": 174,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 3,
+    "calls": 2,
     "by_model": {
-      "gemini-3.8-flash": 1,
-      "gemini-3.6-flash": 2
+      "gemini-3.8-flash": 2
     },
     "out_of_quota": []
   },
@@ -487,7 +450,7 @@
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 10.96,
+    "metered": 10.97,
     "billed": 0.0
   },
   "modal_credit": 30.0,
