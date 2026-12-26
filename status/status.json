@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-26T11:13:04+05:30",
+  "updated_at": "2026-12-26T17:12:32+05:30",
   "day": 86,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01MARDGWC092343KHZ228EDT6R",
+    "id": "ta-01MAS242797496JQAXVBX1BJBR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-26T11:05:16+05:30",
-    "started_at_utc": "2026-12-26T05:35:16+00:00",
-    "seconds": 468
+    "started_at": "2026-12-26T17:05:17+05:30",
+    "started_at_utc": "2026-12-26T11:35:17+00:00",
+    "seconds": 435
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.3
+      "seconds": 1.2
     },
     {
       "name": "sync",
@@ -27,20 +27,20 @@
     {
       "name": "direct uploads",
       "ok": true,
-      "detail": "ep620 sent",
-      "seconds": 0.5
+      "detail": "none due yet",
+      "seconds": 0.4
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep620 to 'Space Got Weird'",
-      "seconds": 4.7
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 4.9
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.8
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
@@ -51,20 +51,62 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep607 at 72 h: behind the channel's earlier Shorts at this age: 691 views against a median of 1020 (0.7x); ep614 at 24 h: level with the channel's earlier Shorts at this age: 1042 views against a median of 929 (1.1x); learnings: Reviewed 10 Shorts, identifying mid-roll drop-offs caused by technical catalogs and repetitive endings that kill loop momentum.",
-      "seconds": 417.5
+      "detail": "ep620 at 6 h: level with the channel's earlier Shorts at this age: 701 views against a median of 750 (0.9x)",
+      "seconds": 4.4
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 7.2
+      "seconds": 7.7
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "166 subscribers",
+      "seconds": 9.0
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Integrated diagnosis findings from ep580 through ep614 into testing hypotheses and updated rolling channel medians.",
+      "seconds": 186.3
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 3.8
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "0 added",
+      "seconds": 109.7
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "4 added",
+      "seconds": 64.6
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-086.md",
+      "seconds": 4.7
     },
     {
       "name": "publish on youtube",
       "ok": true,
       "detail": "",
-      "seconds": 12.3
+      "seconds": 13.1
     }
   ],
   "errors": [],
@@ -432,29 +474,26 @@
   "llm": {
     "calls": 3,
     "by_model": {
-      "gemini-3-flash-preview": 3
+      "gemini-3.8-flash": 1,
+      "gemini-3.6-flash": 2
     },
-    "out_of_quota": [
-      "gemini-3.5-flash",
-      "gemini-3.6-flash",
-      "gemini-3.7-flash"
-    ]
+    "out_of_quota": []
   },
   "renders": {
     "modal": 0,
     "runner": 0
   },
-  "daily_done": "2026-12-25",
+  "daily_done": "2026-12-26",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 10.94,
+    "metered": 10.96,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": null,
   "starved": 0,
   "made_here": 0,
-  "open_topics": 33,
+  "open_topics": 37,
   "parked_topics": 40
 }

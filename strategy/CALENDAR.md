@@ -156,6 +156,7 @@ unexplained, not alien.
 | Feb 8 | Allende meteorite (1969): on Feb 8, a massive fireball exploded over Mexico, scattering rocks containing stardust older than our own Sun | Scale Breaker |
 | Feb 11 | First observation of gravitational waves (2016): on this day, scientists announced the detection of ripples in spacetime from two colliding black holes | Mission Files |
 | Feb 12 | NEAR Shoemaker (2001): on this day, a spacecraft designed only to orbit an asteroid made a surprise landing and survived | Mission Files |
+| Feb 14 | Pale Blue Dot (1990): on Feb 14, Voyager 1 turned its cameras back toward Earth from 3.7 billion miles away to snap a photo where our planet appears as a single tiny pixel | Scale Breaker |
 | Feb 17 | Vanguard 2 (1959): on Feb 17, humanity launched its very first weather satellite into orbit, though unstable satellite wobble blurred most of its early climate photos | Mission Files |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
 | Dec 3 | Mars Polar Lander (1999): NASA lost contact with the probe during descent after a sensor mistakenly triggered engine shutdown early — done (ep515) | Mission Files |
@@ -407,6 +408,7 @@ unexplained, not alien.
 - Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera — done (ep593)
 - Michael Collins (astronaut) (1969): while orbiting behind the far side of the Moon alone, he became the most isolated human in history — parked (ep642)
 - Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million — parked (ep639)
+- Apollo 17 (1972): after breaking their lunar rover's fender, the astronauts saved the mission from blinding moon dust by taping together cardboard landing maps
 
 ### Space Got Weird
 
@@ -561,3 +563,5 @@ unexplained, not alien.
 - Rings of Saturn (1859): James Clerk Maxwell proved the rings aren't solid sheets, as gravity would shatter any solid ring into the billions of particles we see today — done (ep637)
 - Mars (1976): the planet isn't actually red; a simple scratch on its surface reveals that Martian rocks are actually grey — parked (ep629)
 - Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects — parked (ep631)
+- Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean
+- International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky
