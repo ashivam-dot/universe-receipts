@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-27T23:17:14+05:30",
-  "day": 87,
+  "updated_at": "2026-12-28T05:06:08+05:30",
+  "day": 88,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01MAW93YYC74XEQEBZKC67EQNR",
+    "id": "ta-01MAWXQ46BDHZ357DJXEEHRGTR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-27T23:05:17+05:30",
-    "started_at_utc": "2026-12-27T17:35:17+00:00",
-    "seconds": 718
+    "started_at": "2026-12-28T05:05:16+05:30",
+    "started_at_utc": "2026-12-27T23:35:16+00:00",
+    "seconds": 53
   },
   "stages": [
     {
@@ -28,49 +28,43 @@
       "name": "direct uploads",
       "ok": true,
       "detail": "none due yet",
-      "seconds": 0.3
+      "seconds": 0.4
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.0
+      "seconds": 4.7
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.7
+      "seconds": 0.8
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep622 at 24 h: ahead of the channel's earlier Shorts at this age: 1159 views against a median of 928 (1.2x); learnings: Logged 10 reviews (ep589-ep622), updated 10-Short baseline medians, and refined hypotheses around technical bloat and circular loop payoffs.",
-      "seconds": 661.4
+      "detail": "no checkpoint due",
+      "seconds": 3.7
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 8.2
+      "seconds": 7.0
     },
     {
       "name": "publish on youtube",
       "ok": true,
       "detail": "",
-      "seconds": 15.9
-    },
-    {
-      "name": "upload ep619",
-      "ok": true,
-      "detail": "2026-12-28T21:30:00-05:00",
-      "seconds": 3.0
+      "seconds": 11.9
     }
   ],
   "errors": [],
@@ -419,21 +413,13 @@
   "made": [],
   "spawned": [],
   "in_cloud": [],
-  "published": [
-    {
-      "id": "ep619",
-      "title": "The North Star Is Only Temporary",
-      "due_at": "2026-12-28T21:30:00-05:00"
-    }
-  ],
+  "published": [],
   "live": 175,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 2,
-    "by_model": {
-      "gemini-3.7-flash": 2
-    },
+    "calls": 0,
+    "by_model": {},
     "out_of_quota": []
   },
   "renders": {
