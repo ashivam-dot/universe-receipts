@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-27T05:06:20+05:30",
+  "updated_at": "2026-12-27T11:10:28+05:30",
   "day": 87,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01MATBADD0E67N8AY6NTXRBZDR",
+    "id": "ta-01MATZXKD9CTRWWQ0GR00GTAXR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-27T05:05:24+05:30",
-    "started_at_utc": "2026-12-26T23:35:24+00:00",
-    "seconds": 56
+    "started_at": "2026-12-27T11:05:22+05:30",
+    "started_at_utc": "2026-12-27T05:35:22+00:00",
+    "seconds": 306
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.9
+      "seconds": 2.0
     },
     {
       "name": "sync",
@@ -27,14 +27,14 @@
     {
       "name": "direct uploads",
       "ok": true,
-      "detail": "none due yet",
-      "seconds": 0.3
+      "detail": "ep623 sent",
+      "seconds": 0.6
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.1
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep623 to 'Space Got Weird'",
+      "seconds": 5.2
     },
     {
       "name": "languages",
@@ -51,20 +51,20 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep622 at 6 h: ahead of the channel's earlier Shorts at this age: 1044 views against a median of 743 (1.4x)",
-      "seconds": 4.3
+      "detail": "ep599 at 72 h: level with the channel's earlier Shorts at this age: 1011 views against a median of 1020 (1.0x); ep620 at 24 h: behind the channel's earlier Shorts at this age: 742 views against a median of 929 (0.8x); learnings: Refined loop and pacing hypotheses based on retention drops in ep589 and ep607; added accident-based hook testing following ep614 and ep650 results.",
+      "seconds": 258.2
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 7.4
+      "seconds": 7.0
     },
     {
       "name": "publish on youtube",
       "ok": true,
       "detail": "",
-      "seconds": 12.4
+      "seconds": 11.4
     }
   ],
   "errors": [],
@@ -73,8 +73,8 @@
     "Buffer's API limit is used up until Dec 29 05:05 IST, so this run left Buffer alone; the Shorts it already has still go out, and waiting Shorts are uploaded to YouTube directly until then"
   ],
   "inventory": {
-    "total": 56,
-    "in_buffer": 6,
+    "total": 55,
+    "in_buffer": 5,
     "waiting": 50,
     "target": 14,
     "making": [],
@@ -85,12 +85,6 @@
       "id": "ep624",
       "title": "The Loneliest Machine in the Universe",
       "due_at": "2026-12-25T19:00:00-05:00"
-    },
-    {
-      "id": "ep623",
-      "title": "The Black Hole at the Universe's Speed Limit",
-      "due_at": "2026-12-26T19:00:00-05:00",
-      "direct": true
     },
     {
       "id": "ep625",
@@ -420,12 +414,14 @@
   "spawned": [],
   "in_cloud": [],
   "published": [],
-  "live": 174,
+  "live": 175,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 0,
-    "by_model": {},
+    "calls": 3,
+    "by_model": {
+      "gemini-3-flash-preview": 3
+    },
     "out_of_quota": []
   },
   "renders": {
@@ -436,7 +432,7 @@
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 10.97,
+    "metered": 10.98,
     "billed": 0.0
   },
   "modal_credit": 30.0,

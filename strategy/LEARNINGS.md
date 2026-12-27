@@ -10,11 +10,11 @@ Recompute daily and after each Short's 24- and 72-hour reviews, over Shorts with
 
 | Measure | Where it comes from | Channel median | Target |
 |---|---|---|---|
-| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 53% | 70%+; under 60% rarely takes off |
-| Average percentage viewed | `analytics.averageViewPercentage` | 82.8% | 80%+ (loops can push it past 100%) |
-| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 133% | rising week over week |
+| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 51% | 70%+; under 60% rarely takes off |
+| Average percentage viewed | `analytics.averageViewPercentage` | 84.8% | 80%+ (loops can push it past 100%) |
+| Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 136% | rising week over week |
 | Subscribers per 1,000 views | `subscribersGained` / `views` | 0.0 | 2+ |
-| Likes per 100 views | `likes` / `views` | 1.9 | 4+ |
+| Likes per 100 views | `likes` / `views` | 1.5 | 4+ |
 
 ## Rules we've proven
 
@@ -28,7 +28,7 @@ each promoted on two Shorts; their evidence is kept below.)
 - Replace resolving factual endings or verbatim hook recaps with an unfinished syntactical fragment or open setup phrase to drive seamless loops. Evidence: ep072, ep201, ep262, ep268, ep380, ep387, ep487, ep482, ep491 (median AVP 95.2%) vs ep535, ep580, ep579, ep480, ep589, ep592 (median AVP 68.6%).
 - End scripts with an open friction line, debate prompt, or unresolved dilemma to stimulate likes and interaction. Evidence: ep351, ep356, ep357, ep369, ep451, ep515, ep529 (median likes/100 2.51) vs ep380, ep387, ep488, ep429, ep417, ep440 (median 1.55).
 - Replace technical catalogs, mission logs, or failure lists with escalating narrative beats to sustain mid-video retention. Evidence: ep581, ep589, ep483, ep553 (median AVP 85.8%) vs ep580, ep579, ep480, ep603, ep606 (median 72.0%).
-- Immediately deliver on the hook's specific promise in beat 2 instead of inserting generic setup sentences to prevent early reach stalls. Evidence: ep434, ep519, ep535, ep580, ep600 (median early_reach 642.0) vs ep409, ep414, ep460, ep475 (median 112.5).
+- Immediately deliver on the hook's specific promise in beat 2 instead of inserting generic setup sentences to prevent early reach stalls. Evidence: ep434, ep519, ep535, ep580, hex600 (median early_reach 642.0) vs ep409, ep414, ep460, ep475 (median 112.5).
 - End right after the climax: no aftermath subplot or redundant summary to avoid retention drops. Evidence: ep165, ep266, ep346, ep347, ep352, ep355 (median AVP 80.5%) vs ep186, ep172, ep195, ep197, ep221, ep254 (median 66.4%).
 - Start hooks with immediate sensory action or physical catastrophe rather than abstract numeric ratios or mission counters to maximize engaged share. Evidence: ep544, ep510, ep516, ep491 (median ES 54.1%) vs ep417, ep475, ep451, ep460 (median ES 40.6%).
 - Front-load human social proof or 'you' perspective immediately in the script to boost distribution reach. Evidence: ep260, ep265, ep356, ep360, ep442 (median early_reach 1273.0) vs ep345, ep347, ep355, ep367, ep409 (median 660.0).
@@ -39,14 +39,14 @@ each promoted on two Shorts; their evidence is kept below.)
 
 At most 8. Each is tested against the current rules on comparable Shorts before it becomes a rule.
 
-- Lead opening hooks with a specific startling contrast or contradiction rather than background context to stop the swipe.
-- Replace repetitive final beats with a circular punchline or 'twist' ending that ties directly back to opening words to maximize loop retention.
-- Cut historical detail beats like mission dates or splashdown sites that stall momentum after the initial hook.
-- End scripts with a comparative 'what if' or provocative choice to drive comment volume and engagement.
-- Replace administrative descriptions of managers or planning with high-stakes narrative calls to action to prevent mid-roll drop-off.
 - Frame opening mystery hooks around institutional intention or accidents ('NASA never meant to...') to accelerate feed distribution.
-- Cut mid-script tangents and backstory detours that do not advance the primary narrative climax.
+- Replace repetitive final beats with a circular punchline or 'twist' ending that ties directly back to opening words to maximize loop retention.
+- Replace administrative descriptions of managers or planning with high-stakes narrative calls to action to prevent mid-roll drop-off.
+- Cut historical detail beats or technical spatial measurements (splashdown sites, degrees) that stall momentum after the initial hook.
+- Lead opening hooks with a specific startling contrast or contradiction rather than background context to stop the swipe.
+- End scripts with an unfinished sentence completed by the hook to create a seamless loop.
 - Launch directly into the central crisis within the first 2 seconds without explanatory bridge sentences.
+- End scripts with a comparative 'what if' or provocative choice to drive interaction.
 
 ## Scoreboard
 
@@ -55,7 +55,6 @@ contradiction.
 
 | Short | Series | Hook style | Observed 24-30h views | Engaged share | Avg % viewed | Watching at 10% | Subs gained | Likely reason |
 |---|---|---|---|---|---|---|---|---|
-| ep512 | Mission Files | statement, mystery | 110 | 49% | 75.0% | 120% | 0 | – |
 | ep450 | Scale Breaker | statement, mystery | 10 | 50% | 59.2% | – | 0 | – |
 | ep451 | The Universe Is Terrifying | statement, mystery | 1012 | 42% | 73.4% | 116% | 0 | – |
 | ep495 | Space Got Weird | statement, story | 1130 | 45% | 66.7% | 111% | 0 | – |
@@ -66,18 +65,18 @@ contradiction.
 | ep510 | Mission Files | statement, mystery | 1309 | 54% | 60.6% | 118% | 1 | – |
 | ep475 | Mission Files | statement, story | 43 | 39% | 86.6% | 129% | 0 | – |
 | ep515 | Mission Files | statement, record | 1175 | 50% | 62.7% | 121% | 1 | – |
-| ep482 | Scale Breaker | statement, story | 958 | 43% | 104.3% | 154% | 1 | – |
+| ep482 | Scale Breaker | statement, story | 958 | 43% | 104.1% | 154% | 1 | – |
 | ep562 | Space Got Weird | statement, record | 1078 | 50% | 59.5% | 119% | 0 | – |
 | ep516 | Mission Files | statement, scale_ladder | 1038 | 54% | 50.7% | 111% | 1 | – |
 | ep491 | Scale Breaker | statement, scale_ladder | 661 | 56% | 101.4% | 160% | 0 | – |
-| ep417 | The Universe Is Terrifying | number, record | 1344 | 41% | 69.8% | 116% | 0 | – |
+| ep417 | The Universe Is Terrifying | number, record | 1344 | 41% | 69.7% | 116% | 0 | – |
 | ep422 | Space Got Weird | statement, myth_vs_fact | 987 | 46% | 61.0% | 117% | 1 | – |
 | ep568 | The Universe Is Terrifying | statement, mystery | 911 | 50% | 76.2% | 126% | 2 | – |
 | ep519 | Mission Files | statement, story | 993 | 48% | 70.8% | 129% | 0 | – |
 | ep423 | Scale Breaker | statement, story | 1137 | 51% | 63.5% | 123% | 5 | – |
 | ep553 | Space Got Weird | statement, mystery | 1223 | 50% | 77.4% | 120% | 0 | – |
 | ep530 | Mission Files | statement, story | 1027 | 42% | 63.3% | 113% | 0 | – |
-| ep529 | Mission Files | statement, story | 1167 | 51% | 73.6% | 119% | 1 | – |
+| ep529 | Mission Files | statement, story | 1167 | 51% | 73.5% | 119% | 1 | – |
 | ep578 | Mission Files | statement, record | 5 | 20% | 186.5% | – | 0 | – |
 | ep440 | Space Myths, Busted | statement, myth_vs_fact | 1170 | 54% | 84.4% | 133% | 2 | – |
 | ep434 | Space Got Weird | statement, scale_ladder | 565 | 50% | 71.2% | 125% | 0 | – |
@@ -91,17 +90,18 @@ contradiction.
 | ep592 | Space Myths, Busted | statement, record | 1208 | 50% | 65.8% | 117% | 1 | – |
 | ep584 | The Universe Is Terrifying | statement, mystery | 929 | 48% | 72.2% | 128% | 1 | – |
 | ep580 | Mission Files | statement, myth_vs_fact | 642 | 48% | 71.3% | 126% | 1 | – |
-| ep579 | Mission Files | statement, myth_vs_fact | 1442 | 50% | 72.0% | 119% | 0 | Strong character conflict hook drove 1,442 early reach, but dry mission-log details dropped second-half retention to 72.0% AVP and a verbatim recap hurt likes. |
-| ep480 | Scale Breaker | statement, story | 950 | 56% | 83.8% | 139% | 1 | High-concept void hook lifted engaged share to 56.3% and likes to 2.9/100, but mid-script fact overload slowed momentum before a flat circular ending. |
-| ep589 | Space Myths, Busted | statement, mystery | 1149 | 55% | 132.9% | 184% | 0 | Stark contrast hook drove strong 1,149 early reach, 132.9% AVP, and 3.3 likes/100, though trailing final thoughts caused a late-video drop. |
-| ep581 | Mission Files | statement, scale_ladder | 1114 | 53% | 71.1% | 123% | 0 | Late narrative held retention to 71.1% AVP and 1,114 early reach, but lack of initial contrast suppressed swipe conversion to 52.8% engaged share. |
-| ep603 | Mission Files | statement, story | 1319 | 46% | 90.6% | 141% | 0 | Mystery hook drove top-tier 1,319 early reach and 90.6% AVP, but historical splashdown backstory bled retention before the scientific payoff. |
-| ep606 | Mission Files | statement, record | 876 | 58% | 56.4% | 115% | 0 | Audacious hook secured 58.2% engaged share, but dry middle pacing and factual ending collapsed likes to 0.7/100 and AVP to 56.4%. |
-| ep607 | Mission Files | contradiction, myth_vs_fact | 632 | 48% | 82.8% | 133% | 1 | Myth-busting contradiction stopped scrolls, but administrative management exposition stalled early reach at 632 views and depressed likes to 1.3/100. |
-| ep599 | Scale Breaker | statement, scale_ladder | 866 | 47% | 80.7% | 133% | 2 | Scale ladder maintained steady 80.7% AVP, but lack of a comparative question or friction line left comments at zero and reach at 866. |
-| ep614 | Mission Files | statement, mystery | 1042 | – | – | – | – | Compelling photo backstory delivered 1,042 early reach and 2.3 likes/100, though passive initial phrasing prevented peak algorithm distribution. |
-| ep650 | Mission Files | statement, story | 126 | – | – | – | – | Passive historical premise severely stalled initial discovery at 126 views despite high 3.9 likes/100 resonance among viewers who stayed. |
-| ep623 | Space Got Weird | statement, story | – | – | – | – | – | – |
+| ep579 | Mission Files | statement, myth_vs_fact | 1442 | 50% | 72.0% | 119% | 0 | – |
+| ep480 | Scale Breaker | statement, story | 950 | 56% | 83.8% | 139% | 1 | High-concept hook and strong likes; fact-heavy mid-section and literal ending recap hurt retention. |
+| ep589 | Space Myths, Busted | statement, mystery | 1149 | 55% | 132.9% | 184% | 0 | Excellent loop retention from asphalt analogy; high content resonance but weak initial hold. |
+| ep581 | Mission Files | statement, scale_ladder | 1114 | 53% | 71.1% | 123% | 0 | Strong late retention; feed distribution choked by low engaged share on non-contrasting hook. |
+| ep603 | Mission Files | statement, story | 1319 | 46% | 90.6% | 141% | 0 | Authority hook drove high reach; historical padding in the second half caused sharp drop-off. |
+| ep606 | Mission Files | statement, record | 876 | 58% | 57.6% | 116% | 0 | Technical hook successfully grabbed scrollers; lack of emotional payoff resulted in record-low likes. |
+| ep607 | Mission Files | contradiction, myth_vs_fact | 632 | 49% | 81.5% | 131% | 1 | Myth-busting hook worked; administrative jargon in middle beats caused steep mid-roll audience exit. |
+| ep599 | Scale Breaker | statement, scale_ladder | 866 | 48% | 84.8% | 136% | 2 | Exceptional hook hold and narrative flow; high completion rate but lacked engagement intensity. |
+| ep614 | Mission Files | statement, mystery | 1042 | 51% | 92.3% | 145% | 0 | Strong engagement quality; abstract hook text likely capped total feed distribution potential. |
+| ep650 | Mission Files | statement, story | 126 | – | – | – | – | Active tension hook failed to trigger early velocity; small sample size showed strong resonance. |
+| 7l6oyLJaxIk | ? | –, story | – | – | – | – | – | – |
+| ep620 | Space Got Weird | statement, scale_ladder | 742 | – | – | – | – | Darkness hook maintained average velocity; technical pacing in middle beats suppressed like rates. |
 
 ## Log
 
@@ -349,3 +349,4 @@ contradiction.
 - 2026-12-26: Reviewed 10 Shorts, identifying mid-roll drop-offs caused by technical catalogs and repetitive endings that kill loop momentum.
 - 2026-12-26: Integrated diagnosis findings from ep580 through ep614 into testing hypotheses and updated rolling channel medians.
 - 2026-12-26: Analyzed performance for 10 reviewed Shorts (ep579-ep650), updated rolling medians, and tracked evidence on mid-roll narrative pacing and loop construction.
+- 2026-12-27: Refined loop and pacing hypotheses based on retention drops in ep589 and ep607; added accident-based hook testing following ep614 and ep650 results.
