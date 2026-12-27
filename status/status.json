@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-27T17:17:45+05:30",
+  "updated_at": "2026-12-27T23:17:14+05:30",
   "day": 87,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01MAVMGRWM4C1GCJ2CH9YESP5R",
+    "id": "ta-01MAW93YYC74XEQEBZKC67EQNR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-27T17:05:18+05:30",
-    "started_at_utc": "2026-12-27T11:35:18+00:00",
-    "seconds": 747
+    "started_at": "2026-12-27T23:05:17+05:30",
+    "started_at_utc": "2026-12-27T17:35:17+00:00",
+    "seconds": 718
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.4
+      "seconds": 1.0
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "skipped: Buffer's API limit is used up until Dec 28 23:35 UTC",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "direct uploads",
@@ -34,13 +34,13 @@
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.7
+      "seconds": 5.0
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.6
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
@@ -51,68 +51,26 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep623 at 6 h: behind the channel's earlier Shorts at this age: 77 views against a median of 750 (0.1x)",
-      "seconds": 4.5
+      "detail": "ep622 at 24 h: ahead of the channel's earlier Shorts at this age: 1159 views against a median of 928 (1.2x); learnings: Logged 10 reviews (ep589-ep622), updated 10-Short baseline medians, and refined hypotheses around technical bloat and circular loop payoffs.",
+      "seconds": 661.4
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 8.0
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "166 subscribers",
-      "seconds": 8.9
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Reviewed 10 recent Shorts (ep480 to ep620), analyzing retention drop-offs caused by administrative mid-beats and testing seamless circular loop phrasing.",
-      "seconds": 494.4
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 3.8
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "0 added",
-      "seconds": 66.2
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 76.7
-    },
-    {
-      "name": "weekly review",
-      "ok": true,
-      "detail": "week-13.md",
-      "seconds": 35.8
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-087.md",
-      "seconds": 4.7
+      "seconds": 8.2
     },
     {
       "name": "publish on youtube",
       "ok": true,
       "detail": "",
-      "seconds": 12.3
+      "seconds": 15.9
+    },
+    {
+      "name": "upload ep619",
+      "ok": true,
+      "detail": "2026-12-28T21:30:00-05:00",
+      "seconds": 3.0
     }
   ],
   "errors": [],
@@ -122,8 +80,8 @@
   ],
   "inventory": {
     "total": 55,
-    "in_buffer": 5,
-    "waiting": 50,
+    "in_buffer": 6,
+    "waiting": 49,
     "target": 14,
     "making": [],
     "remote": []
@@ -149,6 +107,12 @@
       "id": "ep627",
       "title": "Galileo's Lost Planet",
       "due_at": "2026-12-28T19:00:00-05:00"
+    },
+    {
+      "id": "ep619",
+      "title": "The North Star Is Only Temporary",
+      "due_at": "2026-12-28T21:30:00-05:00",
+      "direct": true
     },
     {
       "id": "ep635",
@@ -398,12 +362,6 @@
       "score": 20
     },
     {
-      "id": "ep619",
-      "title": "The North Star Is Only Temporary",
-      "series": "Space Myths, Busted",
-      "score": 24
-    },
-    {
       "id": "ep628",
       "title": "The Apollo 13 Slingshot Myth",
       "series": "Near Misses",
@@ -461,15 +419,20 @@
   "made": [],
   "spawned": [],
   "in_cloud": [],
-  "published": [],
+  "published": [
+    {
+      "id": "ep619",
+      "title": "The North Star Is Only Temporary",
+      "due_at": "2026-12-28T21:30:00-05:00"
+    }
+  ],
   "live": 175,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 4,
+    "calls": 2,
     "by_model": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash": 3
+      "gemini-3.7-flash": 2
     },
     "out_of_quota": []
   },
@@ -481,7 +444,7 @@
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 11.01,
+    "metered": 11.02,
     "billed": 0.0
   },
   "modal_credit": 30.0,

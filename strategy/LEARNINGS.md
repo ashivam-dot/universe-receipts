@@ -10,11 +10,11 @@ Recompute daily and after each Short's 24- and 72-hour reviews, over Shorts with
 
 | Measure | Where it comes from | Channel median | Target |
 |---|---|---|---|
-| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 51% | 70%+; under 60% rarely takes off |
+| Engaged share (stand-in for Studio's "stayed to watch") | `analytics.engaged_share` | 49% | 70%+; under 60% rarely takes off |
 | Average percentage viewed | `analytics.averageViewPercentage` | 84.8% | 80%+ (loops can push it past 100%) |
 | Still watching at 10% of the Short | `retention` point nearest `at: 0.1` | 136% | rising week over week |
 | Subscribers per 1,000 views | `subscribersGained` / `views` | 0.0 | 2+ |
-| Likes per 100 views | `likes` / `views` | 1.5 | 4+ |
+| Likes per 100 views | `likes` / `views` | 1.3 | 4+ |
 
 ## Rules we've proven
 
@@ -91,17 +91,19 @@ contradiction.
 | ep584 | The Universe Is Terrifying | statement, mystery | 929 | 48% | 72.2% | 128% | 1 | – |
 | ep580 | Mission Files | statement, myth_vs_fact | 642 | 48% | 71.3% | 126% | 1 | – |
 | ep579 | Mission Files | statement, myth_vs_fact | 1442 | 50% | 72.0% | 119% | 0 | – |
-| ep480 | Scale Breaker | statement, story | 950 | 56% | 83.8% | 139% | 1 | High-concept void hook drove 56.3% engaged share and 3.1 likes/100, but fact overload in middle beats dropped mid-video retention. |
-| ep589 | Space Myths, Busted | statement, mystery | 1149 | 55% | 132.9% | 184% | 0 | Dark asphalt contrast hook achieved 3.57 likes/100 and 132.87% AVP, though weak loop phrasing dropped final retention. |
-| ep581 | Mission Files | statement, scale_ladder | 1114 | 53% | 71.1% | 123% | 0 | Slow initial setup limited early reach, but strong late retention held core audience completion at 71.1% AVP. |
-| ep603 | Mission Files | statement, story | 1319 | 46% | 90.6% | 141% | 0 | Sealed sample hook drove 1319 early reach views, but mid-script splashdown details slowed completion rate. |
-| ep606 | Mission Files | statement, record | 876 | 58% | 57.6% | 116% | 0 | No-lander hook captured strong initial attention, but lack of loop and dry middle beats suppressed likes per 100 to 0.7. |
-| ep607 | Mission Files | contradiction, myth_vs_fact | 632 | 49% | 81.5% | 131% | 1 | Contradiction hook stopped swipes effectively, but administrative mid-roll explanations stalled early reach at 632 views. |
-| ep599 | Scale Breaker | statement, scale_ladder | 866 | 48% | 84.8% | 136% | 2 | Scale ladder progression maintained solid midpoint retention (84.77% AVP), though flat ending capped loop rewatches. |
-| ep614 | Mission Files | statement, mystery | 1042 | 51% | 92.3% | 145% | 0 | Accidental photo story secured 2.3 likes/100 and 1042 early views, though abstract opening slowed initial feed conversion. |
-| ep650 | Mission Files | statement, story | 126 | – | – | – | – | Moon mission plot achieved 4.0 likes/100 among viewers, but passive hook phrasing limited early reach to 126 views. |
+| ep480 | Scale Breaker | statement, story | 950 | 56% | 83.8% | 139% | 1 | – |
+| ep589 | Space Myths, Busted | statement, mystery | 1149 | 55% | 132.9% | 184% | 0 | Early reach of 1149 at 26.8h and AVP of 132.87% strongly beat channel medians (871.0 views, 84.77%), driven by an asphalt contrast hook and exceptional engagement (3.33 likes/100), though watching fell by half before the end without a circular loop. |
+| ep581 | Mission Files | statement, scale_ladder | 1114 | 53% | 71.1% | 123% | 0 | Early reach of 1114 at 29.6h surpassed median and late retention held above peer averages (AVP 71.10%), but engaged share and likes (1.33/100) were muted, associated with a soft opening contrast and beat 3 narrative backtracking. |
+| ep603 | Mission Files | statement, story | 1319 | 46% | 90.6% | 141% | 0 | Early reach of 1319 at 29.5h and AVP of 90.62% beat medians on a strong 50-year mystery hook, though retention dropped steeply in the second half when Pacific splashdown details delayed the scientific reveal. |
+| ep606 | Mission Files | statement, record | 876 | 58% | 57.6% | 116% | 0 | Early reach of 876 at 29.5h matched median and early hold was high (ES 58.0%), but AVP fell to 57.60% and likes stalled at 0.69/100, associated with dry middle beats and an unlooped factual conclusion. |
+| ep607 | Mission Files | contradiction, myth_vs_fact | 632 | 49% | 81.5% | 131% | 1 | Early reach of 632 at 29.6h lagged the 29h median despite a solid contradiction hook; administrative details regarding NASA managers coincided with mid-roll drop-off and weak engagement (1.30 likes/100). |
+| ep599 | Scale Breaker | statement, scale_ladder | 866 | 48% | 84.8% | 136% | 2 | Early reach of 866 at 29.6h and AVP of 84.77% aligned with channel medians, with exceptional initial hold (at10 1.362) from the crowded room scale ladder, though likes (1.58/100) and loop potential remained modest. |
+| ep614 | Mission Files | statement, mystery | 1042 | 51% | 92.3% | 145% | 0 | Early reach of 1042 at 29.5h and AVP of 92.35% outperformed medians with high engagement quality (2.28 likes/100), though abstract hook phrasing was associated with slower hourly velocity than top outliers. |
+| ep650 | Mission Files | statement, story | 126 | – | – | – | – | Early reach of 126 at 24.1h stalled well below the 24h median, linked to a passive opening statement, though retained viewers showed strong appreciation (3.18 likes/100); retention analytics unknown. |
 | 7l6oyLJaxIk | ? | –, story | – | – | – | – | – | – |
-| ep620 | Space Got Weird | statement, scale_ladder | 742 | – | – | – | – | Constellation mystery held steady feed speed, but spatial degree measurements reduced engagement to 0.9 likes/100. |
+| ep620 | Space Got Weird | statement, scale_ladder | 742 | – | – | – | – | Early reach of 742 at 27.1h trailed the 27h median and likes were weak (0.93/100), associated with technical spatial coordinates and constellation degree measurements that slowed pacing; retention analytics unknown. |
+| ep622 | Mission Files | statement, story | 1159 | – | – | – | – | Early reach of 1159 at 24.1h was a top performer for its age group due to the bold drifting hook, but audience likes lagged at 0.95/100, coinciding with a middle instrument specification catalog; retention analytics unknown. |
+| ep542 | Space Myths, Busted | statement, record | – | – | – | – | – | – |
 
 ## Log
 
@@ -351,3 +353,4 @@ contradiction.
 - 2026-12-26: Analyzed performance for 10 reviewed Shorts (ep579-ep650), updated rolling medians, and tracked evidence on mid-roll narrative pacing and loop construction.
 - 2026-12-27: Refined loop and pacing hypotheses based on retention drops in ep589 and ep607; added accident-based hook testing following ep614 and ep650 results.
 - 2026-12-27: Reviewed 10 recent Shorts (ep480 to ep620), analyzing retention drop-offs caused by administrative mid-beats and testing seamless circular loop phrasing.
+- 2026-12-27: Logged 10 reviews (ep589-ep622), updated 10-Short baseline medians, and refined hypotheses around technical bloat and circular loop payoffs.
