@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-27T11:10:28+05:30",
+  "updated_at": "2026-12-27T17:17:45+05:30",
   "day": 87,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01MATZXKD9CTRWWQ0GR00GTAXR",
+    "id": "ta-01MAVMGRWM4C1GCJ2CH9YESP5R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-27T11:05:22+05:30",
-    "started_at_utc": "2026-12-27T05:35:22+00:00",
-    "seconds": 306
+    "started_at": "2026-12-27T17:05:18+05:30",
+    "started_at_utc": "2026-12-27T11:35:18+00:00",
+    "seconds": 747
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.0
+      "seconds": 1.4
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "skipped: Buffer's API limit is used up until Dec 28 23:35 UTC",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "direct uploads",
       "ok": true,
-      "detail": "ep623 sent",
-      "seconds": 0.6
+      "detail": "none due yet",
+      "seconds": 0.3
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep623 to 'Space Got Weird'",
-      "seconds": 5.2
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 4.7
     },
     {
       "name": "languages",
@@ -46,25 +46,73 @@
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep599 at 72 h: level with the channel's earlier Shorts at this age: 1011 views against a median of 1020 (1.0x); ep620 at 24 h: behind the channel's earlier Shorts at this age: 742 views against a median of 929 (0.8x); learnings: Refined loop and pacing hypotheses based on retention drops in ep589 and ep607; added accident-based hook testing following ep614 and ep650 results.",
-      "seconds": 258.2
+      "detail": "ep623 at 6 h: behind the channel's earlier Shorts at this age: 77 views against a median of 750 (0.1x)",
+      "seconds": 4.5
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 7.0
+      "seconds": 8.0
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "166 subscribers",
+      "seconds": 8.9
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Reviewed 10 recent Shorts (ep480 to ep620), analyzing retention drop-offs caused by administrative mid-beats and testing seamless circular loop phrasing.",
+      "seconds": 494.4
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 3.8
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "0 added",
+      "seconds": 66.2
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "2 added",
+      "seconds": 76.7
+    },
+    {
+      "name": "weekly review",
+      "ok": true,
+      "detail": "week-13.md",
+      "seconds": 35.8
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-087.md",
+      "seconds": 4.7
     },
     {
       "name": "publish on youtube",
       "ok": true,
       "detail": "",
-      "seconds": 11.4
+      "seconds": 12.3
     }
   ],
   "errors": [],
@@ -418,9 +466,10 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 3,
+    "calls": 4,
     "by_model": {
-      "gemini-3-flash-preview": 3
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash": 3
     },
     "out_of_quota": []
   },
@@ -428,17 +477,17 @@
     "modal": 0,
     "runner": 0
   },
-  "daily_done": "2026-12-26",
+  "daily_done": "2026-12-27",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 10.98,
+    "metered": 11.01,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": null,
   "starved": 0,
   "made_here": 0,
-  "open_topics": 37,
+  "open_topics": 39,
   "parked_topics": 40
 }

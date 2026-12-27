@@ -144,6 +144,7 @@ unexplained, not alien.
 | Jan 18 | Soyuz 5 (1969): on Jan 18, a cosmonaut survived a terrifying nose-first reentry when his service module failed to separate before atmospheric braking | Near Misses |
 | Jan 22 | Apollo 5 (1968): on Jan 22, the Apollo lunar module made its first uncrewed spaceflight, nearly failing when guidance software shut down the engine until ground controllers manually took over | Mission Files |
 | Jan 24 | Voyager 2 (1986): on Jan 24, humanity made its first and only close encounter with Uranus, discovering that its magnetic field was knocked completely lopsided | Mission Files |
+| Jan 24 | Kosmos 954 (1978): on Jan 24, a nuclear-powered Soviet satellite reentered over Canada, scattering radioactive wreckage across thousands of square miles | The Universe Is Terrifying |
 | Jan 26 | Ranger 3 (1962): on Jan 26, NASA launched a probe to crash-land an instrument capsule on the Moon, but a guidance system failure made it miss the entire lunar surface by 22,000 miles | Near Misses |
 | Jan 27 | Apollo 1 (1967): on Jan 27, a flash fire swept through the command module during a launchpad test, taking the lives of three astronauts and forcing NASA to rebuild the spacecraft | Near Misses |
 | Jan 31 | Explorer 1 (1958): on Jan 31, America launched its first satellite, which accidentally discovered the Van Allen radiation belts when intense cosmic radiation overloaded its Geiger counter to zero | Mission Files |
@@ -361,6 +362,7 @@ unexplained, not alien.
 - Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast — done (ep630)
 - Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes — parked (ep638)
 - Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth — done (ep641)
+- Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year
 
 ### Mission Files
 
