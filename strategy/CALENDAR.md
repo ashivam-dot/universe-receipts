@@ -159,6 +159,7 @@ unexplained, not alien.
 | Feb 12 | NEAR Shoemaker (2001): on this day, a spacecraft designed only to orbit an asteroid made a surprise landing and survived | Mission Files |
 | Feb 14 | Pale Blue Dot (1990): on Feb 14, Voyager 1 turned its cameras back toward Earth from 3.7 billion miles away to snap a photo where our planet appears as a single tiny pixel | Scale Breaker |
 | Feb 17 | Vanguard 2 (1959): on Feb 17, humanity launched its very first weather satellite into orbit, though unstable satellite wobble blurred most of its early climate photos | Mission Files |
+| Feb 18 | Discovery of Pluto (1930): on Feb 18, astronomer Clyde Tombaugh discovered Pluto by comparing photographic plates taken at Lowell Observatory | Mission Files |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
 | Dec 3 | Mars Polar Lander (1999): NASA lost contact with the probe during descent after a sensor mistakenly triggered engine shutdown early — done (ep515) | Mission Files |
 | Dec 4 | Mars Pathfinder (1996): on this day, NASA launched a mission that used giant airbags to bounce across the Martian surface like a ball — done (ep516) | Mission Files |
@@ -363,6 +364,7 @@ unexplained, not alien.
 - Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes — parked (ep638)
 - Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth — done (ep641)
 - Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year
+- Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months
 
 ### Mission Files
 
