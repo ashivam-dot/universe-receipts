@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-12-28T23:11:36+05:30",
-  "day": 88,
-  "result": "ok",
+  "updated_at": "2026-12-29T05:10:09+05:30",
+  "day": 89,
+  "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MAYVGN0JAMPH00QJBAEJ07VR",
+    "id": "ta-01MAZG3T8G7PAJ6GW53D6D8S3R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-28T23:05:24+05:30",
-    "started_at_utc": "2026-12-28T17:35:24+00:00",
-    "seconds": 372
+    "started_at": "2026-12-29T05:05:24+05:30",
+    "started_at_utc": "2026-12-28T23:35:24+00:00",
+    "seconds": 285
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.3
+      "seconds": 2.0
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "skipped: Buffer's API limit is used up until Dec 28 23:35 UTC",
-      "seconds": 0.2
+      "detail": "181 posts",
+      "seconds": 5.1
     },
     {
       "name": "direct uploads",
       "ok": true,
       "detail": "none due yet",
-      "seconds": 0.2
+      "seconds": 0.4
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.3
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep624 to 'Mission Files'; added ep625 to 'Space Got Weird'",
+      "seconds": 6.6
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
+      "detail": "ep624 language en/None -> en",
       "seconds": 1.1
     },
     {
@@ -51,40 +51,55 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep650 at 72 h: behind the channel's earlier Shorts at this age: 162 views against a median of 1020 (0.2x); learnings: Logged 10 diagnosed Shorts (ep581 to ep623) and updated channel benchmark medians to reflect the latest cohort.",
-      "seconds": 332.7
+      "detail": "ep624 at 24 h: level with the channel's earlier Shorts at this age: 1110 views against a median of 928 (1.2x); ep625 at 6 h: ahead of the channel's earlier Shorts at this age: 1029 views against a median of 750 (1.4x); learnings: Updated diagnostic reviews for ep603-ep625, reprioritizing mid-roll detail cuts and circular hook loops based on widespread mid-video drag.",
+      "seconds": 207.3
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 7.5
+      "seconds": 8.5
+    },
+    {
+      "name": "buffer channel",
+      "ok": true,
+      "detail": "connected",
+      "seconds": 0.2
+    },
+    {
+      "name": "preflight ep627",
+      "ok": true,
+      "detail": "video downloads whole (15 MB in 1 s)",
+      "seconds": 1.0
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 9.4
+    },
+    {
+      "name": "schedule ep634",
+      "ok": false,
+      "detail": "",
+      "error": "RuntimeError: Buffer rejected ep634: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.",
+      "seconds": 0.6
     }
   ],
-  "errors": [],
-  "owner_action": [],
-  "notes": [
-    "Buffer's API limit is used up until Dec 29 05:05 IST, so this run left Buffer alone; the Shorts it already has still go out, and a later run schedules the waiting ones"
+  "errors": [
+    "schedule ep634: RuntimeError: Buffer rejected ep634: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."
   ],
+  "owner_action": [],
+  "notes": [],
   "inventory": {
-    "total": 54,
-    "in_buffer": 5,
+    "total": 52,
+    "in_buffer": 3,
     "waiting": 49,
     "target": 14,
     "making": [],
     "remote": []
   },
   "queue": [
-    {
-      "id": "ep624",
-      "title": "The Loneliest Machine in the Universe",
-      "due_at": "2026-12-25T19:00:00-05:00"
-    },
-    {
-      "id": "ep625",
-      "title": "The Mars Rock That Reached the White House",
-      "due_at": "2026-12-27T19:00:00-05:00"
-    },
     {
       "id": "ep627",
       "title": "Galileo's Lost Planet",
@@ -402,7 +417,7 @@
   "spawned": [],
   "in_cloud": [],
   "published": [],
-  "live": 176,
+  "live": 178,
   "failed_posts": [],
   "not_live": [],
   "llm": {
