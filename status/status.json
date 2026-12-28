@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-28T17:26:35+05:30",
+  "updated_at": "2026-12-28T23:11:36+05:30",
   "day": 88,
   "result": "ok",
   "run": {
     "host": "modal",
-    "id": "ta-01MAY6XEN4A3X32S843X0NN7CR",
+    "id": "ta-01MAYVGN0JAMPH00QJBAEJ07VR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-28T17:05:14+05:30",
-    "started_at_utc": "2026-12-28T11:35:14+00:00",
-    "seconds": 1282
+    "started_at": "2026-12-28T23:05:24+05:30",
+    "started_at_utc": "2026-12-28T17:35:24+00:00",
+    "seconds": 372
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.1
+      "seconds": 2.3
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "skipped: Buffer's API limit is used up until Dec 28 23:35 UTC",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "direct uploads",
@@ -34,13 +34,13 @@
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 3.9
+      "seconds": 5.3
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.7
+      "seconds": 1.1
     },
     {
       "name": "on youtube",
@@ -51,56 +51,14 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep542 at 6 h: ahead of the channel's earlier Shorts at this age: 1074 views against a median of 743 (1.4x)",
-      "seconds": 3.1
+      "detail": "ep650 at 72 h: behind the channel's earlier Shorts at this age: 162 views against a median of 1020 (0.2x); learnings: Logged 10 diagnosed Shorts (ep581 to ep623) and updated channel benchmark medians to reflect the latest cohort.",
+      "seconds": 332.7
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 5.7
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "166 subscribers",
-      "seconds": 9.1
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Recalculated channel medians and validated hypotheses against reviews for ep581-ep623, noting technical hardware lists consistently harm pacing and like conversion.",
-      "seconds": 570.5
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 2.8
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "0 added",
-      "seconds": 594.5
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 70.8
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-088.md",
-      "seconds": 3.1
+      "seconds": 7.5
     }
   ],
   "errors": [],
@@ -448,11 +406,9 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 3,
+    "calls": 2,
     "by_model": {
-      "gemini-3.8-flash": 1,
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash": 1
+      "gemini-3.8-flash": 2
     },
     "out_of_quota": []
   },
@@ -464,7 +420,7 @@
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 11.08,
+    "metered": 11.09,
     "billed": 0.0
   },
   "modal_credit": 30.0,
