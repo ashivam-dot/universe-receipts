@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-29T05:10:09+05:30",
+  "updated_at": "2026-12-29T11:11:08+05:30",
   "day": 89,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MAZG3T8G7PAJ6GW53D6D8S3R",
+    "id": "ta-01MB04Q01D0CFCVJRPXT3Q5BTR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-29T05:05:24+05:30",
-    "started_at_utc": "2026-12-28T23:35:24+00:00",
-    "seconds": 285
+    "started_at": "2026-12-29T11:05:22+05:30",
+    "started_at_utc": "2026-12-29T05:35:22+00:00",
+    "seconds": 346
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.0
+      "seconds": 2.1
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "181 posts",
-      "seconds": 5.1
+      "seconds": 1.7
     },
     {
       "name": "direct uploads",
       "ok": true,
-      "detail": "none due yet",
-      "seconds": 0.4
+      "detail": "ep619 sent",
+      "seconds": 0.6
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep624 to 'Mission Files'; added ep625 to 'Space Got Weird'",
-      "seconds": 6.6
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep619 to 'Space Myths, Busted'",
+      "seconds": 5.4
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep624 language en/None -> en",
-      "seconds": 1.1
+      "detail": "every live Short is in English",
+      "seconds": 0.6
     },
     {
       "name": "on youtube",
@@ -51,14 +51,14 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep624 at 24 h: level with the channel's earlier Shorts at this age: 1110 views against a median of 928 (1.2x); ep625 at 6 h: ahead of the channel's earlier Shorts at this age: 1029 views against a median of 750 (1.4x); learnings: Updated diagnostic reviews for ep603-ep625, reprioritizing mid-roll detail cuts and circular hook loops based on widespread mid-video drag.",
-      "seconds": 207.3
+      "detail": "ep542 at 24 h: level with the channel's earlier Shorts at this age: 1086 views against a median of 929 (1.2x); ep620 at 72 h: behind the channel's earlier Shorts at this age: 763 views against a median of 1020 (0.7x); ep624 at 72 h: level with the channel's earlier Shorts at this age: 1110 views against a median of 1019 (1.1x); ep625 at 24 h: level with the channel's earlier Shorts at this age: 1030 views against a median of 930 (1.1x); learnings: Reviewed 10 recent Shorts (ep607–ep542), finding mid-script instrument catalogs and signpost recap endings consistently hurt engaged share and likes",
+      "seconds": 277.3
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 8.5
+      "seconds": 7.7
     },
     {
       "name": "buffer channel",
@@ -67,50 +67,39 @@
       "seconds": 0.2
     },
     {
-      "name": "preflight ep627",
+      "name": "requeue ep627",
       "ok": true,
-      "detail": "video downloads whole (15 MB in 1 s)",
-      "seconds": 1.0
+      "detail": "back to waiting after Buffer failed it (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.)",
+      "seconds": 0.7
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 9.4
+      "seconds": 10.0
     },
     {
-      "name": "schedule ep634",
+      "name": "schedule ep627",
       "ok": false,
       "detail": "",
-      "error": "RuntimeError: Buffer rejected ep634: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.",
-      "seconds": 0.6
+      "error": "RuntimeError: Buffer rejected ep627: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.",
+      "seconds": 1.8
     }
   ],
   "errors": [
-    "schedule ep634: RuntimeError: Buffer rejected ep634: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."
+    "schedule ep627: RuntimeError: Buffer rejected ep627: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."
   ],
   "owner_action": [],
   "notes": [],
   "inventory": {
-    "total": 52,
-    "in_buffer": 3,
-    "waiting": 49,
+    "total": 51,
+    "in_buffer": 1,
+    "waiting": 50,
     "target": 14,
     "making": [],
     "remote": []
   },
   "queue": [
-    {
-      "id": "ep627",
-      "title": "Galileo's Lost Planet",
-      "due_at": "2026-12-28T19:00:00-05:00"
-    },
-    {
-      "id": "ep619",
-      "title": "The North Star Is Only Temporary",
-      "due_at": "2026-12-28T21:30:00-05:00",
-      "direct": true
-    },
     {
       "id": "ep635",
       "title": "How NASA Slingshot Cassini to Saturn",
@@ -359,6 +348,12 @@
       "score": 20
     },
     {
+      "id": "ep627",
+      "title": "Galileo's Lost Planet",
+      "series": "Space Got Weird",
+      "score": 24
+    },
+    {
       "id": "ep628",
       "title": "The Apollo 13 Slingshot Myth",
       "series": "Near Misses",
@@ -417,13 +412,13 @@
   "spawned": [],
   "in_cloud": [],
   "published": [],
-  "live": 178,
+  "live": 179,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 2,
+    "calls": 5,
     "by_model": {
-      "gemini-3.8-flash": 2
+      "gemini-3.6-flash": 5
     },
     "out_of_quota": []
   },
@@ -435,7 +430,7 @@
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 11.09,
+    "metered": 11.1,
     "billed": 0.0
   },
   "modal_credit": 30.0,
