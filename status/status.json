@@ -1,93 +1,149 @@
 {
-  "updated_at": "2026-12-29T11:11:08+05:30",
+  "updated_at": "2026-12-29T17:10:39+05:30",
   "day": 89,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MB04Q01D0CFCVJRPXT3Q5BTR",
+    "id": "ta-01MB0SA6B2X14EPZ9CBVDTJ9PR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-29T11:05:22+05:30",
-    "started_at_utc": "2026-12-29T05:35:22+00:00",
-    "seconds": 346
+    "started_at": "2026-12-29T17:05:17+05:30",
+    "started_at_utc": "2026-12-29T11:35:17+00:00",
+    "seconds": 322
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.1
+      "seconds": 1.2
     },
     {
       "name": "sync",
       "ok": true,
-      "detail": "181 posts",
-      "seconds": 1.7
-    },
-    {
-      "name": "direct uploads",
-      "ok": true,
-      "detail": "ep619 sent",
-      "seconds": 0.6
+      "detail": "180 posts",
+      "seconds": 1.3
     },
     {
       "name": "playlists",
       "ok": true,
-      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY; added ep619 to 'Space Myths, Busted'",
-      "seconds": 5.4
+      "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
+      "seconds": 5.3
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.6
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep542 at 24 h: level with the channel's earlier Shorts at this age: 1086 views against a median of 929 (1.2x); ep620 at 72 h: behind the channel's earlier Shorts at this age: 763 views against a median of 1020 (0.7x); ep624 at 72 h: level with the channel's earlier Shorts at this age: 1110 views against a median of 1019 (1.1x); ep625 at 24 h: level with the channel's earlier Shorts at this age: 1030 views against a median of 930 (1.1x); learnings: Reviewed 10 recent Shorts (ep607–ep542), finding mid-script instrument catalogs and signpost recap endings consistently hurt engaged share and likes",
-      "seconds": 277.3
+      "detail": "ep619 at 6 h: not shown yet: 2 views in 9 hours (no source data yet). YouTube hasn't tested it in the Shorts feed, so this says nothing about the script",
+      "seconds": 4.3
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 7.7
+      "seconds": 7.5
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "166 subscribers",
+      "seconds": 8.9
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Promoted rules for escalating narrative beats and active tension hooks; identified signpost recaps and administrative details as critical retention killers.",
+      "seconds": 133.0
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 4.1
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "2 added",
+      "seconds": 22.8
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "2 added",
+      "seconds": 51.0
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-089.md",
+      "seconds": 4.7
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
-    },
-    {
-      "name": "requeue ep627",
-      "ok": true,
-      "detail": "back to waiting after Buffer failed it (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.)",
-      "seconds": 0.7
+      "seconds": 0.1
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 10.0
+      "seconds": 8.9
     },
     {
       "name": "schedule ep627",
       "ok": false,
       "detail": "",
-      "error": "RuntimeError: Buffer rejected ep627: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.",
-      "seconds": 1.8
+      "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+      "seconds": 0.2
+    },
+    {
+      "name": "start ep659",
+      "ok": true,
+      "detail": "Luna 1 (1959): on Jan 2, humanity launched the first probe meant to strike the Moon, but a timing glitch made it miss and become the first craft to orbit the Sun",
+      "seconds": 1.0
+    },
+    {
+      "name": "start ep660",
+      "ok": true,
+      "detail": "Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world",
+      "seconds": 0.5
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 9.0
+    },
+    {
+      "name": "schedule ep627",
+      "ok": false,
+      "detail": "",
+      "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+      "seconds": 0.2
     }
   ],
   "errors": [
-    "schedule ep627: RuntimeError: Buffer rejected ep627: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."
+    "schedule ep627: RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+    "schedule ep627: RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
   ],
   "owner_action": [],
   "notes": [],
@@ -97,7 +153,10 @@
     "waiting": 50,
     "target": 14,
     "making": [],
-    "remote": []
+    "remote": [
+      "ep659",
+      "ep660"
+    ]
   },
   "queue": [
     {
@@ -409,16 +468,38 @@
     }
   ],
   "made": [],
-  "spawned": [],
-  "in_cloud": [],
+  "spawned": [
+    {
+      "id": "ep659",
+      "topic": "Luna 1 (1959): on Jan 2, humanity launched the first probe meant to strike the Moon, but a timing glitch made it miss and become the first craft to orbit the Sun",
+      "call_id": "fc-01MB0SKWS9KJE0MXS3QNQV8MKW"
+    },
+    {
+      "id": "ep660",
+      "topic": "Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world",
+      "call_id": "fc-01MB0SKXA8XM9N28Y1FA7D412A"
+    }
+  ],
+  "in_cloud": [
+    {
+      "id": "ep659",
+      "topic": "Luna 1 (1959): on Jan 2, humanity launched the first probe meant to strike the Moon, but a timing glitch made it miss and become the first craft to orbit the Sun",
+      "spawned_at": "2026-12-29T17:10:21+05:30"
+    },
+    {
+      "id": "ep660",
+      "topic": "Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world",
+      "spawned_at": "2026-12-29T17:10:22+05:30"
+    }
+  ],
   "published": [],
   "live": 179,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 5,
+    "calls": 3,
     "by_model": {
-      "gemini-3.6-flash": 5
+      "gemini-3-flash-preview": 3
     },
     "out_of_quota": []
   },
@@ -426,17 +507,22 @@
     "modal": 0,
     "runner": 0
   },
-  "daily_done": "2026-12-28",
+  "daily_done": "2026-12-29",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 11.1,
+    "metered": 11.12,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": null,
+  "capacity": {
+    "cloud": 140,
+    "runner": 0,
+    "runner_minutes": 0,
+    "modal_credit_left": 16.88
+  },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 41,
+  "open_topics": 43,
   "parked_topics": 40
 }

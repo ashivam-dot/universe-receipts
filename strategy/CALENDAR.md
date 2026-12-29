@@ -130,13 +130,15 @@ unexplained, not alien.
 | 2026-12-23 | Winter solstice (1672): the shortest day of the year does not have the earliest sunset — dropped (ep640) | Space Myths, Busted | Trending on Wikipedia with over 69,000 views around the December solstice. |
 | 2026-12-24 | NGC 2264 (1784): a cluster of newborn stars whose X-ray emissions form a glowing cosmic Christmas tree — parked (ep658) | Space Got Weird | Featured on NASA APOD for the holiday season. |
 | 2026-12-25 | Defense Support Program (1970): secret satellites built to detect nuclear launches revealed dozens of multi-kiloton asteroid explosions detonating in Earth's atmosphere — dropped (ep657) | Near Misses | Trending on Wikipedia with over 33,000 views in a day. |
+| 2026-12-29 | Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it | Space Got Weird | It is currently featured on NASA’s Astronomy Picture of the Day. |
+| 2026-12-29 | NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe | Scale Breaker | The James Webb Space Telescope released new, high-resolution data on this cluster this week. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
 | Date | Story | Series |
 |---|---|---|
 | Jan 1 | Ceres (dwarf planet) (1801): on Jan 1, an astronomer spotted a moving point of light between Mars and Jupiter, discovering the first asteroid and the king of the asteroid belt — parked (ep654) | Scale Breaker |
-| Jan 3 | Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world | Mission Files |
+| Jan 3 | Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world — making (ep660) | Mission Files |
 | Jan 10 | Project Diana (1946): on Jan 10, scientists bounced radar signals off the Moon for the first time, opening the era of radar astronomy | Mission Files |
 | Jan 11 | Titania (moon) (1787): on Jan 11, astronomer William Herschel discovered Titania and Oberon, the first two moons ever found orbiting the ice giant Uranus | Scale Breaker |
 | Jan 15 | Hubble Deep Field (1996): on Jan 15, astronomers revealed a photo of a dark, empty speck of sky that contained over 3,000 ancient galaxies | Scale Breaker |
@@ -145,6 +147,7 @@ unexplained, not alien.
 | Jan 22 | Apollo 5 (1968): on Jan 22, the Apollo lunar module made its first uncrewed spaceflight, nearly failing when guidance software shut down the engine until ground controllers manually took over | Mission Files |
 | Jan 24 | Voyager 2 (1986): on Jan 24, humanity made its first and only close encounter with Uranus, discovering that its magnetic field was knocked completely lopsided | Mission Files |
 | Jan 24 | Kosmos 954 (1978): on Jan 24, a nuclear-powered Soviet satellite reentered over Canada, scattering radioactive wreckage across thousands of square miles | The Universe Is Terrifying |
+| Jan 25 | Clementine (spacecraft) (1994): on Jan 25, NASA launched a mission that found the first evidence of water ice at the Moon's poles | Mission Files |
 | Jan 26 | Ranger 3 (1962): on Jan 26, NASA launched a probe to crash-land an instrument capsule on the Moon, but a guidance system failure made it miss the entire lunar surface by 22,000 miles | Near Misses |
 | Jan 27 | Apollo 1 (1967): on Jan 27, a flash fire swept through the command module during a launchpad test, taking the lives of three astronauts and forcing NASA to rebuild the spacecraft | Near Misses |
 | Jan 31 | Explorer 1 (1958): on Jan 31, America launched its first satellite, which accidentally discovered the Van Allen radiation belts when intense cosmic radiation overloaded its Geiger counter to zero | Mission Files |
@@ -182,7 +185,7 @@ unexplained, not alien.
 | Dec 30 | Edwin Hubble (1924): on this day, the astronomer officially proved that the 'nebula' Andromeda was actually an entire galaxy outside our own — done (ep634) | Scale Breaker |
 | Dec 30 | Cassini–Huygens (2000): on this day, the probe used Jupiter’s massive gravity to slingshot toward Saturn, capturing the most detailed photos of the gas giant ever taken — done (ep635) | Mission Files |
 | Jan 1 | 486958 Arrokoth (2019): on Jan 1, NASA's New Horizons probe flew past a primitive contact binary four billion miles away, revealing a celestial world shaped like a snowman — parked (ep655) | Space Got Weird |
-| Jan 2 | Luna 1 (1959): on Jan 2, humanity launched the first probe meant to strike the Moon, but a timing glitch made it miss and become the first craft to orbit the Sun | Near Misses |
+| Jan 2 | Luna 1 (1959): on Jan 2, humanity launched the first probe meant to strike the Moon, but a timing glitch made it miss and become the first craft to orbit the Sun — making (ep659) | Near Misses |
 | Jan 4 | Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended | Mission Files |
 | Jan 5 | Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet | Space Got Weird |
 | Jan 6 | Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon | Mission Files |
@@ -569,3 +572,4 @@ unexplained, not alien.
 - Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects — parked (ep631)
 - Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean
 - International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky
+- Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye
