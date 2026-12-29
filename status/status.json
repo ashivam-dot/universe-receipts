@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-29T23:10:46+05:30",
-  "day": 89,
+  "updated_at": "2026-12-30T05:06:59+05:30",
+  "day": 90,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MB1DXC7E6V5R485AEAHNHGTR",
+    "id": "ta-01MB22GG1ZCF5YVRGF1JWJREHR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-29T23:05:26+05:30",
-    "started_at_utc": "2026-12-29T17:35:26+00:00",
-    "seconds": 320
+    "started_at": "2026-12-30T05:05:16+05:30",
+    "started_at_utc": "2026-12-29T23:35:16+00:00",
+    "seconds": 103
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 3.0
+      "seconds": 1.2
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "180 posts",
-      "seconds": 2.4
+      "seconds": 1.1
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 6.3
+      "seconds": 5.3
     },
     {
       "name": "languages",
@@ -40,69 +40,69 @@
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep622 at 72 h: level with the channel's earlier Shorts at this age: 1162 views against a median of 1020 (1.1x); learnings: Processed 10 recent review diagnoses to confirm rules against mid-video technical drag and signpost endings.",
-      "seconds": 197.7
+      "detail": "no checkpoint due",
+      "seconds": 4.2
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep659 rejected (low scores: visuals); ep660 ready",
-      "seconds": 19.1
+      "detail": "ep661 rejected (low scores: visuals; 2 frame problems); ep662 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
+      "seconds": 11.4
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.3
+      "seconds": 0.1
     },
     {
       "name": "preflight ep635",
       "ok": true,
-      "detail": "video downloads whole (12 MB in 1 s)",
-      "seconds": 1.1
+      "detail": "video still hosted",
+      "seconds": 0.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 10.0
+      "seconds": 8.2
     },
     {
       "name": "schedule ep627",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
-      "name": "start ep661",
+      "name": "start ep663",
       "ok": true,
-      "detail": "Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended",
-      "seconds": 2.8
+      "detail": "Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon",
+      "seconds": 0.6
     },
     {
-      "name": "start ep662",
+      "name": "start ep664",
       "ok": true,
-      "detail": "Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet",
-      "seconds": 2.8
+      "detail": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 10.2
+      "seconds": 8.5
     },
     {
       "name": "schedule ep627",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-      "seconds": 0.3
+      "seconds": 0.2
     }
   ],
   "errors": [
@@ -110,16 +110,21 @@
     "schedule ep627: RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
   ],
   "owner_action": [],
-  "notes": [],
+  "notes": [
+    "ep662 stopped on Gemini's free quota; it resumes in a later run",
+    "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset"
+  ],
   "inventory": {
     "total": 52,
     "in_buffer": 1,
     "waiting": 51,
     "target": 14,
-    "making": [],
-    "remote": [
-      "ep661",
+    "making": [
       "ep662"
+    ],
+    "remote": [
+      "ep663",
+      "ep664"
     ]
   },
   "queue": [
@@ -439,48 +444,42 @@
   ],
   "made": [
     {
-      "id": "ep659",
+      "id": "ep661",
       "outcome": "rejected",
-      "topic": "Luna 1 (1959): on Jan 2, humanity launched the first probe meant to strike the Moon, but a timing glitch made it miss and become the first craft to orbit the Sun",
-      "reason": "low scores: visuals"
+      "topic": "Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended",
+      "reason": "low scores: visuals; 2 frame problems"
     },
     {
-      "id": "ep660",
-      "outcome": "ready",
-      "topic": "Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world",
-      "title": "The First Plants to Grow on the Moon",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798545316/universereceipts/ep660-0721165d.mp4"
+      "id": "ep662",
+      "outcome": "unfinished",
+      "topic": "Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
     }
   ],
   "spawned": [
     {
-      "id": "ep661",
-      "topic": "Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended",
-      "call_id": "fc-01MB1E75C9R6RVT3KR99KX0D6P"
+      "id": "ep663",
+      "topic": "Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon",
+      "call_id": "fc-01MB22KJJXHE2T8VT4HHDMB9X0"
     },
     {
-      "id": "ep662",
-      "topic": "Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet",
-      "call_id": "fc-01MB1E783NM2KHBRFF8ATQA8QF"
+      "id": "ep664",
+      "topic": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
+      "call_id": "fc-01MB22KK4977ZNA70C2B1V0HA7"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep661",
-      "topic": "Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended",
-      "spawned_at": "2026-12-29T23:10:24+05:30"
+      "id": "ep663",
+      "topic": "Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon",
+      "spawned_at": "2026-12-30T05:06:42+05:30"
     },
     {
-      "id": "ep662",
-      "topic": "Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet",
-      "spawned_at": "2026-12-29T23:10:27+05:30"
+      "id": "ep664",
+      "topic": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
+      "spawned_at": "2026-12-30T05:06:43+05:30"
     }
   ],
   "published": [],
@@ -488,37 +487,36 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 20,
+    "calls": 21,
     "by_model": {
-      "gemini-3.6-flash": 2,
-      "gemini-3.8-flash": 2,
-      "gemini-3-flash-preview": 10,
-      "gemini-3.5-flash-lite": 3,
-      "gemini-3.5-flash": 2,
-      "gemini-3.1-flash-lite": 1
+      "gemini-3.5-flash-lite": 8,
+      "gemini-3.7-flash": 1,
+      "gemini-3.6-flash": 4,
+      "gemini-3-flash-preview": 7,
+      "gemini-3.8-flash": 1
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 4,
+    "modal": 5,
     "runner": 0
   },
   "daily_done": "2026-12-29",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 11.27,
+    "metered": 11.42,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 139,
+    "cloud": 138,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 16.73
+    "modal_credit_left": 16.58
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 41,
-  "parked_topics": 41
+  "open_topics": 39,
+  "parked_topics": 42
 }

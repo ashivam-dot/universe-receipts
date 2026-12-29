@@ -186,9 +186,9 @@ unexplained, not alien.
 | Dec 30 | Cassini–Huygens (2000): on this day, the probe used Jupiter’s massive gravity to slingshot toward Saturn, capturing the most detailed photos of the gas giant ever taken — done (ep635) | Mission Files |
 | Jan 1 | 486958 Arrokoth (2019): on Jan 1, NASA's New Horizons probe flew past a primitive contact binary four billion miles away, revealing a celestial world shaped like a snowman — parked (ep655) | Space Got Weird |
 | Jan 2 | Luna 1 (1959): on Jan 2, humanity launched the first probe meant to strike the Moon, but a timing glitch made it miss and become the first craft to orbit the Sun — parked (ep659) | Near Misses |
-| Jan 4 | Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended — making (ep661) | Mission Files |
+| Jan 4 | Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended — parked (ep661) | Mission Files |
 | Jan 5 | Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet — making (ep662) | Space Got Weird |
-| Jan 6 | Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon | Mission Files |
+| Jan 6 | Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon — making (ep663) | Mission Files |
 | Jan 7 | Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth | Space Got Weird |
 | Jan 14 | Huygens (spacecraft) (2005): on Jan 14, ESA's lander touched down on Saturn's moon Titan, revealing liquid methane rivers 800 million miles away | Mission Files |
 | Jan 15 | New Horizons (2006): the mission to Pluto launched toward the outer solar system | Mission Files |
@@ -570,6 +570,6 @@ unexplained, not alien.
 - Rings of Saturn (1859): James Clerk Maxwell proved the rings aren't solid sheets, as gravity would shatter any solid ring into the billions of particles we see today — done (ep637)
 - Mars (1976): the planet isn't actually red; a simple scratch on its surface reveals that Martian rocks are actually grey — parked (ep629)
 - Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects — parked (ep631)
-- Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean
+- Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean — making (ep664)
 - International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky
 - Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye

@@ -1,0 +1,194 @@
+id: ep661
+title: How a broken wheel saved NASA's Mars mission
+series: Mission Files
+format: v3
+description: NASA's Spirit rover outlived its warranty by over twentyfold and found ancient hydrothermal vents by accident
+  after a wheel failure.
+sources:
+- https://en.wikipedia.org/wiki/Spirit_(rover)
+- https://solarsystem.nasa.gov/missions/spirit/in-depth/
+- https://www.universetoday.com/85923/end-of-the-road-for-spirit-rover/
+- https://news.bbc.co.uk/2/hi/science/nature/8481798.stm
+- https://web.archive.org/web/20120318214910/http://www.planetary.org/news/2010/1130_Mars_Exploration_Rovers_Update_Mission.html
+hashtags:
+- '#space'
+- '#nasa'
+- '#spirit'
+tags:
+- spirit rover
+- mars exploration
+- gusev crater
+- nasa
+- planetary science
+- mars water
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: A broken wheel on Mars discovered ancient hot springs.
+  emphasis:
+  - broken wheel
+  - hot springs
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Mars_Spirit.jpg/960px-Mars_Spirit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Mars Spirit.jpg
+      credit: Unknown author
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Mars_Spirit.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.65
+- text: NASA built the solar-powered Spirit rover to last ninety days.
+  emphasis:
+  - ninety days
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/f/f8/KSC-03PD-0786.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: KSC-03PD-0786.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:KSC-03PD-0786.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.55
+    box:
+    - 0.2
+    - 0.2
+    - 0.8
+    - 0.9
+    card:
+      kind: fact
+      big: 90 DAYS
+      small: PLANNED MISSION
+- text: The mission stretched from three months into six years.
+  emphasis:
+  - six years
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Columbia_Hills_from_MER-A_landing_site_PIA05200_br2.jpg/1920px-Columbia_Hills_from_MER-A_landing_site_PIA05200_br2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Columbia Hills from MER-A landing site PIA05200 br2.jpg
+      credit: Unknown author
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Columbia_Hills_from_MER-A_landing_site_PIA05200_br2.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.45
+- text: That is over twenty times longer than intended.
+  emphasis:
+  - twenty times
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Mars_Spirit_rover%27s_solar_panels_covered_with_Dust_-_October_2007.jpg/3840px-Mars_Spirit_rover%27s_solar_panels_covered_with_Dust_-_October_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Mars Spirit rover's solar panels covered with Dust - October 2007.jpg
+      credit: NASA/JPL-Caltech/Cornell
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Mars_Spirit_rover%27s_solar_panels_covered_with_Dust_-_October_2007.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.1
+    - 0.4
+    - 0.9
+    - 0.9
+- text: Spirit roved 4.8 miles inside the impact crater Gusev.
+  emphasis:
+  - 4.8 miles
+  - Gusev
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mars_satellite_imageESP_064011_2250_RED.abrowse_01.jpg/1920px-Mars_satellite_imageESP_064011_2250_RED.abrowse_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Mars satellite imageESP 064011 2250 RED.abrowse 01.jpg
+      credit: NASA MRO hirise
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Mars_satellite_imageESP_064011_2250_RED.abrowse_01.jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Engineers dragged a dead front wheel backward across the soil.
+  emphasis:
+  - dragged
+  - backward
+  sfx: riser
+  visual:
+    reuse: 5
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: This accidental trench revealed pure silica, proving Mars was once habitable.
+  emphasis:
+  - pure silica
+  - once habitable
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: PURE SILICA
+      small: PROVING HABITABILITY
+    motion: zoom_in
+- text: Spirit transformed our entire understanding of the red planet.
+  emphasis:
+  - understanding
+  - red planet
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Mars_%2832612037923%29.jpg/960px-Mars_%2832612037923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Mars (32612037923).jpg
+      credit: Kevin M. Gill
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:Mars_(32612037923).jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.45
+- text: It was a mission saved by its own failure.
+  emphasis:
+  - saved
+  - failure
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.65
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: MARS ROVER ACCIDENT
