@@ -1,0 +1,167 @@
+id: ep660
+title: The First Plants to Grow on the Moon
+series: Mission Files
+format: v3
+description: In 2019, China's Chang'e 4 lander landed on the Moon's far side and successfully sprouted the first plant seeds
+  ever grown on another world.
+sources:
+- https://en.wikipedia.org/wiki/Chang%27e_4
+- https://space.com/42697-china-chang-e-4-moon-rover-lander-toys.html
+- https://www.scientificamerican.com/article/comsat-launch-bolsters-chinas-dreams-for-landing-on-the-moons-far-side/
+- http://astronomy.com/news/2019/01/chinas-change-4-mission-lands-on-moons-far-side-snaps-first-image
+- http://www.planetary.org/blogs/jason-davis/change4-success.html
+hashtags:
+- '#space'
+- '#moon'
+- '#change4'
+tags:
+- moon
+- change 4
+- biosphere
+- plants
+- space
+- astronomy
+- china
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Humanity sprouted the first plant seeds on the Moon.
+  emphasis:
+  - plant seeds
+  - Moon
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/ChangE-4_-_PCAM_%2851216550288%29.png/3840px-ChangE-4_-_PCAM_%2851216550288%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: ChangE-4 - PCAM (51216550288).png
+      credit: CSNA/Siyu Zhang/Kevin M. Gill
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:ChangE-4_-_PCAM_(51216550288).png
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.53
+    focus_y: 0.58
+- text: Most people assumed the Moon's far side was completely dead.
+  emphasis:
+  - far side
+  - completely dead
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Moon_Farside_LRO.jpg/3840px-Moon_Farside_LRO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Moon Farside LRO.jpg
+      credit: NASA/GSFC/Arizona State University
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Moon_Farside_LRO.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The Moon's giant mass blocks all direct signals to Earth.
+  emphasis:
+  - blocks
+  - direct signals
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/KommunikationChangE4.jpg/1280px-KommunikationChangE4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: KommunikationChangE4.jpg
+      credit: Zhang Lihua/Dong Fang Hong Satelliten GmbH
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:KommunikationChangE4.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: China launched a relay satellite to bridge that silent gap.
+  emphasis:
+  - relay satellite
+  - silent gap
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/QueqiaoDFH.jpg/960px-QueqiaoDFH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: QueqiaoDFH.jpg
+      credit: Zhang Lihua/Dong Fang Hong Satelliten GmbH
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:QueqiaoDFH.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: The Chang'e 4 lander touched down inside Von Karman crater.
+  emphasis:
+  - Chang'e 4
+  - Von Karman crater
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Von_K%C3%A1rm%C3%A1n_Crater-_Awaiting_A_Visitor_%28LROC1082%29.png/960px-Von_K%C3%A1rm%C3%A1n_Crater-_Awaiting_A_Visitor_%28LROC1082%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Von Kármán Crater- Awaiting A Visitor (LROC1082).png
+      credit: NASA/GSFC/Arizona State University
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Von_K%C3%A1rm%C3%A1n_Crater-_Awaiting_A_Visitor_(LROC1082).png
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It carried a seven-pound biosphere packed with water and air.
+  emphasis:
+  - seven-pound
+  - biosphere
+  sfx: riser
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 7 pounds
+      small: Biosphere payload weight
+    motion: zoom_in
+- text: Inside the sealed tank, tiny potato seeds started to grow.
+  emphasis:
+  - potato seeds
+  - started to grow
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: First Sprout
+      small: Grown on the Moon
+    motion: zoom_in
+- text: It was the first life ever germinated on another world.
+  emphasis:
+  - first life
+  - another world
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.53
+    focus_y: 0.58
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: FIRST LUNAR GARDEN

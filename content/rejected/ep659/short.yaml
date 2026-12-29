@@ -1,0 +1,212 @@
+id: ep659
+title: How a Failed Moon Mission Created a Planet
+series: Near Misses
+format: v3
+description: The Soviet Luna 1 mission was meant to strike the Moon in 1959, but a tiny calculation error turned it into our
+  first artificial planet.
+sources:
+- https://en.wikipedia.org/wiki/Luna_1
+- https://www.smithsonianmag.com/air-space-magazine/the-luna-1-hoax-hoax-133487/
+- https://russianspaceweb.com/luna1.html
+- https://earthsky.org/space/this-date-in-science-luna-1-spacecraft-heads-toward-moon/
+- https://space.skyrocket.de/doc_sdat/luna_e1.htm
+- http://mentallandscape.com/L_Luna2.htm
+hashtags:
+- '#space'
+- '#luna1'
+- '#history'
+tags:
+- luna 1
+- soviet union
+- moon mission
+- artificial planet
+- '1959'
+- space history
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+  say:
+    pennants: pen ants
+beats:
+- text: The first Moon mission ended in a historic mistake.
+  emphasis:
+  - Moon mission
+  - historic mistake
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Luna_1_-_2_Spacecraft.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Luna 1 - 2 Spacecraft.png
+      credit: NASA/NSSDCA (public domain)
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Luna_1_-_2_Spacecraft.png
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Most think the Soviets hit the target in 1959.
+  emphasis:
+  - hit the target
+  - '1959'
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/1959_CPA_2305.jpg/1920px-1959_CPA_2305.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: 1959 CPA 2305.jpg
+      credit: Post of USSR
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:1959_CPA_2305.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: January 1959
+      small: Baikonur Cosmodrome
+- text: But the spherical Luna 1 sailed right past the Moon.
+  emphasis:
+  - sailed right past
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/A_New_View_of_the_Moon.jpg/3840px-A_New_View_of_the_Moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: A New View of the Moon.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:A_New_View_of_the_Moon.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.4
+- text: It carried metal pennants meant to hit the surface.
+  emphasis:
+  - metal pennants
+  - hit the surface
+  visual:
+    reuse: 3
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.4
+- text: A tracking antenna was pointed just two degrees off.
+  emphasis:
+  - two degrees off
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Radio_telescope_The_Dish.jpg/3840px-Radio_telescope_The_Dish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Radio telescope The Dish.jpg
+      credit: Steve Jurvetson from Menlo Park, USA
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:Radio_telescope_The_Dish.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.4
+- text: That tiny glitch kept the rocket engine firing too long.
+  emphasis:
+  - firing too long
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/R-7_rocket_at_VDNKh.jpg/1920px-R-7_rocket_at_VDNKh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: R-7 rocket at VDNKh.jpg
+      credit: MBH
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:R-7_rocket_at_VDNKh.jpg
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.58
+    focus_y: 0.45
+- text: The craft missed the Moon by about 6,000 kilometers.
+  emphasis:
+  - 6,000 kilometers
+  sfx: riser
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/1959_CPA_2306.jpg/1920px-1959_CPA_2306.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: 1959 CPA 2306.jpg
+      credit: Post of USSR
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:1959_CPA_2306.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.6
+    focus_y: 0.5
+    box:
+    - 0.25
+    - 0.3
+    - 0.85
+    - 0.85
+    card:
+      kind: fact
+      big: 6,000 KM
+      small: miss distance
+- text: It reached escape velocity and left Earth behind forever.
+  emphasis:
+  - Earth behind forever
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg/3840px-The_Blue_Marble%2C_AS17-148-22727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: The Blue Marble, AS17-148-22727.jpg
+      credit: Harrison Schmitt / Apollo 17
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Instead, it entered a permanent orbit around the Sun.
+  emphasis:
+  - around the Sun
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: Planet 1
+      small: artificial moniker
+    motion: zoom_in
+- text: It was built to crash, but became our first artificial planet.
+  emphasis:
+  - artificial planet
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: ACCIDENTAL ARTIFICIAL PLANET

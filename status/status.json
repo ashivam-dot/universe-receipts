@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-29T17:10:39+05:30",
+  "updated_at": "2026-12-29T23:10:46+05:30",
   "day": 89,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MB0SA6B2X14EPZ9CBVDTJ9PR",
+    "id": "ta-01MB1DXC7E6V5R485AEAHNHGTR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-29T17:05:17+05:30",
-    "started_at_utc": "2026-12-29T11:35:17+00:00",
-    "seconds": 322
+    "started_at": "2026-12-29T23:05:26+05:30",
+    "started_at_utc": "2026-12-29T17:35:26+00:00",
+    "seconds": 320
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.2
+      "seconds": 3.0
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "180 posts",
-      "seconds": 1.3
+      "seconds": 2.4
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.3
+      "seconds": 6.3
     },
     {
       "name": "languages",
@@ -40,105 +40,69 @@
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep619 at 6 h: not shown yet: 2 views in 9 hours (no source data yet). YouTube hasn't tested it in the Shorts feed, so this says nothing about the script",
-      "seconds": 4.3
+      "detail": "ep622 at 72 h: level with the channel's earlier Shorts at this age: 1162 views against a median of 1020 (1.1x); learnings: Processed 10 recent review diagnoses to confirm rules against mid-video technical drag and signpost endings.",
+      "seconds": 197.7
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "nothing in the cloud",
-      "seconds": 7.5
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "166 subscribers",
-      "seconds": 8.9
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Promoted rules for escalating narrative beats and active tension hooks; identified signpost recaps and administrative details as critical retention killers.",
-      "seconds": 133.0
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 4.1
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 22.8
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 51.0
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-089.md",
-      "seconds": 4.7
+      "detail": "ep659 rejected (low scores: visuals); ep660 ready",
+      "seconds": 19.1
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.1
+      "seconds": 0.3
+    },
+    {
+      "name": "preflight ep635",
+      "ok": true,
+      "detail": "video downloads whole (12 MB in 1 s)",
+      "seconds": 1.1
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 8.9
+      "seconds": 10.0
     },
     {
       "name": "schedule ep627",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
-      "name": "start ep659",
+      "name": "start ep661",
       "ok": true,
-      "detail": "Luna 1 (1959): on Jan 2, humanity launched the first probe meant to strike the Moon, but a timing glitch made it miss and become the first craft to orbit the Sun",
-      "seconds": 1.0
+      "detail": "Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended",
+      "seconds": 2.8
     },
     {
-      "name": "start ep660",
+      "name": "start ep662",
       "ok": true,
-      "detail": "Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world",
-      "seconds": 0.5
+      "detail": "Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet",
+      "seconds": 2.8
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 9.0
+      "seconds": 10.2
     },
     {
       "name": "schedule ep627",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-      "seconds": 0.2
+      "seconds": 0.3
     }
   ],
   "errors": [
@@ -148,14 +112,14 @@
   "owner_action": [],
   "notes": [],
   "inventory": {
-    "total": 51,
+    "total": 52,
     "in_buffer": 1,
-    "waiting": 50,
+    "waiting": 51,
     "target": 14,
     "making": [],
     "remote": [
-      "ep659",
-      "ep660"
+      "ep661",
+      "ep662"
     ]
   },
   "queue": [
@@ -465,31 +429,58 @@
       "title": "The Spacewalk That Nearly Killed Gene Cernan",
       "series": "Mission Files",
       "score": 24
-    }
-  ],
-  "made": [],
-  "spawned": [
-    {
-      "id": "ep659",
-      "topic": "Luna 1 (1959): on Jan 2, humanity launched the first probe meant to strike the Moon, but a timing glitch made it miss and become the first craft to orbit the Sun",
-      "call_id": "fc-01MB0SKWS9KJE0MXS3QNQV8MKW"
     },
     {
       "id": "ep660",
+      "title": "The First Plants to Grow on the Moon",
+      "series": "Mission Files",
+      "score": 20
+    }
+  ],
+  "made": [
+    {
+      "id": "ep659",
+      "outcome": "rejected",
+      "topic": "Luna 1 (1959): on Jan 2, humanity launched the first probe meant to strike the Moon, but a timing glitch made it miss and become the first craft to orbit the Sun",
+      "reason": "low scores: visuals"
+    },
+    {
+      "id": "ep660",
+      "outcome": "ready",
       "topic": "Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world",
-      "call_id": "fc-01MB0SKXA8XM9N28Y1FA7D412A"
+      "title": "The First Plants to Grow on the Moon",
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798545316/universereceipts/ep660-0721165d.mp4"
+    }
+  ],
+  "spawned": [
+    {
+      "id": "ep661",
+      "topic": "Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended",
+      "call_id": "fc-01MB1E75C9R6RVT3KR99KX0D6P"
+    },
+    {
+      "id": "ep662",
+      "topic": "Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet",
+      "call_id": "fc-01MB1E783NM2KHBRFF8ATQA8QF"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep659",
-      "topic": "Luna 1 (1959): on Jan 2, humanity launched the first probe meant to strike the Moon, but a timing glitch made it miss and become the first craft to orbit the Sun",
-      "spawned_at": "2026-12-29T17:10:21+05:30"
+      "id": "ep661",
+      "topic": "Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended",
+      "spawned_at": "2026-12-29T23:10:24+05:30"
     },
     {
-      "id": "ep660",
-      "topic": "Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world",
-      "spawned_at": "2026-12-29T17:10:22+05:30"
+      "id": "ep662",
+      "topic": "Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet",
+      "spawned_at": "2026-12-29T23:10:27+05:30"
     }
   ],
   "published": [],
@@ -497,32 +488,37 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 3,
+    "calls": 20,
     "by_model": {
-      "gemini-3-flash-preview": 3
+      "gemini-3.6-flash": 2,
+      "gemini-3.8-flash": 2,
+      "gemini-3-flash-preview": 10,
+      "gemini-3.5-flash-lite": 3,
+      "gemini-3.5-flash": 2,
+      "gemini-3.1-flash-lite": 1
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 0,
+    "modal": 4,
     "runner": 0
   },
   "daily_done": "2026-12-29",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 11.12,
+    "metered": 11.27,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 140,
+    "cloud": 139,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 16.88
+    "modal_credit_left": 16.73
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 43,
-  "parked_topics": 40
+  "open_topics": 41,
+  "parked_topics": 41
 }
