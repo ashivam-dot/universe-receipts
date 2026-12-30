@@ -1,76 +1,76 @@
 {
-  "updated_at": "2026-12-30T05:06:59+05:30",
+  "updated_at": "2026-12-30T11:07:33+05:30",
   "day": 90,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MB22GG1ZCF5YVRGF1JWJREHR",
+    "id": "ta-01MB2Q3NY4HHE3N92F1DXRZTDR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-30T05:05:16+05:30",
-    "started_at_utc": "2026-12-29T23:35:16+00:00",
-    "seconds": 103
+    "started_at": "2026-12-30T11:05:21+05:30",
+    "started_at_utc": "2026-12-30T05:35:21+00:00",
+    "seconds": 132
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.2
+      "seconds": 1.8
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "180 posts",
-      "seconds": 1.1
+      "seconds": 2.8
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.3
+      "seconds": 4.9
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "every live Short is in English",
-      "seconds": 0.7
+      "detail": "ep625 language en/None -> en",
+      "seconds": 1.0
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 4.2
+      "detail": "ep619 at 24 h: not shown yet: 3 views in 27 hours (no source data yet). YouTube hasn't tested it in the Shorts feed, so this says nothing about the script; ep623 at 72 h: behind the channel's earlier Shorts at this age: 175 views against a median of 1020 (0.2x); learnings: Reviewed recent Shorts performance, identifying administrative mid-sections and recap endings as primary factors for retention drops and low engagement.",
+      "seconds": 32.9
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep661 rejected (low scores: visuals; 2 frame problems); ep662 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
-      "seconds": 11.4
+      "detail": "ep663 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep664 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
+      "seconds": 13.6
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "preflight ep635",
       "ok": true,
       "detail": "video still hosted",
-      "seconds": 0.3
+      "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 8.2
+      "seconds": 7.8
     },
     {
       "name": "schedule ep627",
@@ -80,22 +80,22 @@
       "seconds": 0.2
     },
     {
-      "name": "start ep663",
+      "name": "start ep665",
       "ok": true,
-      "detail": "Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon",
-      "seconds": 0.6
+      "detail": "Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year",
+      "seconds": 1.5
     },
     {
-      "name": "start ep664",
+      "name": "start ep666",
       "ok": true,
-      "detail": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
-      "seconds": 0.6
+      "detail": "International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky",
+      "seconds": 1.4
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 8.5
+      "seconds": 7.8
     },
     {
       "name": "schedule ep627",
@@ -111,7 +111,8 @@
   ],
   "owner_action": [],
   "notes": [
-    "ep662 stopped on Gemini's free quota; it resumes in a later run",
+    "ep663 stopped on Gemini's free quota; it resumes in a later run",
+    "ep664 stopped on Gemini's free quota; it resumes in a later run",
     "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset"
   ],
   "inventory": {
@@ -120,11 +121,13 @@
     "waiting": 51,
     "target": 14,
     "making": [
-      "ep662"
-    ],
-    "remote": [
+      "ep662",
       "ep663",
       "ep664"
+    ],
+    "remote": [
+      "ep665",
+      "ep666"
     ]
   },
   "queue": [
@@ -444,15 +447,17 @@
   ],
   "made": [
     {
-      "id": "ep661",
-      "outcome": "rejected",
-      "topic": "Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended",
-      "reason": "low scores: visuals; 2 frame problems"
+      "id": "ep663",
+      "outcome": "unfinished",
+      "topic": "Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
     },
     {
-      "id": "ep662",
+      "id": "ep664",
       "outcome": "unfinished",
-      "topic": "Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet",
+      "topic": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
@@ -460,26 +465,26 @@
   ],
   "spawned": [
     {
-      "id": "ep663",
-      "topic": "Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon",
-      "call_id": "fc-01MB22KJJXHE2T8VT4HHDMB9X0"
+      "id": "ep665",
+      "topic": "Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year",
+      "call_id": "fc-01MB2Q7SRWM878SSMRRGWD9GF8"
     },
     {
-      "id": "ep664",
-      "topic": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
-      "call_id": "fc-01MB22KK4977ZNA70C2B1V0HA7"
+      "id": "ep666",
+      "topic": "International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky",
+      "call_id": "fc-01MB2Q7V4KTA30MRKT306SMMC8"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep663",
-      "topic": "Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon",
-      "spawned_at": "2026-12-30T05:06:42+05:30"
+      "id": "ep665",
+      "topic": "Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year",
+      "spawned_at": "2026-12-30T11:07:17+05:30"
     },
     {
-      "id": "ep664",
-      "topic": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
-      "spawned_at": "2026-12-30T05:06:43+05:30"
+      "id": "ep666",
+      "topic": "International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky",
+      "spawned_at": "2026-12-30T11:07:18+05:30"
     }
   ],
   "published": [],
@@ -487,36 +492,43 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 21,
+    "calls": 17,
     "by_model": {
-      "gemini-3.5-flash-lite": 8,
-      "gemini-3.7-flash": 1,
-      "gemini-3.6-flash": 4,
-      "gemini-3-flash-preview": 7,
-      "gemini-3.8-flash": 1
+      "gemini-3.5-flash-lite": 9,
+      "gemini-3.5-flash": 1,
+      "gemini-3-flash-preview": 5,
+      "gemini-3.6-flash": 1,
+      "gemini-flash-latest": 1
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3-flash-preview",
+      "gemini-3.5-flash",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "gemini-flash-latest"
+    ]
   },
   "renders": {
-    "modal": 5,
+    "modal": 3,
     "runner": 0
   },
   "daily_done": "2026-12-29",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 11.42,
+    "metered": 11.52,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 138,
+    "cloud": 137,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 16.58
+    "modal_credit_left": 16.48
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 39,
+  "open_topics": 37,
   "parked_topics": 42
 }
