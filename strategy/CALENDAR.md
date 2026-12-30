@@ -189,8 +189,8 @@ unexplained, not alien.
 | Jan 1 | 486958 Arrokoth (2019): on Jan 1, NASA's New Horizons probe flew past a primitive contact binary four billion miles away, revealing a celestial world shaped like a snowman — parked (ep655) | Space Got Weird |
 | Jan 2 | Luna 1 (1959): on Jan 2, humanity launched the first probe meant to strike the Moon, but a timing glitch made it miss and become the first craft to orbit the Sun — parked (ep659) | Near Misses |
 | Jan 4 | Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended — parked (ep661) | Mission Files |
-| Jan 5 | Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet — making (ep662) | Space Got Weird |
-| Jan 6 | Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon — making (ep663) | Mission Files |
+| Jan 5 | Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet — done (ep662) | Space Got Weird |
+| Jan 6 | Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon — done (ep663) | Mission Files |
 | Jan 7 | Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth | Space Got Weird |
 | Jan 14 | Huygens (spacecraft) (2005): on Jan 14, ESA's lander touched down on Saturn's moon Titan, revealing liquid methane rivers 800 million miles away | Mission Files |
 | Jan 15 | New Horizons (2006): the mission to Pluto launched toward the outer solar system | Mission Files |
@@ -369,9 +369,9 @@ unexplained, not alien.
 - Moon (1969): despite dominating our night sky, the Moon's entire diameter is actually narrower than the United States from coast to coast — done (ep630)
 - Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes — parked (ep638)
 - Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth — done (ep641)
-- Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year — making (ep665)
+- Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year — done (ep665)
 - Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months
-- Mars Reconnaissance Orbiter (2005): radar instruments discovered vast underground glaciers of pure water ice buried beneath dust on Mars
+- Mars Reconnaissance Orbiter (2005): radar instruments discovered vast underground glaciers of pure water ice buried beneath dust on Mars — making (ep670)
 
 ### Mission Files
 
@@ -419,7 +419,7 @@ unexplained, not alien.
 - Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera — done (ep593)
 - Michael Collins (astronaut) (1969): while orbiting behind the far side of the Moon alone, he became the most isolated human in history — parked (ep642)
 - Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million — parked (ep639)
-- Apollo 17 (1972): after breaking their lunar rover's fender, the astronauts saved the mission from blinding moon dust by taping together cardboard landing maps
+- Apollo 17 (1972): after breaking their lunar rover's fender, the astronauts saved the mission from blinding moon dust by taping together cardboard landing maps — making (ep671)
 
 ### Space Got Weird
 
@@ -575,5 +575,5 @@ unexplained, not alien.
 - Mars (1976): the planet isn't actually red; a simple scratch on its surface reveals that Martian rocks are actually grey — parked (ep629)
 - Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects — parked (ep631)
 - Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean — making (ep664)
-- International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky — making (ep666)
+- International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky — done (ep666)
 - Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye — making (ep669)

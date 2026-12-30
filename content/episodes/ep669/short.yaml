@@ -1,0 +1,193 @@
+id: ep669
+title: The Supermoon Is a Scientific Myth
+series: Space Myths, Busted
+format: v3
+description: The word supermoon didn't come from NASA or a lab. Discover the truth behind the 1979 horoscope that fooled the
+  world.
+sources:
+- https://en.wikipedia.org/wiki/Supermoon
+- https://www.astropro.com/features/articles/supermoon/
+- https://web.archive.org/web/20180111164919/http://www.actforlibraries.org/what-is-a-super-moon/
+- https://science.nasa.gov/science-news/science-at-nasa/2012/02may_supermoon/
+- https://www.independent.co.uk/news/science/supermoon-biggest-history-2016-november-full-moon-big-december-a7394211.html
+- https://www.space.com/34515-supermoon-guide.html
+hashtags:
+- '#space'
+- '#moon'
+- '#astronomy'
+tags:
+- supermoon
+- astrology
+- moon illusion
+- perigee-syzygy
+- astronomy myths
+- Richard Nolle
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: A horoscope magazine invented the term supermoon.
+  emphasis:
+  - horoscope magazine
+  - supermoon
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Vintage_astrology_dark_blue.jpg/1280px-Vintage_astrology_dark_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Vintage astrology dark blue.jpg
+      credit: Andrea Stöckel
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Vintage_astrology_dark_blue.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: quote
+      big: Supermoon
+      small: Dell Horoscope magazine
+- text: Every year headlines promise a giant lunar disk in the sky.
+  emphasis:
+  - giant lunar disk
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://live.staticflickr.com/3946/33912885812_2a0a141a7f_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: First full moon of Spring
+      credit: Erick Houli
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/17938536@N00/33912885812
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.35
+- text: Astronomers actually call this rare alignment a perigee-syzygy.
+  emphasis:
+  - perigee-syzygy
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: Perigee-syzygy
+      small: Scientific term
+    motion: zoom_in
+- text: It happens when the Moon reaches its closest point to Earth.
+  emphasis:
+  - closest point
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/0/0d/Orbit_of_Moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Orbit of Moon.jpg
+      credit: Mungany
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Orbit_of_Moon.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It looks fourteen percent larger than a distant full moon.
+  emphasis:
+  - fourteen percent
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Moon_Compare_2011_-_Suffolk%2C_England%2C_UK_%285542637678%29.jpg/1280px-Moon_Compare_2011_-_Suffolk%2C_England%2C_UK_%285542637678%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Moon Compare 2011 - Suffolk, England, UK (5542637678).jpg
+      credit: Karen Roe from Bury St Edmunds, Suffolk, UK, United Kingdom
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:Moon_Compare_2011_-_Suffolk,_England,_UK_(5542637678).jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 14%
+      small: larger in diameter
+- text: But the human eye cannot actually see that tiny difference.
+  emphasis:
+  - cannot actually see
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Iris_Macro%2C_Eye_close-up_%2811622304153%29.jpg/3840px-Iris_Macro%2C_Eye_close-up_%2811622304153%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Iris Macro, Eye close-up (11622304153).jpg
+      credit: Matt Ming from Beijing, China
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:Iris_Macro,_Eye_close-up_(11622304153).jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: That giant moon on the horizon is just a brain trick.
+  emphasis:
+  - brain trick
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://live.staticflickr.com/101/290343047_d9ebbe502e_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: The Moon
+      credit: ToastyKen
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/24226200@N00/290343047
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It is an optical illusion that works with any full moon.
+  emphasis:
+  - optical illusion
+  visual:
+    source: url
+    url: https://iiif.wellcomecollection.org/image/V0040247/full/!1920,1920/0/default.jpg
+    credit:
+      source: Wellcome Collection
+      title: An optical spinning toy. Coloured lithograph.
+      credit: Wellcome Collection
+      license: Public domain
+      url: https://wellcomecollection.org/works/xeb6a24q
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Scientists did not name it; a 1979 astrology article did.
+  emphasis:
+  - astrology article
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: A 1979 COSMIC HOAX

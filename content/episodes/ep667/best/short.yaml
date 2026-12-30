@@ -1,0 +1,229 @@
+id: ep667
+title: Why NASA Banned the Space Jetpack
+series: Mission Files
+format: v3
+description: In 1984, NASA's Manned Maneuvering Unit allowed astronauts to fly untethered through the void, only to be retired
+  months later.
+sources:
+- https://en.wikipedia.org/wiki/Manned_Maneuvering_Unit
+- https://history.nasa.gov/SP-4219/Chapter13.html
+- https://www.smithsonianmag.com/science-nature/the-inside-story-of-the-first-untethered-spacewalk-180984319/
+- https://airandspace.si.edu/air-and-space-quarterly/issue-14/manned-maneuvering-unit
+- https://www.lockheedmartin.com/en-us/news/features/history/mmu.html
+hashtags:
+- '#space'
+- '#nasa'
+- '#astronomy'
+tags:
+- Manned Maneuvering Unit
+- Bruce McCandless
+- Space Shuttle
+- jetpack
+- astronaut
+- NASA mystery
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: An astronaut once floated 300 feet away from his ship.
+  emphasis:
+  - 300 feet
+  - away
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/1/1e/EVAtion_-_GPN-2000-001087.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: EVAtion - GPN-2000-001087.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:EVAtion_-_GPN-2000-001087.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.53
+    focus_y: 0.24
+    card:
+      kind: fact
+      big: 300 feet
+      small: untethered
+- text: Bruce McCandless had no safety tether to the Space Shuttle.
+  emphasis:
+  - no safety tether
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/9/94/STS-41-B_EVA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: STS-41-B EVA.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:STS-41-B_EVA.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.52
+    focus_y: 0.38
+- text: He steered a nitrogen-powered jetpack using only his fingertips.
+  emphasis:
+  - nitrogen-powered
+  - fingertips
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/STS41B-35-1613_-_Bruce_McCandless_II_during_EVA_%28Raw_scan%29.tif/lossy-page1-1920px-STS41B-35-1613_-_Bruce_McCandless_II_during_EVA_%28Raw_scan%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: STS41B-35-1613 - Bruce McCandless II during EVA (Raw scan).tif
+      credit: Earth Science and Remote Sensing Unit, NASA Johnson Space Center/Robert L. Gibson
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:STS41B-35-1613_-_Bruce_McCandless_II_during_EVA_(Raw_scan).tif
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.6
+    focus_y: 0.4
+    box:
+    - 0.55
+    - 0.35
+    - 0.75
+    - 0.55
+    card:
+      kind: fact
+      big: Nitrogen
+      small: propulsion
+- text: This Manned Maneuvering Unit turned humans into solo satellites.
+  emphasis:
+  - solo satellites
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/41B-35-1668_-_STS-41B_-_View_of_Astronaut_Robert_L._Stewart_in_Manned_Maneuvering_Unit_%28MMU%29_-_DPLA_-_bf68b0026f9f23cce3c198583643ec05.jpg/1920px-41B-35-1668_-_STS-41B_-_View_of_Astronaut_Robert_L._Stewart_in_Manned_Maneuvering_Unit_%28MMU%29_-_DPLA_-_bf68b0026f9f23cce3c198583643ec05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: 41B-35-1668 - STS-41B - View of Astronaut Robert L. Stewart in Manned Maneuvering Unit (MMU) - DPLA - bf68b0026f9f23cce3c198583643ec05.jpg
+      credit: National Aeronautics and Space Administration. Lyndon B. Johnson Space Center. 2/17/1973
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:41B-35-1668_-_STS-41B_-_View_of_Astronaut_Robert_L._Stewart_in_Manned_Maneuvering_Unit_(MMU)_-_DPLA_-_bf68b0026f9f23cce3c198583643ec05.jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.48
+    focus_y: 0.58
+- text: It was built to chase and repair drifting hardware.
+  emphasis:
+  - chase and repair
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/e/e8/View_of_Astronaut_Nelson_using_MMU_to_examine_Solar_Maximum_Mission_Satellite_%2841C-22-885%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: View of Astronaut Nelson using MMU to examine Solar Maximum Mission Satellite (41C-22-885).jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:View_of_Astronaut_Nelson_using_MMU_to_examine_Solar_Maximum_Mission_Satellite_(41C-22-885).jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.72
+    focus_y: 0.3
+    box:
+    - 0.65
+    - 0.2
+    - 0.8
+    - 0.4
+- text: But when a docking latch failed, a robotic arm took over.
+  emphasis:
+  - latch failed
+  - robotic arm
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/9/93/DF-SC-84-10566.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: DF-SC-84-10566.JPEG
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:DF-SC-84-10566.JPEG
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: Failed
+      small: docking latch
+- text: NASA decided the untethered jetpack was too dangerous to keep.
+  emphasis:
+  - too dangerous
+  sfx: riser
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/1/14/Spacewalker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Spacewalker.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Spacewalker.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.4
+    box:
+    - 0.35
+    - 0.15
+    - 0.65
+    - 0.85
+- text: They grounded the technology forever after just three missions in 1984.
+  emphasis:
+  - grounded
+  - forever
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Sts-41-b-patch.png/1280px-Sts-41-b-patch.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Sts-41-b-patch.png
+      credit: NASA;
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Sts-41-b-patch.png
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: '1984'
+      small: Permanently retired
+- text: No astronaut ever floated that far from their ship again.
+  emphasis:
+  - that far
+  - again
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.53
+    focus_y: 0.24
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: 300 FEET UNTETHERED

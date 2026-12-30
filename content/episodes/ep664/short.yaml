@@ -68,16 +68,16 @@ beats:
   - turns into liquid
   visual:
     source: url
-    url: https://iiif.wellcomecollection.org/image/V0035973/full/!1920,1920/0/default.jpg
+    url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Gas_Giant_Interiors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
-      source: Wellcome Collection
-      title: Jupiter [Zeus]. Engraving by G.H. Frezza, 1704, after P. de Petris after F. Albani.
-      credit: Wellcome Collection
+      source: Wikimedia Commons
+      title: Gas Giant Interiors.jpg
+      credit: Lunar and Planetary Institute
       license: Public domain
-      url: https://wellcomecollection.org/works/fetemb2n
+      url: https://commons.wikimedia.org/wiki/File:Gas_Giant_Interiors.jpg
     fallbacks:
     - color
-    motion: pan_down
+    motion: pan_right
     focus_x: 0.5
     focus_y: 0.5
 - text: Pressure squeezes that liquid into a 25,000-mile-deep ocean of metal.
@@ -85,27 +85,16 @@ beats:
   - ocean of metal
   sfx: whoosh
   visual:
-    source: url
-    url: https://iiif.wellcomecollection.org/image/V0030480EL/full/!1920,1920/0/default.jpg
-    credit:
-      source: Wellcome Collection
-      title: 'Ship fumigation using hydrogen cyanide: metal jugs and other equipment on deck. Photograph by P. G. Stock, 1900/1920.'
-      credit: Wellcome Collection
-      license: Public domain
-      url: https://wellcomecollection.org/works/gdm7en3v
-    fallbacks:
-    - card
-    - color
-    motion: pan_up
-    focus_x: 0.5
-    focus_y: 0.5
+    source: card
     card:
       kind: fact
       big: 25,000 MILES
       small: OCEAN DEPTH
+    motion: zoom_in
 - text: This glowing metallic hydrogen conducts electricity and powers a massive magnetic field.
   emphasis:
   - conducts electricity
+  - magnetic field
   sfx: riser
   visual:
     source: url
@@ -121,25 +110,22 @@ beats:
     motion: pan_right
     focus_x: 0.5
     focus_y: 0.5
-- text: NASA’s Juno probe found the core is a fuzzy, dissolved mess.
+- text: NASA's Juno probe found the core is a fuzzy, dissolved mess.
   emphasis:
   - fuzzy, dissolved mess
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Juno_Spacecraft_and_Instruments.jpg/1280px-Juno_Spacecraft_and_Instruments.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Jupiter%27s_Interior.jpg/1280px-Jupiter%27s_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Juno Spacecraft and Instruments.jpg
-      credit: 'Image credit: NASA/JPL
-
-
-        https://www.nasa.gov/mission_pages/juno/spacecraft/index.html'
+      title: Jupiter's Interior.jpg
+      credit: NASA
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Juno_Spacecraft_and_Instruments.jpg
+      url: https://commons.wikimedia.org/wiki/File:Jupiter%27s_Interior.jpg
     fallbacks:
     - card
     - color
-    motion: pan_left
+    motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
     card:
@@ -151,13 +137,13 @@ beats:
   - ammonia mushballs
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Probing_Storm_Systems_on_Jupiter_%28Graphic%29_%282020-21-4660%29.tif/lossy-page1-1920px-Probing_Storm_Systems_on_Jupiter_%28Graphic%29_%282020-21-4660%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://upload.wikimedia.org/wikipedia/commons/a/ac/Jupiter_-_PJ52-147_%2853011208389%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
     credit:
       source: Wikimedia Commons
-      title: Probing Storm Systems on Jupiter (Graphic) (2020-21-4660).tif
-      credit: ', , M.H. Wong (UC Berkeley), and A. James and M.W. Carruthers ()'
-      license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Probing_Storm_Systems_on_Jupiter_(Graphic)_(2020-21-4660).tif
+      title: Jupiter - PJ52-147 (53011208389).jpg
+      credit: Kevin M. Gill
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:Jupiter_-_PJ52-147_(53011208389).jpg
     fallbacks:
     - color
     motion: pan_right
@@ -170,21 +156,21 @@ beats:
   pause_after: 0.4
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Galileo_probe_-_artistic_impression_-_AC89-0146-3.png/1280px-Galileo_probe_-_artistic_impression_-_AC89-0146-3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Galileo_atmospheric_probe.jpg/1280px-Galileo_atmospheric_probe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Galileo probe - artistic impression - AC89-0146-3.png
-      credit: NASA/Ames Research Center/C. Kallas
+      title: Galileo atmospheric probe.jpg
+      credit: Unknown author
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Galileo_probe_-_artistic_impression_-_AC89-0146-3.png
+      url: https://commons.wikimedia.org/wiki/File:Galileo_atmospheric_probe.jpg
     fallbacks:
     - color
-    motion: zoom_in
+    motion: pan_left
     focus_x: 0.5
     focus_y: 0.5
-- text: No machine can survive the solar system's largest ocean.
+- text: No machine can survive the solar system's deadliest metal ocean.
   emphasis:
-  - largest ocean
+  - deadliest metal ocean
   visual:
     reuse: 1
     motion: zoom_in

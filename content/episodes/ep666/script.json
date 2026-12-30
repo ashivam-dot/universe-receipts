@@ -15,7 +15,7 @@
   ],
   "hook_style": "statement",
   "structure": "myth_vs_fact",
-  "title": "Why the Space Station is Falling",
+  "title": "Why the Space Station Is Falling",
   "description": "The International Space Station fights a constant battle against air resistance just to stay in the sky.",
   "hashtags": [
     "#space",
@@ -28,8 +28,8 @@
     "orbital decay",
     "Mir",
     "Skylab",
-    "NASA",
-    "atmospheric drag"
+    "atmospheric drag",
+    "astronomy"
   ],
   "beats": [
     {
@@ -59,7 +59,7 @@
       }
     },
     {
-      "text": "Instead, they're plowing through traces of Earth's atmosphere.",
+      "text": "They are constantly plowing through traces of Earth's atmosphere.",
       "emphasis": [
         "plowing",
         "atmosphere"
@@ -112,12 +112,38 @@
       }
     },
     {
-      "text": "When the Sun gets active, the air expands and hits harder.",
+      "text": "Lower altitudes mean denser air, creating a deadly feedback loop.",
+      "emphasis": [
+        "denser air",
+        "feedback loop"
+      ],
+      "sfx": "none",
+      "pause_after": 0.12,
+      "claims": [
+        12
+      ],
+      "visual": "illustration of a spacecraft heating up during atmospheric entry",
+      "subjects": [
+        "Atmospheric entry"
+      ],
+      "year": 0,
+      "queries": [
+        "spacecraft reentry heat",
+        "atmospheric drag heating concept"
+      ],
+      "card": {
+        "kind": "none",
+        "big": "",
+        "small": ""
+      }
+    },
+    {
+      "text": "When the Sun gets active, the atmosphere expands and hits harder.",
       "emphasis": [
         "Sun",
         "expands"
       ],
-      "sfx": "whoosh",
+      "sfx": "none",
       "pause_after": 0.12,
       "claims": [
         3
@@ -145,7 +171,7 @@
         "fiery crash"
       ],
       "sfx": "riser",
-      "pause_after": 0.4,
+      "pause_after": 0.12,
       "claims": [
         2
       ],
@@ -172,7 +198,7 @@
         "1979"
       ],
       "sfx": "pop",
-      "pause_after": 0.12,
+      "pause_after": 0.4,
       "claims": [
         4
       ],
@@ -192,42 +218,15 @@
       }
     },
     {
-      "text": "Controllers used docked spacecraft to steer Mir toward the ocean.",
+      "text": "Russia's station Mir was steered into the South Pacific in 2001.",
       "emphasis": [
-        "steer Mir",
-        "ocean"
+        "Mir",
+        "South Pacific"
       ],
       "sfx": "none",
       "pause_after": 0.12,
       "claims": [
-        5
-      ],
-      "visual": "Progress M1-5 spacecraft docked with the Mir station",
-      "subjects": [
-        "Mir",
-        "Progress (spacecraft)"
-      ],
-      "year": 2001,
-      "queries": [
-        "Progress spacecraft docked Mir",
-        "Mir space station STS-91"
-      ],
-      "card": {
-        "kind": "none",
-        "big": "",
-        "small": ""
-      }
-    },
-    {
-      "text": "Orbital debris safely rained into the South Pacific in 2001.",
-      "emphasis": [
-        "debris",
-        "South Pacific"
-      ],
-      "sfx": "whoosh",
-      "pause_after": 0.12,
-      "claims": [
-        6,
+        5,
         8
       ],
       "visual": "debris from Mir space station reentry over Fiji, 2001",
@@ -246,15 +245,16 @@
       }
     },
     {
-      "text": "It's a constant struggle to remember the truth.",
+      "text": "Staying in orbit is an endless fight against gravity.",
       "emphasis": [
-        "constant struggle",
-        "truth"
+        "endless fight",
+        "gravity"
       ],
       "sfx": "pop",
-      "pause_after": 0.12,
+      "pause_after": 0.4,
       "claims": [
-        1
+        1,
+        2
       ],
       "visual": "Soviet mission control center TsUP during Mir operations",
       "subjects": [
@@ -272,7 +272,7 @@
       }
     }
   ],
-  "hook_text": "IT’S NOT FLOATING",
+  "hook_text": "IT'S NOT FLOATING",
   "loop": true,
-  "better_than_last": "This script fixes the year placement rule violation in Beat 8 by moving the year to the end of the line, keeping the beginning free of dates."
+  "better_than_last": "This script utilizes a myth-vs-fact structure to overturn common misconceptions about the vacuum of space, using a precise loop and escalating narrative beats."
 }

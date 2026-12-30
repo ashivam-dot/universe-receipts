@@ -1,0 +1,186 @@
+id: ep668
+title: The Day the Sky Turned Into an Oven
+series: The Universe Is Terrifying
+format: v3
+description: The Chicxulub asteroid impact didn't just create a crater; it turned the entire atmosphere into a radiant heat
+  lamp that rained molten glass.
+sources:
+- https://en.wikipedia.org/wiki/Chicxulub_crater
+- https://web.archive.org/web/20160918074556/http://news.nationalgeographic.com/news/2005/04/0415_050418_chicxulub.html
+- https://en.wikipedia.org/wiki/Alvarez_hypothesis
+- https://www.nature.com/articles/s43017-022-00283-y
+- https://www.universetoday.com/29962/were-the-dinosaurs-really-wiped-out-by-an-asteroid-possibly-not/
+- http://photojournal.jpl.nasa.gov/catalog/PIA03379
+- https://web.archive.org/web/20160228025905/http://www.smithsonianmag.com/science-nature/we-finally-know-how-much-dino-killing-asteroid-reshaped-earth-180958222/
+hashtags:
+- '#space'
+- '#asteroids'
+- '#dinosaurs'
+tags:
+- chicxulub
+- asteroid
+- mass extinction
+- iridium
+- yucatan
+- geology
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Liquid glass once rained down on the entire planet.
+  emphasis:
+  - Liquid glass
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/8/8c/Chicxulub_impact_-_artist_impression.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Chicxulub impact - artist impression.jpg
+      credit: Donald E. Davis
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Chicxulub_impact_-_artist_impression.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.45
+    box:
+    - 0.38
+    - 0.35
+    - 0.77
+    - 0.58
+- text: Geologists found strange glass beads buried in every continent.
+  emphasis:
+  - every continent
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.45
+- text: They were mixed with iridium, a metal usually found in space.
+  emphasis:
+  - found in space
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/KT_boundary_054.jpg/1280px-KT_boundary_054.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: KT boundary 054.jpg
+      credit: Original uploader was Glenlarson at en.wikipedia
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:KT_boundary_054.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.4
+    box:
+    - 0.0
+    - 0.35
+    - 1.0
+    - 0.45
+    card:
+      kind: fact
+      big: Iridium
+      small: Space metal
+- text: Oil surveyors mapped a ring of sinkholes in Mexico in 1978.
+  emphasis:
+  - ring of sinkholes
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/2/24/Yucatan_chix_crater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Yucatan chix crater.jpg
+      credit: NASA/JPL-Caltech, modified b
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Yucatan_chix_crater.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: '1978'
+      small: Yucatán Peninsula
+- text: This 120-mile-wide circle was the rim of a buried crater.
+  emphasis:
+  - buried crater
+  sfx: riser
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/e/eb/Chicxulub-gravity-anomaly-m.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Chicxulub-gravity-anomaly-m.png
+      credit: Milan Studio
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Chicxulub-gravity-anomaly-m.png
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: A six-mile-wide asteroid had slammed into the coast.
+  emphasis:
+  - six-mile-wide
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 6 miles
+      small: Asteroid width
+    motion: zoom_in
+- text: The impact shot molten rock high enough to encircle Earth.
+  emphasis:
+  - encircle Earth
+  sfx: whoosh
+  visual:
+    reuse: 5
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It fell back as fire, heating the atmosphere like an oven.
+  emphasis:
+  - like an oven
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tanis_fossil_site.jpg/3840px-Tanis_fossil_site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Tanis fossil site.jpg
+      credit: YellowPanda2001
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:Tanis_fossil_site.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: No wonder liquid glass once rained down on the entire planet.
+  emphasis:
+  - liquid glass
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.45
+look: bold
+music:
+  path: bed:mystery
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: RAIN OF LIQUID GLASS

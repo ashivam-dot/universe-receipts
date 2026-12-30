@@ -1,0 +1,145 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-30T17:25:52+05:30",
+      "check": {
+        "duration": 28.23,
+        "words": 85,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'brake' heard as 'break' after 'acts like a'",
+          "'used' heard as 'use' after 'in 1979 controllers'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "The opening statement is a common fact rather than a shocking revelation.",
+        "clarity": "The sequence from atmospheric drag to orbital decay is logically sound.",
+        "payoff": "The historical examples provide weight but lack a surprising final twist.",
+        "visuals": "Imagery correctly identifies specific stations and the Sun's activity.",
+        "loop": "The concluding phrase lacks a strong grammatical bridge back to the start."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: You might think they're drifting, but giant space stations...",
+        "Beat 9: It is an endless fight against gravity, because..."
+      ],
+      "better_than_last": "The specific inclusion of Skylab and Mir provides more concrete historical stakes than the lunar plant video.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-30T17:30:28+05:30",
+      "check": {
+        "duration": 30.53,
+        "words": 88,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.4,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strongly subverts common vacuum misconceptions.",
+        "clarity": "Logical flow regarding atmospheric resistance.",
+        "payoff": "Historical examples provide weight.",
+        "visuals": "Inaccurate spacecraft shown in beat four.",
+        "loop": "Cleanly bridges the conclusion to the hook."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Shows a capsule illustration instead of a space station."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "The hook is more thematic and engaging than ep660.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-30T17:31:56+05:30",
+      "check": {
+        "duration": 30.53,
+        "words": 88,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -2.4,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Immediately disputes common assumptions about orbital vacuums.",
+        "clarity": "Explains the physics of drag and maintenance simply.",
+        "payoff": "Uses historical failures to prove the stakes are real.",
+        "visuals": "Accurate depictions of the specific stations mentioned.",
+        "loop": "Connects the struggle for orbit back to the hook."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Provides more tangible historical stakes than the lunar growth episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
+    }
+  ],
+  "best_round": 3
+}

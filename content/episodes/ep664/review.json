@@ -1,0 +1,121 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-30T17:35:52+05:30",
+      "check": {
+        "duration": 31.03,
+        "words": 89,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'s' heard as 'is' after 'magnetic field nasa'",
+          "'is' heard as 'as' after 'found the core'",
+          "'no' heard as '(nothing)' after 'reaching the center'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wellcome Collection",
+          "Wellcome Collection",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 5,
+        "visuals": 3,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The opening line is an immediate and provocative challenge to the common 'gas giant' label.",
+        "clarity": "The explanation of the physical phase changes from gas to liquid to metallic hydrogen is exceptionally clear.",
+        "payoff": "The reveal of the 25,000-mile-deep metal ocean and the 'fuzzy' dissolved core provides a great mind-bending twist.",
+        "visuals": "Beats 3 and 4 utilize confusing, literal interpretations (mythology and old sailing ships) that break the scientific immersion.",
+        "loop": "The 'ocean' reference at the end creates a seamless thematic and auditory transition back to the opening beat."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "off-topic; shows a drawing of the Roman god instead of the planet's atmospheric transition"
+        },
+        {
+          "beat": 4,
+          "problem": "off-topic; shows an old wooden sailing vessel instead of a space environment or metallic hydrogen"
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "This script features a much more compelling hook and a more mind-bending scientific payoff than the botanical facts presented in ep660.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-30T17:38:08+05:30",
+      "check": {
+        "duration": 31.9,
+        "words": 89,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [
+          "'s' heard as 'is' after 'magnetic field nasa'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wellcome Collection",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strongly challenges the 'gas giant' misconception within seconds.",
+        "clarity": "Provides a logical descent through atmospheric layers to the core.",
+        "payoff": "The metallic ocean reveal is solid but lacks a final surprise.",
+        "visuals": "Mythological art in beat 3 breaks the scientific tone.",
+        "loop": "Seamlessly transitions from the ocean back to the ship hook."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "Shows mythological deity instead of astronomical content."
+        },
+        {
+          "beat": 6,
+          "problem": "Infographic is too text-heavy and cluttered for mobile screens."
+        },
+        {
+          "beat": 7,
+          "problem": "Diagram contains small, unreadable text at phone size."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 9: No machine can survive the solar system's deadliest metal ocean."
+      ],
+      "better_than_last": "Provides a more detailed internal planetary profile than the Saturn episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1
+}

@@ -1,5 +1,5 @@
 id: ep666
-title: Why the Space Station is Falling
+title: Why the Space Station Is Falling
 series: Space Myths, Busted
 format: v3
 description: The International Space Station fights a constant battle against air resistance just to stay in the sky.
@@ -18,8 +18,8 @@ tags:
 - orbital decay
 - Mir
 - Skylab
-- NASA
 - atmospheric drag
+- astronomy
 voice:
   engine: gemini
   voice: Zubenelgenubi
@@ -47,7 +47,7 @@ beats:
     motion: pan_right
     focus_x: 0.5
     focus_y: 0.5
-- text: Instead, they're plowing through traces of Earth's atmosphere.
+- text: They are constantly plowing through traces of Earth's atmosphere.
   emphasis:
   - plowing
   - atmosphere
@@ -77,31 +77,52 @@ beats:
       big: Atmospheric Drag
       small: The invisible brake
     motion: zoom_in
-- text: When the Sun gets active, the air expands and hits harder.
+- text: Lower altitudes mean denser air, creating a deadly feedback loop.
+  emphasis:
+  - denser air
+  - feedback loop
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/ARC-1960-A-26378.jpg/1920px-ARC-1960-A-26378.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: ARC-1960-A-26378.jpg
+      credit: NASA Ames Research Center
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:ARC-1960-A-26378.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: When the Sun gets active, the atmosphere expands and hits harder.
   emphasis:
   - Sun
   - expands
-  sfx: whoosh
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/The_100_millionth_image_of_the_sun%2C_captured_by_an_instrument_on_Solar_Dynamics_Observatory_%28SDO%29%2C_NASA%2C_U.S.A.jpg/1920px-The_100_millionth_image_of_the_sun%2C_captured_by_an_instrument_on_Solar_Dynamics_Observatory_%28SDO%29%2C_NASA%2C_U.S.A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/NASA_Captures_Images_of_a_Late_Summer_Flare.jpg/960px-NASA_Captures_Images_of_a_Late_Summer_Flare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: The 100 millionth image of the sun, captured by an instrument on Solar Dynamics Observatory (SDO), NASA, U.S.A.jpg
-      credit: IIP Photo Archive
-      license: CC BY 2.0
-      url: https://commons.wikimedia.org/wiki/File:The_100_millionth_image_of_the_sun,_captured_by_an_instrument_on_Solar_Dynamics_Observatory_(SDO),_NASA,_U.S.A.jpg
+      title: NASA Captures Images of a Late Summer Flare.jpg
+      credit: NASA/Goddard/SDO
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:NASA_Captures_Images_of_a_Late_Summer_Flare.jpg
     fallbacks:
     - color
     motion: zoom_out
-    focus_x: 0.5
-    focus_y: 0.5
+    focus_x: 0.34
+    focus_y: 0.56
+    box:
+    - 0.22
+    - 0.44
+    - 0.46
+    - 0.68
 - text: Without frequent engine boosts, they'd spiral into a fiery crash.
   emphasis:
   - engine boosts
   - fiery crash
   sfx: riser
-  pause_after: 0.4
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/ISS_Zvezda_module.jpg/1280px-ISS_Zvezda_module.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -121,6 +142,7 @@ beats:
   - Skylab
   - '1979'
   sfx: pop
+  pause_after: 0.4
   visual:
     source: url
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/A_COMPENDIUM_OF_FUTURE_SPACE_ACTIVITIES_-_NARA_-_17476417.jpg/3840px-A_COMPENDIUM_OF_FUTURE_SPACE_ACTIVITIES_-_NARA_-_17476417.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -140,41 +162,35 @@ beats:
       kind: dateline
       big: '1979'
       small: Skylab Reentry
-- text: Controllers used docked spacecraft to steer Mir toward the ocean.
+- text: Russia's station Mir was steered into the South Pacific in 2001.
   emphasis:
-  - steer Mir
-  - ocean
+  - Mir
+  - South Pacific
   visual:
     source: url
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/ISS_Progress_cargo_spacecraft.jpg/1280px-ISS_Progress_cargo_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Mir_on_12_June_1998edit1.jpg/1920px-Mir_on_12_June_1998edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: ISS Progress cargo spacecraft.jpg
-      credit: NASA
+      title: Mir on 12 June 1998edit1.jpg
+      credit: 'Original image: NASA/Crew of STS-91Retouched image: Thegreenj'
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:ISS_Progress_cargo_spacecraft.jpg
+      url: https://commons.wikimedia.org/wiki/File:Mir_on_12_June_1998edit1.jpg
     fallbacks:
+    - card
     - color
-    motion: pan_down
+    motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5
-- text: Orbital debris safely rained into the South Pacific in 2001.
-  emphasis:
-  - debris
-  - South Pacific
-  sfx: whoosh
-  visual:
-    source: card
     card:
       kind: dateline
       big: March 2001
       small: Mir Deorbit
-    motion: zoom_in
-- text: It's a constant struggle to remember the truth.
+- text: Staying in orbit is an endless fight against gravity.
   emphasis:
-  - constant struggle
-  - truth
+  - endless fight
+  - gravity
   sfx: pop
+  pause_after: 0.4
   visual:
     reuse: 1
     motion: zoom_out
@@ -187,4 +203,4 @@ music:
   fade_out: 1.0
 captions:
   hook_size: 150
-hook_text: IT’S NOT FLOATING
+hook_text: IT'S NOT FLOATING

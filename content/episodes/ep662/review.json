@@ -53,7 +53,102 @@
       "better_than_last": "This script utilizes a more effective narrative arc than episode 660 by building tension through orbital scale.",
       "judge": "gemini-3-flash-preview",
       "passed": false
+    },
+    {
+      "at": "2026-12-30T17:28:44+05:30",
+      "check": {
+        "duration": 31.63,
+        "words": 80,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.1,
+        "warnings": [],
+        "speech_differences": [
+          "'(nothing)' heard as 'this' after 'eris because this'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong initial hook leveraging Pluto's popular demotion story.",
+        "clarity": "Easy to follow progression comparing planetary orbits.",
+        "payoff": "Ends with a neat explanation of the name origin.",
+        "visuals": "Frame 8 features off-topic political imagery instead of astronomy content.",
+        "loop": "Seamless audio transition back to the opening statement."
+      },
+      "frames": [
+        {
+          "beat": 8,
+          "problem": "Off-topic image showing political figures rather than the International Astronomical Union."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Clearer conceptual buildup through orbital timescales compared to previous episodes.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-30T17:31:30+05:30",
+      "check": {
+        "duration": 31.47,
+        "words": 80,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -3.2,
+        "warnings": [],
+        "speech_differences": [
+          "'xena' heard as 'zena' after 'initially nicknamed it'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strongly leverages interest in Pluto's planethood status.",
+        "clarity": "Logical orbital comparisons clarify the solar system's scale.",
+        "payoff": "The etymological connection to discord is quite fitting.",
+        "visuals": "Imagery is relevant and supports the distance narrative.",
+        "loop": "Phrasing transitions smoothly back into the opening hook."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Provides a clearer narrative arc via orbital comparisons than ep660.",
+      "judge": "gemini-3-flash-preview",
+      "passed": true
     }
   ],
-  "best_round": 1
+  "best_round": 3
 }
