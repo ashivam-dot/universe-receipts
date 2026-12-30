@@ -191,7 +191,7 @@ unexplained, not alien.
 | Jan 4 | Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended — parked (ep661) | Mission Files |
 | Jan 5 | Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet — done (ep662) | Space Got Weird |
 | Jan 6 | Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon — done (ep663) | Mission Files |
-| Jan 7 | Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth | Space Got Weird |
+| Jan 7 | Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth — making (ep672) | Space Got Weird |
 | Jan 14 | Huygens (spacecraft) (2005): on Jan 14, ESA's lander touched down on Saturn's moon Titan, revealing liquid methane rivers 800 million miles away | Mission Files |
 | Jan 15 | New Horizons (2006): the mission to Pluto launched toward the outer solar system | Mission Files |
 | Jan 15 | Stardust (spacecraft) (2006): on Jan 15, NASA's Stardust capsule parachuted back to Earth carrying humanity's first pristine sample of comet dust | Mission Files |
@@ -419,7 +419,7 @@ unexplained, not alien.
 - Voyager 1 (1979): mission scientists discovered the first active extraterrestrial volcanoes when Io spewed massive plumes live on camera — done (ep593)
 - Michael Collins (astronaut) (1969): while orbiting behind the far side of the Moon alone, he became the most isolated human in history — parked (ep642)
 - Apollo 11 (1969): a simple white bag used to collect the first Moon rocks was accidentally sold by the government for $995 before being auctioned for $1.8 million — parked (ep639)
-- Apollo 17 (1972): after breaking their lunar rover's fender, the astronauts saved the mission from blinding moon dust by taping together cardboard landing maps — making (ep671)
+- Apollo 17 (1972): after breaking their lunar rover's fender, the astronauts saved the mission from blinding moon dust by taping together cardboard landing maps — dropped (ep671)
 
 ### Space Got Weird
 
@@ -569,7 +569,7 @@ unexplained, not alien.
 - Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth — dropped (ep647)
 - Jupiter (2007): for decades we called Jupiter our 'cosmic vacuum cleaner', but supercomputers revealed it hurls just as many lethal comets toward Earth as it blocks — dropped (ep601)
 - Pluto (1930): Pluto was found hunting for a giant planet that didn't exist; its discovery was an astronomical coincidence based on faulty math — done (ep602)
-- Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators — parked (ep617)
+- Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators — making (ep673)
 - Plasma (physics) (1879): the Sun is not actually a ball of gas, but a superheated state of matter called plasma that conducts electricity — done (ep633)
 - Rings of Saturn (1859): James Clerk Maxwell proved the rings aren't solid sheets, as gravity would shatter any solid ring into the billions of particles we see today — done (ep637)
 - Mars (1976): the planet isn't actually red; a simple scratch on its surface reveals that Martian rocks are actually grey — parked (ep629)

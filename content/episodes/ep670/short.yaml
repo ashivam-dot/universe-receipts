@@ -1,0 +1,186 @@
+id: ep670
+title: The Massive Buried Glaciers of Mars
+series: Scale Breaker
+format: v3
+description: NASA's Mars Reconnaissance Orbiter discovered vast glaciers of pure water ice hidden beneath dust. These ancient
+  reservoirs are the key to future human survival on the Red Planet.
+sources:
+- https://en.wikipedia.org/wiki/Glaciers_on_Mars
+- https://www.livescience.com/space/mars/mars-widest-volcano-is-surrounded-by-giant-underground-glaciers-and-they-could-be-vital-to-future-missions
+- https://en.wikipedia.org/wiki/Mars_Reconnaissance_Orbiter
+- https://science.nasa.gov/mission/mars-reconnaissance-orbiter/
+- https://www.planetary.org/space-missions/every-mars-mission
+- https://web.archive.org/web/20041210171953/http://space.com/scienceastronomy/solarsystem/mars_2005_mars_001026.html
+hashtags:
+- '#space'
+- '#mars'
+- '#nasa'
+tags:
+- mars
+- nasa
+- glaciers
+- mro
+- water on mars
+- planetary science
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Glaciers of pure water ice lie buried across Mars.
+  emphasis:
+  - pure water ice
+  - buried across Mars
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/c/c1/Mars_exposed_subsurface_ice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Mars exposed subsurface ice.jpg
+      credit: NASA/JPL-Caltech/UA/USGS / NASA News Release
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Mars_exposed_subsurface_ice.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.45
+    box:
+    - 0.0
+    - 0.35
+    - 1.0
+    - 0.55
+- text: On the surface, exposed ice instantly sublimates into gas.
+  emphasis:
+  - instantly sublimates
+  - into gas
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/676029main_pia16052-color-full_full.jpg/1280px-676029main_pia16052-color-full_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: 676029main pia16052-color-full full.jpg
+      credit: NASA/JPL-Caltech/MSSS
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:676029main_pia16052-color-full_full.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.6
+- text: Thick blankets of rock dust insulate massive sheets of pure water.
+  emphasis:
+  - Thick blankets
+  - insulate
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Wideviewlda42n18e.jpg/1280px-Wideviewlda42n18e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Wideviewlda42n18e.jpg
+      credit: Jim Secosky modified NASA image   NASA/JPL/University of Arizona/Secosky
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Wideviewlda42n18e.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.1
+    - 0.15
+    - 0.9
+    - 0.75
+- text: Mars lacks a large moon, causing its axis to wobble wildly.
+  emphasis:
+  - lacks a large moon
+  - wobble wildly
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: Axial Wobble
+      small: No large moon
+    motion: zoom_in
+- text: Ancient tilt swings triggered massive snowfall across the mid-latitudes.
+  emphasis:
+  - massive snowfall
+  - mid-latitudes
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Periodic_Layering_in_Becquerel_Crater%2C_Mars.jpg/1920px-Periodic_Layering_in_Becquerel_Crater%2C_Mars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Periodic Layering in Becquerel Crater, Mars.jpg
+      credit: NASA HiRISE camera, Mars Reconnaissance Orbiter.
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Periodic_Layering_in_Becquerel_Crater,_Mars.jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.5
+- text: NASA's Mars Reconnaissance Orbiter used radar to uncover these reservoirs.
+  emphasis:
+  - used radar
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/MRO_using_SHARAD.jpg/3840px-MRO_using_SHARAD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: MRO using SHARAD.jpg
+      credit: NASA/JPL/Corby Waste
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:MRO_using_SHARAD.jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+    box:
+    - 0.35
+    - 0.25
+    - 0.65
+    - 0.7
+    card:
+      kind: dateline
+      big: March 2006
+      small: Mars Orbit
+- text: This massive reservoir is the key to building a Martian colony.
+  emphasis:
+  - massive reservoir
+  - Martian colony
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: Future Fuel
+      small: Martian Ice
+    motion: zoom_in
+- text: A frozen world waits deep under the dust.
+  emphasis:
+  - waits deep
+  - under the dust
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.45
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: HIDDEN MARS GLACIERS
