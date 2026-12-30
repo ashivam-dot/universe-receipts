@@ -1,0 +1,190 @@
+id: ep666
+title: Why the Space Station is Falling
+series: Space Myths, Busted
+format: v3
+description: The International Space Station fights a constant battle against air resistance just to stay in the sky.
+sources:
+- https://en.wikipedia.org/wiki/Orbital_decay
+- https://www.space.com/13049-6-biggest-spacecraft-falls-space.html
+- https://arxiv.org/abs/1305.0233
+- https://www.nasa.gov/feature/20-years-ago-space-station-mir-reenters-earth-s-atmosphere
+hashtags:
+- '#space'
+- '#iss'
+- '#nasa'
+tags:
+- space station
+- ISS
+- orbital decay
+- Mir
+- Skylab
+- NASA
+- atmospheric drag
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Giant space stations aren't actually floating in a vacuum.
+  emphasis:
+  - aren't
+  - floating
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg/3840px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: The station pictured from the SpaceX Crew Dragon 5 (cropped).jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5_(cropped).jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Instead, they're plowing through traces of Earth's atmosphere.
+  emphasis:
+  - plowing
+  - atmosphere
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/ISS047-E-6897_-_View_of_Earth.jpg/3840px-ISS047-E-6897_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: ISS047-E-6897 - View of Earth.jpg
+      credit: Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:ISS047-E-6897_-_View_of_Earth.jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: This thin air acts like a brake, dragging them down.
+  emphasis:
+  - brake
+  - dragging
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: Atmospheric Drag
+      small: The invisible brake
+    motion: zoom_in
+- text: When the Sun gets active, the air expands and hits harder.
+  emphasis:
+  - Sun
+  - expands
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/The_100_millionth_image_of_the_sun%2C_captured_by_an_instrument_on_Solar_Dynamics_Observatory_%28SDO%29%2C_NASA%2C_U.S.A.jpg/1920px-The_100_millionth_image_of_the_sun%2C_captured_by_an_instrument_on_Solar_Dynamics_Observatory_%28SDO%29%2C_NASA%2C_U.S.A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: The 100 millionth image of the sun, captured by an instrument on Solar Dynamics Observatory (SDO), NASA, U.S.A.jpg
+      credit: IIP Photo Archive
+      license: CC BY 2.0
+      url: https://commons.wikimedia.org/wiki/File:The_100_millionth_image_of_the_sun,_captured_by_an_instrument_on_Solar_Dynamics_Observatory_(SDO),_NASA,_U.S.A.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Without frequent engine boosts, they'd spiral into a fiery crash.
+  emphasis:
+  - engine boosts
+  - fiery crash
+  sfx: riser
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/ISS_Zvezda_module.jpg/1280px-ISS_Zvezda_module.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: ISS Zvezda module.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:ISS_Zvezda_module.jpg
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Uncontrolled orbital decay brought down NASA's Skylab in 1979.
+  emphasis:
+  - Skylab
+  - '1979'
+  sfx: pop
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/A_COMPENDIUM_OF_FUTURE_SPACE_ACTIVITIES_-_NARA_-_17476417.jpg/3840px-A_COMPENDIUM_OF_FUTURE_SPACE_ACTIVITIES_-_NARA_-_17476417.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: A COMPENDIUM OF FUTURE SPACE ACTIVITIES - NARA - 17476417.jpg
+      credit: Unknown authorUnknown author or not provided
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:A_COMPENDIUM_OF_FUTURE_SPACE_ACTIVITIES_-_NARA_-_17476417.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: dateline
+      big: '1979'
+      small: Skylab Reentry
+- text: Controllers used docked spacecraft to steer Mir toward the ocean.
+  emphasis:
+  - steer Mir
+  - ocean
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/ISS_Progress_cargo_spacecraft.jpg/1280px-ISS_Progress_cargo_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: ISS Progress cargo spacecraft.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:ISS_Progress_cargo_spacecraft.jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Orbital debris safely rained into the South Pacific in 2001.
+  emphasis:
+  - debris
+  - South Pacific
+  sfx: whoosh
+  visual:
+    source: card
+    card:
+      kind: dateline
+      big: March 2001
+      small: Mir Deorbit
+    motion: zoom_in
+- text: It's a constant struggle to remember the truth.
+  emphasis:
+  - constant struggle
+  - truth
+  sfx: pop
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: IT’S NOT FLOATING

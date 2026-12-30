@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-30T11:07:33+05:30",
+  "updated_at": "2026-12-30T17:22:50+05:30",
   "day": 90,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MB2Q3NY4HHE3N92F1DXRZTDR",
+    "id": "ta-01MB3BPWS3MR1EB0WVZ5E0KMJR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-30T11:05:21+05:30",
-    "started_at_utc": "2026-12-30T05:35:21+00:00",
-    "seconds": 132
+    "started_at": "2026-12-30T17:05:24+05:30",
+    "started_at_utc": "2026-12-30T11:35:24+00:00",
+    "seconds": 1046
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.8
+      "seconds": 1.9
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "180 posts",
-      "seconds": 2.8
+      "seconds": 1.0
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.9
+      "seconds": 4.7
     },
     {
       "name": "languages",
       "ok": true,
-      "detail": "ep625 language en/None -> en",
-      "seconds": 1.0
+      "detail": "every live Short is in English",
+      "seconds": 0.6
     },
     {
       "name": "on youtube",
@@ -45,14 +45,56 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep619 at 24 h: not shown yet: 3 views in 27 hours (no source data yet). YouTube hasn't tested it in the Shorts feed, so this says nothing about the script; ep623 at 72 h: behind the channel's earlier Shorts at this age: 175 views against a median of 1020 (0.2x); learnings: Reviewed recent Shorts performance, identifying administrative mid-sections and recap endings as primary factors for retention drops and low engagement.",
-      "seconds": 32.9
+      "detail": "no checkpoint due",
+      "seconds": 3.3
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep663 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep664 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
-      "seconds": 13.6
+      "detail": "ep665 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep666 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
+      "seconds": 11.7
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "166 subscribers",
+      "seconds": 8.3
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Analyzed ep625 and ep542, identifying that ending on verbatim hook recaps consistently depresses viewer engagement and like rates despite above-median early distribution.",
+      "seconds": 44.0
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 3.3
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "\"The North Star Is Only Temporary\" (SEsAfYmqucQ) has 3 views after 33 hours: YouTube reports no restriction: public, processed, not for kids, not age-restricted, no blocked countries",
+      "seconds": 0.1
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "1 added",
+      "seconds": 67.1
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "3 added",
+      "seconds": 816.1
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-090.md",
+      "seconds": 4.1
     },
     {
       "name": "buffer channel",
@@ -70,7 +112,7 @@
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 7.8
+      "seconds": 7.3
     },
     {
       "name": "schedule ep627",
@@ -80,22 +122,58 @@
       "seconds": 0.2
     },
     {
+      "name": "start ep662",
+      "ok": true,
+      "detail": "Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet",
+      "seconds": 1.8
+    },
+    {
+      "name": "start ep663",
+      "ok": true,
+      "detail": "Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon",
+      "seconds": 1.3
+    },
+    {
+      "name": "start ep664",
+      "ok": true,
+      "detail": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
+      "seconds": 1.9
+    },
+    {
       "name": "start ep665",
       "ok": true,
       "detail": "Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year",
-      "seconds": 1.5
+      "seconds": 1.3
     },
     {
       "name": "start ep666",
       "ok": true,
       "detail": "International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky",
-      "seconds": 1.4
+      "seconds": 1.3
+    },
+    {
+      "name": "start ep667",
+      "ok": true,
+      "detail": "Manned Maneuvering Unit (1984): NASA's nitrogen-powered spacewalk jetpack was permanently retired after just three missions because letting astronauts drift untethered was deemed too risky",
+      "seconds": 1.3
+    },
+    {
+      "name": "start ep668",
+      "ok": true,
+      "detail": "Chicxulub crater (1978): the asteroid strike that ended the dinosaurs unleashed a 300-foot megatsunami and heated Earth's atmosphere into a radiant oven",
+      "seconds": 1.3
+    },
+    {
+      "name": "start ep669",
+      "ok": true,
+      "detail": "Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye",
+      "seconds": 1.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 7.8
+      "seconds": 7.5
     },
     {
       "name": "schedule ep627",
@@ -111,23 +189,24 @@
   ],
   "owner_action": [],
   "notes": [
-    "ep663 stopped on Gemini's free quota; it resumes in a later run",
-    "ep664 stopped on Gemini's free quota; it resumes in a later run",
-    "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset"
+    "ep665 stopped on Gemini's free quota; it resumes in a later run",
+    "ep666 stopped on Gemini's free quota; it resumes in a later run"
   ],
   "inventory": {
     "total": 52,
     "in_buffer": 1,
     "waiting": 51,
     "target": 14,
-    "making": [
+    "making": [],
+    "remote": [
       "ep662",
       "ep663",
-      "ep664"
-    ],
-    "remote": [
+      "ep664",
       "ep665",
-      "ep666"
+      "ep666",
+      "ep667",
+      "ep668",
+      "ep669"
     ]
   },
   "queue": [
@@ -447,17 +526,17 @@
   ],
   "made": [
     {
-      "id": "ep663",
+      "id": "ep665",
       "outcome": "unfinished",
-      "topic": "Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon",
+      "topic": "Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
     },
     {
-      "id": "ep664",
+      "id": "ep666",
       "outcome": "unfinished",
-      "topic": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
+      "topic": "International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
@@ -465,26 +544,86 @@
   ],
   "spawned": [
     {
+      "id": "ep662",
+      "topic": "Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet",
+      "call_id": "fc-01MB3CPQXE8NMMX39AV9QBHJNQ"
+    },
+    {
+      "id": "ep663",
+      "topic": "Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon",
+      "call_id": "fc-01MB3CPS6Z4H21Z519B3WTSTXC"
+    },
+    {
+      "id": "ep664",
+      "topic": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
+      "call_id": "fc-01MB3CPV10K603G45Z1WWK1W5R"
+    },
+    {
       "id": "ep665",
       "topic": "Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year",
-      "call_id": "fc-01MB2Q7SRWM878SSMRRGWD9GF8"
+      "call_id": "fc-01MB3CPWA4NWC25PJMME1NYR62"
     },
     {
       "id": "ep666",
       "topic": "International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky",
-      "call_id": "fc-01MB2Q7V4KTA30MRKT306SMMC8"
+      "call_id": "fc-01MB3CPXK3ANFMBWPR0E765NTP"
+    },
+    {
+      "id": "ep667",
+      "topic": "Manned Maneuvering Unit (1984): NASA's nitrogen-powered spacewalk jetpack was permanently retired after just three missions because letting astronauts drift untethered was deemed too risky",
+      "call_id": "fc-01MB3CPYVSKDS3F0DXGHFBDM5R"
+    },
+    {
+      "id": "ep668",
+      "topic": "Chicxulub crater (1978): the asteroid strike that ended the dinosaurs unleashed a 300-foot megatsunami and heated Earth's atmosphere into a radiant oven",
+      "call_id": "fc-01MB3CQ04QEFP9BSN0E5NEEV2H"
+    },
+    {
+      "id": "ep669",
+      "topic": "Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye",
+      "call_id": "fc-01MB3CQ1D827Z37ZWRNYZG3QZK"
     }
   ],
   "in_cloud": [
     {
+      "id": "ep662",
+      "topic": "Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet",
+      "spawned_at": "2026-12-30T17:22:26+05:30"
+    },
+    {
+      "id": "ep663",
+      "topic": "Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon",
+      "spawned_at": "2026-12-30T17:22:28+05:30"
+    },
+    {
+      "id": "ep664",
+      "topic": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
+      "spawned_at": "2026-12-30T17:22:30+05:30"
+    },
+    {
       "id": "ep665",
       "topic": "Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year",
-      "spawned_at": "2026-12-30T11:07:17+05:30"
+      "spawned_at": "2026-12-30T17:22:31+05:30"
     },
     {
       "id": "ep666",
       "topic": "International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky",
-      "spawned_at": "2026-12-30T11:07:18+05:30"
+      "spawned_at": "2026-12-30T17:22:32+05:30"
+    },
+    {
+      "id": "ep667",
+      "topic": "Manned Maneuvering Unit (1984): NASA's nitrogen-powered spacewalk jetpack was permanently retired after just three missions because letting astronauts drift untethered was deemed too risky",
+      "spawned_at": "2026-12-30T17:22:33+05:30"
+    },
+    {
+      "id": "ep668",
+      "topic": "Chicxulub crater (1978): the asteroid strike that ended the dinosaurs unleashed a 300-foot megatsunami and heated Earth's atmosphere into a radiant oven",
+      "spawned_at": "2026-12-30T17:22:35+05:30"
+    },
+    {
+      "id": "ep669",
+      "topic": "Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye",
+      "spawned_at": "2026-12-30T17:22:36+05:30"
     }
   ],
   "published": [],
@@ -492,43 +631,36 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 17,
+    "calls": 16,
     "by_model": {
-      "gemini-3.5-flash-lite": 9,
+      "gemini-3.8-flash": 2,
       "gemini-3.5-flash": 1,
-      "gemini-3-flash-preview": 5,
-      "gemini-3.6-flash": 1,
-      "gemini-flash-latest": 1
+      "gemini-3.6-flash": 2,
+      "gemini-3.5-flash-lite": 9,
+      "gemini-3-flash-preview": 2
     },
-    "out_of_quota": [
-      "gemini-3-flash-preview",
-      "gemini-3.5-flash",
-      "gemini-3.6-flash",
-      "gemini-3.7-flash",
-      "gemini-3.8-flash",
-      "gemini-flash-latest"
-    ]
+    "out_of_quota": []
   },
   "renders": {
-    "modal": 3,
+    "modal": 2,
     "runner": 0
   },
-  "daily_done": "2026-12-29",
+  "daily_done": "2026-12-30",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 11.52,
+    "metered": 11.65,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 137,
+    "cloud": 136,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 16.48
+    "modal_credit_left": 16.37
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 37,
+  "open_topics": 38,
   "parked_topics": 42
 }

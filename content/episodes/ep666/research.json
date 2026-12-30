@@ -1,0 +1,207 @@
+{
+  "viable": true,
+  "reason": "The sources support 12 dual-cited claims detailing atmospheric drag, orbital decay, solar expansion effects, and historic space station boosts and deorbits.",
+  "story": "Space stations do not float effortlessly in a frictionless void. In low Earth orbit, space stations collide with thin traces of gas in Earth's upper atmosphere. This continuous atmospheric drag drains their orbital energy, causing their altitude to constantly drop. If left unchecked, orbital decay pulls spacecraft into a deadly feedback loop: lower altitudes mean denser air, which generates more drag and heat until the station burns up in the atmosphere. Solar flares and coronal mass ejections exacerbate the problem by heating and expanding the atmosphere, driving drag even higher. To avoid plunging to Earth like NASA's Skylab station in 1979, operational outposts like Russia's historic Mir station required regular thruster burns to boost their orbits. When Mir reached the end of its 15-year life in 2001, controllers used docked spacecraft thrusters to execute a controlled descent, dumping its debris safely into the South Pacific Ocean.",
+  "angle": "Space stations do not float in pure vacuum, but continuously drag against Earth's upper atmosphere and will fall out of the sky without periodic thruster reboosts.",
+  "claims": [
+    {
+      "claim": "Space stations in low Earth orbit experience continuous atmospheric drag that gradually reduces their orbital altitude.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Space stations require regular altitude boosts using thrusters to counteract orbital decay.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Solar activity heats and expands Earth's upper atmosphere, increasing drag on orbiting satellites.",
+      "sources": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Uncontrolled orbital decay brought down NASA's Skylab space station.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Russia's space station Mir was brought down through a planned, controlled deorbit maneuver.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Mir's controlled reentry into Earth's atmosphere occurred on March 23, 2001.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Mir operated in orbit for 15 years prior to its reentry.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Surviving debris from Mir's reentry fell into the South Pacific Ocean.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Mir was a modular space station built from multiple research modules assembled in orbit.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Gravitational radiation serves as a mechanism of orbital decay by sapping energy from orbiting systems.",
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Compact binary systems containing neutron stars undergo orbital decay through gravitational radiation.",
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim": "Orbital decay involves a positive feedback loop where lower altitude leads to denser atmosphere and faster decay.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "disputed": [
+    "Mir's total mass is cited as 285,900 pounds in S2 and 135 tons in S3; a script should omit the exact weight or attribute the minor difference."
+  ],
+  "visuals": [
+    {
+      "subject": "Mir space station in orbit",
+      "queries": [
+        "Space shuttle Atlantis docked with Mir July 1995",
+        "Mir space station photographed by STS-91 crew"
+      ]
+    },
+    {
+      "subject": "Skylab space station in orbit",
+      "queries": [
+        "Skylab space station in orbit 1973",
+        "Skylab overhead view solar panels"
+      ]
+    },
+    {
+      "subject": "Mir deorbit reentry debris over Fiji",
+      "queries": [
+        "Mir space station reentry debris seen from Fiji",
+        "Mir debris streaking through sky Fiji 2001"
+      ]
+    },
+    {
+      "subject": "Progress spacecraft docked to Mir",
+      "queries": [
+        "Progress M1-5 spacecraft Mir television downlink",
+        "Progress cargo vehicle spacecraft orbit"
+      ]
+    },
+    {
+      "subject": "Hubble Space Telescope servicing mission",
+      "queries": [
+        "STS-125 Hubble Space Telescope servicing mission",
+        "Hubble Space Telescope docked Atlantis bay"
+      ]
+    },
+    {
+      "subject": "Soviet TsUP Flight Control Center",
+      "queries": [
+        "Soviet mission control center TsUP Kaliningrad 1986",
+        "Russian flight control center TsUP Mir reentry 2001"
+      ]
+    },
+    {
+      "subject": "Binary neutron star inspiral concept illustration",
+      "queries": [
+        "Binary neutron star inspiral gravitational waves diagram",
+        "LIGO binary black hole inspiral illustration"
+      ]
+    },
+    {
+      "subject": "LIGO gravitational wave detector facility",
+      "queries": [
+        "LIGO Hanford observatory aerial view",
+        "LIGO Livingston detector vacuum arms"
+      ]
+    },
+    {
+      "subject": "Sun coronal mass ejection solar flare",
+      "queries": [
+        "Coronal mass ejection SOHO space observatory",
+        "Solar flare coronal mass ejection NASA SDO"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1",
+      "url": "https://en.wikipedia.org/wiki/Orbital_decay",
+      "title": "Orbital decay",
+      "site": "wikipedia.org"
+    },
+    {
+      "label": "S2",
+      "url": "https://www.nasa.gov/feature/20-years-ago-space-station-mir-reenters-earth-s-atmosphere",
+      "title": "20 Years Ago: Space Station Mir Reenters Earth’s Atmosphere - NASA",
+      "site": "nasa.gov"
+    },
+    {
+      "label": "S3",
+      "url": "https://www.space.com/13049-6-biggest-spacecraft-falls-space.html",
+      "title": "Biggest Spacecraft to Fall Uncontrolled From Space",
+      "site": "space.com"
+    },
+    {
+      "label": "S4",
+      "url": "https://arxiv.org/abs/1305.0233",
+      "title": "Effects of Plasma Drag on Low Earth Orbiting Satellites due to Heating of Earth's Atmosphere by Coronal Mass Ejections",
+      "site": "arxiv.org"
+    },
+    {
+      "label": "S5",
+      "url": "http://www.ligo.org/science/GW-Inspiral.php",
+      "title": "Gravitational-Wave Science",
+      "site": "ligo.org"
+    }
+  ],
+  "topic": "International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky",
+  "series": "Space Myths, Busted"
+}

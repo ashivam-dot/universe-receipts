@@ -132,6 +132,7 @@ unexplained, not alien.
 | 2026-12-25 | Defense Support Program (1970): secret satellites built to detect nuclear launches revealed dozens of multi-kiloton asteroid explosions detonating in Earth's atmosphere — dropped (ep657) | Near Misses | Trending on Wikipedia with over 33,000 views in a day. |
 | 2026-12-29 | Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it | Space Got Weird | It is currently featured on NASA’s Astronomy Picture of the Day. |
 | 2026-12-29 | NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe | Scale Breaker | The James Webb Space Telescope released new, high-resolution data on this cluster this week. |
+| 2026-12-30 | Manned Maneuvering Unit (1984): NASA's nitrogen-powered spacewalk jetpack was permanently retired after just three missions because letting astronauts drift untethered was deemed too risky — making (ep667) | Mission Files | Trending on English Wikipedia with over 21,000 views in a single day. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -163,6 +164,7 @@ unexplained, not alien.
 | Feb 14 | Pale Blue Dot (1990): on Feb 14, Voyager 1 turned its cameras back toward Earth from 3.7 billion miles away to snap a photo where our planet appears as a single tiny pixel | Scale Breaker |
 | Feb 17 | Vanguard 2 (1959): on Feb 17, humanity launched its very first weather satellite into orbit, though unstable satellite wobble blurred most of its early climate photos | Mission Files |
 | Feb 18 | Discovery of Pluto (1930): on Feb 18, astronomer Clyde Tombaugh discovered Pluto by comparing photographic plates taken at Lowell Observatory | Mission Files |
+| Feb 19 | Mir (1986): the Soviet Union launched the core module of Mir, creating humanity's first continuously inhabited long-term modular space station | Mission Files |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
 | Dec 3 | Mars Polar Lander (1999): NASA lost contact with the probe during descent after a sensor mistakenly triggered engine shutdown early — done (ep515) | Mission Files |
 | Dec 4 | Mars Pathfinder (1996): on this day, NASA launched a mission that used giant airbags to bounce across the Martian surface like a ball — done (ep516) | Mission Files |
@@ -292,6 +294,7 @@ unexplained, not alien.
 - Voyager 1 (2012): as the probe entered interstellar space, it detected an eerie, low-frequency hum vibrating through deep space plasma — done (ep466)
 - Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph — done (ep584)
 - Rings of Saturn (2018): Cassini revealed that Saturn's rings are actively draining into the planet through a magnetic rain of ice, destined to vanish completely in under 300 million years — done (ep651)
+- Chicxulub crater (1978): the asteroid strike that ended the dinosaurs unleashed a 300-foot megatsunami and heated Earth's atmosphere into a radiant oven — making (ep668)
 
 ### Scale Breaker
 
@@ -368,6 +371,7 @@ unexplained, not alien.
 - Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth — done (ep641)
 - Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year — making (ep665)
 - Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months
+- Mars Reconnaissance Orbiter (2005): radar instruments discovered vast underground glaciers of pure water ice buried beneath dust on Mars
 
 ### Mission Files
 
@@ -572,4 +576,4 @@ unexplained, not alien.
 - Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects — parked (ep631)
 - Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean — making (ep664)
 - International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky — making (ep666)
-- Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye
+- Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye — making (ep669)
