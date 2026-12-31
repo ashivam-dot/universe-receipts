@@ -1,0 +1,170 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-31T17:23:38+05:30",
+      "check": {
+        "duration": 29.73,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -3.0,
+        "warnings": [],
+        "speech_differences": [
+          "'that' heard as '(nothing)' after 'made of sodium'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The scale and duration create immediate curiosity.",
+        "clarity": "Follows a clean, logical timeline of discovery.",
+        "payoff": "The sodium tail fact feels like an afterthought rather than a satisfying conclusion.",
+        "visuals": "Reusing the podium shot over the sodium tail line disconnects viewer attention.",
+        "loop": "The closing phrase flows naturally back into the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 8,
+          "problem": "Picture of a lecturer at a podium does not fit a comet's sodium tail."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: Instead of trailing off on sodium, say: 'It blazed so bright that city skylines could not drown out its rare sodium tail.'",
+        "Beat 9: Change to: 'Setting an unbroken eighteen-month record that started when...'"
+      ],
+      "better_than_last": "It grounds an astronomical event in relatable everyday settings like city street views.",
+      "judge": "gemini-3.7-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-31T17:30:03+05:30",
+      "check": {
+        "duration": 30.33,
+        "words": 92,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'blazed' heard as 'plays' after 'and chicago it'",
+          "'(nothing)' heard as 'you' after 'night sky visibility'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "High-impact stats in the first two seconds effectively stop the swipe.",
+        "clarity": "The story follows a simple chronological line that is easy to process.",
+        "payoff": "A record-breaking ending provides a strong sense of scale and closure.",
+        "visuals": "Some frames contain cluttered charts or abstract data unsuitable for mobile.",
+        "loop": "The last sentence transitions smoothly back into the initial hook."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Diagram is too detailed and small for mobile viewing."
+        },
+        {
+          "beat": 8,
+          "problem": "Visual is abstract and looks like technical noise to viewers."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 8,
+          "word": "blazed",
+          "respelling": "blayzd"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "This episode provides more specific historical data than the falling space station video.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-31T17:33:22+05:30",
+      "check": {
+        "duration": 37.52,
+        "words": 92,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "High-impact statistics in the opening grab attention.",
+        "clarity": "The narrative follows a logical path from discovery to records.",
+        "payoff": "Details about urban visibility provide a satisfying resolution.",
+        "visuals": "Authentic historical photos are used, though one is incorrect.",
+        "loop": "The final sentence concludes with a smooth grammatical lead-in."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "The Western Union telegram shown is from 1892 regarding Comet Brooks."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Utilizes more specific historical archival imagery to ground the scientific facts.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: visuals",
+  "rejected_at": "2026-12-31T17:33:22+05:30"
+}

@@ -1,0 +1,158 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-31T17:17:36+05:30",
+      "check": {
+        "duration": 32.29,
+        "words": 91,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [
+          "'communications' heard as 'communication' after 'hands a massive'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Grabs attention fast with an unusual physical claim.",
+        "clarity": "Easy to follow chronological rescue attempt.",
+        "payoff": "Satisfyingly resolves the manual capture setup.",
+        "visuals": "Multiple beats feature cabin interior shots instead of spacewalk action.",
+        "loop": "Smooth audio and visual transition back to start."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Shows cabin interior instead of spacewalk context."
+        },
+        {
+          "beat": 7,
+          "problem": "Shows indoor crew photo instead of astronauts capturing satellite in orbit."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Features a more seamless audio loop and direct story arc than recent shorts.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-31T17:19:26+05:30",
+      "check": {
+        "duration": 33.62,
+        "words": 91,
+        "integrated_lufs": -13.9,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong initial hook effectively captures viewer interest.",
+        "clarity": "Clear linear storytelling with simple beats.",
+        "payoff": "Satisfying outcome though mostly reiterates the hook.",
+        "visuals": "Includes incorrect crew portraits and off-topic interior shots.",
+        "loop": "Seamless audio transition back to the opening statement."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Displays crew portrait from STS-65 rather than the STS-49 mission."
+        },
+        {
+          "beat": 7,
+          "problem": "Shows astronauts inside the cabin rather than performing the spacewalk."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 7: Highlight the unprecedented move of three astronauts physically grabbing the satellite together."
+      ],
+      "better_than_last": "Features a more cohesive circular loop structure than episode 666.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-31T17:23:29+05:30",
+      "check": {
+        "duration": 27.82,
+        "words": 79,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "Grabs attention instantly with the wild visual of catching a massive satellite by hand.",
+        "clarity": "Follows a clean, step-by-step storyline of the problem, failed attempts, and resolution.",
+        "payoff": "The payoff succeeds well by showing the real photographic proof of all three holding the satellite.",
+        "visuals": "Uses real historic STS-49 mission photography, though frame 5 features a sideways photo insert.",
+        "loop": "Seamless flow from 'caught a satellite by hand' back to 'Three astronauts caught...'."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "The photo insert is oriented 90 degrees sideways."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "It features authentic historical NASA footage of the exact event described in every frame.",
+      "judge": "gemini-3.6-flash",
+      "passed": true
+    }
+  ],
+  "best_round": 3
+}

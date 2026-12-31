@@ -1,0 +1,151 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-31T17:21:47+05:30",
+      "check": {
+        "duration": 26.75,
+        "words": 76,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.7,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 3,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Intriguing premise, though lacks immediate tension.",
+        "clarity": "Logical structure and single idea per beat.",
+        "payoff": "Mild surprise about tracking the rocket stage.",
+        "visuals": "Clear images, but beat 4 features modern equipment.",
+        "loop": "Smooth visual setup, though wording feels slightly repetitive."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Shows modern radio equipment rather than historical 1957 gear."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: 'The first artificial satellite in history carried zero scientific tools.'",
+        "Beat 7: 'Meaning the world was transfixed by a simple transmitting sphere.'"
+      ],
+      "better_than_last": "Provides a sharper thematic focus around a single historical object.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-31T17:25:20+05:30",
+      "check": {
+        "duration": 28.13,
+        "words": 80,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "The 'zero tools' claim effectively disrupts expectations for a satellite.",
+        "clarity": "Narrative flows logically from the satellite's purpose to public reception.",
+        "payoff": "The reveal about the rocket stage provides a satisfying historical irony.",
+        "visuals": "Good use of archival-style imagery, though beat 4 is anachronistic.",
+        "loop": "The ending is grammatically complete but doesn't actively pull the viewer back."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "Shows modern digital radio equipment which does not fit the 1957 setting."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 7: Which is why it is so ironic that..."
+      ],
+      "better_than_last": "This entry uses a more relatable human irony twist than the dry orbital mechanics of episode 666.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-31T17:29:28+05:30",
+      "check": {
+        "duration": 33.0,
+        "words": 92,
+        "integrated_lufs": -14.1,
+        "true_peak_dbfs": -1.8,
+        "warnings": [],
+        "speech_differences": [
+          "'kilogram' heard as 'kg' after 'this iconic 83.6'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Strong counter-intuitive premise that immediately challenges common assumptions.",
+        "clarity": "Logical progression describing Sputnik's design and global impact.",
+        "payoff": "The rocket booster detail is neat, but the ending feels slightly abrupt.",
+        "visuals": "Crisp historical assets and clean graphical title cards.",
+        "loop": "Beat 8 duplicates the hook phrase awkwardly instead of flowing into it."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: Which made the global panic even more ironic, considering that..."
+      ],
+      "better_than_last": "Features stronger historical intrigue and better-paced information density than ep666.",
+      "judge": "gemini-3.8-flash",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: payoff, loop",
+  "rejected_at": "2026-12-31T17:29:28+05:30"
+}

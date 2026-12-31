@@ -1,0 +1,164 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-30T23:13:26+05:30",
+      "check": {
+        "duration": 27.45,
+        "words": 80,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -3.3,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The text overlay and mention of pure ice creates immediate interest.",
+        "clarity": "Strong logical flow connecting discovery, cause, and future utility.",
+        "payoff": "The conclusion provides utility but lacks a mind-bending revelation.",
+        "visuals": "Uses high-quality NASA assets that match the technical descriptions.",
+        "loop": "Seamlessly transitions from the dust burial back to the initial glaciers."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Shows CO2 ice spider formations instead of water glaciers."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 6,
+          "word": "Reconnaissance",
+          "respelling": "ruh con nuh sunce"
+        }
+      ],
+      "rewrite": [
+        "Beat 7: This massive reservoir is the key to building a Martian colony.",
+        "Beat 8: Deep under the dust..."
+      ],
+      "better_than_last": "Provides much more specific orbital mission data than the ISS episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2026-12-31T17:17:45+05:30",
+      "check": {
+        "duration": 28.3,
+        "words": 78,
+        "integrated_lufs": -14.2,
+        "true_peak_dbfs": -1.7,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 3
+      },
+      "notes": {
+        "hook": "Intriguing concept, but lacks an immediate dramatic hook to stop swiping instantly.",
+        "clarity": "Clear scientific progression that is straightforward to follow.",
+        "payoff": "Predictable focus on colonization rather than a surprising final twist.",
+        "visuals": "Generally relevant images, but beat 3 uses a labeled diagram with small text.",
+        "loop": "Connects adequately to beat 1, though the phrasing feels slightly awkward on repeat."
+      },
+      "frames": [
+        {
+          "beat": 3,
+          "problem": "Contains small technical text labels ('Lobate Debris Apron') that are hard to read on phone screens."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Massive glaciers of pure water ice are hiding right under the surface of Mars.",
+        "Beat 8: Future colonists will find this hidden world deep under the dust."
+      ],
+      "better_than_last": "Explains the underlying atmospheric mechanics of Martian ice accumulation more clearly than recent episodes.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-31T17:23:50+05:30",
+      "check": {
+        "duration": 27.0,
+        "words": 76,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Clear opening but lacks a strong curiosity gap.",
+        "clarity": "Logical flow explains the complex science well.",
+        "payoff": "Ends on practical use rather than a surprise.",
+        "visuals": "Strong imagery except for the poorly scaled second beat.",
+        "loop": "Natural phrasing creates a smooth replay experience."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "The image is letterboxed into a thin horizontal strip, making it difficult to see on a mobile screen."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Massive glaciers of pure water are hiding right beneath the Martian dust.",
+        "Beat 7: This ice provides the rocket fuel needed to bring astronauts home."
+      ],
+      "better_than_last": "",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 1,
+  "verdict": "rejected",
+  "reason": "low scores: hook, payoff, visuals",
+  "rejected_at": "2026-12-31T17:23:50+05:30"
+}

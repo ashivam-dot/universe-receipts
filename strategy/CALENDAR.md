@@ -84,7 +84,7 @@ unexplained, not alien.
 | 2026-11-14 | Gemini 12 (1966): Buzz Aldrin conquered the deadly exhaustion of early spacewalks by inventing underwater zero-gravity training — done (ep429) | Mission Files | NASA highlighted Gemini XII and astronaut Buzz Aldrin's historic orbital flight for its November anniversary. |
 | 2026-11-16 | NGC 7129 (1794): newborn stars blasting supersonic gas jets that carve glowing cosmic bubbles out of interstellar dust — dropped (ep540) | Space Got Weird | Featured in NASA's Astronomy Picture of the Day highlighting James Webb Space Telescope observations of its protostellar jets. |
 | 2026-11-17 | Voyager 2 (1986): for forty years we believed Uranus had a bizarre, lopsided magnetic field, only to realize the probe caught the planet during a rare solar wind fluke — dropped (ep435) | Space Got Weird | A new study in Nature Astronomy this week re-evaluating the 1986 flyby data is trending. |
-| 2026-11-17 | Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data — making (ep677) | Mission Files | November 16 was the 59th anniversary of the launch of this pioneer mission. |
+| 2026-11-17 | Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data — dropped (ep677) | Mission Files | November 16 was the 59th anniversary of the launch of this pioneer mission. |
 | 2026-11-19 | Stellar merger (2026): a sun-like star spiraled into and was consumed by a supergiant star in Andromeda to form a single giant body — done (ep488) | Space Got Weird | NASA announced data confirming a first-of-its-kind stellar merger in the Andromeda galaxy. |
 | 2026-11-19 | Horsehead Nebula (1888): an iconic 3-light-year-tall cosmic dust cloud that is slowly being eroded and will be erased within 5 million years — dropped (ep596) | Scale Breaker | Featured on NASA's Astronomy Picture of the Day. |
 | 2026-11-20 | Fermi Gamma-ray Space Telescope (2008): open data from this space observatory enabled a computational technique to discover hidden pulsars a million times faster than standard methods — done (ep494) | Mission Files | Featured in recent NASA news after researchers used its open data to accelerate pulsar discovery by a factor of one million. |
@@ -107,7 +107,7 @@ unexplained, not alien.
 | 2026-12-01 | Pleiades (1610): telescope views proved the 'Seven Sisters' are actually over 1,000 stars whose iconic blue glow is just a dust cloud they are merely passing through — dropped (ep615) | Space Myths, Busted | The cluster is trending following yesterday's APOD of a rare Supermoon-Pleiades conjunction. |
 | 2026-12-02 | Pole star (12000 BC): Polaris has not always been the North Star and will eventually be replaced by stars like Vega as Earth's axis wobbles across a 26,000-year cycle — done (ep619) | Space Myths, Busted | Follow-up to ep468, which broke out (1,104 views in 9 h, 3.9x the median) |
 | 2026-12-02 | Thuban (2700 BC): the ancient Egyptian pyramids were aligned not to Polaris, but to a faint star in Draco that served as the true North Star when they were built — dropped (ep644) | Space Myths, Busted | Follow-up to ep468, which broke out (1,104 views in 9 h, 3.9x the median) |
-| 2026-12-03 | STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed — making (ep675) | Mission Files | Follow-up to ep510, which broke out (1,241 views in 12 h, 5.2x the median) |
+| 2026-12-03 | STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed — done (ep675) | Mission Files | Follow-up to ep510, which broke out (1,241 views in 12 h, 5.2x the median) |
 | 2026-12-03 | COSTAR (1993): to fix the blurry vision of the Hubble Space Telescope, NASA installed a device containing ten tiny, high-precision mirrors that acted like a pair of prescription glasses — dropped (ep656) | Mission Files | Follow-up to ep510, which broke out (1,241 views in 12 h, 5.2x the median) |
 | 2026-12-03 | Abell 35 (1966): a ghostly planetary nebula that is being physically abandoned by its own star — dropped (ep569) | Space Got Weird | Featured in NASA's APOD for December 2, 2026, highlighting its bizarre star-nebula separation. |
 | 2026-12-03 | T Coronae Borealis (1946): a 'Blaze Star' that is currently priming for a massive, naked-eye explosion — done (ep568) | The Universe Is Terrifying | Highly trending as astronomers track a pre-eruption dip signaling an imminent nova event. |
@@ -130,9 +130,9 @@ unexplained, not alien.
 | 2026-12-23 | Winter solstice (1672): the shortest day of the year does not have the earliest sunset — dropped (ep640) | Space Myths, Busted | Trending on Wikipedia with over 69,000 views around the December solstice. |
 | 2026-12-24 | NGC 2264 (1784): a cluster of newborn stars whose X-ray emissions form a glowing cosmic Christmas tree — parked (ep658) | Space Got Weird | Featured on NASA APOD for the holiday season. |
 | 2026-12-25 | Defense Support Program (1970): secret satellites built to detect nuclear launches revealed dozens of multi-kiloton asteroid explosions detonating in Earth's atmosphere — dropped (ep657) | Near Misses | Trending on Wikipedia with over 33,000 views in a day. |
-| 2026-12-29 | Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it | Space Got Weird | It is currently featured on NASA’s Astronomy Picture of the Day. |
-| 2026-12-29 | NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe | Scale Breaker | The James Webb Space Telescope released new, high-resolution data on this cluster this week. |
-| 2026-12-30 | Manned Maneuvering Unit (1984): NASA's nitrogen-powered spacewalk jetpack was permanently retired after just three missions because letting astronauts drift untethered was deemed too risky — making (ep667) | Mission Files | Trending on English Wikipedia with over 21,000 views in a single day. |
+| 2026-12-29 | Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it — making (ep679) | Space Got Weird | It is currently featured on NASA’s Astronomy Picture of the Day. |
+| 2026-12-29 | NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe — making (ep678) | Scale Breaker | The James Webb Space Telescope released new, high-resolution data on this cluster this week. |
+| 2026-12-30 | Manned Maneuvering Unit (1984): NASA's nitrogen-powered spacewalk jetpack was permanently retired after just three missions because letting astronauts drift untethered was deemed too risky — done (ep667) | Mission Files | Trending on English Wikipedia with over 21,000 views in a single day. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -192,7 +192,7 @@ unexplained, not alien.
 | Jan 4 | Spirit (rover) (2004): on Jan 4, NASA's Spirit rover slammed onto Mars wrapped in protective airbags, surviving a mission that lasted 20 times longer than intended — parked (ep661) | Mission Files |
 | Jan 5 | Eris (dwarf planet) (2005): on this day, astronomers discovered a world so massive it challenged Pluto's status, eventually leading to its demotion as a planet — done (ep662) | Space Got Weird |
 | Jan 6 | Lunar Prospector (1998): on Jan 6, NASA launched a polar orbiter that confirmed massive deposits of water ice hidden inside the permanently shadowed craters of the Moon — done (ep663) | Mission Files |
-| Jan 7 | Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth — making (ep672) | Space Got Weird |
+| Jan 7 | Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth — parked (ep672) | Space Got Weird |
 | Jan 14 | Huygens (spacecraft) (2005): on Jan 14, ESA's lander touched down on Saturn's moon Titan, revealing liquid methane rivers 800 million miles away | Mission Files |
 | Jan 15 | New Horizons (2006): the mission to Pluto launched toward the outer solar system | Mission Files |
 | Jan 15 | Stardust (spacecraft) (2006): on Jan 15, NASA's Stardust capsule parachuted back to Earth carrying humanity's first pristine sample of comet dust | Mission Files |
@@ -295,7 +295,7 @@ unexplained, not alien.
 - Voyager 1 (2012): as the probe entered interstellar space, it detected an eerie, low-frequency hum vibrating through deep space plasma — done (ep466)
 - Supermassive black hole (2017): astronomers detected a rogue black hole weighing millions of Suns being violently kicked out of its host galaxy at 5 million mph — done (ep584)
 - Rings of Saturn (2018): Cassini revealed that Saturn's rings are actively draining into the planet through a magnetic rain of ice, destined to vanish completely in under 300 million years — done (ep651)
-- Chicxulub crater (1978): the asteroid strike that ended the dinosaurs unleashed a 300-foot megatsunami and heated Earth's atmosphere into a radiant oven — making (ep668)
+- Chicxulub crater (1978): the asteroid strike that ended the dinosaurs unleashed a 300-foot megatsunami and heated Earth's atmosphere into a radiant oven — parked (ep668)
 
 ### Scale Breaker
 
@@ -371,9 +371,9 @@ unexplained, not alien.
 - Speed of light (1676): despite being the universe's ultimate speed limit at 186,000 miles per second, light moves so agonizingly slow on cosmic scales that talking to Mars takes up to twenty minutes — parked (ep638)
 - Helium (1868): the second most common element in the universe was actually discovered in the Sun's atmosphere decades before it was found on Earth — done (ep641)
 - Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year — done (ep665)
-- Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months — making (ep674)
-- Mars Reconnaissance Orbiter (2005): radar instruments discovered vast underground glaciers of pure water ice buried beneath dust on Mars — making (ep670)
-- Light-year (1838): a single light-year spans six trillion miles, meaning a commercial airliner would take 1.3 million years to cross it — making (ep676)
+- Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months — parked (ep674)
+- Mars Reconnaissance Orbiter (2005): radar instruments discovered vast underground glaciers of pure water ice buried beneath dust on Mars — parked (ep670)
+- Light-year (1838): a single light-year spans six trillion miles, meaning a commercial airliner would take 1.3 million years to cross it — dropped (ep676)
 
 ### Mission Files
 
@@ -571,11 +571,11 @@ unexplained, not alien.
 - Tide (1687): the Moon's gravity doesn't just pull the oceans toward it, but creates a matching high-tide bulge on the exact opposite side of Earth — dropped (ep647)
 - Jupiter (2007): for decades we called Jupiter our 'cosmic vacuum cleaner', but supercomputers revealed it hurls just as many lethal comets toward Earth as it blocks — dropped (ep601)
 - Pluto (1930): Pluto was found hunting for a giant planet that didn't exist; its discovery was an astronomical coincidence based on faulty math — done (ep602)
-- Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators — making (ep673)
+- Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators — dropped (ep673)
 - Plasma (physics) (1879): the Sun is not actually a ball of gas, but a superheated state of matter called plasma that conducts electricity — done (ep633)
 - Rings of Saturn (1859): James Clerk Maxwell proved the rings aren't solid sheets, as gravity would shatter any solid ring into the billions of particles we see today — done (ep637)
 - Mars (1976): the planet isn't actually red; a simple scratch on its surface reveals that Martian rocks are actually grey — parked (ep629)
 - Pluto (2006): it wasn't demoted for being too small, but because it shares its orbit with thousands of other icy objects — parked (ep631)
-- Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean — making (ep664)
+- Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean — parked (ep664)
 - International Space Station (1998): the space station does not float in free space, but constantly drags against Earth's upper atmosphere and requires frequent thruster boosts to keep from falling out of the sky — done (ep666)
-- Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye — making (ep669)
+- Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye — done (ep669)

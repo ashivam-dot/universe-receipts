@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-31T17:14:07+05:30",
+  "updated_at": "2026-12-31T23:07:22+05:30",
   "day": 91,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MB5Y3J76VQAXZEH1JRR1RMMR",
+    "id": "ta-01MB6JPQ75XCJN4GNTN3J1TZVR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-31T17:05:14+05:30",
-    "started_at_utc": "2026-12-31T11:35:14+00:00",
-    "seconds": 533
+    "started_at": "2026-12-31T23:05:14+05:30",
+    "started_at_utc": "2026-12-31T17:35:14+00:00",
+    "seconds": 128
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.6
+      "seconds": 1.1
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "179 posts",
-      "seconds": 0.8
+      "seconds": 2.3
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.7
+      "seconds": 6.1
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.8
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
@@ -46,55 +46,13 @@
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 3.8
+      "seconds": 4.4
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep674 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep675 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
-      "seconds": 10.4
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "166 subscribers",
-      "seconds": 9.5
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Updated learning log with 10 review diagnoses from ep542 through ep607, reinforcing rules against administrative mid-script exposition and signpost summary endings.",
-      "seconds": 168.3
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 4.4
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "0 added",
-      "seconds": 38.7
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 188.4
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-091.md",
-      "seconds": 5.2
+      "detail": "ep664 rejected (low scores: visuals; 2 frame problems); ep667 ready; ep668 rejected (low scores: visuals); ep669 ready; ep670 rejected (low scores: hook, payoff, visuals); ep672 rejected (low scores: payoff); ep673 rejected (low scores: payoff, loop); ep674 rejected (low scores: visuals); ep675 ready; ep676 rejected (research: The provided sources only share 3 corroborated facts (Friedrich Bessel's 1838 measurement of the star 61 Cygni and the 'ly' abbreviation), falling far short of the required 10 claims supported by two independent sites, and completely omitting the airliner calculation.); ",
+      "seconds": 25.9
     },
     {
       "name": "buffer channel",
@@ -106,7 +64,7 @@
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 10.1
+      "seconds": 9.3
     },
     {
       "name": "schedule ep627",
@@ -116,76 +74,22 @@
       "seconds": 0.1
     },
     {
-      "name": "start ep664",
+      "name": "start ep678",
       "ok": true,
-      "detail": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
-      "seconds": 0.6
+      "detail": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
+      "seconds": 0.8
     },
     {
-      "name": "start ep667",
+      "name": "start ep679",
       "ok": true,
-      "detail": "Manned Maneuvering Unit (1984): NASA's nitrogen-powered spacewalk jetpack was permanently retired after just three missions because letting astronauts drift untethered was deemed too risky",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep668",
-      "ok": true,
-      "detail": "Chicxulub crater (1978): the asteroid strike that ended the dinosaurs unleashed a 300-foot megatsunami and heated Earth's atmosphere into a radiant oven",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep669",
-      "ok": true,
-      "detail": "Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep670",
-      "ok": true,
-      "detail": "Mars Reconnaissance Orbiter (2005): radar instruments discovered vast underground glaciers of pure water ice buried beneath dust on Mars",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep672",
-      "ok": true,
-      "detail": "Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth",
-      "seconds": 0.7
-    },
-    {
-      "name": "start ep673",
-      "ok": true,
-      "detail": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep674",
-      "ok": true,
-      "detail": "Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep675",
-      "ok": true,
-      "detail": "STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep676",
-      "ok": true,
-      "detail": "Light-year (1838): a single light-year spans six trillion miles, meaning a commercial airliner would take 1.3 million years to cross it",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep677",
-      "ok": true,
-      "detail": "Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data",
+      "detail": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
       "seconds": 0.6
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 9.9
+      "seconds": 9.3
     },
     {
       "name": "schedule ep627",
@@ -200,28 +104,16 @@
     "schedule ep627: RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
   ],
   "owner_action": [],
-  "notes": [
-    "ep674 stopped on Gemini's free quota; it resumes in a later run",
-    "ep675 stopped on Gemini's free quota; it resumes in a later run"
-  ],
+  "notes": [],
   "inventory": {
-    "total": 56,
+    "total": 59,
     "in_buffer": 0,
-    "waiting": 56,
+    "waiting": 59,
     "target": 14,
     "making": [],
     "remote": [
-      "ep664",
-      "ep667",
-      "ep668",
-      "ep669",
-      "ep670",
-      "ep672",
-      "ep673",
-      "ep674",
-      "ep675",
-      "ep676",
-      "ep677"
+      "ep678",
+      "ep679"
     ]
   },
   "queue": [],
@@ -561,138 +453,140 @@
       "title": "Why the Space Station Is Falling",
       "series": "Space Myths, Busted",
       "score": 20
+    },
+    {
+      "id": "ep667",
+      "title": "Why NASA Banned the Space Jetpack",
+      "series": "Mission Files",
+      "score": 23
+    },
+    {
+      "id": "ep669",
+      "title": "The Supermoon Is a Scientific Myth",
+      "series": "Space Myths, Busted",
+      "score": 20
+    },
+    {
+      "id": "ep675",
+      "title": "The Only Three-Person Spacewalk in History",
+      "series": "Mission Files",
+      "score": 23
     }
   ],
   "made": [
     {
+      "id": "ep664",
+      "outcome": "rejected",
+      "topic": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
+      "reason": "low scores: visuals; 2 frame problems"
+    },
+    {
+      "id": "ep667",
+      "outcome": "ready",
+      "topic": "Manned Maneuvering Unit (1984): NASA's nitrogen-powered spacewalk jetpack was permanently retired after just three missions because letting astronauts drift untethered was deemed too risky",
+      "title": "Why NASA Banned the Space Jetpack",
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798717876/universereceipts/ep667-b3cd13b6.mp4"
+    },
+    {
+      "id": "ep668",
+      "outcome": "rejected",
+      "topic": "Chicxulub crater (1978): the asteroid strike that ended the dinosaurs unleashed a 300-foot megatsunami and heated Earth's atmosphere into a radiant oven",
+      "reason": "low scores: visuals"
+    },
+    {
+      "id": "ep669",
+      "outcome": "ready",
+      "topic": "Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye",
+      "title": "The Supermoon Is a Scientific Myth",
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 4
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798717951/universereceipts/ep669-2076c55b.mp4"
+    },
+    {
+      "id": "ep670",
+      "outcome": "rejected",
+      "topic": "Mars Reconnaissance Orbiter (2005): radar instruments discovered vast underground glaciers of pure water ice buried beneath dust on Mars",
+      "reason": "low scores: hook, payoff, visuals"
+    },
+    {
+      "id": "ep672",
+      "outcome": "rejected",
+      "topic": "Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth",
+      "reason": "low scores: payoff"
+    },
+    {
+      "id": "ep673",
+      "outcome": "rejected",
+      "topic": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
+      "reason": "low scores: payoff, loop"
+    },
+    {
       "id": "ep674",
-      "outcome": "unfinished",
+      "outcome": "rejected",
       "topic": "Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
+      "reason": "low scores: visuals"
     },
     {
       "id": "ep675",
-      "outcome": "unfinished",
+      "outcome": "ready",
       "topic": "STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
+      "title": "The Only Three-Person Spacewalk in History",
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798718009/universereceipts/ep675-f39ca13c.mp4"
+    },
+    {
+      "id": "ep676",
+      "outcome": "rejected",
+      "topic": "Light-year (1838): a single light-year spans six trillion miles, meaning a commercial airliner would take 1.3 million years to cross it",
+      "reason": "research: The provided sources only share 3 corroborated facts (Friedrich Bessel's 1838 measurement of the star 61 Cygni and the 'ly' abbreviation), falling far short of the required 10 claims supported by two independent sites, and completely omitting the airliner calculation."
+    },
+    {
+      "id": "ep677",
+      "outcome": "rejected",
+      "topic": "Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data",
+      "reason": "research: only 0 claims have two different sites"
     }
   ],
   "spawned": [
     {
-      "id": "ep664",
-      "topic": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
-      "call_id": "fc-01MB5YKF9WMBPRHTS4VF0RN1D6"
+      "id": "ep678",
+      "topic": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
+      "call_id": "fc-01MB6JTFD0X1YA22CNT70H1080"
     },
     {
-      "id": "ep667",
-      "topic": "Manned Maneuvering Unit (1984): NASA's nitrogen-powered spacewalk jetpack was permanently retired after just three missions because letting astronauts drift untethered was deemed too risky",
-      "call_id": "fc-01MB5YKFVCD279K2AKGQXWN39X"
-    },
-    {
-      "id": "ep668",
-      "topic": "Chicxulub crater (1978): the asteroid strike that ended the dinosaurs unleashed a 300-foot megatsunami and heated Earth's atmosphere into a radiant oven",
-      "call_id": "fc-01MB5YKGDKFKKZPW6GX7371EZB"
-    },
-    {
-      "id": "ep669",
-      "topic": "Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye",
-      "call_id": "fc-01MB5YKGZSKB6T4WWS757M6YRE"
-    },
-    {
-      "id": "ep670",
-      "topic": "Mars Reconnaissance Orbiter (2005): radar instruments discovered vast underground glaciers of pure water ice buried beneath dust on Mars",
-      "call_id": "fc-01MB5YKHH3QDZ4WWF0TQ6TKN8K"
-    },
-    {
-      "id": "ep672",
-      "topic": "Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth",
-      "call_id": "fc-01MB5YKJ5PTHMNV8YG20HQ2TWR"
-    },
-    {
-      "id": "ep673",
-      "topic": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
-      "call_id": "fc-01MB5YKJQ2KEXDFPPBYQAQH3GW"
-    },
-    {
-      "id": "ep674",
-      "topic": "Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months",
-      "call_id": "fc-01MB5YKKAE8JFYP79PZ8S3R9M0"
-    },
-    {
-      "id": "ep675",
-      "topic": "STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed",
-      "call_id": "fc-01MB5YKKW01T2SRZCC6ADYT59J"
-    },
-    {
-      "id": "ep676",
-      "topic": "Light-year (1838): a single light-year spans six trillion miles, meaning a commercial airliner would take 1.3 million years to cross it",
-      "call_id": "fc-01MB5YKMDQWTQHTG03QMV0AKPW"
-    },
-    {
-      "id": "ep677",
-      "topic": "Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data",
-      "call_id": "fc-01MB5YKMZAR9JBE7JH7ZERGVT5"
+      "id": "ep679",
+      "topic": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
+      "call_id": "fc-01MB6JTFZFRA795MHK9Z5D5WHK"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep664",
-      "topic": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
-      "spawned_at": "2026-12-31T17:13:42+05:30"
+      "id": "ep678",
+      "topic": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
+      "spawned_at": "2026-12-31T23:07:03+05:30"
     },
     {
-      "id": "ep667",
-      "topic": "Manned Maneuvering Unit (1984): NASA's nitrogen-powered spacewalk jetpack was permanently retired after just three missions because letting astronauts drift untethered was deemed too risky",
-      "spawned_at": "2026-12-31T17:13:43+05:30"
-    },
-    {
-      "id": "ep668",
-      "topic": "Chicxulub crater (1978): the asteroid strike that ended the dinosaurs unleashed a 300-foot megatsunami and heated Earth's atmosphere into a radiant oven",
-      "spawned_at": "2026-12-31T17:13:44+05:30"
-    },
-    {
-      "id": "ep669",
-      "topic": "Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye",
-      "spawned_at": "2026-12-31T17:13:44+05:30"
-    },
-    {
-      "id": "ep670",
-      "topic": "Mars Reconnaissance Orbiter (2005): radar instruments discovered vast underground glaciers of pure water ice buried beneath dust on Mars",
-      "spawned_at": "2026-12-31T17:13:45+05:30"
-    },
-    {
-      "id": "ep672",
-      "topic": "Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth",
-      "spawned_at": "2026-12-31T17:13:45+05:30"
-    },
-    {
-      "id": "ep673",
-      "topic": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
-      "spawned_at": "2026-12-31T17:13:46+05:30"
-    },
-    {
-      "id": "ep674",
-      "topic": "Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months",
-      "spawned_at": "2026-12-31T17:13:47+05:30"
-    },
-    {
-      "id": "ep675",
-      "topic": "STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed",
-      "spawned_at": "2026-12-31T17:13:47+05:30"
-    },
-    {
-      "id": "ep676",
-      "topic": "Light-year (1838): a single light-year spans six trillion miles, meaning a commercial airliner would take 1.3 million years to cross it",
-      "spawned_at": "2026-12-31T17:13:48+05:30"
-    },
-    {
-      "id": "ep677",
-      "topic": "Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data",
-      "spawned_at": "2026-12-31T17:13:48+05:30"
+      "id": "ep679",
+      "topic": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
+      "spawned_at": "2026-12-31T23:07:04+05:30"
     }
   ],
   "published": [],
@@ -700,34 +594,37 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 13,
+    "calls": 43,
     "by_model": {
-      "gemini-3.8-flash": 3,
-      "gemini-flash-latest": 1,
-      "gemini-3.5-flash-lite": 9
+      "gemini-3.6-flash": 16,
+      "gemini-3-flash-preview": 14,
+      "gemini-3.5-flash-lite": 7,
+      "gemini-3.5-flash": 2,
+      "gemini-3.8-flash": 1,
+      "gemini-3.7-flash": 3
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 2,
+    "modal": 21,
     "runner": 0
   },
   "daily_done": "2026-12-31",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 12.39,
+    "metered": 12.95,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 130,
+    "cloud": 125,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 15.61
+    "modal_credit_left": 15.05
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 35,
-  "parked_topics": 39
+  "open_topics": 33,
+  "parked_topics": 44
 }

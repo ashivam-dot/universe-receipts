@@ -1,0 +1,166 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-31T17:19:00+05:30",
+      "check": {
+        "duration": 32.87,
+        "words": 95,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.3,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Rawpixel via Openverse",
+          "Flickr via Openverse",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Engaging historical opening, though the text overlay could be tighter.",
+        "clarity": "Easy to follow narrative moving from past discovery to modern science.",
+        "payoff": "The detail about twenty destroyed precursor moons delivers a solid surprise.",
+        "visuals": "Beat 7 reuses Io's volcanic image, which misrepresents Europa's ice.",
+        "loop": "The final phrasing seamlessly connects back into the opening script line."
+      },
+      "frames": [
+        {
+          "beat": 7,
+          "problem": "Displays Io's volcanic surface instead of Europa's icy surface."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Provides a more compelling central twist regarding planetary history than ep666.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-31T17:21:13+05:30",
+      "check": {
+        "duration": 31.63,
+        "words": 95,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'near' heard as 'in your' after 'watch strange stars'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Rawpixel via Openverse",
+          "Flickr via Openverse",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 5,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Starting with a slow historical observation doesn't grab casual scrollers quickly.",
+        "clarity": "The script presents its astronomical facts in a clear, easy-to-follow sequence.",
+        "payoff": "The twist that Jupiter devoured an entire previous generation of moons is fantastic.",
+        "visuals": "Beat 7 reuses Io's volcanic visual for Europa, and beat 4 has prominent metadata text.",
+        "loop": "The transition from beat 9 back into beat 1 flows cleanly."
+      },
+      "frames": [
+        {
+          "beat": 4,
+          "problem": "a big watermark in the top left corner"
+        },
+        {
+          "beat": 7,
+          "problem": "shows Io's volcanic surface which does not fit the narration about Europa's ocean"
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Jupiter may have devoured up to twenty earlier moons.",
+        "Beat 9: Those four surviving worlds exist because Jupiter devoured up to twenty earlier moons."
+      ],
+      "better_than_last": "It delivers a much stronger cosmic plot twist than recent episodes by revealing Jupiter's cannibalistic past.",
+      "judge": "gemini-3.5-flash",
+      "passed": false
+    },
+    {
+      "at": "2026-12-31T17:25:39+05:30",
+      "check": {
+        "duration": 31.13,
+        "words": 88,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'may have' heard as 'wave' after 'jupiter'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Rawpixel via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The word devoured creates immediate curiosity.",
+        "clarity": "Effective transition from historical discovery to planetary facts.",
+        "payoff": "Ending repeats the hook premise without adding new depth.",
+        "visuals": "Quality archival imagery and clear data visualizations throughout.",
+        "loop": "The sentence structure allows for a perfect circular replay."
+      },
+      "frames": [],
+      "speech": [
+        {
+          "beat": 1,
+          "word": "may have",
+          "respelling": "may hav"
+        }
+      ],
+      "rewrite": [
+        "Beat 4: Galileo didn't realize he was viewing the only survivors."
+      ],
+      "better_than_last": "Narrative framing is more visceral than the technical focus of episode 666.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: payoff",
+  "rejected_at": "2026-12-31T17:25:39+05:30"
+}

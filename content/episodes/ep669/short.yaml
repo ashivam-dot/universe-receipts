@@ -87,16 +87,16 @@ beats:
   - closest point
   visual:
     source: url
-    url: https://upload.wikimedia.org/wikipedia/commons/0/0d/Orbit_of_Moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Moon_apsidal_precession.png/1280px-Moon_apsidal_precession.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit:
       source: Wikimedia Commons
-      title: Orbit of Moon.jpg
-      credit: Mungany
+      title: Moon apsidal precession.png
+      credit: Rfassbind
       license: Public domain
-      url: https://commons.wikimedia.org/wiki/File:Orbit_of_Moon.jpg
+      url: https://commons.wikimedia.org/wiki/File:Moon_apsidal_precession.png
     fallbacks:
     - color
-    motion: pan_left
+    motion: zoom_out
     focus_x: 0.5
     focus_y: 0.5
 - text: It looks fourteen percent larger than a distant full moon.
@@ -162,16 +162,7 @@ beats:
   emphasis:
   - optical illusion
   visual:
-    source: url
-    url: https://iiif.wellcomecollection.org/image/V0040247/full/!1920,1920/0/default.jpg
-    credit:
-      source: Wellcome Collection
-      title: An optical spinning toy. Coloured lithograph.
-      credit: Wellcome Collection
-      license: Public domain
-      url: https://wellcomecollection.org/works/xeb6a24q
-    fallbacks:
-    - color
+    reuse: 7
     motion: zoom_in
     focus_x: 0.5
     focus_y: 0.5

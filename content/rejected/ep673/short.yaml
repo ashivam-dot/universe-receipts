@@ -1,0 +1,206 @@
+id: ep673
+title: The Satellite That Only BEEPED
+series: Space Myths, Busted
+format: v3
+description: Learn why history's first artificial satellite carried no scientific instruments in 1957.
+sources:
+- https://airandspace.si.edu/stories/editorial/what-was-sputnik-and-why-was-it-important-space-age-begins
+- https://space.skyrocket.de/doc_sdat/sputnik-1.htm
+- https://en.wikipedia.org/wiki/Sputnik_1
+- https://www.nasa.gov/history/dawn-of-the-space-age/
+- https://www.space.com/38357-sputnik-launch-60th-anniversary-space-age.html
+- https://web.archive.org/web/20130123225622/http://russianspaceweb.com/sputnik_mission.html
+hashtags:
+- '#space'
+- '#sputnik'
+- '#history'
+tags:
+- Sputnik 1
+- Space Race
+- Soviet Union
+- satellite
+- '1957'
+- history
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: The first artificial satellite in history carried zero scientific tools.
+  emphasis:
+  - zero
+  - scientific tools
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Sputnik-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Sputnik-1.jpg
+      credit: Korolev
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Sputnik-1.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_down
+    focus_x: 0.8
+    focus_y: 0.3
+    box:
+    - 0.7
+    - 0.2
+    - 0.9
+    - 0.4
+    card:
+      kind: fact
+      big: No Instruments
+      small: Sputnik 1 payload
+- text: This iconic 83.6 kilogram sphere was just a polished metal ball.
+  emphasis:
+  - 83.6 kilogram
+  - polished
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/0/0f/Sputnik_191378-full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Sputnik 191378-full.jpg
+      credit: NASA
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Sputnik_191378-full.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.18
+    focus_y: 0.45
+    box:
+    - 0.1
+    - 0.32
+    - 0.28
+    - 0.58
+    card:
+      kind: fact
+      big: 83.6 kg
+      small: Payload weight
+- text: It was barely the size of a standard beach ball.
+  emphasis:
+  - barely
+  - beach ball
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 58 cm
+      small: Diameter
+    motion: zoom_in
+- text: The Soviet Union designed it to do almost nothing except beep.
+  emphasis:
+  - almost nothing
+  - beep
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/History_of_scientists_in_Moscow_04.jpg/960px-History_of_scientists_in_Moscow_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: History of scientists in Moscow 04.jpg
+      credit: Главархив Москвы
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:History_of_scientists_in_Moscow_04.jpg
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.35
+- text: Engineers chose frequencies specifically so civilian ham radio operators could hear it.
+  emphasis:
+  - frequencies
+  - ham radio
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 20.005 MHz
+      small: Signal frequency
+    motion: zoom_in
+- text: For 22 days, that pulse terrified a world that feared nuclear war.
+  emphasis:
+  - 22 days
+  - nuclear war
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/The_Soviet_Union_1957_CPA_2093_stamp_%28Launching_of_First_Artificial_Earth_Satellite._Sputnik_1_encircling_Globe%29_1200dpi.jpg/960px-The_Soviet_Union_1957_CPA_2093_stamp_%28Launching_of_First_Artificial_Earth_Satellite._Sputnik_1_encircling_Globe%29_1200dpi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: The Soviet Union 1957 CPA 2093 stamp (Launching of First Artificial Earth Satellite. Sputnik 1 encircling Globe)
+        1200dpi.jpg
+      credit: USSR Post (рисунок Е. Гундобина).
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1957_CPA_2093_stamp_(Launching_of_First_Artificial_Earth_Satellite._Sputnik_1_encircling_Globe)_1200dpi.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.45
+    box:
+    - 0.15
+    - 0.1
+    - 0.85
+    - 0.8
+    card:
+      kind: fact
+      big: 22 Days
+      small: Signal duration
+- text: Most people watching the sky actually saw the massive rocket stage instead.
+  emphasis:
+  - massive
+  - rocket stage
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/R-7_rocket_at_VDNKh.jpg/1920px-R-7_rocket_at_VDNKh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: R-7 rocket at VDNKh.jpg
+      credit: MBH
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:R-7_rocket_at_VDNKh.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_down
+    focus_x: 0.58
+    focus_y: 0.45
+    box:
+    - 0.5
+    - 0.28
+    - 0.65
+    - 0.62
+    card:
+      kind: fact
+      big: Visible Object
+      small: Rocket Core
+- text: Which is why it is so ironic that this satellite carried zero scientific tools.
+  emphasis:
+  - ironic
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.8
+    focus_y: 0.3
+look: bold
+music:
+  path: bed:chase
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: THE 184-POUND BEEP

@@ -60,7 +60,117 @@
       "better_than_last": "This Short provides better historical context for NASA's safety decisions than the Lunar plant episode.",
       "judge": "gemini-3-flash-preview",
       "passed": false
+    },
+    {
+      "at": "2026-12-31T17:18:59+05:30",
+      "check": {
+        "duration": 29.5,
+        "words": 87,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'mccandless' heard as 'mcanlis' after 'his ship bruce'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 5,
+        "clarity": 5,
+        "payoff": 4,
+        "visuals": 4,
+        "loop": 5
+      },
+      "notes": {
+        "hook": "The striking visual of an untethered astronaut coupled with clear text overlay grabs attention immediately.",
+        "clarity": "The narrative clearly explains the MMU's purpose, its operation, and the exact reason NASA retired it.",
+        "payoff": "Provides a satisfying resolution explaining how robotic arms replaced the risky untethered jetpacks.",
+        "visuals": "Strong historical space imagery, though beat 7 uses a museum hangar photograph instead of space footage.",
+        "loop": "The final phrase 'that far from their ship again' flows naturally back into the opening beat."
+      },
+      "frames": [
+        {
+          "beat": 7,
+          "problem": "Shows the Space Shuttle parked inside a museum hangar on Earth rather than in space."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "The loop seamlessly connects the final line back into the opening statement.",
+      "judge": "gemini-3.6-flash",
+      "passed": true
+    },
+    {
+      "at": "2026-12-31T17:21:16+05:30",
+      "check": {
+        "duration": 27.29,
+        "words": 87,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [
+          "'mccandless' heard as 'mcanlis' after 'his ship bruce'",
+          "'tether' heard as 'tethered' after 'had no safety'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong initial premise of an untethered astronaut.",
+        "clarity": "Clear single-topic progression across all beats.",
+        "payoff": "Effective twist showing quick retirement after three missions.",
+        "visuals": "Multiple frames rely on boxed photo cutouts with borders.",
+        "loop": "Seamless phrasing connects ending back to beat 1."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Image is inset with heavy border padding."
+        },
+        {
+          "beat": 6,
+          "problem": "Image is formatted as a bordered photo inset."
+        },
+        {
+          "beat": 7,
+          "problem": "Image is an inset photograph with black borders."
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "It features more dramatic historical imagery than recent space station topics.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
     }
   ],
-  "best_round": 1
+  "best_round": 2,
+  "kept_round": 2
 }
