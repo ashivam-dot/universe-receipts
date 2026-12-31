@@ -84,7 +84,7 @@ unexplained, not alien.
 | 2026-11-14 | Gemini 12 (1966): Buzz Aldrin conquered the deadly exhaustion of early spacewalks by inventing underwater zero-gravity training — done (ep429) | Mission Files | NASA highlighted Gemini XII and astronaut Buzz Aldrin's historic orbital flight for its November anniversary. |
 | 2026-11-16 | NGC 7129 (1794): newborn stars blasting supersonic gas jets that carve glowing cosmic bubbles out of interstellar dust — dropped (ep540) | Space Got Weird | Featured in NASA's Astronomy Picture of the Day highlighting James Webb Space Telescope observations of its protostellar jets. |
 | 2026-11-17 | Voyager 2 (1986): for forty years we believed Uranus had a bizarre, lopsided magnetic field, only to realize the probe caught the planet during a rare solar wind fluke — dropped (ep435) | Space Got Weird | A new study in Nature Astronomy this week re-evaluating the 1986 flyby data is trending. |
-| 2026-11-17 | Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data — parked (ep560) | Mission Files | November 16 was the 59th anniversary of the launch of this pioneer mission. |
+| 2026-11-17 | Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data — making (ep677) | Mission Files | November 16 was the 59th anniversary of the launch of this pioneer mission. |
 | 2026-11-19 | Stellar merger (2026): a sun-like star spiraled into and was consumed by a supergiant star in Andromeda to form a single giant body — done (ep488) | Space Got Weird | NASA announced data confirming a first-of-its-kind stellar merger in the Andromeda galaxy. |
 | 2026-11-19 | Horsehead Nebula (1888): an iconic 3-light-year-tall cosmic dust cloud that is slowly being eroded and will be erased within 5 million years — dropped (ep596) | Scale Breaker | Featured on NASA's Astronomy Picture of the Day. |
 | 2026-11-20 | Fermi Gamma-ray Space Telescope (2008): open data from this space observatory enabled a computational technique to discover hidden pulsars a million times faster than standard methods — done (ep494) | Mission Files | Featured in recent NASA news after researchers used its open data to accelerate pulsar discovery by a factor of one million. |
@@ -165,6 +165,7 @@ unexplained, not alien.
 | Feb 17 | Vanguard 2 (1959): on Feb 17, humanity launched its very first weather satellite into orbit, though unstable satellite wobble blurred most of its early climate photos | Mission Files |
 | Feb 18 | Discovery of Pluto (1930): on Feb 18, astronomer Clyde Tombaugh discovered Pluto by comparing photographic plates taken at Lowell Observatory | Mission Files |
 | Feb 19 | Mir (1986): the Soviet Union launched the core module of Mir, creating humanity's first continuously inhabited long-term modular space station | Mission Files |
+| Feb 20 | Mercury-Atlas 6 (1962): on Feb 20, a faulty sensor made NASA fear John Glenn's heat shield was loose, forcing him to reenter in a ball of fire strapped to his retro-pack | Near Misses |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
 | Dec 3 | Mars Polar Lander (1999): NASA lost contact with the probe during descent after a sensor mistakenly triggered engine shutdown early — done (ep515) | Mission Files |
 | Dec 4 | Mars Pathfinder (1996): on this day, NASA launched a mission that used giant airbags to bounce across the Martian surface like a ball — done (ep516) | Mission Files |
@@ -372,6 +373,7 @@ unexplained, not alien.
 - Moon (1969): laser reflectors left behind by Apollo astronauts proved the Moon is steadily spiraling away from Earth at 1.5 inches every year — done (ep665)
 - Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months — making (ep674)
 - Mars Reconnaissance Orbiter (2005): radar instruments discovered vast underground glaciers of pure water ice buried beneath dust on Mars — making (ep670)
+- Light-year (1838): a single light-year spans six trillion miles, meaning a commercial airliner would take 1.3 million years to cross it — making (ep676)
 
 ### Mission Files
 

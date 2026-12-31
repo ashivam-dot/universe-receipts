@@ -44,6 +44,7 @@ At most 8. Each is tested against the current rules on comparable Shorts before 
 - Launch directly into the central crisis within the first 2 seconds without explanatory bridge sentences.
 - Frame opening mystery hooks around institutional accidents or unintended consequences to accelerate early feed distribution.
 - End scripts with a circular narrative punchline that ties directly back to the hook's central premise to lift second-viewing rates.
+- Introduce an unresolved philosophical conflict in the penultimate beat to raise likes per 100 above 2.0.
 
 ## Scoreboard
 
@@ -91,16 +92,16 @@ contradiction.
 | ep581 | Mission Files | statement, scale_ladder | 1114 | 53% | 71.1% | 123% | 0 | – |
 | ep603 | Mission Files | statement, story | 1319 | 46% | 90.6% | 141% | 0 | – |
 | ep606 | Mission Files | statement, record | 876 | 58% | 57.6% | 116% | 0 | – |
-| ep607 | Mission Files | contradiction, myth_vs_fact | 632 | 49% | 81.5% | 131% | 1 | Contradiction hook stopped swipes, but administrative mid-roll caused a steep drop-off. |
-| ep599 | Scale Breaker | statement, scale_ladder | 866 | 48% | 84.8% | 136% | 2 | Strong scale-ladder hook and structure lifted retention, though likes and loops remained low. |
-| ep614 | Mission Files | statement, mystery | 1042 | 50% | 92.0% | 144% | 1 | Solid mid-to-late payoff maintained completion rate despite a weaker upfront feed conversion. |
-| ep650 | Mission Files | statement, story | 126 | 46% | 72.1% | 118% | 0 | Signpost recap ending triggered early swipes and crushed completion, despite good core resonance. |
-| ep624 | Mission Files | statement, story | – | 54% | 88.5% | 140% | 0 | Strong initial premise captured reach, but technical spec beats slowed down mid-video retention. |
-| ep620 | Space Got Weird | statement, scale_ladder | 742 | 41% | 101.7% | 154% | 0 | Opening hook text performed well, but mid-video momentum stalled and reduced engaged share. |
-| ep622 | Mission Files | statement, story | 1159 | 47% | 58.5% | 116% | 0 | Great feed distribution, but technical instrument lists in the middle hurt overall retention. |
-| ep623 | Space Got Weird | statement, story | 115 | 49% | 63.1% | 115% | 0 | Hook captured early attention successfully, but middle exposition caused heavy viewer drop-off. |
-| ep625 | Space Got Weird | statement, record | 1030 | 58% | 82.6% | 138% | 0 | Solid view velocity and overall performance, though like rate dropped due to passive ending. |
-| ep542 | Space Myths, Busted | statement, record | 1086 | 52% | 56.5% | 111% | 0 | Good narrative pacing and final completion once engaged, but passive opening hurt initial swipe-through. |
+| ep607 | Mission Files | contradiction, myth_vs_fact | 632 | 49% | 81.5% | 131% | 1 | Contradiction hook stopped swipes, but administrative management beats caused steep mid-roll exits and dragged early reach below median. |
+| ep599 | Scale Breaker | statement, scale_ladder | 866 | 48% | 84.8% | 136% | 2 | Scale ladder progression sustained strong 84.8% AVP and steady reach, but the ending lacked an unfinished sentence loop to exceed 100% rewatches. |
+| ep614 | Mission Files | statement, mystery | 1042 | 50% | 92.0% | 144% | 1 | Accidental photo premise drove solid 1042 early reach and 91.96% AVP, but passive contextual setup weakened initial feed conversion. |
+| ep650 | Mission Files | statement, story | 126 | 46% | 72.1% | 118% | 0 | Passive opening line and signpost recap ending collapsed final-frame retention to 23.5% and stalled early reach at 126 views. |
+| ep624 | Mission Files | statement, story | – | 54% | 88.5% | 140% | 0 | Webb telescope premise held 88.55% AVP, but descriptive sunshield specs slowed middle tension and the ending lacked a rewatch loop. |
+| ep620 | Space Got Weird | statement, scale_ladder | 742 | 41% | 101.7% | 154% | 0 | Abstract concept and technical spatial measurements suppressed engaged share to 41.4% and limited early reach to 742 views. |
+| ep622 | Mission Files | statement, story | 1159 | 47% | 58.5% | 116% | 0 | Terrific 1159 early reach on satellite premise, but mid-script sensor spec lists caused steep viewer drop-off down to 58.54% AVP. |
+| ep623 | Space Got Weird | statement, story | 115 | 49% | 63.1% | 115% | 0 | Intriguing black hole hook captured early eyes, but slow telescope setup beats bled viewers and stalled early reach at 115. |
+| ep625 | Space Got Weird | statement, record | 1030 | 58% | 82.6% | 138% | 0 | Presidential hook drove 1030 early reach and 58.4% engaged share, but absence of a closing friction dilemma left likes at 0.9 per 100. |
+| ep542 | Space Myths, Busted | statement, record | 1086 | 52% | 56.5% | 111% | 0 | Mars face myth carried 1086 early reach and 78.8% AVP, but passive statement hook severely suppressed feed share and viewer engagement. |
 | ep619 | Space Myths, Busted | statement, scale_ladder | 3 | 50% | 104.3% | – | 0 | – |
 
 ## Log
@@ -362,3 +363,4 @@ contradiction.
 - 2026-12-30: Reviewed recent Shorts performance, identifying administrative mid-sections and recap endings as primary factors for retention drops and low engagement.
 - 2026-12-30: Analyzed ep625 and ep542, identifying that ending on verbatim hook recaps consistently depresses viewer engagement and like rates despite above-median early distribution.
 - 2026-12-31: Refined middle-pacing and ending-loop hypotheses based on review findings from ep607, ep650, and ep624.
+- 2026-12-31: Updated learning log with 10 review diagnoses from ep542 through ep607, reinforcing rules against administrative mid-script exposition and signpost summary endings.
