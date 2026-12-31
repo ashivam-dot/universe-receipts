@@ -1,101 +1,101 @@
 {
-  "updated_at": "2026-12-31T05:06:55+05:30",
+  "updated_at": "2026-12-31T11:16:33+05:30",
   "day": 91,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MB4MX69M6YFW149J92R4BVZR",
+    "id": "ta-01MB59GCA8YFFM8F09ZM1H1DGR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-31T05:05:21+05:30",
-    "started_at_utc": "2026-12-30T23:35:21+00:00",
-    "seconds": 94
+    "started_at": "2026-12-31T11:08:00+05:30",
+    "started_at_utc": "2026-12-31T05:38:00+00:00",
+    "seconds": 513
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 2.0
+      "seconds": 2.1
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "180 posts",
-      "seconds": 1.1
+      "seconds": 1.9
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.6
+      "seconds": 5.4
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.5
+      "seconds": 1.0
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 1.5
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 3.3
+      "detail": "ep542 at 72 h: level with the channel's earlier Shorts at this age: 1096 views against a median of 1020 (1.1x); ep625 at 72 h: level with the channel's earlier Shorts at this age: 1031 views against a median of 1020 (1.0x); learnings: Refined middle-pacing and ending-loop hypotheses based on review findings from ep607, ep650, and ep624.",
+      "seconds": 401.1
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep670 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep671 rejected (research: only 0 claims have two different sites)",
-      "seconds": 11.5
+      "detail": "ep672 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep673 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
+      "seconds": 13.8
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
-      "name": "preflight ep635",
+      "name": "requeue ep635",
       "ok": true,
-      "detail": "video still hosted",
-      "seconds": 0.3
+      "detail": "back to waiting after Buffer failed it (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.)",
+      "seconds": 0.9
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 7.3
+      "seconds": 9.8
     },
     {
       "name": "schedule ep627",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-      "seconds": 0.2
+      "seconds": 0.8
     },
     {
-      "name": "start ep672",
+      "name": "start ep674",
       "ok": true,
-      "detail": "Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth",
-      "seconds": 1.8
+      "detail": "Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months",
+      "seconds": 1.5
     },
     {
-      "name": "start ep673",
+      "name": "start ep675",
       "ok": true,
-      "detail": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
-      "seconds": 1.8
+      "detail": "STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed",
+      "seconds": 1.3
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 7.3
+      "seconds": 8.8
     },
     {
       "name": "schedule ep627",
@@ -111,33 +111,30 @@
   ],
   "owner_action": [],
   "notes": [
-    "ep670 stopped on Gemini's free quota; it resumes in a later run",
+    "ep672 stopped on Gemini's free quota; it resumes in a later run",
+    "ep673 stopped on Gemini's free quota; it resumes in a later run",
     "Gemini's Flash quota is spent until 13:35 IST: new Shorts are drafted on the backup models, and each waits for a Flash review after the reset"
   ],
   "inventory": {
     "total": 56,
-    "in_buffer": 1,
-    "waiting": 55,
+    "in_buffer": 0,
+    "waiting": 56,
     "target": 14,
     "making": [
       "ep664",
       "ep667",
       "ep668",
       "ep669",
-      "ep670"
-    ],
-    "remote": [
+      "ep670",
       "ep672",
       "ep673"
+    ],
+    "remote": [
+      "ep674",
+      "ep675"
     ]
   },
-  "queue": [
-    {
-      "id": "ep635",
-      "title": "How NASA Slingshot Cassini to Saturn",
-      "due_at": "2026-12-30T19:00:00-05:00"
-    }
-  ],
+  "queue": [],
   "waiting": [
     {
       "id": "ep384",
@@ -410,6 +407,12 @@
       "score": 23
     },
     {
+      "id": "ep635",
+      "title": "How NASA Slingshot Cassini to Saturn",
+      "series": "Mission Files",
+      "score": 24
+    },
+    {
       "id": "ep637",
       "title": "How Maxwell Cracked Saturn's Rings",
       "series": "Space Myths, Busted",
@@ -472,42 +475,44 @@
   ],
   "made": [
     {
-      "id": "ep670",
+      "id": "ep672",
       "outcome": "unfinished",
-      "topic": "Mars Reconnaissance Orbiter (2005): radar instruments discovered vast underground glaciers of pure water ice buried beneath dust on Mars",
+      "topic": "Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth",
       "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
       "quota": true,
       "overloaded": false
     },
     {
-      "id": "ep671",
-      "outcome": "rejected",
-      "topic": "Apollo 17 (1972): after breaking their lunar rover's fender, the astronauts saved the mission from blinding moon dust by taping together cardboard landing maps",
-      "reason": "research: only 0 claims have two different sites"
+      "id": "ep673",
+      "outcome": "unfinished",
+      "topic": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
     }
   ],
   "spawned": [
     {
-      "id": "ep672",
-      "topic": "Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth",
-      "call_id": "fc-01MB4N06QP9F58D1PNTJC3V9M7"
+      "id": "ep674",
+      "topic": "Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months",
+      "call_id": "fc-01MB5A4YKMRP9RBE0GGNSYA8H2"
     },
     {
-      "id": "ep673",
-      "topic": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
-      "call_id": "fc-01MB4N08EE2R1A82XNJNCJFCZJ"
+      "id": "ep675",
+      "topic": "STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed",
+      "call_id": "fc-01MB5A4ZTXENA2QA9X9NPHSDRF"
     }
   ],
   "in_cloud": [
     {
-      "id": "ep672",
-      "topic": "Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth",
-      "spawned_at": "2026-12-31T05:06:39+05:30"
+      "id": "ep674",
+      "topic": "Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months",
+      "spawned_at": "2026-12-31T11:16:15+05:30"
     },
     {
-      "id": "ep673",
-      "topic": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
-      "spawned_at": "2026-12-31T05:06:41+05:30"
+      "id": "ep675",
+      "topic": "STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed",
+      "spawned_at": "2026-12-31T11:16:16+05:30"
     }
   ],
   "published": [],
@@ -515,13 +520,21 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 10,
+    "calls": 16,
     "by_model": {
-      "gemini-3.6-flash": 2,
-      "gemini-3-flash-preview": 5,
-      "gemini-3.5-flash-lite": 3
+      "gemini-3.7-flash": 1,
+      "gemini-3.5-flash-lite": 12,
+      "gemini-3-flash-preview": 2,
+      "gemini-3.1-flash-lite": 1
     },
-    "out_of_quota": []
+    "out_of_quota": [
+      "gemini-3-flash-preview",
+      "gemini-3.5-flash",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "gemini-flash-latest"
+    ]
   },
   "renders": {
     "modal": 2,
@@ -531,18 +544,18 @@
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 12.19,
+    "metered": 12.3,
     "billed": 0.0
   },
   "modal_credit": 30.0,
   "capacity": {
-    "cloud": 131,
+    "cloud": 130,
     "runner": 0,
     "runner_minutes": 0,
-    "modal_credit_left": 15.81
+    "modal_credit_left": 15.7
   },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 35,
-  "parked_topics": 41
+  "open_topics": 34,
+  "parked_topics": 40
 }

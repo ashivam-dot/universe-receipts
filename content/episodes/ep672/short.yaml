@@ -1,0 +1,181 @@
+id: ep672
+title: Jupiter's Swallowed Moons
+series: Space Got Weird
+format: v3
+description: In 1610, Galileo's discovery of Jupiter's moons shattered the Earth-centric cosmos, but simulations reveal those
+  survivors are just the latest generation.
+sources:
+- https://en.wikipedia.org/wiki/Galilean_moons
+- https://www.nasa.gov/history/410-years-ago-galileo-discovers-jupiters-moons/
+- https://www.planetary.org/articles/what-are-jupiters-galilean-moons
+- https://web.archive.org/web/20120211140650/https://galileo.rice.edu/sci/observations/jupiter_satellites.html
+- https://web.archive.org/web/20200226071614/https://phys.org/news/2015-06-moons-jupiter.html
+- https://www.space.com/2954-time-europa.html
+- https://web.archive.org/web/20090323013754/https://www.newscientist.com/article/mg20126984.300-cannibalistic-jupiter-ate-its-early-moons.html
+hashtags:
+- '#space'
+- '#jupiter'
+- '#galileo'
+tags:
+- galileo
+- jupiter
+- moons
+- astronomy
+- ganymede
+- io
+- europa
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Galileo watched three strange stars near Jupiter move every night.
+  emphasis:
+  - strange stars
+  - move every night
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a4/Sidereus_Nuncius_sickle_moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Sidereus Nuncius sickle moon.jpg
+      credit: Galileo Galilei
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Sidereus_Nuncius_sickle_moon.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Those blinking lights turned out to be four moons orbiting Jupiter.
+  emphasis:
+  - four moons
+  - orbiting Jupiter
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Large_1923_0668_0003_%281%29.jpg/960px-Large_1923_0668_0003_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Large 1923 0668 0003 (1).jpg
+      credit: Unknown author
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Large_1923_0668_0003_(1).jpg
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.5
+- text: That first proof broke the ancient rule that everything revolves around Earth.
+  emphasis:
+  - first proof
+  - revolves around Earth
+  visual:
+    source: url
+    url: https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL3djbno4NGsydWstaW1hZ2UuanBn.jpg
+    credit:
+      source: Rawpixel via Openverse
+      title: Galileo Galilei (1564-1642). Oil painting
+      credit: Unknown author
+      license: CC0
+      url: https://www.rawpixel.com/image/13963335/galileo-galilei-1564-1642-oil-painting-after-justus-sustermans
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Today we know these survivors are massive cosmic freaks.
+  emphasis:
+  - massive cosmic freaks
+  visual:
+    source: url
+    url: https://live.staticflickr.com/7629/27234647105_ba89eaca82_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: Ganymede - Voyager 2
+      credit: jccwrt
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/132160802@N06/27234647105
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Ganymede is actually larger than the entire planet Mercury.
+  emphasis:
+  - larger than
+  - planet Mercury
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: MERCURY
+      small: Smaller than Ganymede
+    motion: zoom_in
+- text: Io is a volcanic hellscape with over four hundred active eruptions.
+  emphasis:
+  - volcanic hellscape
+  - four hundred
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Vulcanic_Explosion_on_Io.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Vulcanic Explosion on Io.jpg
+      credit: Unknown author
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Vulcanic_Explosion_on_Io.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: 400+
+      small: Volcanoes on Io
+- text: Europa hides a salty subsurface ocean with twice Earth's water.
+  emphasis:
+  - subsurface ocean
+  - twice Earth's water
+  visual:
+    reuse: 6
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Simulations suggest Jupiter ate up to twenty earlier moons before them.
+  emphasis:
+  - ate up to twenty
+  - earlier moons
+  sfx: riser
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: 20 MOONS
+      small: Swallowed by Jupiter
+    motion: zoom_in
+- text: Those swallowed worlds led Galileo to watch strange stars near Jupiter move.
+  emphasis:
+  - swallowed worlds
+  - strange stars
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    reuse: 1
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: 4 MOONS, 1 BROKEN UNIVERSE
