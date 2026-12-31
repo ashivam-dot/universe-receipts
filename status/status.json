@@ -1,120 +1,97 @@
 {
-  "updated_at": "2026-12-31T23:07:22+05:30",
-  "day": 91,
+  "updated_at": "2027-01-01T05:06:44+05:30",
+  "day": 92,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MB6JPQ75XCJN4GNTN3J1TZVR",
+    "id": "ta-01MB779Y0E7TVSF4JGTTMXRR1R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2026-12-31T23:05:14+05:30",
-    "started_at_utc": "2026-12-31T17:35:14+00:00",
-    "seconds": 128
+    "started_at": "2027-01-01T05:05:25+05:30",
+    "started_at_utc": "2026-12-31T23:35:25+00:00",
+    "seconds": 78
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.1
+      "seconds": 3.3
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "179 posts",
-      "seconds": 2.3
+      "seconds": 1.8
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 6.1
+      "seconds": 5.4
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.7
+      "seconds": 0.5
     },
     {
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 4.4
+      "seconds": 4.0
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep664 rejected (low scores: visuals; 2 frame problems); ep667 ready; ep668 rejected (low scores: visuals); ep669 ready; ep670 rejected (low scores: hook, payoff, visuals); ep672 rejected (low scores: payoff); ep673 rejected (low scores: payoff, loop); ep674 rejected (low scores: visuals); ep675 ready; ep676 rejected (research: The provided sources only share 3 corroborated facts (Friedrich Bessel's 1838 measurement of the star 61 Cygni and the 'ly' abbreviation), falling far short of the required 10 claims supported by two independent sites, and completely omitting the airliner calculation.); ",
-      "seconds": 25.9
+      "detail": "ep678 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep679 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
+      "seconds": 16.2
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.7
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 9.3
+      "seconds": 8.1
     },
     {
       "name": "schedule ep627",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-      "seconds": 0.1
-    },
-    {
-      "name": "start ep678",
-      "ok": true,
-      "detail": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
-      "seconds": 0.8
-    },
-    {
-      "name": "start ep679",
-      "ok": true,
-      "detail": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
-      "seconds": 0.6
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
-      "seconds": 9.3
-    },
-    {
-      "name": "schedule ep627",
-      "ok": false,
-      "detail": "",
-      "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-      "seconds": 0.1
+      "seconds": 0.3
     }
   ],
   "errors": [
-    "schedule ep627: RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "schedule ep627: RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
   ],
   "owner_action": [],
-  "notes": [],
+  "notes": [
+    "ep678 stopped on Gemini's free quota; it resumes in a later run",
+    "ep679 stopped on Gemini's free quota; it resumes in a later run"
+  ],
   "inventory": {
     "total": 59,
     "in_buffer": 0,
     "waiting": 59,
     "target": 14,
-    "making": [],
-    "remote": [
+    "making": [
       "ep678",
       "ep679"
-    ]
+    ],
+    "remote": []
   },
   "queue": [],
   "waiting": [
@@ -475,154 +452,50 @@
   ],
   "made": [
     {
-      "id": "ep664",
-      "outcome": "rejected",
-      "topic": "Jupiter (1979): despite being called a 'gas giant', you could never fly through Jupiter because its atmospheric pressure turns hydrogen gas into a crushing liquid metal ocean",
-      "reason": "low scores: visuals; 2 frame problems"
-    },
-    {
-      "id": "ep667",
-      "outcome": "ready",
-      "topic": "Manned Maneuvering Unit (1984): NASA's nitrogen-powered spacewalk jetpack was permanently retired after just three missions because letting astronauts drift untethered was deemed too risky",
-      "title": "Why NASA Banned the Space Jetpack",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798717876/universereceipts/ep667-b3cd13b6.mp4"
-    },
-    {
-      "id": "ep668",
-      "outcome": "rejected",
-      "topic": "Chicxulub crater (1978): the asteroid strike that ended the dinosaurs unleashed a 300-foot megatsunami and heated Earth's atmosphere into a radiant oven",
-      "reason": "low scores: visuals"
-    },
-    {
-      "id": "ep669",
-      "outcome": "ready",
-      "topic": "Supermoon (1979): the Moon doesn't actually look giant during a supermoon, as the size difference is nearly invisible to the naked eye",
-      "title": "The Supermoon Is a Scientific Myth",
-      "scores": {
-        "hook": 4,
-        "clarity": 4,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 4
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798717951/universereceipts/ep669-2076c55b.mp4"
-    },
-    {
-      "id": "ep670",
-      "outcome": "rejected",
-      "topic": "Mars Reconnaissance Orbiter (2005): radar instruments discovered vast underground glaciers of pure water ice buried beneath dust on Mars",
-      "reason": "low scores: hook, payoff, visuals"
-    },
-    {
-      "id": "ep672",
-      "outcome": "rejected",
-      "topic": "Galilean moons (1610): Galileo discovered four moons orbiting Jupiter, proving not everything revolved around Earth",
-      "reason": "low scores: payoff"
-    },
-    {
-      "id": "ep673",
-      "outcome": "rejected",
-      "topic": "Sputnik 1 (1957): the iconic satellite didn't send complex scientific data, but a simple radio beep designed for civilian ham radio operators",
-      "reason": "low scores: payoff, loop"
-    },
-    {
-      "id": "ep674",
-      "outcome": "rejected",
-      "topic": "Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months",
-      "reason": "low scores: visuals"
-    },
-    {
-      "id": "ep675",
-      "outcome": "ready",
-      "topic": "STS-49 (1992): three astronauts performed the first and only three-person spacewalk in history to literally catch a four-ton satellite with their bare hands after a robotic arm failed",
-      "title": "The Only Three-Person Spacewalk in History",
-      "scores": {
-        "hook": 5,
-        "clarity": 5,
-        "payoff": 4,
-        "visuals": 4,
-        "loop": 5
-      },
-      "media_url": "https://res.cloudinary.com/gtr1bxym/video/upload/v1798718009/universereceipts/ep675-f39ca13c.mp4"
-    },
-    {
-      "id": "ep676",
-      "outcome": "rejected",
-      "topic": "Light-year (1838): a single light-year spans six trillion miles, meaning a commercial airliner would take 1.3 million years to cross it",
-      "reason": "research: The provided sources only share 3 corroborated facts (Friedrich Bessel's 1838 measurement of the star 61 Cygni and the 'ly' abbreviation), falling far short of the required 10 claims supported by two independent sites, and completely omitting the airliner calculation."
-    },
-    {
-      "id": "ep677",
-      "outcome": "rejected",
-      "topic": "Venera 3 (1965): the first human-made object to strike the surface of another planet, it likely crash-landed and was destroyed without sending a single bit of data",
-      "reason": "research: only 0 claims have two different sites"
-    }
-  ],
-  "spawned": [
-    {
       "id": "ep678",
+      "outcome": "unfinished",
       "topic": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
-      "call_id": "fc-01MB6JTFD0X1YA22CNT70H1080"
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
     },
     {
       "id": "ep679",
+      "outcome": "unfinished",
       "topic": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
-      "call_id": "fc-01MB6JTFZFRA795MHK9Z5D5WHK"
+      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
+      "quota": true,
+      "overloaded": false
     }
   ],
-  "in_cloud": [
-    {
-      "id": "ep678",
-      "topic": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
-      "spawned_at": "2026-12-31T23:07:03+05:30"
-    },
-    {
-      "id": "ep679",
-      "topic": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
-      "spawned_at": "2026-12-31T23:07:04+05:30"
-    }
-  ],
+  "spawned": [],
+  "in_cloud": [],
   "published": [],
   "live": 179,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 43,
+    "calls": 14,
     "by_model": {
-      "gemini-3.6-flash": 16,
-      "gemini-3-flash-preview": 14,
-      "gemini-3.5-flash-lite": 7,
-      "gemini-3.5-flash": 2,
-      "gemini-3.8-flash": 1,
-      "gemini-3.7-flash": 3
+      "gemini-3-flash-preview": 9,
+      "gemini-3.5-flash-lite": 4,
+      "gemini-3.6-flash": 1
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 21,
+    "modal": 5,
     "runner": 0
   },
   "daily_done": "2026-12-31",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 12.95,
+    "metered": 13.09,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": {
-    "cloud": 125,
-    "runner": 0,
-    "runner_minutes": 0,
-    "modal_credit_left": 15.05
-  },
+  "capacity": null,
   "starved": 0,
   "made_here": 0,
   "open_topics": 33,

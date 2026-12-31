@@ -1,0 +1,188 @@
+id: ep678
+title: This Star Cluster is a Time Machine
+series: Scale Breaker
+format: v3
+description: Discover NGC 602, a star cluster in a neighboring galaxy that acts as a living fossil of the early universe.
+sources:
+- https://en.wikipedia.org/wiki/NGC_602
+- https://cseligman.com/text/atlas/ngc6.htm#602
+hashtags:
+- '#space'
+- '#astronomy'
+- '#hubble'
+tags:
+- NGC 602
+- Small Magellanic Cloud
+- star cluster
+- nebula
+- James Dunlop
+- Big Bang
+- NASA
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: This star cluster's a time machine to the Big Bang.
+  emphasis:
+  - time machine
+  - Big Bang
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Star_Cluster_NGC_602_%283881%29.png/1920px-Star_Cluster_NGC_602_%283881%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Star Cluster NGC 602 (3881).png
+      credit: Hubble Space Telescope
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Star_Cluster_NGC_602_(3881).png
+    fallbacks:
+    - color
+    motion: pan_right
+    focus_x: 0.5
+    focus_y: 0.5
+- text: It hides in a jagged galactic wing near our galaxy.
+  emphasis:
+  - jagged
+  - galactic wing
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Small_Magellanic_Cloud_%28ground-based_image%29_%28heic0603d%29.jpg/1920px-Small_Magellanic_Cloud_%28ground-based_image%29_%28heic0603d%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Small Magellanic Cloud (ground-based image) (heic0603d).jpg
+      credit: 'ESA/Hubble and Digitized Sky Survey 2. Acknowledgements: Davide De Martin'
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Small_Magellanic_Cloud_(ground-based_image)_(heic0603d).jpg
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: James Dunlop first spotted this cosmic cradle in 1826.
+  emphasis:
+  - James Dunlop
+  - '1826'
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/d/d4/James_Dunlop%2C_ca._1843_oil_portrait_by_Joseph_Backler_a2448001h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: James Dunlop, ca. 1843 oil portrait by Joseph Backler a2448001h.jpg
+      credit: Joseph Backler
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:James_Dunlop,_ca._1843_oil_portrait_by_Joseph_Backler_a2448001h.jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_down
+    focus_x: 0.5
+    focus_y: 0.4
+    card:
+      kind: dateline
+      big: August 1, 1826
+      small: Small Magellanic Cloud
+- text: Massive blue stars are shocking the surrounding gas into life.
+  emphasis:
+  - shocking
+  - into life
+  visual:
+    source: url
+    url: https://live.staticflickr.com/65535/54498221601_ae17baa85d_b.jpg
+    credit:
+      source: Flickr via Openverse
+      title: There is an impostor in this nebula
+      credit: European Southern Observatory
+      license: CC BY 2.0
+      url: https://www.flickr.com/photos/51207680@N04/54498221601
+    fallbacks:
+    - color
+    motion: zoom_in
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Their radiation carves deep ridges inside a glowing nebula.
+  emphasis:
+  - carves
+  - deep ridges
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Pismis_24.jpg/1920px-Pismis_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Pismis 24.jpg
+      credit: ESO/IDA/Danish 1.5 m/ R. Gendler, U.G. Jørgensen, J. Skottfelt, K. Harpsøe
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Pismis_24.jpg
+    fallbacks:
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+- text: These shock waves trigger a whole new generation of suns.
+  emphasis:
+  - trigger
+  - new generation
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bullets_Rip_Through_Orion_Nebula_%28gemini-bulletsripthruorionhandout%29.jpg/1920px-Bullets_Rip_Through_Orion_Nebula_%28gemini-bulletsripthruorionhandout%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Bullets Rip Through Orion Nebula (gemini-bulletsripthruorionhandout).jpg
+      credit: International Gemini Observatory
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Bullets_Rip_Through_Orion_Nebula_(gemini-bulletsripthruorionhandout).jpg
+    fallbacks:
+    - color
+    motion: pan_up
+    focus_x: 0.5
+    focus_y: 0.5
+- text: This environment mimics the primitive stages of the early universe.
+  emphasis:
+  - primitive
+  - early universe
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a7/Blue_Straggler_Formation_%282011-16-2853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit:
+      source: Wikimedia Commons
+      title: Blue Straggler Formation (2011-16-2853).jpg
+      credit: 'Artwork: , , and G. Bacon (); Science: , , W. Clark (Indiana University and UCLA), and K. Sahu ()'
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Blue_Straggler_Formation_(2011-16-2853).jpg
+    fallbacks:
+    - card
+    - color
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+    card:
+      kind: fact
+      big: Primitive Stages
+      small: Early universe mimic
+- text: It is a living fossil from the dawn of time.
+  emphasis:
+  - living fossil
+  - dawn of time
+  sfx: whoosh
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.5
+    focus_y: 0.5
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: TIME MACHINE CLUSTER
