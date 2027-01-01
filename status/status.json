@@ -1,28 +1,28 @@
 {
-  "updated_at": "2027-01-01T23:06:33+05:30",
-  "day": 92,
+  "updated_at": "2027-01-02T05:06:32+05:30",
+  "day": 93,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MB953EK5WMQM6JJ8AW20VSER",
+    "id": "ta-01MB9SPM8Z2SHMATBMNAR48QMR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2027-01-01T23:05:13+05:30",
-    "started_at_utc": "2027-01-01T17:35:13+00:00",
-    "seconds": 80
+    "started_at": "2027-01-02T05:05:21+05:30",
+    "started_at_utc": "2027-01-01T23:35:21+00:00",
+    "seconds": 72
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.3
+      "seconds": 1.2
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "179 posts",
-      "seconds": 1.0
+      "seconds": 2.3
     },
     {
       "name": "playlists",
@@ -34,7 +34,7 @@
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.7
+      "seconds": 0.8
     },
     {
       "name": "on youtube",
@@ -46,13 +46,13 @@
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 4.2
+      "seconds": 4.0
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep678 rejected (low scores: payoff, visuals); ep679 rejected (low scores: hook, payoff, loop); ep680 rejected (low scores: payoff); ep681 rejected (low scores: visuals; 2 frame problems)",
-      "seconds": 14.7
+      "detail": "nothing in the cloud",
+      "seconds": 7.5
     },
     {
       "name": "buffer channel",
@@ -64,14 +64,14 @@
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 9.1
+      "seconds": 9.0
     },
     {
       "name": "schedule ep627",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-      "seconds": 0.2
+      "seconds": 0.1
     }
   ],
   "errors": [
@@ -444,32 +444,7 @@
       "score": 23
     }
   ],
-  "made": [
-    {
-      "id": "ep678",
-      "outcome": "rejected",
-      "topic": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
-      "reason": "low scores: payoff, visuals"
-    },
-    {
-      "id": "ep679",
-      "outcome": "rejected",
-      "topic": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
-      "reason": "low scores: hook, payoff, loop"
-    },
-    {
-      "id": "ep680",
-      "outcome": "rejected",
-      "topic": "Quadrantids (1825): one of the year's most intense meteor showers is named after a forgotten constellation that astronomers erased a century ago",
-      "reason": "low scores: payoff"
-    },
-    {
-      "id": "ep681",
-      "outcome": "rejected",
-      "topic": "Comet Encke (1819): the solar system's fastest-orbiting comet swept past Earth four different times before anyone realized it was the exact same object",
-      "reason": "low scores: visuals; 2 frame problems"
-    }
-  ],
+  "made": [],
   "spawned": [],
   "in_cloud": [],
   "published": [],
@@ -477,18 +452,12 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 34,
-    "by_model": {
-      "gemini-3.8-flash": 8,
-      "gemini-3.5-flash-lite": 7,
-      "gemini-3-flash-preview": 15,
-      "gemini-3.7-flash": 3,
-      "gemini-3.6-flash": 1
-    },
+    "calls": 0,
+    "by_model": {},
     "out_of_quota": []
   },
   "renders": {
-    "modal": 9,
+    "modal": 0,
     "runner": 0
   },
   "daily_done": "2027-01-01",
