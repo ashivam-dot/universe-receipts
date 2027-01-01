@@ -133,6 +133,8 @@ unexplained, not alien.
 | 2026-12-29 | Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it — making (ep679) | Space Got Weird | It is currently featured on NASA’s Astronomy Picture of the Day. |
 | 2026-12-29 | NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe — making (ep678) | Scale Breaker | The James Webb Space Telescope released new, high-resolution data on this cluster this week. |
 | 2026-12-30 | Manned Maneuvering Unit (1984): NASA's nitrogen-powered spacewalk jetpack was permanently retired after just three missions because letting astronauts drift untethered was deemed too risky — done (ep667) | Mission Files | Trending on English Wikipedia with over 21,000 views in a single day. |
+| 2027-01-01 | Quadrantids (1825): one of the year's most intense meteor showers is named after a forgotten constellation that astronomers erased a century ago — making (ep680) | Space Got Weird | Featured in NASA's January skywatching tips as the premier meteor shower kicking off the new year. |
+| 2027-01-01 | Comet Encke (1819): the solar system's fastest-orbiting comet swept past Earth four different times before anyone realized it was the exact same object — making (ep681) | Space Got Weird | Highlighted in NASA's January skywatching guide as a featured target for backyard observers. |
 
 ## Anniversaries (publish on the date, 8 p.m. Eastern)
 
@@ -166,6 +168,7 @@ unexplained, not alien.
 | Feb 18 | Discovery of Pluto (1930): on Feb 18, astronomer Clyde Tombaugh discovered Pluto by comparing photographic plates taken at Lowell Observatory | Mission Files |
 | Feb 19 | Mir (1986): the Soviet Union launched the core module of Mir, creating humanity's first continuously inhabited long-term modular space station | Mission Files |
 | Feb 20 | Mercury-Atlas 6 (1962): on Feb 20, a faulty sensor made NASA fear John Glenn's heat shield was loose, forcing him to reenter in a ball of fire strapped to his retro-pack | Near Misses |
+| Feb 21 | Operation Burnt Frost (2008): on Feb 21, the US military launched a missile into space to obliterate a dead spy satellite packed with half a ton of toxic hydrazine before it hit Earth | Near Misses |
 | Dec 3 | Pioneer 10 (1973): on this day, Pioneer 10 made the first close flyby of Jupiter, braving lethal radiation to send back close-up images of the Great Red Spot — parked (ep514) | Mission Files |
 | Dec 3 | Mars Polar Lander (1999): NASA lost contact with the probe during descent after a sensor mistakenly triggered engine shutdown early — done (ep515) | Mission Files |
 | Dec 4 | Mars Pathfinder (1996): on this day, NASA launched a mission that used giant airbags to bounce across the Martian surface like a ball — done (ep516) | Mission Files |

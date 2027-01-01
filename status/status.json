@@ -1,40 +1,40 @@
 {
-  "updated_at": "2027-01-01T11:06:39+05:30",
+  "updated_at": "2027-01-01T17:16:50+05:30",
   "day": 92,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MB7VX2VFSWEWYS9H3AZN9DVR",
+    "id": "ta-01MB8GGA2CGA99E4V6NR3XX4FR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2027-01-01T11:05:22+05:30",
-    "started_at_utc": "2027-01-01T05:35:22+00:00",
-    "seconds": 77
+    "started_at": "2027-01-01T17:05:15+05:30",
+    "started_at_utc": "2027-01-01T11:35:15+00:00",
+    "seconds": 696
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.8
+      "seconds": 1.0
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "179 posts",
-      "seconds": 1.2
+      "seconds": 1.1
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.6
+      "seconds": 4.8
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.5
+      "seconds": 0.6
     },
     {
       "name": "on youtube",
@@ -45,20 +45,62 @@
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "ep619 at 72 h: not shown yet: 5 views in 75 hours (yt search 1). YouTube hasn't tested it in the Shorts feed, so this says nothing about the script",
-      "seconds": 5.0
+      "detail": "no checkpoint due",
+      "seconds": 3.9
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 8.5
+      "seconds": 7.7
+    },
+    {
+      "name": "analytics",
+      "ok": true,
+      "detail": "166 subscribers",
+      "seconds": 9.7
+    },
+    {
+      "name": "learnings",
+      "ok": true,
+      "detail": "Updated diagnostic reasons for recent reviewed cohort and reinforced pacing rules against mid-video administrative exposition.",
+      "seconds": 34.2
+    },
+    {
+      "name": "breakouts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 4.2
+    },
+    {
+      "name": "stalled Shorts",
+      "ok": true,
+      "detail": "none",
+      "seconds": 0.0
+    },
+    {
+      "name": "timely topics",
+      "ok": true,
+      "detail": "2 added",
+      "seconds": 29.4
+    },
+    {
+      "name": "new topics",
+      "ok": true,
+      "detail": "1 added",
+      "seconds": 508.5
+    },
+    {
+      "name": "report",
+      "ok": true,
+      "detail": "day-092.md",
+      "seconds": 5.1
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.4
+      "seconds": 0.2
     },
     {
       "name": "publish",
@@ -72,9 +114,47 @@
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
       "seconds": 0.2
+    },
+    {
+      "name": "start ep678",
+      "ok": true,
+      "detail": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
+      "seconds": 0.9
+    },
+    {
+      "name": "start ep679",
+      "ok": true,
+      "detail": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
+      "seconds": 0.5
+    },
+    {
+      "name": "start ep680",
+      "ok": true,
+      "detail": "Quadrantids (1825): one of the year's most intense meteor showers is named after a forgotten constellation that astronomers erased a century ago",
+      "seconds": 0.6
+    },
+    {
+      "name": "start ep681",
+      "ok": true,
+      "detail": "Comet Encke (1819): the solar system's fastest-orbiting comet swept past Earth four different times before anyone realized it was the exact same object",
+      "seconds": 0.5
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "",
+      "seconds": 8.9
+    },
+    {
+      "name": "schedule ep627",
+      "ok": false,
+      "detail": "",
+      "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+      "seconds": 0.1
     }
   ],
   "errors": [
+    "schedule ep627: RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "schedule ep627: RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
   ],
   "owner_action": [],
@@ -84,11 +164,13 @@
     "in_buffer": 0,
     "waiting": 59,
     "target": 14,
-    "making": [
+    "making": [],
+    "remote": [
       "ep678",
-      "ep679"
-    ],
-    "remote": []
+      "ep679",
+      "ep680",
+      "ep681"
+    ]
   },
   "queue": [],
   "waiting": [
@@ -448,32 +530,82 @@
     }
   ],
   "made": [],
-  "spawned": [],
-  "in_cloud": [],
+  "spawned": [
+    {
+      "id": "ep678",
+      "topic": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
+      "call_id": "fc-01MB8H5BVAKE4P5MZ188P4VDCZ"
+    },
+    {
+      "id": "ep679",
+      "topic": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
+      "call_id": "fc-01MB8H5CBNHZNWJG10PY1SQA5A"
+    },
+    {
+      "id": "ep680",
+      "topic": "Quadrantids (1825): one of the year's most intense meteor showers is named after a forgotten constellation that astronomers erased a century ago",
+      "call_id": "fc-01MB8H5CWXMVF5X1B7TRZ0TTN4"
+    },
+    {
+      "id": "ep681",
+      "topic": "Comet Encke (1819): the solar system's fastest-orbiting comet swept past Earth four different times before anyone realized it was the exact same object",
+      "call_id": "fc-01MB8H5DDJMZBCJEF75JH0KVJX"
+    }
+  ],
+  "in_cloud": [
+    {
+      "id": "ep678",
+      "topic": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
+      "spawned_at": "2027-01-01T17:16:32+05:30"
+    },
+    {
+      "id": "ep679",
+      "topic": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
+      "spawned_at": "2027-01-01T17:16:32+05:30"
+    },
+    {
+      "id": "ep680",
+      "topic": "Quadrantids (1825): one of the year's most intense meteor showers is named after a forgotten constellation that astronomers erased a century ago",
+      "spawned_at": "2027-01-01T17:16:33+05:30"
+    },
+    {
+      "id": "ep681",
+      "topic": "Comet Encke (1819): the solar system's fastest-orbiting comet swept past Earth four different times before anyone realized it was the exact same object",
+      "spawned_at": "2027-01-01T17:16:34+05:30"
+    }
+  ],
   "published": [],
   "live": 179,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 0,
-    "by_model": {},
+    "calls": 3,
+    "by_model": {
+      "gemini-3.8-flash": 2,
+      "gemini-3.7-flash": 1
+    },
     "out_of_quota": []
   },
   "renders": {
     "modal": 0,
     "runner": 0
   },
-  "daily_done": "2026-12-31",
+  "daily_done": "2027-01-01",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 0.0,
+    "metered": 0.04,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": null,
+  "capacity": {
+    "cloud": 233,
+    "runner": 0,
+    "runner_minutes": 0,
+    "modal_credit_left": 27.96
+  },
   "starved": 0,
   "made_here": 0,
-  "open_topics": 33,
+  "open_topics": 34,
   "parked_topics": 44
 }
