@@ -1,34 +1,34 @@
 {
-  "updated_at": "2027-01-01T05:06:44+05:30",
+  "updated_at": "2027-01-01T11:06:39+05:30",
   "day": 92,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MB779Y0E7TVSF4JGTTMXRR1R",
+    "id": "ta-01MB7VX2VFSWEWYS9H3AZN9DVR",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2027-01-01T05:05:25+05:30",
-    "started_at_utc": "2026-12-31T23:35:25+00:00",
-    "seconds": 78
+    "started_at": "2027-01-01T11:05:22+05:30",
+    "started_at_utc": "2027-01-01T05:35:22+00:00",
+    "seconds": 77
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 3.3
+      "seconds": 1.8
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "179 posts",
-      "seconds": 1.8
+      "seconds": 1.2
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.4
+      "seconds": 5.6
     },
     {
       "name": "languages",
@@ -40,48 +40,45 @@
       "name": "on youtube",
       "ok": true,
       "detail": "every Short sent is public",
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "name": "short reviews",
       "ok": true,
-      "detail": "no checkpoint due",
-      "seconds": 4.0
+      "detail": "ep619 at 72 h: not shown yet: 5 views in 75 hours (yt search 1). YouTube hasn't tested it in the Shorts feed, so this says nothing about the script",
+      "seconds": 5.0
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "ep678 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today); ep679 unfinished (OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today)",
-      "seconds": 16.2
+      "detail": "nothing in the cloud",
+      "seconds": 8.5
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.7
+      "seconds": 0.4
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 8.1
+      "seconds": 9.1
     },
     {
       "name": "schedule ep627",
       "ok": false,
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-      "seconds": 0.3
+      "seconds": 0.2
     }
   ],
   "errors": [
     "schedule ep627: RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
   ],
   "owner_action": [],
-  "notes": [
-    "ep678 stopped on Gemini's free quota; it resumes in a later run",
-    "ep679 stopped on Gemini's free quota; it resumes in a later run"
-  ],
+  "notes": [],
   "inventory": {
     "total": 59,
     "in_buffer": 0,
@@ -450,24 +447,7 @@
       "score": 23
     }
   ],
-  "made": [
-    {
-      "id": "ep678",
-      "outcome": "unfinished",
-      "topic": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    },
-    {
-      "id": "ep679",
-      "outcome": "unfinished",
-      "topic": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
-      "reason": "OutOfQuota: no model in ('gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash-preview', 'gemini-flash-latest') has free quota left today",
-      "quota": true,
-      "overloaded": false
-    }
-  ],
+  "made": [],
   "spawned": [],
   "in_cloud": [],
   "published": [],
@@ -475,23 +455,19 @@
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 14,
-    "by_model": {
-      "gemini-3-flash-preview": 9,
-      "gemini-3.5-flash-lite": 4,
-      "gemini-3.6-flash": 1
-    },
+    "calls": 0,
+    "by_model": {},
     "out_of_quota": []
   },
   "renders": {
-    "modal": 5,
+    "modal": 0,
     "runner": 0
   },
   "daily_done": "2026-12-31",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 13.09,
+    "metered": 0.0,
     "billed": 0.0
   },
   "modal_credit": 30.0,
