@@ -1,0 +1,171 @@
+{
+  "rounds": [
+    {
+      "at": "2026-12-31T23:12:46+05:30",
+      "check": {
+        "duration": 31.86,
+        "words": 77,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.0,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 2,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Opener lacks a punchy, immediate grab.",
+        "clarity": "Logical flow of complex astronomical processes.",
+        "payoff": "Conclusion functions as a summary rather than a twist.",
+        "visuals": "Visible data gaps and incorrect celestial objects.",
+        "loop": "Seamlessly transitions between the past and present location."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "Image contains a large black data artifact."
+        },
+        {
+          "beat": 7,
+          "problem": "Subject is an incorrect object (Himiko galaxy)."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: Change to 'This star cluster is a time machine to the Big Bang.'",
+        "Beat 8: Change to 'It is a living fossil from the dawn of time.'"
+      ],
+      "better_than_last": "",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2027-01-01T17:18:46+05:30",
+      "check": {
+        "duration": 26.37,
+        "words": 78,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.3,
+        "warnings": [],
+        "speech_differences": [
+          "'cluster is' heard as 'clusters' after 'this star'",
+          "'into' heard as 'in the' after 'the surrounding gas'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 3,
+        "clarity": 3,
+        "payoff": 2,
+        "visuals": 2,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The time-machine hook sounds interesting, but an immediate detour into 19th-century trivia stalls the momentum.",
+        "clarity": "Mentioning Dunlop in beat 3 breaks the train of thought, and generic star-birth descriptions never explain why it resembles the early universe.",
+        "payoff": "There is no twist or revelation, just an empty restatement of the hook calling it a living fossil.",
+        "visuals": "Beat 7 features an unrelated blue straggler star diagram with text, and beat 6 shows jarring mosaic seams and text watermarks.",
+        "loop": "Ending on 'dawn of time' connects cleanly into 'time machine to the Big Bang'."
+      },
+      "frames": [
+        {
+          "beat": 6,
+          "problem": "mosaic borders and a large 'Gemini Observatory Legacy Image' watermark text box"
+        },
+        {
+          "beat": 7,
+          "problem": "off-topic artist impression of a blue straggler star with a prominent NASA caption banner"
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 3: Inside, massive blue stars shock the surrounding gas into life.",
+        "Beat 4: Their radiation carves glowing ridges inside the nebula.",
+        "Beat 7: This violent environment mimics the primitive stages of the early universe,",
+        "Beat 8: making Dunlop's 1826 discovery a living fossil from the dawn of time."
+      ],
+      "better_than_last": "",
+      "judge": "gemini-3.8-flash",
+      "passed": false
+    },
+    {
+      "at": "2027-01-01T17:32:15+05:30",
+      "check": {
+        "duration": 28.12,
+        "words": 81,
+        "integrated_lufs": -13.8,
+        "true_peak_dbfs": -2.5,
+        "warnings": [],
+        "speech_differences": [],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Flickr via Openverse",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Strong metaphor establishes scale.",
+        "clarity": "Logical flow from cluster to universal implications.",
+        "payoff": "Connects history to science but lacks a sharp twist.",
+        "visuals": "Effective photography but beat five has a rendering error.",
+        "loop": "Smooth transition back to the opening premise."
+      },
+      "frames": [
+        {
+          "beat": 5,
+          "problem": "Frame contains large black rectangular artifacts indicating a rendering error."
+        }
+      ],
+      "speech": [],
+      "rewrite": [
+        "Beat 1: This star cluster shouldn't belong in our modern galaxy.",
+        "Beat 8: making this 1826 discovery a living relic from the dawn of time."
+      ],
+      "better_than_last": "The narrative structure is more concise than the Supermoon episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 3,
+  "verdict": "rejected",
+  "reason": "low scores: payoff, visuals",
+  "rejected_at": "2027-01-01T17:32:15+05:30"
+}

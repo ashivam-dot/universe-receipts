@@ -1,0 +1,185 @@
+id: ep680
+title: The Meteor Shower from a Ghost Constellation
+series: Space Got Weird
+format: v3
+description: The intense January Quadrantid meteor shower is named after a forgotten constellation that astronomers officially
+  deleted a century ago.
+sources:
+- https://en.wikipedia.org/wiki/Quadrantids
+- https://web.archive.org/web/20200717103041/http://www.nasa.gov/topics/solarsystem/features/watchtheskies/quadrantids_2013.html
+- http://www.space.com/spacewatch/081219-ns-meteor-shower.html
+- http://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower
+- https://web.archive.org/web/20151117090857/http://www.cloudbait.com/science/quadrantid2013.html
+- https://web.archive.org/web/20130106011722/http://meteorshowersonline.com/quadrantids.html
+- https://en.wikipedia.org/wiki/Quadrans_Muralis
+hashtags:
+- '#space'
+- '#meteors'
+- '#astronomy'
+tags:
+- quadrantids
+- meteor shower
+- constellations
+- astronomy
+- space history
+- night sky
+voice:
+  engine: gemini
+  voice: Zubenelgenubi
+  language: en-US
+  speed: 1.05
+  max_pause: 0.25
+  direction: fast, energetic, conversational American telling a friend a true space story they can hardly believe; punchy
+    and playful, natural rises and falls, never an announcer or documentary voice
+beats:
+- text: Earth's fiercest meteors shoot from a constellation that doesn't exist.
+  emphasis:
+  - fiercest meteors
+  - doesn't exist
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Meteor_shower_in_the_Chilean_Desert_%28potw2227a%29.tiff/lossy-page1-1920px-Meteor_shower_in_the_Chilean_Desert_%28potw2227a%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Meteor shower in the Chilean Desert (potw2227a).tiff
+      credit: ESO/P. Horalek
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Meteor_shower_in_the_Chilean_Desert_(potw2227a).tiff
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.55
+    focus_y: 0.35
+- text: You can watch the Quadrantids peak every January near the Big Dipper.
+  emphasis:
+  - Quadrantids
+  - Big Dipper
+  sfx: whoosh
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/BootidenEN.png/3840px-BootidenEN.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: BootidenEN.png
+      credit: Jbout
+      license: CC0
+      url: https://commons.wikimedia.org/wiki/File:BootidenEN.png
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.54
+    focus_y: 0.1
+    box:
+    - 0.4
+    - 0.05
+    - 0.68
+    - 0.15
+- text: Astronomers officially erased that constellation from sky maps in 1922.
+  emphasis:
+  - erased
+  - '1922'
+  visual:
+    source: card
+    card:
+      kind: fact
+      big: '1922'
+      small: constellation erased
+    motion: zoom_in
+- text: Antonio Brucalassi first tracked the shower in 1825 in Italy.
+  emphasis:
+  - first tracked
+  - Italy
+  sfx: whoosh
+  visual:
+    source: card
+    card:
+      kind: dateline
+      big: '1825'
+      small: Italy
+    motion: zoom_in
+- text: French astronomer Jérôme Lalande created the pattern to honor a tool.
+  emphasis:
+  - Lalande
+  - pattern
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Joseph_J%C3%A9rome_de_Lalande._Line_engraving_by_C._F._Fritschius_Wellcome_V0003317.jpg/1920px-Joseph_J%C3%A9rome_de_Lalande._Line_engraving_by_C._F._Fritschius_Wellcome_V0003317.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Joseph Jérome de Lalande. Line engraving by C. F. Fritschius Wellcome V0003317.jpg
+      credit: Christian Friedrich Fritzsch / After André Pujos
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Joseph_J%C3%A9rome_de_Lalande._Line_engraving_by_C._F._Fritschius_Wellcome_V0003317.jpg
+    fallbacks:
+    - color
+    motion: pan_down
+    focus_x: 0.51
+    focus_y: 0.38
+    box:
+    - 0.38
+    - 0.22
+    - 0.64
+    - 0.54
+- text: Its debris broke off an extinct comet five centuries ago.
+  emphasis:
+  - extinct comet
+  - five centuries
+  sfx: riser
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Illustration_of_a_Doomed_Asteroid_%282012-sgra-more-1_-_sgra_2r%29.jpg/960px-Illustration_of_a_Doomed_Asteroid_%282012-sgra-more-1_-_sgra_2r%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Illustration of a Doomed Asteroid (2012-sgra-more-1 - sgra 2r).jpg
+      credit: '(Credit: Illustrations: NASA/CXC/M.Weiss)'
+      license: Public domain
+      url: https://commons.wikimedia.org/wiki/File:Illustration_of_a_Doomed_Asteroid_(2012-sgra-more-1_-_sgra_2r).jpg
+    fallbacks:
+    - color
+    motion: pan_left
+    focus_x: 0.5
+    focus_y: 0.5
+- text: Those fragments slam into our atmosphere at roughly 90,000 miles per hour.
+  emphasis:
+  - atmosphere
+  - 90,000 miles per hour
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    source: url
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Fireball_Flies_Above_Gemini_North_%28iotw2602a%29.jpg/3840px-Fireball_Flies_Above_Gemini_North_%28iotw2602a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit:
+      source: Wikimedia Commons
+      title: Fireball Flies Above Gemini North (iotw2602a).jpg
+      credit: International Gemini Observatory/NOIRLab/NSF/AURA
+      license: CC BY 4.0
+      url: https://commons.wikimedia.org/wiki/File:Fireball_Flies_Above_Gemini_North_(iotw2602a).jpg
+    fallbacks:
+    - card
+    - color
+    motion: pan_right
+    focus_x: 0.53
+    focus_y: 0.18
+    card:
+      kind: fact
+      big: 90,000 MPH
+      small: entry velocity
+- text: Though the maps are empty, the ghost constellation remains.
+  emphasis:
+  - maps are empty
+  - remains
+  sfx: pop
+  pause_after: 0.4
+  visual:
+    reuse: 1
+    motion: zoom_out
+    focus_x: 0.55
+    focus_y: 0.35
+look: bold
+music:
+  path: bed:wonder
+  gain_db: -17.0
+  fade_out: 1.0
+captions:
+  hook_size: 150
+hook_text: THE GHOST CONSTELLATION

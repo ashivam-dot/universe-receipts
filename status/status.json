@@ -1,40 +1,40 @@
 {
-  "updated_at": "2027-01-01T17:16:50+05:30",
+  "updated_at": "2027-01-01T23:06:33+05:30",
   "day": 92,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MB8GGA2CGA99E4V6NR3XX4FR",
+    "id": "ta-01MB953EK5WMQM6JJ8AW20VSER",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2027-01-01T17:05:15+05:30",
-    "started_at_utc": "2027-01-01T11:35:15+00:00",
-    "seconds": 696
+    "started_at": "2027-01-01T23:05:13+05:30",
+    "started_at_utc": "2027-01-01T17:35:13+00:00",
+    "seconds": 80
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.0
+      "seconds": 1.3
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "179 posts",
-      "seconds": 1.1
+      "seconds": 1.0
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 4.8
+      "seconds": 5.2
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.6
+      "seconds": 0.7
     },
     {
       "name": "on youtube",
@@ -46,61 +46,19 @@
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 3.9
+      "seconds": 4.2
     },
     {
       "name": "collect",
       "ok": true,
-      "detail": "nothing in the cloud",
-      "seconds": 7.7
-    },
-    {
-      "name": "analytics",
-      "ok": true,
-      "detail": "166 subscribers",
-      "seconds": 9.7
-    },
-    {
-      "name": "learnings",
-      "ok": true,
-      "detail": "Updated diagnostic reasons for recent reviewed cohort and reinforced pacing rules against mid-video administrative exposition.",
-      "seconds": 34.2
-    },
-    {
-      "name": "breakouts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 4.2
-    },
-    {
-      "name": "stalled Shorts",
-      "ok": true,
-      "detail": "none",
-      "seconds": 0.0
-    },
-    {
-      "name": "timely topics",
-      "ok": true,
-      "detail": "2 added",
-      "seconds": 29.4
-    },
-    {
-      "name": "new topics",
-      "ok": true,
-      "detail": "1 added",
-      "seconds": 508.5
-    },
-    {
-      "name": "report",
-      "ok": true,
-      "detail": "day-092.md",
-      "seconds": 5.1
+      "detail": "ep678 rejected (low scores: payoff, visuals); ep679 rejected (low scores: hook, payoff, loop); ep680 rejected (low scores: payoff); ep681 rejected (low scores: visuals; 2 frame problems)",
+      "seconds": 14.7
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "name": "publish",
@@ -114,47 +72,9 @@
       "detail": "",
       "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
       "seconds": 0.2
-    },
-    {
-      "name": "start ep678",
-      "ok": true,
-      "detail": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
-      "seconds": 0.9
-    },
-    {
-      "name": "start ep679",
-      "ok": true,
-      "detail": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
-      "seconds": 0.5
-    },
-    {
-      "name": "start ep680",
-      "ok": true,
-      "detail": "Quadrantids (1825): one of the year's most intense meteor showers is named after a forgotten constellation that astronomers erased a century ago",
-      "seconds": 0.6
-    },
-    {
-      "name": "start ep681",
-      "ok": true,
-      "detail": "Comet Encke (1819): the solar system's fastest-orbiting comet swept past Earth four different times before anyone realized it was the exact same object",
-      "seconds": 0.5
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "",
-      "seconds": 8.9
-    },
-    {
-      "name": "schedule ep627",
-      "ok": false,
-      "detail": "",
-      "error": "RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-      "seconds": 0.1
     }
   ],
   "errors": [
-    "schedule ep627: RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
     "schedule ep627: RuntimeError: Buffer rejected ep627: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
   ],
   "owner_action": [],
@@ -165,12 +85,7 @@
     "waiting": 59,
     "target": 14,
     "making": [],
-    "remote": [
-      "ep678",
-      "ep679",
-      "ep680",
-      "ep681"
-    ]
+    "remote": []
   },
   "queue": [],
   "waiting": [
@@ -529,83 +444,64 @@
       "score": 23
     }
   ],
-  "made": [],
-  "spawned": [
+  "made": [
     {
       "id": "ep678",
+      "outcome": "rejected",
       "topic": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
-      "call_id": "fc-01MB8H5BVAKE4P5MZ188P4VDCZ"
+      "reason": "low scores: payoff, visuals"
     },
     {
       "id": "ep679",
+      "outcome": "rejected",
       "topic": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
-      "call_id": "fc-01MB8H5CBNHZNWJG10PY1SQA5A"
+      "reason": "low scores: hook, payoff, loop"
     },
     {
       "id": "ep680",
+      "outcome": "rejected",
       "topic": "Quadrantids (1825): one of the year's most intense meteor showers is named after a forgotten constellation that astronomers erased a century ago",
-      "call_id": "fc-01MB8H5CWXMVF5X1B7TRZ0TTN4"
+      "reason": "low scores: payoff"
     },
     {
       "id": "ep681",
+      "outcome": "rejected",
       "topic": "Comet Encke (1819): the solar system's fastest-orbiting comet swept past Earth four different times before anyone realized it was the exact same object",
-      "call_id": "fc-01MB8H5DDJMZBCJEF75JH0KVJX"
+      "reason": "low scores: visuals; 2 frame problems"
     }
   ],
-  "in_cloud": [
-    {
-      "id": "ep678",
-      "topic": "NGC 602 (1826): a star cluster located in a 'galactic wing' that acts as a time capsule, mimicking the primitive conditions of the early universe",
-      "spawned_at": "2027-01-01T17:16:32+05:30"
-    },
-    {
-      "id": "ep679",
-      "topic": "Rings of Uranus (1977): they were discovered by accident when a star appeared to 'blink' five times before the planet actually reached it",
-      "spawned_at": "2027-01-01T17:16:32+05:30"
-    },
-    {
-      "id": "ep680",
-      "topic": "Quadrantids (1825): one of the year's most intense meteor showers is named after a forgotten constellation that astronomers erased a century ago",
-      "spawned_at": "2027-01-01T17:16:33+05:30"
-    },
-    {
-      "id": "ep681",
-      "topic": "Comet Encke (1819): the solar system's fastest-orbiting comet swept past Earth four different times before anyone realized it was the exact same object",
-      "spawned_at": "2027-01-01T17:16:34+05:30"
-    }
-  ],
+  "spawned": [],
+  "in_cloud": [],
   "published": [],
   "live": 179,
   "failed_posts": [],
   "not_live": [],
   "llm": {
-    "calls": 3,
+    "calls": 34,
     "by_model": {
-      "gemini-3.8-flash": 2,
-      "gemini-3.7-flash": 1
+      "gemini-3.8-flash": 8,
+      "gemini-3.5-flash-lite": 7,
+      "gemini-3-flash-preview": 15,
+      "gemini-3.7-flash": 3,
+      "gemini-3.6-flash": 1
     },
     "out_of_quota": []
   },
   "renders": {
-    "modal": 0,
+    "modal": 9,
     "runner": 0
   },
   "daily_done": "2027-01-01",
   "minutes_this_month": 0.0,
   "minutes_budget": 20000,
   "modal_cost": {
-    "metered": 0.04,
+    "metered": 0.29,
     "billed": 0.0
   },
   "modal_credit": 30.0,
-  "capacity": {
-    "cloud": 233,
-    "runner": 0,
-    "runner_minutes": 0,
-    "modal_credit_left": 27.96
-  },
+  "capacity": null,
   "starved": 0,
   "made_here": 0,
   "open_topics": 34,
-  "parked_topics": 44
+  "parked_topics": 48
 }

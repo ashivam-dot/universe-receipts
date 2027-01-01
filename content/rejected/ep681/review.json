@@ -1,0 +1,178 @@
+{
+  "rounds": [
+    {
+      "at": "2027-01-01T17:28:46+05:30",
+      "check": {
+        "duration": 31.46,
+        "words": 90,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'encke' heard as 'enka' after 'mathematician johann franz'",
+          "'encke' heard as 'enka' after 'was named after'",
+          "'encke' heard as 'enka' after 'computing its path'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "Intriguing historical premise grabs attention quickly.",
+        "clarity": "Clear narrative that is easy to follow on one listen.",
+        "payoff": "Encke's refusal of credit provides a solid resolution.",
+        "visuals": "Repeated portrait across beats reduces visual diversity.",
+        "loop": "Final sentence connects smoothly back to the opening hook."
+      },
+      "frames": [
+        {
+          "beat": 7,
+          "problem": "same picture as beat 6"
+        }
+      ],
+      "speech": [],
+      "rewrite": [],
+      "better_than_last": "Maintains a clearer historical narrative than ep669.",
+      "judge": "gemini-3.6-flash",
+      "passed": false
+    },
+    {
+      "at": "2027-01-01T17:36:46+05:30",
+      "check": {
+        "duration": 31.46,
+        "words": 90,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -1.9,
+        "warnings": [],
+        "speech_differences": [
+          "'encke' heard as 'enka' after 'mathematician johann franz'",
+          "'encke' heard as 'enka' after 'was named after'",
+          "'encke' heard as 'enka' after 'computing its path'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 3,
+        "visuals": 4,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The premise of a quadruple discovery is immediately engaging.",
+        "clarity": "Explains the orbital period discrepancy with effective simplicity.",
+        "payoff": "The historical irony is interesting but lacks a dramatic punch.",
+        "visuals": "Archival sketches and portraits are highly relevant and clear.",
+        "loop": "The linguistic connection between the end and start is seamless."
+      },
+      "frames": [],
+      "speech": [],
+      "rewrite": [
+        "Beat 8: Encke fought the name, insisting Pons deserved the credit.",
+        "Beat 9: But history still says he was the one who discovered it."
+      ],
+      "better_than_last": "Uses specific archival diagrams that offer more technical depth than the Supermoon episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    },
+    {
+      "at": "2027-01-01T17:39:57+05:30",
+      "check": {
+        "duration": 28.07,
+        "words": 83,
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -2.6,
+        "warnings": [],
+        "speech_differences": [
+          "'comet' heard as 'comment' after 'the exact same'",
+          "'pace' heard as 'paced' after 'years that fast'",
+          "'encke' heard as 'enke' after 'mathematician johann franz'",
+          "'encke' heard as 'enke' after 'one single object'"
+        ],
+        "speech_error": null,
+        "sources": [
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "Wikimedia Commons",
+          "designed card",
+          "Wikimedia Commons"
+        ]
+      },
+      "scores": {
+        "hook": 4,
+        "clarity": 4,
+        "payoff": 4,
+        "visuals": 3,
+        "loop": 4
+      },
+      "notes": {
+        "hook": "The numerical hook provides an engaging scientific mystery.",
+        "clarity": "Simple chronological delivery makes the historical orbit history easy to follow.",
+        "payoff": "The irony regarding Encke's unwanted credit provides a satisfying conclusion.",
+        "visuals": "Inconsistent styles between historical art and modern simulations break immersion.",
+        "loop": "Transitions smoothly from historical legacy back to the initial statement."
+      },
+      "frames": [
+        {
+          "beat": 2,
+          "problem": "Modern digital interface is anachronistic for the historical setting."
+        },
+        {
+          "beat": 7,
+          "problem": "Image depicts the 1843 comet, which is not the subject."
+        }
+      ],
+      "speech": [
+        {
+          "beat": 1,
+          "word": "comet",
+          "respelling": "kom et"
+        },
+        {
+          "beat": 4,
+          "word": "pace",
+          "respelling": "payss"
+        }
+      ],
+      "rewrite": [],
+      "better_than_last": "Offers a more compelling narrative arc than the recent supermoon debunking episode.",
+      "judge": "gemini-3-flash-preview",
+      "passed": false
+    }
+  ],
+  "best_round": 2,
+  "verdict": "rejected",
+  "reason": "low scores: visuals; 2 frame problems",
+  "rejected_at": "2027-01-01T17:39:57+05:30"
+}
