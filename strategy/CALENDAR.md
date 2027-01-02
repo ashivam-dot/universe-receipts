@@ -140,6 +140,7 @@ unexplained, not alien.
 
 | Date | Story | Series |
 |---|---|---|
+| Jan 28 | Space Shuttle Challenger disaster (1986): on Jan 28, NASA's shuttle broke apart 73 seconds into flight after cold weather stiffened a critical rubber seal | Near Misses |
 | Jan 1 | Ceres (dwarf planet) (1801): on Jan 1, an astronomer spotted a moving point of light between Mars and Jupiter, discovering the first asteroid and the king of the asteroid belt — parked (ep654) | Scale Breaker |
 | Jan 3 | Chang'e 4 (2019): on Jan 3, humanity made its first soft landing on the far side of the Moon, carrying a mini-biosphere that sprouted the first plant seeds on another world — done (ep660) | Mission Files |
 | Jan 10 | Project Diana (1946): on Jan 10, scientists bounced radar signals off the Moon for the first time, opening the era of radar astronomy | Mission Files |
@@ -377,6 +378,7 @@ unexplained, not alien.
 - Comet Hale–Bopp (1995): a gargantuan comet nucleus 37 miles wide that remained visible to the naked eye for a record 18 consecutive months — parked (ep674)
 - Mars Reconnaissance Orbiter (2005): radar instruments discovered vast underground glaciers of pure water ice buried beneath dust on Mars — parked (ep670)
 - Light-year (1838): a single light-year spans six trillion miles, meaning a commercial airliner would take 1.3 million years to cross it — dropped (ep676)
+- Asteroid belt (1801): if you swept up every single asteroid between Mars and Jupiter into a single sphere, it would still weigh less than 4 percent of our Moon
 
 ### Mission Files
 
