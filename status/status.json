@@ -1,40 +1,40 @@
 {
-  "updated_at": "2027-01-02T05:06:32+05:30",
+  "updated_at": "2027-01-02T11:05:58+05:30",
   "day": 93,
   "result": "degraded",
   "run": {
     "host": "modal",
-    "id": "ta-01MB9SPM8Z2SHMATBMNAR48QMR",
+    "id": "ta-01MBAE9SXBVJ2RZWTVR0A3BS6R",
     "number": null,
     "trigger": "schedule",
-    "started_at": "2027-01-02T05:05:21+05:30",
-    "started_at_utc": "2027-01-01T23:35:21+00:00",
-    "seconds": 72
+    "started_at": "2027-01-02T11:05:13+05:30",
+    "started_at_utc": "2027-01-02T05:35:13+00:00",
+    "seconds": 46
   },
   "stages": [
     {
       "name": "deploy",
       "ok": true,
       "detail": "",
-      "seconds": 1.2
+      "seconds": 0.9
     },
     {
       "name": "sync",
       "ok": true,
       "detail": "179 posts",
-      "seconds": 2.3
+      "seconds": 0.6
     },
     {
       "name": "playlists",
       "ok": true,
       "detail": "skipped ep023: YouTube has no video Wmi8yfklomY",
-      "seconds": 5.2
+      "seconds": 3.8
     },
     {
       "name": "languages",
       "ok": true,
       "detail": "every live Short is in English",
-      "seconds": 0.8
+      "seconds": 0.6
     },
     {
       "name": "on youtube",
@@ -46,25 +46,25 @@
       "name": "short reviews",
       "ok": true,
       "detail": "no checkpoint due",
-      "seconds": 4.0
+      "seconds": 2.5
     },
     {
       "name": "collect",
       "ok": true,
       "detail": "nothing in the cloud",
-      "seconds": 7.5
+      "seconds": 4.8
     },
     {
       "name": "buffer channel",
       "ok": true,
       "detail": "connected",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "name": "publish",
       "ok": true,
       "detail": "",
-      "seconds": 9.0
+      "seconds": 5.5
     },
     {
       "name": "schedule ep627",
